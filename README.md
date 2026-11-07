@@ -21,6 +21,7 @@ python -m crucis_causal.connections --help
 python -m crucis_causal.experiments --help
 python -m crucis_causal.execution --help
 python -m crucis_causal.measurement --help
+python -m crucis_causal.finding --help
 ```
 
 Python 3.10 or newer, NumPy and jsonschema are required. Optional native PC/GES
@@ -50,6 +51,14 @@ dependencies and procedure declarations. Calculation, durable recording,
 profile assessment and publication use the typed Python interfaces.
 See the [S4 release review](crucis_causal/docs/s4/release-review-2026-11-05.md)
 for the qualified procedures, recovery tests and limits.
+
+## Findings
+
+S5 binds an exact rule to a scoped evidence basis. It records applicability,
+decision, registration and history as distinct claims. Its offline CLI inspects
+snapshots and prepares metadata from explicitly supplied inputs. Scientific
+qualification and durable effects use the typed Python interfaces.
+See the [S5 methodology review](crucis_causal/docs/s5/release-review-2026-11-06.md).
 
 ## Evidence and research
 
