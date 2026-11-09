@@ -138,7 +138,14 @@ def _verify_check(account, reader, cert, check, plan, observations, qualificatio
     elif method in {"s6.check.decision_replay", "s6.check.measurement_replay"}:
         if not observations:
             return "unperformed", "replay_unperformed"
-        raise ResolutionError("replay_method_unqualified")
+        if replay is None or check["key"] not in replay:
+            raise ResolutionError("replay_method_unqualified")
+        from .replay import validate_comparison
+        outcome = validate_comparison(replay[check["key"]], method, reader, subject,
+                                      parameters, observations, plan.package_id)
+        if outcome not in {"passed", "failed"}:
+            raise ResolutionError("replay_evidence_unavailable")
+        return outcome, "" if outcome == "passed" else "replay_comparison_mismatch"
     else:
         raise ResolutionError("method_unqualified")
     return "passed", ""
