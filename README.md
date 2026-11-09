@@ -22,6 +22,7 @@ python -m crucis_causal.experiments --help
 python -m crucis_causal.execution --help
 python -m crucis_causal.measurement --help
 python -m crucis_causal.finding --help
+python -m crucis_causal.reporting --help
 ```
 
 Python 3.10 or newer, NumPy and jsonschema are required. Optional native PC/GES
@@ -59,6 +60,16 @@ decision, registration and history as distinct claims. Its offline CLI inspects
 snapshots and prepares metadata from explicitly supplied inputs. Scientific
 qualification and durable effects use the typed Python interfaces.
 See the [S5 methodology review](crucis_causal/docs/s5/release-review-2026-11-06.md).
+
+## Reporting and certification
+
+S6 selects scoped claims from pinned evidence, renders controlled Markdown
+and exact JSON, and verifies each certificate check at its declared scope.
+Its CLI inspects and verifies explicitly supplied local inputs. Active replay,
+local publication, and current-selection observation use separate typed
+Python interfaces and authority. See the
+[S6 design review](crucis_causal/docs/subsystem6-final-design-review-2026-11-08.md)
+for the qualified format and destination boundaries.
 
 ## Evidence and research
 
