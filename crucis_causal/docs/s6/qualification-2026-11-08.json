@@ -1,0 +1,288 @@
+{
+  "bundle": "B12",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "candidate_commit": "dfb98f9b33aab38b6453127dffe726b3fa394684",
+  "candidate_tree": "ac62a87ae6a3535c87f65939450df22c946f4532",
+  "bundles": {
+    "B00": {
+      "commit": "5fabb2b8cd0440394b01cdb72a65979e99f070fa",
+      "tree": "2784380e679eff551601d927be35f61a1e13dab0",
+      "receipt_sha256": "b863f1b3823c7f0a08513fbd43f6f35aed2fa83ca112b7deea3aaf9a86fcaaff",
+      "offline_staged": {
+        "ran": 553,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 26
+      },
+      "offline_enabled_hook": {
+        "ran": 553,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 26
+      }
+    },
+    "B01": {
+      "commit": "fb301baba57d4cb58dd289458b345a4a9265ae71",
+      "tree": "d88d6291bf1cd0836e8aefc7c5c791e0821094af",
+      "receipt_sha256": "b42bc07ba65fa0b469c34f862bc5ba13df4c0b0d203072dae04aebc7b934efde",
+      "offline_staged": {
+        "ran": 559,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 26
+      },
+      "offline_enabled_hook": {
+        "ran": 559,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 26
+      },
+      "focused": {
+        "ran": 6,
+        "skipped": 0
+      }
+    },
+    "B02": {
+      "commit": "c13669794cde2963a6daebe4bc6b41c686fca66f",
+      "tree": "755077ee03298da04b40e9a1db28354d60e8dd39",
+      "receipt_sha256": "b25d168b182a0f9a6c1d139436b7251da793d8c77dc897a4d40d95048c2bb2c2",
+      "offline_staged": {
+        "ran": 563,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 26
+      },
+      "offline_enabled_hook": {
+        "ran": 563,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 26
+      },
+      "focused": {
+        "ran": 4,
+        "skipped": 0
+      }
+    },
+    "B03": {
+      "commit": "f48838152613d85e1da243c02fa23a301fce77ab",
+      "tree": "a1539b15d40adbe0c8ac085aeb185e1b593f1333",
+      "receipt_sha256": "177e14bd1c21e5bba5f33ec434d6cdf7c3820be90baafd29a2d15bb1966ce503",
+      "offline_staged": {
+        "ran": 566,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 26
+      },
+      "offline_enabled_hook": {
+        "ran": 566,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 26
+      },
+      "focused": {
+        "ran": 3,
+        "skipped": 0
+      }
+    },
+    "B04": {
+      "commit": "5d6e2432e01b3e31c319dbec536d6b5c7c10d418",
+      "tree": "f08098e4b94d231fc451fc94dc627559edc98372",
+      "receipt_sha256": "c2920c181f86c2de6c72dfaef91288b4346177826b8a90ba086fd36a1002386a",
+      "offline_staged": {
+        "ran": 569,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 26
+      },
+      "offline_enabled_hook": {
+        "ran": 569,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 26
+      },
+      "focused": {
+        "ran": 3,
+        "skipped": 0
+      }
+    },
+    "B05": {
+      "commit": "9a9b60a9bc41a552570ed8f26b76e3ba548641a2",
+      "tree": "8c7fb5b738ae5ffc9eac7ff1fddc0467e4c691b7",
+      "receipt_sha256": "3dbf6132c01e956093c83d6e1b2c3d6919ba614d1f5c6d57b1b3a6c825017945",
+      "offline_staged": {
+        "ran": 572,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 26
+      },
+      "offline_enabled_hook": {
+        "ran": 572,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 26
+      },
+      "focused": {
+        "ran": 3,
+        "skipped": 0
+      }
+    },
+    "B06": {
+      "commit": "3fb6dde2bd5bbdecda2be566f8249fe42735b295",
+      "tree": "83f66fc229b33c72e5da2ec0a1cf1f03b3fd9ff4",
+      "receipt_sha256": "2969433fe5c2bde863ed0732a2ba58ef8a0b6cae8a49adef51c95c8279dbea10",
+      "offline_staged": {
+        "ran": 574,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 26
+      },
+      "offline_enabled_hook": {
+        "ran": 574,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 26
+      },
+      "focused": {
+        "ran": 2,
+        "skipped": 0
+      }
+    },
+    "B07": {
+      "commit": "d116a4886f7f784215a169e1cf121ea10452a8b8",
+      "tree": "64b55d69e6096d23d3aaa2509fac5d92bb06c914",
+      "receipt_sha256": "fafa4e5e973de26c2a3af8351f3f890da37f8ba480691a5f5cd1ce945d673c47",
+      "offline_staged": {
+        "ran": 576,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 26
+      },
+      "offline_enabled_hook": {
+        "ran": 576,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 26
+      },
+      "focused": {
+        "ran": 2,
+        "skipped": 0
+      }
+    },
+    "B08": {
+      "commit": "64b2cf98176927bc8cd6a0a0baf0860a448faa47",
+      "tree": "0e5a68085c4a360a887e0445b876d6525a95f8c0",
+      "receipt_sha256": "b1c755e4f98a8818f21e3e35c69cc19025d46132526233c2688f984c2d5f6f8e",
+      "offline_staged": {
+        "ran": 578,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 26
+      },
+      "offline_enabled_hook": {
+        "ran": 578,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 26
+      },
+      "focused": {
+        "ran": 2,
+        "skipped": 0
+      }
+    },
+    "B09": {
+      "commit": "b8d038fd49c59297345f045f76b3b11a0e693e28",
+      "tree": "a4fbffad3419649284722b588998341820adda8d",
+      "receipt_sha256": "4f1fad41d1b8a27f8868286b1494e89c0194d90b2862ab57008da62b9d51b34d",
+      "offline_staged": {
+        "ran": 579,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 26
+      },
+      "offline_enabled_hook": {
+        "ran": 579,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 26
+      },
+      "focused": {
+        "ran": 1,
+        "skipped": 0
+      }
+    },
+    "B10": {
+      "commit": "195a720ebaa92ecc73f58c6b81d1b9eef1742562",
+      "tree": "56316d07f9db6fb8533c79b7e5f3397d4b0f9e47",
+      "receipt_sha256": "7b23d523e7d6bf6e2b0c1f5dd3cb60ff788931464844e7ee2d4673e83ffbd300",
+      "offline_staged": {
+        "ran": 581,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 26
+      },
+      "offline_enabled_hook": {
+        "ran": 581,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 26
+      },
+      "focused": {
+        "ran": 2,
+        "skipped": 0
+      }
+    },
+    "B11": {
+      "commit": "dfb98f9b33aab38b6453127dffe726b3fa394684",
+      "tree": "ac62a87ae6a3535c87f65939450df22c946f4532",
+      "receipt_sha256": "d385af7b3c649eafb8f20ee5a280d7114274c101c6113de4077ec203dead825f",
+      "offline_staged": {
+        "ran": 583,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 26
+      },
+      "offline_enabled_hook": {
+        "ran": 583,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 26
+      },
+      "focused": {
+        "ran": 30,
+        "skipped": 0
+      }
+    }
+  },
+  "historical_compatibility": {
+    "receipt_sha256": "c7af420a65281d02434648e43d802f741fddc5927af5d9f4663c807fa1b9b9bf",
+    "comparison": {
+      "compared": 1298,
+      "passed": 1298,
+      "max_abs_diff": 9.1483427284475e-05,
+      "pass": true,
+      "tolerance": 0.001
+    },
+    "certificates": {
+      "stored": 14,
+      "fresh": 14
+    },
+    "checkpoint_files_verified": 19,
+    "reporting_sources_preserved": 84
+  },
+  "distribution": {
+    "receipt_sha256": "decfb9a66917bc93b1f13355777a7f5242767dd768ed6cd1964b8387cffbacfe",
+    "passed": true,
+    "installation": "offline isolated wheel"
+  },
+  "scope": [
+    "controlled Markdown and exact JSON",
+    "scoped certificate checks and selected replay",
+    "authorized local delivery, reconciliation, and current selection"
+  ],
+  "native_campaign": false,
+  "remote_publication": false
+}
