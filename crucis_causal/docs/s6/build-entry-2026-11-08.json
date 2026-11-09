@@ -1,0 +1,50 @@
+{
+  "bundle": "B00",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "approval": "The user approved the final S6 design and B00 through B12 implementation on 2026-11-08.",
+  "branch": "feature/s6-reporting",
+  "source_base": "4c00a72782eca6aae7ef3aef828811cf810fa708",
+  "source_tree": "55efe386e786f40c25666b3c1daf98219ae64fb6",
+  "interpreter": "3.12.13",
+  "design_sha256": {
+    "crucis_causal/docs/subsystem6-candidate-build-dag-2026-11-08.json": "b9421e7092cc74b105718a418cdcbfd743522ce18a88815df6fba28255b94062",
+    "crucis_causal/docs/subsystem6-reporting-certification-structure-design-2026-11-07.md": "21b36ac36266632fed8bc6bbf9f6b1d64be820f0c0cfef8c1e54f4a200254365",
+    "crucis_causal/docs/subsystem6-report-identity-selection-design-2026-11-07.md": "404510281c797c937e8eb452e26cc3f16ec81b4334931a5e6f7e40ad6e34f61d",
+    "crucis_causal/docs/subsystem6-semantic-report-claim-lineage-design-2026-11-07.md": "2ce3cc85509ea5a07d6738e48ebc1462b04bf0883e235887b39b67971e64d98d",
+    "crucis_causal/docs/subsystem6-rendering-traceable-presentation-design-2026-11-07.md": "a77de184094ee6bce45e82b54195f6a5fe417bdef4940da102d9cf131e73ded1",
+    "crucis_causal/docs/subsystem6-certificate-assurance-design-2026-11-07.md": "54e89ac54bfac86c9ea151262194028ad641f4c01b1d7b56c2fba3e027da6d0e",
+    "crucis_causal/docs/subsystem6-disclosure-release-correction-design-2026-11-07.md": "f19fa1b3a9ecc4d39c87568becbd5738a562eb0ff7b93837458a90ed70899ff7",
+    "crucis_causal/docs/subsystem6-minimum-account-support-profiles-design-2026-11-08.md": "13db63eb11f0ecd37077157deb286ed831cbf72cc54fe0cb34a2a7e45f9f9ed2",
+    "crucis_causal/docs/subsystem6-role-cardinality-references-design-2026-11-08.md": "6cbbd468236d1fb9e127e105049309a46625b0f0e39ab8050e93139c616c0087",
+    "crucis_causal/docs/subsystem6-bounded-serialization-design-2026-11-08.md": "6e2d63e35dfd00a9738927b1ec216b740cac90988f73fda2aaa4a462dac553e7",
+    "crucis_causal/docs/subsystem6-wire-specimens-2026-11-08.md": "39cf3ba5f9ff51d38fcbf89248d796d1c70acca0444629327a5c3a5e0d90cbb8",
+    "crucis_causal/docs/subsystem6-operations-recovery-legacy-design-2026-11-08.md": "29de7331ab6ccc6cfb950a9ab21812b714663983fbe75754f1c2d118eb8a1b5a",
+    "crucis_causal/docs/subsystem6-final-design-review-2026-11-08.md": "5834e1d052ad002c0788d92a3fd85bb42353fab38da908f982abc91396de81c8"
+  },
+  "prior_receipt_sha256": {
+    "s6_design": "6d51b247619d90c2b1fb5d27cedc876f45bece13904333bc66fcd7c5dbee296b",
+    "s5_recorded_compatibility": "bc50f719a3c746b55fd167abee536f233eb0ea76223d6947f32d6d06478b12c4"
+  },
+  "offline_baseline": {
+    "ran": 553,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 26
+  },
+  "historical_expected": {
+    "comparisons": 1298,
+    "tolerance": "0.001",
+    "stored_certificates": 14,
+    "fresh_certificates": 14
+  },
+  "protected_evidence": {
+    "checkpoint_contract_sha256": "058a8f786c46bce597e7f5c098483cf44043ae8e1b769230ca3ef1acaf18be53",
+    "frozen_files_checked": 19,
+    "stored_certificate_pins_checked": 14
+  },
+  "historical_scope": "Read-only identity checks at B00. Fresh recorded-data compatibility is required at B12."
+}
