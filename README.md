@@ -23,6 +23,7 @@ python -m crucis_causal.execution --help
 python -m crucis_causal.measurement --help
 python -m crucis_causal.finding --help
 python -m crucis_causal.reporting --help
+python -m crucis_causal.validation --help
 ```
 
 Python 3.10 or newer, NumPy and jsonschema are required. Optional native PC/GES
@@ -140,3 +141,14 @@ distribution formats, and inspect the installed wheel from an isolated working
 directory. It preserves test/skip receipts. Prior publication checks do not
 qualify new local S3 changes; those need their own remote CI results. CI does not run
 paid model experiments, deploy a site or publish to a package index.
+
+## Auditor validation
+
+S7 checks Crucis against a fixed conformance roster for the legacy K10 and K12
+routes and controlled S6 reporting. It separates independently qualified
+expectations, actual candidate work, comparisons, and coverage. Its CLI
+inspects the canonical wire and local references in explicitly supplied
+snapshots. Use the typed Python interfaces for qualification, scoped local
+work, recording, or handoff. See the
+[S7 release review](crucis_causal/docs/s7/release-review-2026-11-10.md)
+for the exercised cases and scope.

@@ -1,0 +1,288 @@
+{
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "scope": "fixed offline K10/K12 and controlled S6 conformance",
+  "accepted_baseline": "e4fafdf5f857a053bcfa8e1272b50391556ea910",
+  "bundles": {
+    "B00": {
+      "commit": "953e0b92236d7ec446a0771de8af7ea7a8c67ac2",
+      "tree": "11fe922240c7067a39e2771690366713a313f433",
+      "receipt_sha256": "a3edab4063bea855471aea348975dec829d0caef5bc2b20e4679e6ec0c1830cb",
+      "offline": {
+        "staged-gate": {
+          "ran": 583,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 26
+        },
+        "enabled-hook-commit": {
+          "ran": 583,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 26
+        }
+      }
+    },
+    "B01": {
+      "commit": "c7dd41d07bf69393136a6b45d046c2b6eb509344",
+      "tree": "202e4f3704bdfad0f88b99015b25439adf2af2b6",
+      "receipt_sha256": "908a9d31cc54e845e95e84ae4b3d56763ddeae3df04afb3436a2615056e3dedf",
+      "offline": {
+        "staged-gate": {
+          "ran": 586,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 26
+        },
+        "enabled-hook-commit": {
+          "ran": 586,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 26
+        }
+      },
+      "focused": {
+        "ran": 3,
+        "skipped": 0
+      }
+    },
+    "B02": {
+      "commit": "41f21845480159d1847689b7ebce8eb19931c6e1",
+      "tree": "aa665d8906a27281b99855463756f58e2c4fe32e",
+      "receipt_sha256": "60040d80fb00c86c824d72c2b315c851bf5de6fd5300173ff5d26f7cd917acbb",
+      "offline": {
+        "staged-gate": {
+          "ran": 589,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 26
+        },
+        "enabled-hook-commit": {
+          "ran": 589,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 26
+        }
+      },
+      "focused": {
+        "ran": 3,
+        "skipped": 0
+      }
+    },
+    "B03": {
+      "commit": "413a9c68f6913847c491b2a82cb9692de5cc335e",
+      "tree": "b2adadca5f2eabc2663af840e788705008dfc037",
+      "receipt_sha256": "0e6b90680f1dac67817c67b35beb2f3ee43a82cf931be223d9df8b24e213a1dd",
+      "offline": {
+        "staged-gate": {
+          "ran": 590,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 26
+        },
+        "enabled-hook-commit": {
+          "ran": 590,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 26
+        }
+      },
+      "focused": {
+        "ran": 1,
+        "skipped": 0
+      }
+    },
+    "B04": {
+      "commit": "668cc1e5735230c4eeb9df8e9b054ce9fd15e028",
+      "tree": "5b5595e338d810884d069938f6b7ec9a127c7e0a",
+      "receipt_sha256": "dd985a95eb2beba17e5437d2edbd2c0f2ceb91b101a5afba150ae747b37cafc5",
+      "offline": {
+        "staged-gate": {
+          "ran": 593,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 26
+        },
+        "enabled-hook-commit": {
+          "ran": 593,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 26
+        }
+      },
+      "focused": {
+        "ran": 3,
+        "skipped": 0
+      }
+    },
+    "B05": {
+      "commit": "99ffcb270c237becfc6dec849c18dcc399033cc0",
+      "tree": "36a45786b5bfc4c99cfa67ed1f1f8f5fac6e25a2",
+      "receipt_sha256": "893d0fe4da3b8a0e3e55b33629791ef44985bf14fcbbffb3bf5f87619bbfff52",
+      "offline": {
+        "staged-gate": {
+          "ran": 596,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 26
+        },
+        "enabled-hook-commit": {
+          "ran": 596,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 26
+        }
+      },
+      "focused": {
+        "ran": 3,
+        "skipped": 0
+      }
+    },
+    "B06": {
+      "commit": "c41a04bc4f5250ec3a43f0d8ff41a70f5053bedf",
+      "tree": "e34a7b19e13bfb75c512cfda8c6da2949c6648f2",
+      "receipt_sha256": "6cc7f0d8ccbdb8b2f25c7e6584c4b422c730d7d3337495435a351df4d541ced6",
+      "offline": {
+        "staged-gate": {
+          "ran": 598,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 26
+        },
+        "enabled-hook-commit": {
+          "ran": 598,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 26
+        }
+      },
+      "focused": {
+        "ran": 2,
+        "skipped": 0
+      }
+    },
+    "B07": {
+      "commit": "79c1525f42346ef9468f3675bc296c03fe3a617b",
+      "tree": "5bf955ed83e0d19adeaf7864dc51efad4f6d1dfa",
+      "receipt_sha256": "41676ced2a843e20fcdf5ce0c33363966a8329c071e3f464634d819ea4bc5664",
+      "offline": {
+        "staged-gate": {
+          "ran": 601,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 26
+        },
+        "enabled-hook-commit": {
+          "ran": 601,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 26
+        }
+      },
+      "focused": {
+        "ran": 3,
+        "skipped": 0
+      }
+    },
+    "B08": {
+      "commit": "882f6b63205e9b0423aa0e7b1694ad2bc7adc291",
+      "tree": "73ea563d69e06c414361d7f9340508bc62c57aa1",
+      "receipt_sha256": "02d05bae930a70ae16285a1cd9e6dba5a44c9fc79b8a30ccf281d159b92c8934",
+      "offline": {
+        "staged-gate": {
+          "ran": 602,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 26
+        },
+        "enabled-hook-commit": {
+          "ran": 602,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 26
+        }
+      },
+      "focused": {
+        "ran": 1,
+        "skipped": 0
+      }
+    },
+    "B09": {
+      "commit": "a7652a21f8befec3c756ebecf2ab19298addc845",
+      "tree": "c9002cd956d423d34ea50ed8032be4df1f1f18eb",
+      "receipt_sha256": "7a755f70348983449c227a3777ca6a636e9332537e8f1cf5eda605670cc5b290",
+      "offline": {
+        "staged-gate": {
+          "ran": 604,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 26
+        },
+        "enabled-hook-commit": {
+          "ran": 604,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 26
+        }
+      },
+      "focused": {
+        "ran": 2,
+        "skipped": 0
+      }
+    },
+    "B10": {
+      "commit": "e0d6d92f34a36de5785f650281655ec5f8f7918f",
+      "tree": "b6d516dcc876b371ec7da46a2ec7759ff47ec2f3",
+      "receipt_sha256": "ca7a3e2411a6597b21acf34621eb49da6f4b8271d4e9bac6e5285a32e147ec05",
+      "offline": {
+        "staged-gate": {
+          "ran": 605,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 26
+        },
+        "enabled-hook-commit": {
+          "ran": 605,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 26
+        }
+      },
+      "focused": {
+        "ran": 1,
+        "skipped": 0
+      }
+    }
+  },
+  "integrated_focused": {
+    "ran": 25,
+    "skipped": 0
+  },
+  "recorded_historical_compatibility": {
+    "checked_source_head": "e0d6d92f34a36de5785f650281655ec5f8f7918f",
+    "receipt_sha256": "4f2ef9d84bf7f0adafa94157f77c9331af7eccfe0877c9c1345253e905887d4b",
+    "comparison": {
+      "compared": 1298,
+      "passed": 1298,
+      "max_abs_diff": 9.1483427284475e-05,
+      "pass": true,
+      "tolerance": 0.001
+    },
+    "certificates": {
+      "stored": 14,
+      "fresh": 14
+    },
+    "checkpoint_files_verified": 19
+  },
+  "limits": [
+    "Open deterministic fixtures",
+    "One legacy stage transition and real arm",
+    "Qualified local journal and dated local S6 release",
+    "Scoped source attribution for legacy material"
+  ],
+  "native_campaign": false,
+  "remote_publication": false
+}
