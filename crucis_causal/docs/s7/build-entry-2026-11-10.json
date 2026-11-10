@@ -1,0 +1,76 @@
+{
+  "bundle": "B00",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "approval": "The user approved the final S7 design and implementation DAG on 2026-11-10 and authorized B00 through B11.",
+  "branch": "feature/s7-auditor-validation",
+  "source_base": "e4fafdf5f857a053bcfa8e1272b50391556ea910",
+  "source_tree": "1a01f62b4fffc02c419a2ab6a0b776e2d053df56",
+  "interpreter": {
+    "bundle_gates": "CPython 3.12.3 on local Ubuntu",
+    "baseline_identity": "3.12.13"
+  },
+  "owned_paths": [
+    "crucis_causal/validation/",
+    "crucis_causal/docs/s7/",
+    "tests/test_audit_validation*.py",
+    "tests/fixtures/s7-wire/",
+    "README.md",
+    "tools/package_check.py"
+  ],
+  "authorized_scope": "Controlled offline K10/K12 conformance, scoped S6 fidelity and dated local handoff, and read-only recorded historical compatibility.",
+  "design_sha256": {
+    "crucis_causal/docs/subsystem7-candidate-build-dag-2026-11-10.json": "d98eeb0f1b43f424e9ad03a4a54ea0ff758386310d2a0b267cd9a39750980b45",
+    "crucis_causal/docs/subsystem7-auditor-validation-structure-design-2026-11-09.md": "18b9bc62b6ecf9280eb174aa36bf7490271331379f8477b6dc28cccaccaf6afd",
+    "crucis_causal/docs/subsystem7-validation-question-case-identity-design-2026-11-09.md": "94e805ae8c19c784c1539e044e3d59b85441d76ed4e035f176512f5d31b8feb7",
+    "crucis_causal/docs/subsystem7-oracle-independence-coverage-design-2026-11-09.md": "5c3931498b75c818971c5c194e15c1a678d8cbc3b9a7d5ac99e0b7ea918a1aa0",
+    "crucis_causal/docs/subsystem7-first-fault-control-families-design-2026-11-09.md": "2fbb06bcdee26343315a28638c5ea19c171b8176796fae92aa45e47763a0deb4",
+    "crucis_causal/docs/subsystem7-study-design-exposure-account-design-2026-11-09.md": "6d855c7536136ed17c2c1de3fbb675b29dac360a8ee65acd53427d3e5ca33867",
+    "crucis_causal/docs/subsystem7-execution-adjudication-design-2026-11-09.md": "f6d0389e8b79e833e98a09251a79f6eb58aeffda529e3778333ebe5d79cfe7ed",
+    "crucis_causal/docs/subsystem7-minimum-assessment-acceptance-design-2026-11-09.md": "e692c86ac793bba42bbb182106bcdeb448aab17dc4c1051a7b1ca192554e9fc0",
+    "crucis_causal/docs/subsystem7-support-profiles-worked-packages-design-2026-11-09.md": "4d481a70b64571d6790b602c4287ed95dcb7f44432f40348d1ca34e527f85ccd",
+    "crucis_causal/docs/subsystem7-evidence-roles-cardinality-design-2026-11-09.md": "71241ea7c706e89287b16a641b9bbfea089c8833c9535427b40e67adc42517a5",
+    "crucis_causal/docs/subsystem7-bounded-serialization-design-2026-11-10.md": "a6f444a547f71d129262f8c8496ae390889c0f608441e2424e84ebdd95a30443",
+    "crucis_causal/docs/subsystem7-operations-recovery-legacy-design-2026-11-10.md": "96519ac7e5016146e9c230352d3df706f77d86796ff80cf3c2c991da8694232f",
+    "crucis_causal/docs/subsystem7-final-design-review-2026-11-10.md": "5b81a5eb46341046a28fca90f6d6fba3ad63c688ca9736d925f4168024e816b1"
+  },
+  "prior_receipt_sha256": {
+    "s7_review": "4cdd07dd578cc51ef146a28426af56eaa864d03198a0e3efef8c41c88f1bc370",
+    "offline": "82323f4fe92e33b0bb5efa7bd537da5a22d4441b1eadf68946a98699b1f99672",
+    "s6_recorded_compatibility": "c7af420a65281d02434648e43d802f741fddc5927af5d9f4663c807fa1b9b9bf"
+  },
+  "offline_baseline": {
+    "ran": 583,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 26
+  },
+  "historical_expected": {
+    "comparisons": 1298,
+    "tolerance": "0.001",
+    "stored_certificates": 14,
+    "fresh_certificates": 14
+  },
+  "protected_evidence": {
+    "checkpoint_contract_sha256": "058a8f786c46bce597e7f5c098483cf44043ae8e1b769230ca3ef1acaf18be53",
+    "frozen_files_checked": 19,
+    "stored_certificate_pins_checked": 14,
+    "protected_runtime": [
+      "crucis_causal/PROTOCOL.md",
+      "crucis_causal/protocol",
+      "crucis_causal/findings.py",
+      "crucis_causal/trace",
+      "crucis_causal/controls",
+      "crucis_causal/metrics",
+      "crucis_causal/report",
+      "crucis_causal/run.py",
+      "crucis_causal/rerun",
+      "crucis_causal/core",
+      "crucis_causal/_support"
+    ],
+    "research_head_observed": "27a6394accf473dccedd46d4162743d4e283af3e"
+  }
+}
