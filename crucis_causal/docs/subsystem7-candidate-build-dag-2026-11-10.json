@@ -1,0 +1,196 @@
+{
+  "kind": "s7_implementation_bundle_DAG_candidate",
+  "date": "2026-11-10",
+  "status": "design_review_pending_explicit_implementation_go",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "entry": "B00 requires explicit design acceptance and implementation authorization.",
+  "review_dependencies": [
+    "subsystem7-auditor-validation-structure-design-2026-11-09.md",
+    "subsystem7-validation-question-case-identity-design-2026-11-09.md",
+    "subsystem7-oracle-independence-coverage-design-2026-11-09.md",
+    "subsystem7-first-fault-control-families-design-2026-11-09.md",
+    "subsystem7-study-design-exposure-account-design-2026-11-09.md",
+    "subsystem7-execution-adjudication-design-2026-11-09.md",
+    "subsystem7-minimum-assessment-acceptance-design-2026-11-09.md",
+    "subsystem7-support-profiles-worked-packages-design-2026-11-09.md",
+    "subsystem7-evidence-roles-cardinality-design-2026-11-09.md",
+    "subsystem7-bounded-serialization-design-2026-11-10.md",
+    "subsystem7-operations-recovery-legacy-design-2026-11-10.md",
+    "subsystem7-final-design-review-2026-11-10.md"
+  ],
+  "progression": "Each bundle requires its scoped acceptance and recovery evidence, owned-path review, staged-tree and enabled-hook validation, and a local commit. Record required blockers explicitly. Remote publication is a separate action.",
+  "bundles": [
+    {
+      "id": "B00",
+      "title": "Accepted design and baseline",
+      "requires": [],
+      "acceptance": [
+        "Pin the accepted design, DAG, authorized route and owned paths, source base, interpreter and inherited offline and recorded-data receipts.",
+        "Check protected research, protocol and checkpoint identities within the authorized scope."
+      ],
+      "recovery": [
+        "Hold entry on base movement, mixed ownership or unexplained pin drift. Reconcile and retain the prior baseline before proceeding."
+      ]
+    },
+    {
+      "id": "B01",
+      "title": "Bounded wire and full specimens",
+      "requires": [
+        "B00"
+      ],
+      "acceptance": [
+        "Create complete canonical A–D package families and companion snapshots. Validate closed record tags, exact numbers, keyed collections, limits and typed slots.",
+        "Reject duplicate keys, unknown fields and versions, proof cycles including the failed-plant self-support pattern, and invented occurrence IDs. Keep protected role omission distinct from missing evidence."
+      ],
+      "recovery": [
+        "Retain bounded opaque source bytes where authorized. Reject malformed local links and budget overruns without silently widening a claim."
+      ]
+    },
+    {
+      "id": "B02",
+      "title": "Typed resolution and source bridges",
+      "requires": [
+        "B01"
+      ],
+      "acceptance": [
+        "Resolve exercised roles through actual admitted S1–S6 readers. Bind package bytes, format, version, member and meaning. Implement the reviewed S7 adapter for an exact S6 map realization.",
+        "Verify detached receipt bindings, equal-value wrong-scope controls, acyclic source references and caller-supplied dependency closure."
+      ],
+      "recovery": [
+        "An unsupplied pinned source remains unavailable. A supplied wrong digest or selector is invalid. A later authorized read can establish only a new frontier."
+      ]
+    },
+    {
+      "id": "B03",
+      "title": "Study planning, roster and exposure",
+      "requires": [
+        "B02"
+      ],
+      "acceptance": [
+        "Freeze questions, candidate, route, panel keys, matching, roles, thresholds, required checks, coverage rules and read scopes. Exercise the intended positive, negative, weak, cross-effect and boundary cells.",
+        "Bind the authored freeze separately from later exposure observations. Verify planned opportunities can be held without an invented occurrence."
+      ],
+      "recovery": [
+        "Hold on late or missing freeze evidence or a changed binding. Preserve the original plan and label amendments according to actual exposure."
+      ]
+    },
+    {
+      "id": "B04",
+      "title": "Independent realization and expectations",
+      "requires": [
+        "B03"
+      ],
+      "acceptance": [
+        "Use independent edge ledgers for construction, unchanged adjacency and exact reference orientation. Establish K10 rational effects and constant-effect endpoints and K12 exact tail expectations without calling the candidate scorer.",
+        "Exercise the nine-flip mismatch, deliberate four-pair delivery and an unexpected loss, the false-dose and protected-proof controls, and the role-specific independence record."
+      ],
+      "recovery": [
+        "Preserve failed construction, unresolved construction, denied proof and competing oracle evidence separately. Retain intended dose and derive a different-dose expectation only under its own declared question."
+      ]
+    },
+    {
+      "id": "B05",
+      "title": "Controlled candidate work and effect reconciliation",
+      "requires": [
+        "B03"
+      ],
+      "acceptance": [
+        "Use the existing S3 boundary and scoped local controlled work to bind actual construction or candidate occurrences. Exercise the pinned K10/K12 candidate route, permit checks and qualified supplied-work paths.",
+        "Record prepared intent, actual entry, result and effect disposition separately."
+      ],
+      "recovery": [
+        "Exercise before-entry denial, lost reply with matching lookup, non-fencing negative lookup and conflicting same-key binding. Confirm reissue needs live authority and a qualified owner guarantee. A rerun has a new occurrence."
+      ]
+    },
+    {
+      "id": "B06",
+      "title": "Measurement, decision and reporting comparisons",
+      "requires": [
+        "B04",
+        "B05"
+      ],
+      "acceptance": [
+        "Compare exact scoped candidate roles and oracle results. Check K10 positive, clear, weak and hold plus K12 positive, balanced, weak and sparse boundaries. Qualify scoped R checks for controlled Markdown and exact JSON.",
+        "Verify the approved comparison precision, separate source labels from derived reasons, and distinguish end-to-end verdict checks from isolated consumption checks."
+      ],
+      "recovery": [
+        "Hold on missing roles, denied proof or inapplicability. Attribute discrepancies only to the earliest supported boundary. A correctly rejected corrupted report passes its own control without passing fidelity."
+      ]
+    },
+    {
+      "id": "B07",
+      "title": "Journal recording and reassessment",
+      "requires": [
+        "B06"
+      ],
+      "acceptance": [
+        "Record qualified outcomes and holds with exact transaction bindings. Exercise competing successor assessments, association corrections, later oracle receipts and reused occurrence identity.",
+        "Retain exact predecessor bytes and source frontiers. Persist owner receipts outside the package whose commit they establish."
+      ],
+      "recovery": [
+        "Interrupt append before issue and after commit, reopen from a new process, and recover by the original key. On stale head reprepare a new write without creating a new scientific occurrence. Hold unresolved conflicts."
+      ]
+    },
+    {
+      "id": "B08",
+      "title": "Gate selection and denominator accounting",
+      "requires": [
+        "B07"
+      ],
+      "acceptance": [
+        "Use one disposition per frozen obligation and distinct panel or reporting unit keys. Derive scheduled, qualified, observed and decisive counts and show gaps, violations and exclusions.",
+        "Verify A never counts a ten-flip miss, B never fills a negative cell, C can count only one false alarm, and D variants add no decision unit."
+      ],
+      "recovery": [
+        "Retain one disputed row when the policy cannot choose. Recompute only a new gate snapshot on changed evidence. Required unresolved coverage blocks a pass, with confirmed violations and gaps still visible."
+      ]
+    },
+    {
+      "id": "B09",
+      "title": "Historical preservation and qualified comparison",
+      "requires": [
+        "B06"
+      ],
+      "acceptance": [
+        "Use admitted report, finding, Markdown and certificate receipt readers with original pins, source labels, comparator extent and tolerance. Exercise attribution-only material and a case with independently qualified exact historical inputs.",
+        "Verify that a historical pass cannot establish unsupported fidelity, complete verdict rosters or independent truth."
+      ],
+      "recovery": [
+        "Retain conflicting receipts and unavailable evidence at their original scopes. Never substitute current results or repin unexplained drift. A historical replay is a distinct authorized occurrence."
+      ]
+    },
+    {
+      "id": "B10",
+      "title": "Restricted views and S6 handoff",
+      "requires": [
+        "B08"
+      ],
+      "acceptance": [
+        "Use separate private text and JSON checks on one decision and an authorized outward attributed statement. Check complete outward bytes, dependency descriptors, roster and diagnostics for disallowed disclosures.",
+        "Use S6/S3 to qualify a dated local release with an exact destination and operation. Separate artifact fidelity, verifier control and release readiness."
+      ],
+      "recovery": [
+        "Hold unauthorized or invalid outward content. Reconcile a lost local release reply by exact operation binding. A correction needs a new intent. Preserve unknown owner effects and distinguish any separately requested pointer action."
+      ]
+    },
+    {
+      "id": "B11",
+      "title": "Integrated qualification and release evidence",
+      "requires": [
+        "B09",
+        "B10"
+      ],
+      "acceptance": [
+        "Exercise A–D end to end on the real admitted local routes plus all frozen required controls. Record separate offline conformance, historical parity and protected-input integrity receipts.",
+        "Produce a methodology index from accepted design to implementation, actual scoped receipt and allowed claim. Record exclusions, skips and unsupported routes."
+      ],
+      "recovery": [
+        "Hold final qualification on mandatory skips, unavailable historical evidence, regressions, missing interruption receipts or unexplained drift. Preserve prior receipts and rerun only after identifying the affected scope."
+      ]
+    }
+  ]
+}
