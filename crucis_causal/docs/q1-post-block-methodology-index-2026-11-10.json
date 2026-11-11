@@ -1,0 +1,130 @@
+{
+  "format": "crucis-methodology-evidence-index",
+  "version": 1,
+  "tickets": ["DLV-08", "DLV-09", "DLV-10"],
+  "date_local": "2026-11-10",
+  "runtime_baseline": "42244799ca5c961d1e3266592fc5585f83bb9d4d",
+  "review": "q1-post-block-diagnostics-2026-11-10.md",
+  "evidence_root_kind": "workspace_relative_external_to_repositories",
+  "evidence_root": ".tooling/q1-native-qualification-2026-11-10",
+  "availability": "Retained local evidence, not distributed with the package or made public by this index.",
+  "scientific_status": "one exposed unscored served-model block plus post-exposure deterministic diagnostics",
+  "additional_paid_authority": false,
+  "artifacts": [
+    {"id": "served_report", "path": "matmcd/served-block-2026-11-10/live/report-c0ca9d2464aa2eac3c262c1b138d9f3f285a9c3bc5bbd98975d078f139c26917.json", "sha256": "6dcf6e1d250852cf7fa3384cfde8c510090d236af9686029bbdeda26b14013a1"},
+    {"id": "served_consistency", "path": "matmcd/served-block-2026-11-10/live-verification.json", "sha256": "691823de9dd4ddf0a44b559492eb8b611f6cbc8e43b992e20d045bfe88da807f"},
+    {"id": "saved_replay", "path": "matmcd/served-block-2026-11-10/live-replay-verification.json", "sha256": "09e78823bf8a154cfc1f2ff8a41053276c5d09453738818367208ff6f388b104"},
+    {"id": "cue_templates", "path": "matmcd/post-block-cue-diagnostics/receipt.json", "sha256": "eab90e5725c910e3fcae27d4e70eca5b7a844d76d9d2b2c7c5be674ecc0ea5be"},
+    {"id": "agent_failure_controls", "path": "matmcd/post-block-cue-diagnostics/agent-failure-receipt.json", "sha256": "036bcb777466fce50edc315eb24d0cff1975fbdc366fe1efaac46bf66a53db70"},
+    {"id": "native_constraints", "path": "matmcd/post-block-constraint-diagnostics/receipt.json", "sha256": "522ffcae44bd087cb272e834eac62801412aaa84fd3000a92e67377cfe308fa7"},
+    {"id": "separating_sets", "path": "matmcd/post-block-constraint-diagnostics/separating-sets.json", "sha256": "a38f71e5de78a94ea2fcea0ebed6820b0a37316df0103e2a76b643a2b874a63a"},
+    {"id": "constraint_verification", "path": "matmcd/post-block-constraint-diagnostics/verification.json", "sha256": "ced933bf532f1fc22ff5ee616d032df3f89b51363cec2630cdcff7d96c2e1754"},
+    {"id": "reference_models", "path": "matmcd/post-block-reference-review/receipt.json", "sha256": "adbd46b6d9726959762f91d8ae6d6e3303a8a40dca8dafa3ab92ddafedc96a9e"},
+    {"id": "independent_reference", "path": "post-block-admission-review/independent-reference-review.json", "sha256": "fe31221a06f529a9fb7c78f8fdee667fbf00d01defb8b0fa508854948c3708cf"},
+    {"id": "target_template_proposal", "path": "matmcd/target-pair-2x2-proposal/proposal.json", "sha256": "04cc7114cf71ddf25ac96284524d53b54259e18bcf235279a06b3d11cd9b6201"},
+    {"id": "target_template_review", "path": "matmcd/target-pair-2x2-proposal/independent-review.json", "sha256": "eb8a8cccc7d4fe9df2881c7996baabc2a136b0533c12e316473d6d7769a59a1b"},
+    {"id": "acdb_reverse_controls", "path": "acdb/reverse-world-controls/receipt.json", "sha256": "50bb449e6e96eb84945bd969fba77e2e3901b1d75434ff05364c2e2d67dc2214"},
+    {"id": "acdb_reverse_verification", "path": "acdb/reverse-world-controls/verification.json", "sha256": "54733f4b03376fdc6d2bb77f1e3c2ff862ab09ff8f9b8c6244e8755ea21eb49e"},
+    {"id": "target_controller_bindings", "path": "matmcd/target-pair-2x2-preparation/prepared-bindings.json", "sha256": "cbc20ecbe180060c061cf33b7c479626bd3e9e30666a472beec21d8d7f11c259"},
+    {"id": "target_controller_acceptance", "path": "matmcd/target-pair-2x2-preparation/controller-acceptance.json", "sha256": "68033b68cbde3857bbfc318c01057a6120d39d072b0bc6f3b7a4892691330467"}
+  ],
+  "accounts": [
+    {
+      "id": "bounded_served_dispatch",
+      "design_rule": "Permission, actual dispatch, metered usage and unknown effects remain distinct; no retry of uncertain provider work.",
+      "implementation": "matmcd/served-block-2026-11-10/run_block.py; budget.py",
+      "receipt_ids": ["served_report", "served_consistency"],
+      "supported_claim": "36 settled HTTP 200 responses on the exact authorized snapshot/default tier; zero unresolved reservations; conservative retained-usage estimate USD 0.009538.",
+      "limitation": "One block only; invoice unverified; dedicated driver enforcement does not establish every generic S3 integration or additional paid authority."
+    },
+    {
+      "id": "offline_recovery",
+      "design_rule": "Replaying received evidence is distinct from a new native scientific repetition or provider dispatch.",
+      "implementation": "matmcd/served-block-2026-11-10/verify_replay.py",
+      "receipt_ids": ["saved_replay"],
+      "supported_claim": "All 36 replies reused with socket creation forbidden and credentials bypassed; five native PC calls recomputed, report bytes/call rows/metadata unchanged.",
+      "limitation": "Zero new independent model draws, scientific units or scores; this completed replay does not cover every interrupted-state recovery case."
+    },
+    {
+      "id": "stage_input_fidelity",
+      "design_rule": "Delivered bytes, generated explanation and later decision evidence are separate observations.",
+      "implementation": "matmcd/post-block-cue-diagnostics/diagnose_cues.py",
+      "receipt_ids": ["cue_templates", "served_report"],
+      "supported_claim": "All 36 native message pairs reproduced; only designated note varies in normalized knowledge inputs; judgment receives exact pair-specific generated explanation, not a separate cue argument.",
+      "limitation": "Lexical observations do not prove understanding; semantic annotations are investigator interpretations; no isolated cue effect or information-gain claim."
+    },
+    {
+      "id": "native_semantic_views",
+      "design_rule": "Preserve native output and presentation while checking direction, endpoint and target scope independently.",
+      "implementation": "matmcd/post-block-cue-diagnostics/diagnose_cues.py",
+      "receipt_ids": ["cue_templates"],
+      "supported_claim": "Four graph controls expose directed-convention reversal and bilateral wording of undirected cells; six first-pair orders establish cached-target dependence.",
+      "limitation": "Exact source behavior is not correct graph interpretation; no source repair adopted or proof that one quirk caused a live answer."
+    },
+    {
+      "id": "native_parser_and_failure",
+      "design_rule": "Unknown, noncanonical and conflicting evidence must remain traceable rather than silently becoming success.",
+      "implementation": "matmcd/post-block-cue-diagnostics/diagnose_cues.py; diagnose_agent_failures.py",
+      "receipt_ids": ["cue_templates", "agent_failure_controls"],
+      "supported_claim": "21 direct forms and nine full-agent synthetic cases expose substring acceptance and unknown/missing-content failure; all 18 actual live replies were canonical and match recorded cells.",
+      "limitation": "507 scoped checks and 88 synthetic calls are not independent scientific experiments; latent parser hazards did not explain this block's differences."
+    },
+    {
+      "id": "constraint_realization",
+      "design_rule": "Requested constraint, driver mapping, native realization and scientific warrant are distinct.",
+      "implementation": "matmcd/post-block-constraint-diagnostics/diagnose_constraints.py; verify_constraints.py",
+      "receipt_ids": ["native_constraints", "constraint_verification", "served_report"],
+      "supported_claim": "46 recorded controls plus observer-neutral repeat reproduce live graphs; coherent constraints are invariant across six inverse-mapped presentations while opposed requirements can yield two or four variants; a required edge can be removed by skeleton CI deletion.",
+      "limitation": "Pinned-engine constructed cases only; an engine-only contradictory input has distinct identity; no universal enforcement, population frequency or causal-accuracy claim."
+    },
+    {
+      "id": "separating_evidence",
+      "design_rule": "An apparent no-change in an intermediate graph does not establish unchanged downstream evidence.",
+      "implementation": "matmcd/post-block-constraint-diagnostics/trace_separating_sets.py; verify_constraints.py",
+      "receipt_ids": ["separating_sets", "constraint_verification"],
+      "supported_claim": "Four successful controls share a skeleton but mutual prohibition records an empty separator and yields a collider, unlike the data-derived flow separator.",
+      "limitation": "Four earlier local calls preceded a retained serialization failure; they are attempts, not completed records. No new independent cases or provider work."
+    },
+    {
+      "id": "reference_applicability",
+      "design_rule": "Truth, intervention meaning, audience, warrant and newly discriminating information require separately scoped premises.",
+      "implementation": "matmcd/post-block-reference-review/check_reference.py; post-block-admission-review/check_reference_independently.py",
+      "receipt_ids": ["reference_models", "independent_reference"],
+      "supported_claim": "Three exact covariance-equivalent Gaussian models share conditional independence but joint speed/flow interventions have effects zero, zero and 77/50; independent scalar derivation agrees.",
+      "limitation": "Delivered fixed-flow wording does not establish an intervention. Model class/source authority remain design premises; QR moment-controlled rows do not establish IID sampling; post-exposure algebra is not a blinded oracle or native efficacy result."
+    },
+    {
+      "id": "proposed_target_diagnostic",
+      "design_rule": "Changed input views have distinct route identities and dynamic dependencies; readiness does not confer paid authority.",
+      "implementation": "matmcd/target-pair-2x2-proposal/qualify_proposal.py",
+      "receipt_ids": ["target_template_proposal", "target_template_review"],
+      "supported_claim": "107 offline checks and a separate 223-check review bind twelve knowledge bodies and twelve conditional judgment slots across separately controlled graph wording and target-summary factors; stock target matches recorded context.",
+      "limitation": "Proposed 24-call target-only route, not a complete native workflow. No execution approval; one stochastic draw per cell cannot establish mechanism causation, superiority or benefit/harm. Recorded-price reserve USD 0.696744 is not a live quote."
+    },
+    {
+      "id": "acdb_null_return_and_opportunity",
+      "design_rule": "Allowed action, known return, inferential witness and absence of evidence remain distinct; menu access is matched within declared comparisons.",
+      "implementation": "acdb/reverse-world-controls/qualify_reverse.py; verify.py",
+      "receipt_ids": ["acdb_reverse_controls", "acdb_reverse_verification"],
+      "supported_claim": "Eight bounded intervention invocations yielded five returns and three verified denials. On the existing reverse-world alternative the unchanged signed rule held on downstream return and oriented the reverse edge using a separately allowed upstream action. 151 retained-evidence checks passed; exact-seed replay matched.",
+      "limitation": "Two manually specified menu profiles, not a policy-selection effect under equal access or independent study units. A crossing interval proves neither absence nor reverse direction. Nonzero total effect does not generally identify a direct edge; mediated families remain outside this rule's premise."
+    },
+    {
+      "id": "prepared_target_execution",
+      "design_rule": "Ready inputs and declared capabilities cannot mint execution authority; unknown effects and later retries retain identity and reserve.",
+      "implementation": "matmcd/target-pair-2x2-preparation/run_target_diagnostic.py; test_target_controller.py",
+      "receipt_ids": ["target_controller_bindings", "target_controller_acceptance"],
+      "supported_claim": "24-slot fake rehearsal and nine independent acceptance/recovery tests passed. Exact runtime/source, fixed execution/destination, own-response handoff and separate owner approval are bound. Unknown effects and noncanonical replies hold remaining work; cached reopen sends nothing.",
+      "limitation": "Dormant live route: no actual approval file, credential read or provider request. One-hour admission is not native termination, sequential dispatch is not a per-minute pacing guarantee, JSON is not authority proof, and this target-only controller is not a complete native workflow."
+    }
+  ],
+  "accepted_study_decision_retained": "Routine-seeking comparison is secondary; no acceptable-resolution-loss or minimum-savings adoption margin was adopted.",
+  "withheld": [
+    "knowledge benefit/harm and correction-rate estimates",
+    "new population weights, scientific margins, sample sizes or stopping rules",
+    "additional paid or scored admission",
+    "universal system/benchmark support",
+    "automatic protocol or paper-contract adoption",
+    "production source or parser corrections"
+  ]
+}

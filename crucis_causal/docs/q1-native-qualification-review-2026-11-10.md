@@ -76,3 +76,7 @@ The next native LLM gate requires an exact backend/configuration, complete match
 ## Accepted study decision
 
 On 10 November 2026 the user selected the routine-seeking comparison as secondary. Q1 will report resolution and request use against routine without adopting a formal acceptable-resolution-loss or minimum-savings gate for that comparison. Primary seeking benefit against immediate decision and its separately specified harm guard remain distinct. The illustrative five-point loss and 0.25-request saving were alternatives presented for consideration. They were not adopted. The secondary estimand, pairing, uncertainty, missingness, and reporting still need to be specified before scored exposure.
+
+## Later served-model milestone
+
+The zero-hosted-allowance statements above describe this review's original cutoff. A subsequent single-block approval admitted 36 bounded unscored MATMCD requests. The [served-block and offline mechanism review](q1-post-block-diagnostics-2026-11-10.md) records that completed block, exact stage tracing, native constraint controls, reference-applicability limits and retained receipts. Its completion does not authorize another paid block or promote the proposed scored study.
