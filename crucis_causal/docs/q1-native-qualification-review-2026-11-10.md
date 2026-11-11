@@ -80,3 +80,8 @@ On 10 November 2026 the user selected the routine-seeking comparison as secondar
 ## Later served-model milestone
 
 The zero-hosted-allowance statements above describe this review's original cutoff. A subsequent single-block approval admitted 36 bounded unscored MATMCD requests. The [served-block and offline mechanism review](q1-post-block-diagnostics-2026-11-10.md) records that completed block, exact stage tracing, native constraint controls, reference-applicability limits and retained receipts. Its completion does not authorize another paid block or promote the proposed scored study.
+
+The later [estimate-first decision and qualification account](q1-estimate-first-and-native-qualification-2026-11-11.md)
+records the separately authorized two-variable block, recorded-evidence S1 import,
+ACDB offline interface controls and the user's choice to prioritize scoped paired
+estimates with uncertainty. Earlier cutoffs and threshold proposals remain intact.

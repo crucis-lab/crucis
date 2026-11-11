@@ -50,7 +50,18 @@ class PilotIntegrationTests(unittest.TestCase):
 
     def test_real_timeout_and_reconciliation_hold_admission_at_short_test_timeout(self):
         self.assertEqual(self.timing['largest_block']['follow_ups'], 2)
-        self.assertTrue(self.timing['timeout']['settled_and_debited'])
+        timeout = self.timing['timeout']
+        diagnostics = {'timeout': timeout}
+        if not timeout['settled_and_debited']:
+            # Class cleanup removes these files. Retain the actual predicate
+            # inputs in the failure receipt instead of guessing after cleanup.
+            try:
+                journal = read_journal(self.path / 'timeout.sqlite')
+                diagnostics.update(timeout_counts=journal['counts'],
+                                   timeout_block=journal['blocks']['q-useful_action'])
+            except Exception as error:
+                diagnostics['journal_diagnostic_error'] = f'{type(error).__name__}: {error}'
+        self.assertTrue(timeout['settled_and_debited'], diagnostics)
         self.assertTrue(self.timing['recovery']['same_attempt_and_wave'])
         self.assertFalse(self.timing['development_admission'])
         with self.assertRaisesRegex(ValueError, 'declared development clock'):
