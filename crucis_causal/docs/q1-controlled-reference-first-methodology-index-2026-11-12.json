@@ -1,0 +1,86 @@
+{
+  "schema": "crucis-q1-controlled-reference-first-methodology-index/v1",
+  "date": "2026-11-12",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "status": "ACCEPTED_REFERENCE_BASIS_FREE_EVIDENCE_NOT_NATIVE_PERFORMANCE",
+  "decision": {
+    "path": ".tooling\\q1-eligibility-pilot-2026-11-12\\controlled-reference-first-user-decision.json",
+    "bytes": 1264,
+    "sha256": "637545bf54c3708b35e1b6cb69733be6bd6f7de58464a8ada0f80845e551424a"
+  },
+  "evidence": [
+    {
+      "path": ".tooling\\q1-eligibility-pilot-2026-11-12\\selected-reference-screen.json",
+      "bytes": 7042,
+      "sha256": "9822d5bd55fd2acf6154fb7c0ecc03c9a248493d4e87c1e9b2d8e57c1f7ad798"
+    },
+    {
+      "path": ".tooling\\q1-eligibility-pilot-2026-11-12\\dependency-witness-review.json",
+      "bytes": 6147,
+      "sha256": "2d5631e8640d2f931b5190c8701bfae51169c652e9375cb80dfa1cf1c7599661"
+    },
+    {
+      "path": ".tooling\\q1-eligibility-pilot-2026-11-12\\qualification-review.json",
+      "bytes": 5830,
+      "sha256": "c99527af48ecb480bd4b9af7b67d763cc45d73bffb32165c637c738df8efc3a7"
+    }
+  ],
+  "helpers": [
+    {
+      "path": ".tooling\\q1-eligibility-pilot-2026-11-12\\check_selected_references.py",
+      "bytes": 5855,
+      "sha256": "4e2058e48ba6c15c896ba2037512c33e0c39a298d1d34ff54ac6a511264552a9"
+    },
+    {
+      "path": ".tooling\\q1-eligibility-pilot-2026-11-12\\diagnose_reference_dependencies.py",
+      "bytes": 5352,
+      "sha256": "95f59aa843f43a44643218ef91faaf419c25eba8fa68040f262f1b47b6d88d20"
+    },
+    {
+      "path": ".tooling\\q1-eligibility-pilot-2026-11-12\\verify_and_record.py",
+      "bytes": 8167,
+      "sha256": "6f4a4966abc4fdc3c8a6e5ee5a78038d936298a6774647300d3034fb56a9e604"
+    }
+  ],
+  "joins": [
+    {
+      "rule": "Reference identity is not generating-process truth",
+      "implementation": "check_selected_references.py",
+      "receipt": "selected-reference-screen.json",
+      "supported_claim": "Two selected embedded graphs match the public release and declared parents.",
+      "limitation": "No scientific validity or historical sampler identity established."
+    },
+    {
+      "rule": "Check operation and noise semantics before qualifying a reference",
+      "implementation": "diagnose_reference_dependencies.py",
+      "receipt": "dependency-witness-review.json",
+      "supported_claim": "Three selected local dependency discrepancies are source-diagnosed.",
+      "limitation": "Same investigator; local assignments do not prove global independence or official dataset error."
+    },
+    {
+      "rule": "Keep proposals and accepted authority separate",
+      "implementation": "record_controlled_choice.py",
+      "receipt": "controlled-reference-first-user-decision.json",
+      "supported_claim": "User chose validated controlled cases first.",
+      "limitation": "No paid run, exact case, scored protocol or main-study size adopted."
+    }
+  ],
+  "current_check_scope": {
+    "new_reference_screens": 2,
+    "local_dependency_witness_targets": 3,
+    "pin_joins": 13,
+    "native_runs": 0,
+    "paid_requests": 0,
+    "scientific_scores": 0
+  },
+  "evidence_location": "Workspace-relative external receipts, not shipped evidence or public-checkout reproducibility.",
+  "limits": [
+    "Existing four selected case numerical screens are inherited, not freshly rerun.",
+    "No new runtime support, independent reviewer, S7 scientific certificate or universal benchmark coverage.",
+    "The first block remains proposed, and the exact controlled case/input-profile gates are still open."
+  ]
+}
