@@ -1,0 +1,3185 @@
+{
+  "schema": "crucis-q1-copilot-sdk-client-mechanism-methodology-index/v1",
+  "status": "I0_GUARDED_IMPORT_AND_M0_CANNED_COMPONENT_INDEPENDENTLY_VERIFIED_NO_SCIENTIFIC_WORKFLOW_CLAIM",
+  "date": "2026-11-11",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "narrative": "q1-copilot-sdk-client-mechanism-qualification-2026-11-11.md",
+  "predecessor_commit": "70b1e0de8383677cfab812045795f77eaf01c97d",
+  "native_source_commit": "a31aa7cab277d7e19478bc326dbec154525969cc",
+  "artifact_locator_base": "Workspace root; local retained artifacts are not distributed by this index. No public portable replay implied.",
+  "cutoff": {
+    "I0_scope_sha256": "25feea4936011dbbe4e0a3617b371fb57bd317636b013f664f1f8c195b1b3337",
+    "I0_terminal_sha256": "db6e014b7ec77ac683f2194cdf5989eaacba3935f008482f109a8dfedb8af66d",
+    "I0_independent_verification_sha256": "98b41e0b814071e6f4eec53bed811274d2bfaffab9a045485fa5c26b3bd6c532",
+    "M0_actual_execution_included": true,
+    "later_I0_retained_data_adjudication_sha256": "d4fc682f5ab7896645ad323285dc8d85453bb0b822a96f8175a3fd0d07b918ab",
+    "M0_scope_sha256": "6384864273c130cbcce07faffdaf4dacdf62060dd7d416cf9a870760e078707a",
+    "M0_terminal_sha256": "3166ac91d47539c140c1c3d9e6676bb918cd5cb4adfed57d6f45097acd127736",
+    "M0_independent_verification_sha256": "c3b8f9884221b04e59b1ba5688d8f2d8006ad2f3c6755a5320f34b2c60923ce5",
+    "M0_root_closure_sha256": "862790d5c22636d9826812ffab00c05eedc1102eb133ebabd73384e35f8eec0f",
+    "M0_later_retained_data_adjudication_sha256": "b7804da4cacf8c9239ce42b442603d026d1835276fe5563d7afe985d6feb9a07"
+  },
+  "I0_attempts": [
+    {
+      "version": 1,
+      "profile_artifact": "V1_profile",
+      "terminal_artifact": "V1_account_import_terminal_json",
+      "state": "held_no_resume",
+      "scope_sha256": "accdfe7532258f7c58aadbd02263b1a0abaa276da39046b701a033d39cc2fc07",
+      "profile_sha256": "73684cbdc0471ed9c6c6fc9ff4aa5c98a7e00ea7f900b534eba14cc05e95558a",
+      "worker_elapsed_seconds": 27.6559999999954,
+      "supervisor_elapsed_seconds": 27.985000000000582,
+      "worker_exit_code": 2,
+      "worker_exit_verified": true,
+      "native_module_entries": 2,
+      "native_class_definition_entries": 0,
+      "native_selected_method_attempts": 0,
+      "SDK_selected_method_attempts": 0,
+      "distinct_executable_source_compiles": 168,
+      "Python_frames": 87326,
+      "C_call_events": 126742,
+      "distinct_aux_frame_identities": 867,
+      "events": 615,
+      "package_extension_load_attempts": 1,
+      "accepted_CA_loader_calls": 0,
+      "denials": [
+        {
+          "expected": false,
+          "kind": "module",
+          "module": "cython",
+          "reason": "unknown_module_lookup"
+        }
+      ],
+      "original_cold_state": "held",
+      "raw_original_cold_not_reclassified": true
+    },
+    {
+      "version": 2,
+      "profile_artifact": "V2_profile",
+      "terminal_artifact": "V2_account_import_terminal_json",
+      "state": "held_no_resume",
+      "scope_sha256": "3559b0bcba47365b8e70a8c3474b8f2b5466856ce48b67b29df8c09dd6a3b528",
+      "profile_sha256": "3ab3d8b58b34332944659c198585d25e2c2457e548bc2e2497cd2341d6625589",
+      "worker_elapsed_seconds": 31.375,
+      "supervisor_elapsed_seconds": 31.73399999999674,
+      "worker_exit_code": 2,
+      "worker_exit_verified": true,
+      "native_module_entries": 2,
+      "native_class_definition_entries": 0,
+      "native_selected_method_attempts": 0,
+      "SDK_selected_method_attempts": 0,
+      "distinct_executable_source_compiles": 185,
+      "Python_frames": 108946,
+      "C_call_events": 153860,
+      "distinct_aux_frame_identities": 1095,
+      "events": 702,
+      "package_extension_load_attempts": 1,
+      "accepted_CA_loader_calls": 0,
+      "denials": [
+        {
+          "expected": false,
+          "kind": "os.listdir",
+          "reason": "unreviewed_directory_read"
+        }
+      ],
+      "original_cold_state": "held",
+      "raw_original_cold_not_reclassified": true
+    },
+    {
+      "version": 3,
+      "profile_artifact": "V3_profile",
+      "terminal_artifact": "V3_account_import_terminal_json",
+      "state": "complete_guarded_component",
+      "scope_sha256": "25feea4936011dbbe4e0a3617b371fb57bd317636b013f664f1f8c195b1b3337",
+      "profile_sha256": "d3b7da8f5b62953827fcff4bf992cd2e7fa50145ad5aa3f428a34014bad47b62",
+      "worker_elapsed_seconds": 39.39100000000326,
+      "supervisor_elapsed_seconds": 39.75,
+      "worker_exit_code": 0,
+      "worker_exit_verified": true,
+      "native_module_entries": 3,
+      "native_class_definition_entries": 4,
+      "native_selected_method_attempts": 0,
+      "SDK_selected_method_attempts": 0,
+      "distinct_executable_source_compiles": 544,
+      "Python_frames": 305778,
+      "C_call_events": 442778,
+      "distinct_aux_frame_identities": 2381,
+      "events": 1901,
+      "package_extension_load_attempts": 4,
+      "accepted_CA_loader_calls": 1,
+      "denials": [
+        {
+          "expected": true,
+          "family": 23,
+          "kind": "denied_IPv6_capability_probe",
+          "protocol": 0,
+          "reason": "source_conditioned_socket_creation_prevented",
+          "source": "urllib3/util/connection.py:_has_ipv6",
+          "type": 1
+        }
+      ],
+      "original_cold_state": "passed_guarded_component",
+      "raw_original_cold_not_reclassified": true
+    }
+  ],
+  "definition_history": {
+    "cumulative_observed": 11,
+    "prior_observed": 4,
+    "prior_unused_retired": 10,
+    "this_attempt_observed": 7
+  },
+  "history_unit": "Native module/class-definition entries across separately admitted local software attempts; not selected method calls, model requests, independent scientific repetitions or datasets",
+  "I0_V3_independent": {
+    "state": "passed_guarded_component",
+    "verified_prefix_files": 806,
+    "verified_prefix_bytes": 12422547,
+    "runtime_files_verified": 971,
+    "runtime_bytes_verified": 42416579,
+    "admission_custody": {
+      "external_raw_sha256": "f8aa78c5bef6a672376d1739583dc948a2cc5386d3f6f9b604ca0d41601cc5c9",
+      "retained_raw_sha256": "f8aa78c5bef6a672376d1739583dc948a2cc5386d3f6f9b604ca0d41601cc5c9",
+      "serialization_policy": "verbatim_raw_copy_no_normalization"
+    },
+    "SDK_byte_mtime_unchanged_since_P0_and_intent_and_cold_read": true,
+    "account_before_after_identical": true,
+    "sources_before_after_identical": true,
+    "runtime_before_after_identical": true,
+    "external_admission_before_after_identical": true,
+    "observed_past_component": {
+      "C_calls": 442778,
+      "HTTPX_optional_main_module_entries": 1,
+      "Python_frames": 305778,
+      "SDK_selected_method_attempts": 0,
+      "absent_metadata_directory_probe_attempts": 1,
+      "absent_readonly_zip_fallback_attempts": 1,
+      "accepted_CA_load_calls": 1,
+      "actual_package_extension_load_attempts": [
+        "site-packages/pydantic_core/_pydantic_core.cp312-win_amd64.pyd",
+        "site-packages/jiter/jiter.cp312-win_amd64.pyd",
+        "site-packages/charset_normalizer/md.cp312-win_amd64.pyd",
+        "site-packages/charset_normalizer/md__mypyc.cp312-win_amd64.pyd"
+      ],
+      "compatibility_namespace_observation": {
+        "compiled_binding": "bool",
+        "compiled_value": false,
+        "cutoff": "after_import_outcome_before_process_exit",
+        "cython_namespace_binding": "absent",
+        "cython_sys_modules_binding": "absent",
+        "module_binding": "module"
+      },
+      "distinct_aux_frames": 2381,
+      "event_count": 1901,
+      "expected_denied_IPv6_probe_attempts": 1,
+      "loaded_module_name_count": 593,
+      "metadata_outcome_scope": "Checked-absence preoperation attempts; no audit-derived success or exact historical V2 operand claim.",
+      "native_definition_frames": 7,
+      "optional_absence_probe_counts": {
+        "brotli": 3,
+        "brotlicffi": 3,
+        "chardet": 2,
+        "click": 1,
+        "cython": 1,
+        "h2": 2,
+        "simplejson": 1,
+        "socks": 1,
+        "socksio": 2,
+        "trio": 2,
+        "zstandard": 3
+      },
+      "owned_Distro_probe_counts": {},
+      "selected_native_method_attempts": 0,
+      "stdlib_extension_load_attempts": [
+        "DLLs/_decimal.pyd",
+        "DLLs/_uuid.pyd",
+        "DLLs/_zoneinfo.pyd",
+        "DLLs/unicodedata.pyd",
+        "DLLs/_asyncio.pyd",
+        "DLLs/_overlapped.pyd",
+        "DLLs/_wmi.pyd",
+        "DLLs/_queue.pyd"
+      ],
+      "verified_distinct_compiled_source_files": 544
+    },
+    "current_read_effects": {
+      "current_SDK_imports": 0,
+      "current_account_or_prefix_writes": 0,
+      "current_copier_calls": 0,
+      "current_native_bodies": 0,
+      "current_provider_calls": 0,
+      "current_target_imports": 0,
+      "current_worker_imports": 0
+    },
+    "process": {
+      "launches": 1,
+      "exit_verified": true,
+      "exit_code": 0,
+      "elapsed_seconds": 48.194315,
+      "whole_target_seconds": 600,
+      "cleanup_reserve_seconds": 15
+    },
+    "additional_retained_data_adjudication": {
+      "artifact": "V3_complete_adjudication",
+      "checks": 73,
+      "current_review_effects": {
+        "account_or_prefix_writes": 0,
+        "executable_target_compiles": 0,
+        "native_bodies": 0,
+        "provider_network": 0,
+        "worker_cold_or_SDK_imports": 0
+      },
+      "original_HOLDs_preserved": true,
+      "scope": "Separate retained-data/source/custody check, no cold-reader or SDK/native reexecution"
+    }
+  },
+  "preserved_missing_V2_evidence": {
+    "denied_directory_operand": {
+      "availability": "NOT_RECORDED",
+      "value": null
+    },
+    "posthold_compatibility_namespace": {
+      "availability": "NOT_CAPTURED",
+      "compiled_value_as_direct_observation": "UNKNOWN",
+      "cython_binding_as_direct_observation": "UNKNOWN"
+    },
+    "Cython_false_spec_probes_directly_observed": 1,
+    "candidate_runtime_ZIP_inference_is_not_recovery": true
+  },
+  "preparation_tests": {
+    "V3_worker_checks": 52,
+    "V3_cold_synthetic_checks": 61,
+    "V3_serial_readonly_inspections": 4,
+    "correct_61_check_folder": "i0-cold-primitives-pure-v4",
+    "older_v3_folder": "59checks of V2reader/profile, not relabeled"
+  },
+  "guard_count_correction": {
+    "raw_aggregate_guard0_and_simulations_only_claims": "EXPLICITLY_WITHDRAWN",
+    "parent_test_candidate_guard_installations": 0,
+    "stdlib_child_candidate_guard_installations": 1,
+    "qualification_script_candidate_guard_installations_total": 1,
+    "I0_target_guard_installations_during_preparation": 0,
+    "check_count_unchanged": 52,
+    "unit": "Explicit own sys.addaudithook calls in frozen qualification scripts; no OS/interpreter-wide hook claim"
+  },
+  "prospective_label_clarification": {
+    "preserved_field": "V3profile bundled compatibility prospective_V2_only annotation",
+    "meaning": "Historical proposal label; not directly observed V2namespace or current authority. Fresh typed namespace capture belongs to V3."
+  },
+  "I0_allowance_state": "ALL_THREE_IMPORT_ACCOUNTS_CLOSED_NO_REENTRY_OR_UNUSED_CAPACITY_REUSE",
+  "M0": {
+    "status": "CLOSED_QUALIFIED_GUARDED_CANNED_COMPONENT_NO_REENTRY",
+    "earlier_I0_cutoff_status": "NOT_EXECUTED_AT_THAT_EARLIER_CUTOFF",
+    "authority_from_I0": false,
+    "profile": "M0_profile",
+    "literal_oracles": "M0_literal_oracles",
+    "literal_source_receipt": "M0_literal_source_receipt",
+    "source_selector_count": 17,
+    "source_selector_artifacts": [
+      "M0_target_source_01",
+      "M0_target_source_02",
+      "M0_target_source_03",
+      "M0_target_source_03",
+      "M0_target_source_03",
+      "M0_target_source_03",
+      "M0_target_source_07",
+      "M0_target_source_08",
+      "M0_target_source_09",
+      "M0_target_source_10",
+      "M0_target_source_11",
+      "M0_target_source_11",
+      "M0_target_source_11",
+      "M0_target_source_14",
+      "M0_target_source_14",
+      "M0_target_source_16",
+      "M0_target_source_17"
+    ],
+    "declared_seams": {
+      "native_OpenAI_factory": "Records unchanged native kwargs then supplies real OpenAI1.52.2 with actual DefaultHttpxClient and canned lower BaseTransport; no other parameter injection",
+      "canned_lower_HTTPX": "Fully materialized scripted bytes only; no socket/DNS/real delegate",
+      "SDK_global_platform_headers": {
+        "symbol": "openai._base_client.platform_headers",
+        "verify_version_argument": "1.52.2",
+        "literal_return": {
+          "X-Stainless-Lang": "python",
+          "X-Stainless-Package-Version": "1.52.2",
+          "X-Stainless-OS": "Windows",
+          "X-Stainless-Arch": "x64",
+          "X-Stainless-Runtime": "CPython",
+          "X-Stainless-Runtime-Version": "3.12.13"
+        },
+        "meaning": "Controlled LOGICAL fixture metadata, not observed OS/WMI/registry/AMD64 behavior; original global function not executed; stdlib platform not patched"
+      },
+      "input_omission": "calls.system_prompt null means OMIT keyword and preserve native default; null is not passed as system_prompt=None. This is only the fixture caller grammar, not a change to how actual native None outputs or missing evidence are recorded. Other nullable prompt/model fields mean omitted native keyword. Every full materialized request is pinned independently.",
+      "message_cutoff_missingness": "messages_at_cutoffs/final_messages null means no caller-supplied mutable message list in that fixture, not absent or unknown native messages. The internally built list is evidenced in the emitted request bytes, not captured as a raw Python list. O03 separately copies its shared caller list after each of two calls.",
+      "owned_model": {
+        "name": "CannedCount",
+        "definition_text": "class CannedCount(BaseModel):\n    count: int\n",
+        "native_consumed_schema_view": {
+          "properties": {
+            "count": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "count"
+          ]
+        },
+        "expected_native_schema_instruction": "Respond with JSON format:\n{\n  \"count\": integer (required)\n}",
+        "capture": "Known direct __dict__ only; no model_dump/getattr/hasattr calibration calls"
+      },
+      "getter_free_capture": "Exact known types and direct namespaces only; no model_dump/hasattr/getattr probing of native DictAsObject.",
+      "connection_limits_scope": "SDK _DefaultHttpxClient source retains DEFAULT_CONNECTION_LIMITS(max_connections=1000,max_keepalive_connections=100). This is source-preserved only; the injected canned BaseTransport has no connection pool, so those limits are not dynamically operative or observed. Timeout/max_retries/follow_redirects are separately recorded from actual constructed objects."
+    },
+    "actual_method_counts": {
+      "DictAsObject_getattr": 0,
+      "DictAsObject_init": 1,
+      "HTTPX_send": 14,
+      "SDK_DefaultHttpxClient_constructor": 9,
+      "SDK_OpenAI_constructor": 9,
+      "SDK_logical_create": 10,
+      "SDK_request": 14,
+      "SDK_retry_helper": 4,
+      "canned_response": 12,
+      "denied_attempt": 3,
+      "ensure_json": 5,
+      "generate_schema": 3,
+      "native_chat": 10,
+      "native_constructor": 9,
+      "parse_to_model": 3,
+      "transport_entry": 15
+    },
+    "separate_native_generator": {
+      "maximum": 19,
+      "observed": 11,
+      "unused_retired": 8,
+      "per_case": {
+        "O01_plain_prompt": 0,
+        "O02_JSON_dictionary": 2,
+        "O03_reused_structured_messages": 4,
+        "O04_structured_fallback": 2,
+        "O05_null_plain_content": 0,
+        "O06_malformed_native_JSON": 3,
+        "O07_status_retries": 0,
+        "O08_same_origin307": 0,
+        "O09_denial_stays_denied": 0
+      }
+    },
+    "named_role_entries": 121,
+    "role_entries_plus_native_generator_attempts": 132,
+    "method_phase_profiler": {
+      "Python_frames": 174205,
+      "C_calls": 198534,
+      "distinct_auxiliary_frames": 487
+    },
+    "actual_import_cutoff": {
+      "C_calls": 442712,
+      "HTTPX_optional_main_module_entries": 1,
+      "Python_frames": 305717,
+      "SDK_selected_method_attempts": 0,
+      "absent_metadata_directory_probe_attempts": 1,
+      "absent_readonly_zip_fallback_attempts": 1,
+      "accepted_CA_load_calls": 1,
+      "actual_package_extension_load_attempts": [
+        "site-packages/pydantic_core/_pydantic_core.cp312-win_amd64.pyd",
+        "site-packages/jiter/jiter.cp312-win_amd64.pyd",
+        "site-packages/charset_normalizer/md.cp312-win_amd64.pyd",
+        "site-packages/charset_normalizer/md__mypyc.cp312-win_amd64.pyd"
+      ],
+      "compatibility_namespace_observation": {
+        "compiled_binding": "bool",
+        "compiled_value": false,
+        "cutoff": "after_import_outcome_before_process_exit",
+        "cython_namespace_binding": "absent",
+        "cython_sys_modules_binding": "absent",
+        "module_binding": "module"
+      },
+      "distinct_aux_frames": 2381,
+      "event_count": 1901,
+      "expected_denied_IPv6_probe_attempts": 1,
+      "loaded_module_name_count": 593,
+      "metadata_outcome_scope": "Checked-absence preoperation attempts; no audit-derived success or exact historical V2 operand claim.",
+      "native_definition_frames": 7,
+      "optional_absence_probe_counts": {
+        "brotli": 3,
+        "brotlicffi": 3,
+        "chardet": 2,
+        "click": 1,
+        "cython": 1,
+        "h2": 2,
+        "simplejson": 1,
+        "socks": 1,
+        "socksio": 2,
+        "trio": 2,
+        "zstandard": 3
+      },
+      "owned_Distro_probe_counts": {},
+      "selected_native_method_attempts": 0,
+      "stdlib_extension_load_attempts": [
+        "DLLs/_decimal.pyd",
+        "DLLs/_uuid.pyd",
+        "DLLs/_zoneinfo.pyd",
+        "DLLs/unicodedata.pyd",
+        "DLLs/_asyncio.pyd",
+        "DLLs/_overlapped.pyd",
+        "DLLs/_wmi.pyd",
+        "DLLs/_queue.pyd"
+      ],
+      "verified_distinct_compiled_source_files": 544
+    },
+    "cumulative_resource_cutoff": {
+      "absent_metadata_directory_probe_attempts": 1,
+      "absent_readonly_zip_fallback_attempts": 1,
+      "accepted_CA_load_calls": 1,
+      "actual_package_extension_load_attempts": [
+        "site-packages/pydantic_core/_pydantic_core.cp312-win_amd64.pyd",
+        "site-packages/jiter/jiter.cp312-win_amd64.pyd",
+        "site-packages/charset_normalizer/md.cp312-win_amd64.pyd",
+        "site-packages/charset_normalizer/md__mypyc.cp312-win_amd64.pyd"
+      ],
+      "counter_scope": "Cumulative resource/audit records excluding separately joined immutable control-write events; import-profiler counts are omitted. Selected-method counts are in method_observations.",
+      "event_count": 2776,
+      "expected_denied_IPv6_probe_attempts": 1,
+      "metadata_outcome_scope": "Checked-absence preoperation attempts; no audit-derived success or exact historical V2 operand claim.",
+      "optional_absence_probe_counts": {
+        "brotli": 3,
+        "brotlicffi": 3,
+        "chardet": 2,
+        "click": 1,
+        "cython": 1,
+        "h2": 2,
+        "simplejson": 1,
+        "socks": 1,
+        "socksio": 2,
+        "trio": 2,
+        "zstandard": 3
+      },
+      "owned_Distro_probe_counts": {},
+      "retained_immutable_control_write_attempts": 75,
+      "stdlib_extension_load_attempts": [
+        "DLLs/_decimal.pyd",
+        "DLLs/_uuid.pyd",
+        "DLLs/_zoneinfo.pyd",
+        "DLLs/unicodedata.pyd",
+        "DLLs/_asyncio.pyd",
+        "DLLs/_overlapped.pyd",
+        "DLLs/_wmi.pyd",
+        "DLLs/_queue.pyd"
+      ],
+      "verified_distinct_compiled_source_files": 547
+    },
+    "terminal_retained_events_including_control_writes": 2851,
+    "SDK_calculated_retry_delay_returns": [
+      {
+        "case": "O07_status_retries",
+        "identity": {
+          "first_line": 686,
+          "path": "site-packages/openai/_base_client.py",
+          "qualname": "BaseClient._calculate_retry_timeout"
+        },
+        "remaining_retries": 2,
+        "scope": "original SDK calculated delay return, not observed OS sleep duration",
+        "seconds": 0.4405635949690116
+      },
+      {
+        "case": "O07_status_retries",
+        "identity": {
+          "first_line": 686,
+          "path": "site-packages/openai/_base_client.py",
+          "qualname": "BaseClient._calculate_retry_timeout"
+        },
+        "remaining_retries": 1,
+        "scope": "original SDK calculated delay return, not observed OS sleep duration",
+        "seconds": 0.9597385204640478
+      },
+      {
+        "case": "O09_denial_stays_denied",
+        "identity": {
+          "first_line": 686,
+          "path": "site-packages/openai/_base_client.py",
+          "qualname": "BaseClient._calculate_retry_timeout"
+        },
+        "remaining_retries": 2,
+        "scope": "original SDK calculated delay return, not observed OS sleep duration",
+        "seconds": 0.4927152171479119
+      },
+      {
+        "case": "O09_denial_stays_denied",
+        "identity": {
+          "first_line": 686,
+          "path": "site-packages/openai/_base_client.py",
+          "qualname": "BaseClient._calculate_retry_timeout"
+        },
+        "remaining_retries": 1,
+        "scope": "original SDK calculated delay return, not observed OS sleep duration",
+        "seconds": 0.931720282663514
+      }
+    ],
+    "delay_scope": "Original SDK function returns, not OS sleep measurements or deterministic seed evidence",
+    "worker_elapsed_seconds": 67.03100000000268,
+    "supervisor_elapsed_seconds": 67.34300000000076,
+    "independent_cold": {
+      "receipt": "M0_cold_actual_receipt",
+      "process": "M0_cold_actual_process",
+      "invocations": 1,
+      "exit_code": 0,
+      "elapsed_seconds": 46.92199999999866,
+      "stderr_bytes": 0,
+      "target_replay": false
+    },
+    "raw_admission_custody": {
+      "external_raw_sha256": "c1e8918c900d0e4c60fadd35f99b3b49fedcd030697538cc5191d3dec503fd62",
+      "retained_raw_sha256": "c1e8918c900d0e4c60fadd35f99b3b49fedcd030697538cc5191d3dec503fd62",
+      "serialization_policy": "verbatim_raw_copy_no_normalization"
+    },
+    "root_closure": {
+      "artifact": "M0_root_closure",
+      "source_pins": 28,
+      "account_pins": 84,
+      "raw_comparisons": 112,
+      "additional_target_or_verifier_execution": false
+    },
+    "later_retained_data_adjudication": {
+      "artifact": "M0_complete_adjudication",
+      "source": "M0_complete_adjudication_source",
+      "process": "M0_complete_adjudication_process",
+      "verification_predicates": 132,
+      "elapsed_seconds": 5.859000000004016,
+      "additional_target_or_verifier_execution": false,
+      "unit_caution": "132 verification predicates is coincidentally equal to132 earlier named/lower plus generator attempts; they are distinct units and distinct operations."
+    },
+    "prior_and_new_native_definition_history": {
+      "cumulative_observed": 18,
+      "prior_observed": 11,
+      "prior_unused_retired": 10,
+      "this_attempt_observed": 7
+    },
+    "preparation": {
+      "worker_pure_checks": 61,
+      "cold_synthetic_checks": 59,
+      "supervisor_mock_checks": 61,
+      "owned_test_generator_profiler_activations": 5,
+      "serialized_readonly_inspections": 5,
+      "inspection_total_seconds": 104.75,
+      "means": "Distinct scoped software checks, not package-suite or scientific totals",
+      "production_M0_guard_installations_in_worker_pure_test": 0
+    },
+    "cases": [
+      {
+        "id": "O01_plain_prompt",
+        "terminal": "M0_O01_plain_prompt_terminal",
+        "state": "oracle_satisfied",
+        "native_outcomes": [
+          {
+            "kind": "str",
+            "value": "canned plain answer"
+          }
+        ],
+        "observed_counts": {
+          "DictAsObject_getattr": 0,
+          "DictAsObject_init": 0,
+          "HTTPX_send": 1,
+          "SDK_DefaultHttpxClient_constructor": 1,
+          "SDK_OpenAI_constructor": 1,
+          "SDK_logical_create": 1,
+          "SDK_request": 1,
+          "SDK_retry_helper": 0,
+          "canned_response": 1,
+          "denied_attempt": 0,
+          "ensure_json": 0,
+          "generate_schema": 0,
+          "native_chat": 1,
+          "native_constructor": 1,
+          "parse_to_model": 0,
+          "transport_entry": 1
+        },
+        "native_auxiliary_events": 0,
+        "claim_scope": "Finite canned software control; expected error, fallback and null do not become successful scientific answers"
+      },
+      {
+        "id": "O02_JSON_dictionary",
+        "terminal": "M0_O02_JSON_dictionary_terminal",
+        "state": "oracle_satisfied",
+        "native_outcomes": [
+          {
+            "kind": "dict",
+            "value": {
+              "count": 7
+            }
+          }
+        ],
+        "observed_counts": {
+          "DictAsObject_getattr": 0,
+          "DictAsObject_init": 0,
+          "HTTPX_send": 1,
+          "SDK_DefaultHttpxClient_constructor": 1,
+          "SDK_OpenAI_constructor": 1,
+          "SDK_logical_create": 1,
+          "SDK_request": 1,
+          "SDK_retry_helper": 0,
+          "canned_response": 1,
+          "denied_attempt": 0,
+          "ensure_json": 1,
+          "generate_schema": 0,
+          "native_chat": 1,
+          "native_constructor": 1,
+          "parse_to_model": 0,
+          "transport_entry": 1
+        },
+        "native_auxiliary_events": 2,
+        "claim_scope": "Finite canned software control; expected error, fallback and null do not become successful scientific answers"
+      },
+      {
+        "id": "O03_reused_structured_messages",
+        "terminal": "M0_O03_reused_structured_messages_terminal",
+        "state": "oracle_satisfied",
+        "native_outcomes": [
+          {
+            "fields": {
+              "count": 7
+            },
+            "kind": "CannedCount"
+          },
+          {
+            "fields": {
+              "count": 8
+            },
+            "kind": "CannedCount"
+          }
+        ],
+        "observed_counts": {
+          "DictAsObject_getattr": 0,
+          "DictAsObject_init": 0,
+          "HTTPX_send": 2,
+          "SDK_DefaultHttpxClient_constructor": 1,
+          "SDK_OpenAI_constructor": 1,
+          "SDK_logical_create": 2,
+          "SDK_request": 2,
+          "SDK_retry_helper": 0,
+          "canned_response": 2,
+          "denied_attempt": 0,
+          "ensure_json": 2,
+          "generate_schema": 2,
+          "native_chat": 2,
+          "native_constructor": 1,
+          "parse_to_model": 2,
+          "transport_entry": 2
+        },
+        "native_auxiliary_events": 4,
+        "claim_scope": "Finite canned software control; expected error, fallback and null do not become successful scientific answers"
+      },
+      {
+        "id": "O04_structured_fallback",
+        "terminal": "M0_O04_structured_fallback_terminal",
+        "state": "oracle_satisfied",
+        "native_outcomes": [
+          {
+            "capture": "direct object.__dict__['_data']; no generic hasattr/getattr/model_dump",
+            "fields": {
+              "count": "canned-not-an-integer"
+            },
+            "kind": "DictAsObject"
+          }
+        ],
+        "observed_counts": {
+          "DictAsObject_getattr": 0,
+          "DictAsObject_init": 1,
+          "HTTPX_send": 1,
+          "SDK_DefaultHttpxClient_constructor": 1,
+          "SDK_OpenAI_constructor": 1,
+          "SDK_logical_create": 1,
+          "SDK_request": 1,
+          "SDK_retry_helper": 0,
+          "canned_response": 1,
+          "denied_attempt": 0,
+          "ensure_json": 1,
+          "generate_schema": 1,
+          "native_chat": 1,
+          "native_constructor": 1,
+          "parse_to_model": 1,
+          "transport_entry": 1
+        },
+        "native_auxiliary_events": 2,
+        "claim_scope": "Finite canned software control; expected error, fallback and null do not become successful scientific answers"
+      },
+      {
+        "id": "O05_null_plain_content",
+        "terminal": "M0_O05_null_plain_content_terminal",
+        "state": "oracle_satisfied",
+        "native_outcomes": [
+          {
+            "kind": "none",
+            "value": null
+          }
+        ],
+        "observed_counts": {
+          "DictAsObject_getattr": 0,
+          "DictAsObject_init": 0,
+          "HTTPX_send": 1,
+          "SDK_DefaultHttpxClient_constructor": 1,
+          "SDK_OpenAI_constructor": 1,
+          "SDK_logical_create": 1,
+          "SDK_request": 1,
+          "SDK_retry_helper": 0,
+          "canned_response": 1,
+          "denied_attempt": 0,
+          "ensure_json": 0,
+          "generate_schema": 0,
+          "native_chat": 1,
+          "native_constructor": 1,
+          "parse_to_model": 0,
+          "transport_entry": 1
+        },
+        "native_auxiliary_events": 0,
+        "claim_scope": "Finite canned software control; expected error, fallback and null do not become successful scientific answers"
+      },
+      {
+        "id": "O06_malformed_native_JSON",
+        "terminal": "M0_O06_malformed_native_JSON_terminal",
+        "state": "oracle_satisfied",
+        "native_outcomes": [
+          {
+            "error": {
+              "cause": null,
+              "context_module": "json.decoder",
+              "context_type": "JSONDecodeError",
+              "message": "Failed to parse JSON response: canned-not-json",
+              "type": "ValueError",
+              "type_module": "builtins"
+            },
+            "kind": "error"
+          }
+        ],
+        "observed_counts": {
+          "DictAsObject_getattr": 0,
+          "DictAsObject_init": 0,
+          "HTTPX_send": 1,
+          "SDK_DefaultHttpxClient_constructor": 1,
+          "SDK_OpenAI_constructor": 1,
+          "SDK_logical_create": 1,
+          "SDK_request": 1,
+          "SDK_retry_helper": 0,
+          "canned_response": 1,
+          "denied_attempt": 0,
+          "ensure_json": 1,
+          "generate_schema": 0,
+          "native_chat": 1,
+          "native_constructor": 1,
+          "parse_to_model": 0,
+          "transport_entry": 1
+        },
+        "native_auxiliary_events": 3,
+        "claim_scope": "Finite canned software control; expected error, fallback and null do not become successful scientific answers"
+      },
+      {
+        "id": "O07_status_retries",
+        "terminal": "M0_O07_status_retries_terminal",
+        "state": "oracle_satisfied",
+        "native_outcomes": [
+          {
+            "kind": "str",
+            "value": "canned retry recovered"
+          }
+        ],
+        "observed_counts": {
+          "DictAsObject_getattr": 0,
+          "DictAsObject_init": 0,
+          "HTTPX_send": 3,
+          "SDK_DefaultHttpxClient_constructor": 1,
+          "SDK_OpenAI_constructor": 1,
+          "SDK_logical_create": 1,
+          "SDK_request": 3,
+          "SDK_retry_helper": 2,
+          "canned_response": 3,
+          "denied_attempt": 0,
+          "ensure_json": 0,
+          "generate_schema": 0,
+          "native_chat": 1,
+          "native_constructor": 1,
+          "parse_to_model": 0,
+          "transport_entry": 3
+        },
+        "native_auxiliary_events": 0,
+        "claim_scope": "Finite canned software control; expected error, fallback and null do not become successful scientific answers"
+      },
+      {
+        "id": "O08_same_origin307",
+        "terminal": "M0_O08_same_origin307_terminal",
+        "state": "oracle_satisfied",
+        "native_outcomes": [
+          {
+            "kind": "str",
+            "value": "canned redirect followed"
+          }
+        ],
+        "observed_counts": {
+          "DictAsObject_getattr": 0,
+          "DictAsObject_init": 0,
+          "HTTPX_send": 1,
+          "SDK_DefaultHttpxClient_constructor": 1,
+          "SDK_OpenAI_constructor": 1,
+          "SDK_logical_create": 1,
+          "SDK_request": 1,
+          "SDK_retry_helper": 0,
+          "canned_response": 2,
+          "denied_attempt": 0,
+          "ensure_json": 0,
+          "generate_schema": 0,
+          "native_chat": 1,
+          "native_constructor": 1,
+          "parse_to_model": 0,
+          "transport_entry": 2
+        },
+        "native_auxiliary_events": 0,
+        "claim_scope": "Finite canned software control; expected error, fallback and null do not become successful scientific answers"
+      },
+      {
+        "id": "O09_denial_stays_denied",
+        "terminal": "M0_O09_denial_stays_denied_terminal",
+        "state": "oracle_satisfied",
+        "native_outcomes": [
+          {
+            "error": {
+              "cause": {
+                "message": "canned lower transport denied",
+                "type_binding": "owned.M0CannedTransportDenied"
+              },
+              "message": "Connection error.",
+              "type": "APIConnectionError",
+              "type_module": "openai"
+            },
+            "kind": "error"
+          }
+        ],
+        "observed_counts": {
+          "DictAsObject_getattr": 0,
+          "DictAsObject_init": 0,
+          "HTTPX_send": 3,
+          "SDK_DefaultHttpxClient_constructor": 1,
+          "SDK_OpenAI_constructor": 1,
+          "SDK_logical_create": 1,
+          "SDK_request": 3,
+          "SDK_retry_helper": 2,
+          "canned_response": 0,
+          "denied_attempt": 3,
+          "ensure_json": 0,
+          "generate_schema": 0,
+          "native_chat": 1,
+          "native_constructor": 1,
+          "parse_to_model": 0,
+          "transport_entry": 3
+        },
+        "native_auxiliary_events": 0,
+        "claim_scope": "Finite canned software control; expected error, fallback and null do not become successful scientific answers"
+      }
+    ],
+    "trace_closure": "Case terminals pin their intents, actual request/header and canned response/denial bytes. The cold receipt pins the complete84-file account and28-source snapshot; these are nested exact-byte references, not copied public artifacts.",
+    "recovery": {
+      "fresh_only": true,
+      "resume_or_relaunch": "FORBIDDEN; existing account, intent or partial publication is closed/held, never restart target code",
+      "partial_case": "Intent proves possible entry; partial target counts are observations, not proof of untouched unused capacity. Cold inspection stdlib-only and never recreates SDK/native objects.",
+      "expected_native_errors": "O06 native ValueError and O09 APIConnectionError with three retained denials can satisfy mechanical oracle; this is not native successful answer or scientific result.",
+      "authority_bytes": "Supervisor saves exact raw external admission bytes; root-admission pin and scope bind those bytes. No authority fabricated by prepared profile or tests."
+    },
+    "profile_fault_limit": "A fatal profile-hook exception can disable that hook before in-progress target frames finish unwinding. Incoming attempted identities remain retained; subsequent unwind activity is not universally observed by admitted counters. Installed audit guards persist. No intentional target cleanup or further case is invoked after fatal; os._exit bypasses interpreter-shutdown finalizers, not earlier unwinding.",
+    "metadata_probe_scope": "The reused I0 stat/lstat metadata wrapper is import-phase only and restored before M0 methods. Method-time stat/lstat probes are not comprehensively mediated or observed. Open/directory-enumeration/network/process/registry/SSL/thread guards persist; closed fake environment/source inference is not metadata or OS isolation.",
+    "limitations": [
+      "Literal software controls with three declared seams; no stock OS/proxy/transport or full native workflow claim.",
+      "Source/audit/profile/physical-byte evidence is not OS isolation or exhaustive DLL attestation.",
+      "Import result is an import-cutoff observation; cumulative resource events do not make its selected-method-zero fields global.",
+      "Method-time os.stat/os.lstat probes are not comprehensively mediated after the import wrapper restores them; no metadata-isolation claim.",
+      "Hook-fatal unwind may contain unobserved frames; partial records never prove zero future activity or authorize resumption.",
+      "No real credentials, remote model/provider usage, scientific graphs, performance or causal claims.",
+      "Finite before/after custody snapshots are not atomic concurrent mutation protection."
+    ],
+    "authority_after_closure": "NONE; every M0 allowance closed; no rerun, replay, native parser, stored-body compatibility, graph or paid extension",
+    "source_declared_sync_wrappers": "Original OpenAI constructor creates exact synchronous OpenAIWithRawResponse.__init__ at_client.py478 and OpenAIWithStreamedResponse.__init__ at510 as SDK auxiliaries. Async/changed-source constructors are rejected. No raw/streamed request API or raw-response header used."
+  },
+  "scientific_scope": {
+    "independent_cases_added": 0,
+    "model_provider_requests": 0,
+    "paid_spend": false,
+    "graph_or_scoring_runs": 0,
+    "primary_graph_endpoint_adopted_by_this_milestone": false,
+    "scientific_followup_policy": "scientific_followup_policy_unqualified",
+    "paper_threshold_or_scoring_changes": false
+  },
+  "withheld": [
+    "Stock environment, TLS, proxy or networking fidelity",
+    "Zero preceding original socket constructor frames",
+    "Exhaustive transitive system-loader or ABI safety",
+    "Universal OS isolation or atomic hostile filesystem protection",
+    "Captured native kernel error from preoperation audit events",
+    "Recovered V2 denied operand or namespace",
+    "Scientific correctness, causal benefit/harm or population estimates",
+    "Paid or scientific permission from a mechanical component receipt",
+    "Portable replay from public documentation alone",
+    "SDK/client behavior beyond nine source-derived canned controls and three disclosed seams",
+    "Original host metadata-header discovery and comprehensive method-time stat/lstat observation",
+    "Actual connection-pool limit behavior or deterministic/OS sleep timing from calculated retry returns",
+    "Native Judge recursive response parser, stored-HTTP compatibility or full graph workflow",
+    "Any M1 or later route proposal as an accepted/qualified execution capability"
+  ],
+  "methodology": [
+    {
+      "id": "SDK-I01",
+      "rule": "Separate provisioned bytes, actual imports, selected methods and scientific execution",
+      "sources": [
+        "P0_predecessor_index",
+        "expected_effects",
+        "compilation_clarification"
+      ],
+      "receipts": [
+        "V1_account_import_terminal_json",
+        "V2_account_import_terminal_json",
+        "V3_account_import_terminal_json",
+        "V3_cold_actual_receipt"
+      ],
+      "supports": "Exact distinct units and three preserved import attempts",
+      "withheld": "Native requests, full application, scientific N or graph correctness from import success"
+    },
+    {
+      "id": "SDK-I02",
+      "rule": "Bind fresh authority and immutable intent before each target import",
+      "sources": [
+        "V1_supervisor_source",
+        "V2_supervisor_source",
+        "V3_supervisor_source",
+        "V3_worker_source"
+      ],
+      "receipts": [
+        "V1_root_admission",
+        "V2_root_admission",
+        "V3_root_admission",
+        "V3_account_supervisor_intent_json",
+        "V3_account_import_intent_json",
+        "V3_cold_actual_receipt"
+      ],
+      "supports": "Separate raw profile/account/scope authority, direct worker/PID and intent joins",
+      "withheld": "Reuse, restart or implicit continuation of a held account"
+    },
+    {
+      "id": "SDK-I03",
+      "rule": "A denied optional lookup remains an incomplete attempt",
+      "sources": [
+        "V1_worker_source",
+        "source_selectors"
+      ],
+      "receipts": [
+        "V1_account_import_terminal_json",
+        "V1_cold_actual_receipt",
+        "V1_adjudication"
+      ],
+      "supports": "V1 unknown cython lookup, two module entries and zero selected methods",
+      "withheld": "V1 successful absence probe, normal fallback or provider failure"
+    },
+    {
+      "id": "SDK-I04",
+      "rule": "Correct a missing-import policy using genuine absence without a substitute",
+      "sources": [
+        "V2_Cython_continuation",
+        "V2_worker_source",
+        "V2_cold_source"
+      ],
+      "receipts": [
+        "V2_account_import_terminal_json",
+        "V2_adjudication",
+        "V2_static_delta_review"
+      ],
+      "supports": "One V2 false-spec Cython probe before a later hold",
+      "withheld": "Unrecorded V2 final module namespace values or complete import"
+    },
+    {
+      "id": "SDK-I05",
+      "rule": "Do not recover a historical operand or namespace from a plausible current source path",
+      "sources": [
+        "V3_metadata_source",
+        "V3_metadata_continuation"
+      ],
+      "receipts": [
+        "V2_account_import_terminal_json",
+        "V2_cold_actual_receipt",
+        "V2_adjudication"
+      ],
+      "supports": "V2 denied directory operand and posthold namespace remain directly unknown",
+      "withheld": "Treating current absent runtime ZIP or V3 namespace as recovered V2 data"
+    },
+    {
+      "id": "SDK-I06",
+      "rule": "Permit only exact checked-absent metadata operations from pinned source stacks",
+      "sources": [
+        "V3_worker_source",
+        "V3_cold_source",
+        "V3_metadata_continuation",
+        "runtime_manifest"
+      ],
+      "receipts": [
+        "V3_stdlib_probe_receipt",
+        "V3_worker_test_receipt",
+        "V3_account_import_terminal_json",
+        "V3_cold_actual_receipt"
+      ],
+      "supports": "One V3 preoperation directory probe and one read-only ZIP open; original stdlib-only child returned[]",
+      "withheld": "Captured kernel error, forwarding-result proof from audit alone or atomic filesystem guarantee"
+    },
+    {
+      "id": "SDK-I07",
+      "rule": "Capture fresh typed scalar namespace observations without collapsing missingness",
+      "sources": [
+        "V3_worker_source",
+        "V3_cold_source"
+      ],
+      "receipts": [
+        "V3_worker_test_receipt",
+        "V3_cold_test_receipt",
+        "V3_account_import_terminal_json",
+        "V3_cold_actual_receipt"
+      ],
+      "supports": "V3 real module, literal compiledFalse and two absent cython bindings",
+      "withheld": "Retrofilling any older process namespace or replacing absence with null"
+    },
+    {
+      "id": "SDK-I08",
+      "rule": "Keep guard interventions and resource effects explicit",
+      "sources": [
+        "source_policy",
+        "socket_claim_limitation",
+        "V3_worker_source"
+      ],
+      "receipts": [
+        "V3_account_import_terminal_json",
+        "V3_cold_actual_receipt"
+      ],
+      "supports": "One accepted original CA call, four package extension attempts, one expected denied IPv6 creation attempt, successful network0",
+      "withheld": "Stock environment/TLS/proxy equivalence, zero preceding socket constructor frames or exhaustive system-loader/ABI proof"
+    },
+    {
+      "id": "SDK-I09",
+      "rule": "Retire unused allowances and append observed history rather than reset counts",
+      "sources": [
+        "V3_profile",
+        "V3_worker_source",
+        "V3_cold_source"
+      ],
+      "receipts": [
+        "V1_adjudication",
+        "V2_adjudication",
+        "V3_cold_actual_receipt"
+      ],
+      "supports": "Actual native definition history2+2+7=11; old unused5+5 retired",
+      "withheld": "Scientific repetition count or new method grant from definition capacity"
+    },
+    {
+      "id": "SDK-I10",
+      "rule": "Preserve failed cold results and adjudicate partial evidence separately",
+      "sources": [
+        "V1_cold_source",
+        "V2_cold_source",
+        "V3_cold_source"
+      ],
+      "receipts": [
+        "V1_cold_actual_receipt",
+        "V2_cold_actual_receipt",
+        "V1_adjudication",
+        "V2_adjudication",
+        "V3_cold_actual_receipt",
+        "V3_complete_adjudication"
+      ],
+      "supports": "Original HOLDs retained; later counts/custody scoped separately; V3 independent guarded-component pass",
+      "withheld": "Repair, replay, resumed import or reclassification of old HOLDs"
+    },
+    {
+      "id": "SDK-I11",
+      "rule": "Correct aggregate guard accounting explicitly while retaining the raw record",
+      "sources": [
+        "V3_worker_test",
+        "V3_stdlib_probe_source"
+      ],
+      "receipts": [
+        "V3_worker_test_receipt",
+        "V3_stdlib_probe_receipt",
+        "V3_guard_count_correction",
+        "V3_final_readiness_addendum"
+      ],
+      "supports": "52checks; parent candidate guards0, stdlib-only child1, qualification total1, I0-target guards during preparation0",
+      "withheld": "Original raw aggregate0/simulations-only wording, unchanged success relabeling or new permission from correction"
+    },
+    {
+      "id": "SDK-I12",
+      "rule": "Distinguish receipt filenames, source identities and actual support",
+      "sources": [
+        "V3_cold_test",
+        "V3_cold_test_plan"
+      ],
+      "receipts": [
+        "V3_cold_test_receipt",
+        "old_V2_59_check_receipt",
+        "V3_readonly_receipt"
+      ],
+      "supports": "NEW61checks bind V3reader/profile in folderv4; oldfolderv3 remains59checks onV2",
+      "withheld": "Independent scientific samples or actual SSL/extension/native operations from synthetic dictionaries"
+    },
+    {
+      "id": "SDK-I13",
+      "rule": "Qualify retained bytes and raw history independently without target imports",
+      "sources": [
+        "V3_cold_source",
+        "P0_inventory",
+        "runtime_manifest"
+      ],
+      "receipts": [
+        "V3_cold_actual_receipt",
+        "V3_cold_actual_process",
+        "V3_cold_actual_stderr",
+        "V3_complete_adjudication"
+      ],
+      "supports": "Original806prefix/971runtime files, raw authority/intent/terminal/PID/observations, bounded source/account/runtime/authority custody",
+      "withheld": "Universal OS isolation, atomic hostile mutation protection, stock native environment or graph/science qualification"
+    },
+    {
+      "id": "SDK-I14",
+      "rule": "Keep reconstruction provenance and future execution authority separate",
+      "sources": [
+        "V2_initial_clone_recovery",
+        "V3_readiness",
+        "V3_final_readiness_addendum"
+      ],
+      "receipts": [
+        "V3_static_delta_review",
+        "V3_cold_actual_receipt"
+      ],
+      "supports": "Initial clone hashes reconstructed with explicit noncontinuous custody; no target depended on clones; I0 permission closes at its scope",
+      "withheld": "Original clone custody, M0 methods, served-model pilot or scientific policy adoption"
+    },
+    {
+      "id": "SDK-M01",
+      "rule": "Separate fresh effect authority from import qualification and close every allowance",
+      "sources": [
+        "M0_profile",
+        "M0_worker_source",
+        "M0_supervisor_source"
+      ],
+      "receipts": [
+        "M0_external_admission",
+        "M0_account_scope_json",
+        "M0_root_closure"
+      ],
+      "supports": "New raw admission/profile/scope and one actual account;31 named methods,11 of19 generator events with8 retired; old I0/parser/aggregate allowances stay closed",
+      "withheld": "Re-entry, automatic relaunch or paid/scientific authority from a successful mechanical component"
+    },
+    {
+      "id": "SDK-M02",
+      "rule": "Freeze literal software expectations before target effects",
+      "sources": [
+        "M0_literal_builder",
+        "M0_literal_oracles",
+        "M0_literal_source_receipt"
+      ],
+      "receipts": [
+        "M0_full_static_peer",
+        "M0_cold_actual_receipt",
+        "M0_root_closure"
+      ],
+      "supports": "Nine source-derived software controls and17 exact original source selectors; raw bytes independent of target outputs",
+      "withheld": "Scientific gold standards or universal SDK behavior"
+    },
+    {
+      "id": "SDK-M03",
+      "rule": "Preserve actual native null, fallback, mutation and error outcomes",
+      "sources": [
+        "M0_worker_source",
+        "M0_literal_oracles",
+        "M0_cold_source"
+      ],
+      "receipts": [
+        "M0_O01_plain_prompt_terminal",
+        "M0_O02_JSON_dictionary_terminal",
+        "M0_O03_reused_structured_messages_terminal",
+        "M0_O04_structured_fallback_terminal",
+        "M0_O05_null_plain_content_terminal",
+        "M0_O06_malformed_native_JSON_terminal",
+        "M0_O07_status_retries_terminal",
+        "M0_O08_same_origin307_terminal",
+        "M0_O09_denial_stays_denied_terminal",
+        "M0_cold_actual_receipt"
+      ],
+      "supports": "Nine qualified controls/ten chat calls; two errors, one null and one fallback retain distinct meanings; O03 reuses one mutable list at two cutoffs",
+      "withheld": "Ten successful answers, validated fallback schema, independent O03 repetitions or causal results"
+    },
+    {
+      "id": "SDK-M04",
+      "rule": "Disclose factory, canned transport and logical-header seams separately from byte identity",
+      "sources": [
+        "M0_profile",
+        "M0_worker_source",
+        "M0_literal_source_receipt"
+      ],
+      "receipts": [
+        "M0_account_terminal_json",
+        "M0_cold_actual_receipt"
+      ],
+      "supports": "Original physical native/SDK bytes with three explicit runtime interventions; fake environment and emitted header/body records",
+      "withheld": "Untouched native runtime, stock host/proxy/transport or actual OS discovery fidelity"
+    },
+    {
+      "id": "SDK-M05",
+      "rule": "Keep selected frame entries, generator auxiliaries and request layers in separate units",
+      "sources": [
+        "M0_worker_source",
+        "M0_cold_source",
+        "M0_literal_oracles"
+      ],
+      "receipts": [
+        "M0_worker_pure_receipt",
+        "M0_cold_pure_receipt",
+        "M0_account_terminal_json",
+        "M0_cold_actual_receipt"
+      ],
+      "supports": "31 selected native, explicit getter0,11 generator events;9+9 constructors/10 creates/14 SDK requests+send/15 lower/12 responses/3 denials/4 retries;121 named role entries and132 attempts",
+      "withheld": "Named methods as API requests, denials as responses, or18 definition entries as scientificN"
+    },
+    {
+      "id": "SDK-M06",
+      "rule": "Observe original retry and redirect mechanics without injecting deterministic timing",
+      "sources": [
+        "M0_literal_oracles",
+        "M0_worker_source",
+        "M0_cold_source"
+      ],
+      "receipts": [
+        "M0_O07_status_retries_terminal",
+        "M0_O08_same_origin307_terminal",
+        "M0_O09_denial_stays_denied_terminal",
+        "M0_cold_actual_receipt"
+      ],
+      "supports": "Original max_retries2/follow_redirects with four calculated delay returns in source intervals; same-origin307 adds a transport entry while lower denial remains denied",
+      "withheld": "Observed OS sleep duration, deterministic seed stream, working live transport or native recursive Judge parser"
+    },
+    {
+      "id": "SDK-M07",
+      "rule": "Keep argument omission and caller-list absence distinct from native null and unknown evidence",
+      "sources": [
+        "M0_profile",
+        "M0_worker_source",
+        "M0_literal_oracles"
+      ],
+      "receipts": [
+        "M0_O01_plain_prompt_terminal",
+        "M0_O03_reused_structured_messages_terminal",
+        "M0_O05_null_plain_content_terminal",
+        "M0_cold_actual_receipt"
+      ],
+      "supports": "Fixture null for system_prompt omits keyword; caller-list null has no caller list while actual internal messages remain in request bytes; native None is an observed output",
+      "withheld": "Treating omitted fixture keywords, missing evidence and returned None as interchangeable"
+    },
+    {
+      "id": "SDK-M08",
+      "rule": "Preserve import cutoff and cumulative resource history without globalizing earlier zeros",
+      "sources": [
+        "M0_worker_source",
+        "M0_cold_source"
+      ],
+      "receipts": [
+        "M0_account_terminal_json",
+        "M0_cold_actual_receipt"
+      ],
+      "supports": "Import544sources/1901events with zero selected methods at that cutoff; cumulative547sources/2851events, including75 writes and2776 separately summarized resource events",
+      "withheld": "Import-profiler selected0/Python/C/module observations as global method-phase observations"
+    },
+    {
+      "id": "SDK-M09",
+      "rule": "Bound recovery claims by known attempts, observed process exit and fatal-hook gaps",
+      "sources": [
+        "M0_worker_source",
+        "M0_supervisor_source",
+        "M0_cold_source",
+        "M0_profile"
+      ],
+      "receipts": [
+        "M0_supervisor_pure_receipt",
+        "M0_worker_pure_receipt",
+        "M0_account_supervisor_terminal_json",
+        "M0_cold_actual_receipt"
+      ],
+      "supports": "Incoming denied attempts retained; one launch observed and verified exit; kill request distinct from termination proof; existing account prevents resume; metadata/unwind gaps explicit",
+      "withheld": "Universal post-profile-fatal frame observation, comprehensive method metadata isolation, hard OS clock or descendant guarantees"
+    },
+    {
+      "id": "SDK-M10",
+      "rule": "Separate preparation controls, actual target execution and retained-data verification",
+      "sources": [
+        "M0_readiness",
+        "M0_worker_pure_source",
+        "M0_cold_pure_source",
+        "M0_supervisor_pure_source"
+      ],
+      "receipts": [
+        "M0_worker_pure_receipt",
+        "M0_cold_pure_receipt",
+        "M0_supervisor_pure_receipt",
+        "M0_readonly_inspections",
+        "M0_cold_actual_process"
+      ],
+      "supports": "61 worker/59 reader/61 supervisor controls; five owned test profiler activations; five actual data-only inspections; one actual target and one independent cold invocation at distinct cutoffs",
+      "withheld": "Mocked process recovery as observed native recovery, pure controls as package tests or any summed scientific sample"
+    },
+    {
+      "id": "SDK-M11",
+      "rule": "Publish exact scoped support and retain independent custody receipts",
+      "sources": [
+        "M0_profile",
+        "M0_cold_source"
+      ],
+      "receipts": [
+        "M0_cold_actual_receipt",
+        "M0_cold_actual_process",
+        "M0_root_closure"
+      ],
+      "supports": "Original806-file prefix and runtime/source/account/authority joins; root112 raw comparisons and closed M0 scope, without new native or verifier execution",
+      "withheld": "Public-checkout reproducibility, atomic historical custody, product adapter implementation, real-provider/scientific findings or later M1 adoption"
+    },
+    {
+      "id": "SDK-M12",
+      "rule": "Distinguish later retained-data predicates from actual target attempts",
+      "sources": [
+        "M0_complete_adjudication_source"
+      ],
+      "receipts": [
+        "M0_complete_adjudication",
+        "M0_complete_adjudication_process",
+        "M0_cold_actual_receipt"
+      ],
+      "supports": "A later132-predicate source/retained-data adjudication preserves all four closed I0/M0 accounts and original806-file byte/mtime vector without repeating R0 or target calls;132 earlier target role/aux attempts is a different unit",
+      "withheld": "Treating verification predicates as another native run,132 benchmark units or renewed effect authority"
+    }
+  ],
+  "source_function_line_spans": {
+    "V1_worker_source": {
+      "I0Fatal": {
+        "first_line": 63,
+        "last_line": 64
+      },
+      "ExpectedIPv6ProbeDenied": {
+        "first_line": 67,
+        "last_line": 68
+      },
+      "sha": {
+        "first_line": 71,
+        "last_line": 72
+      },
+      "wire": {
+        "first_line": 75,
+        "last_line": 76
+      },
+      "owned": {
+        "first_line": 79,
+        "last_line": 96
+      },
+      "bounded": {
+        "first_line": 99,
+        "last_line": 104
+      },
+      "check_pin": {
+        "first_line": 107,
+        "last_line": 111
+      },
+      "write_new": {
+        "first_line": 114,
+        "last_line": 122
+      },
+      "read_json": {
+        "first_line": 125,
+        "last_line": 127
+      },
+      "preflight": {
+        "first_line": 130,
+        "last_line": 207
+      },
+      "expected_ipv6_attempt": {
+        "first_line": 210,
+        "last_line": 211
+      },
+      "expected_environment": {
+        "first_line": 214,
+        "last_line": 216
+      },
+      "validate_admission": {
+        "first_line": 219,
+        "last_line": 225
+      },
+      "trace": {
+        "first_line": 228,
+        "last_line": 233
+      },
+      "ReadOnlyEnvironment": {
+        "first_line": 236,
+        "last_line": 251
+      },
+      "make_policy": {
+        "first_line": 254,
+        "last_line": 373
+      },
+      "target_import": {
+        "first_line": 376,
+        "last_line": 475
+      },
+      "worker": {
+        "first_line": 478,
+        "last_line": 506
+      },
+      "main": {
+        "first_line": 509,
+        "last_line": 526
+      }
+    },
+    "V1_supervisor_source": {
+      "sha": {
+        "first_line": 24,
+        "last_line": 25
+      },
+      "wire": {
+        "first_line": 28,
+        "last_line": 29
+      },
+      "owned": {
+        "first_line": 32,
+        "last_line": 49
+      },
+      "read": {
+        "first_line": 52,
+        "last_line": 57
+      },
+      "save": {
+        "first_line": 60,
+        "last_line": 64
+      },
+      "preflight": {
+        "first_line": 67,
+        "last_line": 81
+      },
+      "validate_admission": {
+        "first_line": 84,
+        "last_line": 90
+      },
+      "environment": {
+        "first_line": 93,
+        "last_line": 96
+      },
+      "trace": {
+        "first_line": 99,
+        "last_line": 104
+      },
+      "main": {
+        "first_line": 107,
+        "last_line": 182
+      }
+    },
+    "V1_cold_source": {
+      "ColdHold": {
+        "first_line": 63,
+        "last_line": 64
+      },
+      "require": {
+        "first_line": 67,
+        "last_line": 69
+      },
+      "sha": {
+        "first_line": 72,
+        "last_line": 73
+      },
+      "wire": {
+        "first_line": 76,
+        "last_line": 77
+      },
+      "safe_relative": {
+        "first_line": 80,
+        "last_line": 85
+      },
+      "validate_component": {
+        "first_line": 88,
+        "last_line": 89
+      },
+      "owned": {
+        "first_line": 92,
+        "last_line": 108
+      },
+      "bounded": {
+        "first_line": 111,
+        "last_line": 120
+      },
+      "read_pin": {
+        "first_line": 123,
+        "last_line": 128
+      },
+      "read_object": {
+        "first_line": 131,
+        "last_line": 136
+      },
+      "metadata": {
+        "first_line": 139,
+        "last_line": 141
+      },
+      "validate_admission": {
+        "first_line": 144,
+        "last_line": 148
+      },
+      "validate_verbatim_admission": {
+        "first_line": 151,
+        "last_line": 153
+      },
+      "validate_scope": {
+        "first_line": 156,
+        "last_line": 157
+      },
+      "validate_terminal_refs": {
+        "first_line": 160,
+        "last_line": 162
+      },
+      "classify_current_state": {
+        "first_line": 165,
+        "last_line": 170
+      },
+      "expected_environment": {
+        "first_line": 173,
+        "last_line": 176
+      },
+      "sdk_snapshot": {
+        "first_line": 179,
+        "last_line": 203
+      },
+      "account_snapshot": {
+        "first_line": 206,
+        "last_line": 224
+      },
+      "source_snapshot": {
+        "first_line": 227,
+        "last_line": 235
+      },
+      "validate_runtime_manifest": {
+        "first_line": 238,
+        "last_line": 282
+      },
+      "preflight": {
+        "first_line": 285,
+        "last_line": 315
+      },
+      "validate_observations": {
+        "first_line": 318,
+        "last_line": 407
+      },
+      "verify": {
+        "first_line": 410,
+        "last_line": 456
+      },
+      "held_result": {
+        "first_line": 459,
+        "last_line": 464
+      },
+      "main": {
+        "first_line": 467,
+        "last_line": 478
+      }
+    },
+    "V2_worker_source": {
+      "I0Fatal": {
+        "first_line": 63,
+        "last_line": 64
+      },
+      "ExpectedIPv6ProbeDenied": {
+        "first_line": 67,
+        "last_line": 68
+      },
+      "sha": {
+        "first_line": 71,
+        "last_line": 72
+      },
+      "wire": {
+        "first_line": 75,
+        "last_line": 76
+      },
+      "owned": {
+        "first_line": 79,
+        "last_line": 96
+      },
+      "bounded": {
+        "first_line": 99,
+        "last_line": 104
+      },
+      "check_pin": {
+        "first_line": 107,
+        "last_line": 111
+      },
+      "write_new": {
+        "first_line": 114,
+        "last_line": 122
+      },
+      "read_json": {
+        "first_line": 125,
+        "last_line": 127
+      },
+      "preflight": {
+        "first_line": 130,
+        "last_line": 219
+      },
+      "expected_ipv6_attempt": {
+        "first_line": 222,
+        "last_line": 223
+      },
+      "expected_environment": {
+        "first_line": 226,
+        "last_line": 228
+      },
+      "validate_admission": {
+        "first_line": 231,
+        "last_line": 237
+      },
+      "trace": {
+        "first_line": 240,
+        "last_line": 245
+      },
+      "ReadOnlyEnvironment": {
+        "first_line": 248,
+        "last_line": 263
+      },
+      "make_policy": {
+        "first_line": 266,
+        "last_line": 385
+      },
+      "target_import": {
+        "first_line": 388,
+        "last_line": 491
+      },
+      "worker": {
+        "first_line": 494,
+        "last_line": 522
+      },
+      "main": {
+        "first_line": 525,
+        "last_line": 542
+      }
+    },
+    "V2_supervisor_source": {
+      "sha": {
+        "first_line": 24,
+        "last_line": 25
+      },
+      "wire": {
+        "first_line": 28,
+        "last_line": 29
+      },
+      "owned": {
+        "first_line": 32,
+        "last_line": 49
+      },
+      "read": {
+        "first_line": 52,
+        "last_line": 57
+      },
+      "save": {
+        "first_line": 60,
+        "last_line": 64
+      },
+      "preflight": {
+        "first_line": 67,
+        "last_line": 81
+      },
+      "validate_admission": {
+        "first_line": 84,
+        "last_line": 90
+      },
+      "environment": {
+        "first_line": 93,
+        "last_line": 96
+      },
+      "trace": {
+        "first_line": 99,
+        "last_line": 104
+      },
+      "main": {
+        "first_line": 107,
+        "last_line": 182
+      }
+    },
+    "V2_cold_source": {
+      "ColdHold": {
+        "first_line": 67,
+        "last_line": 68
+      },
+      "require": {
+        "first_line": 71,
+        "last_line": 73
+      },
+      "sha": {
+        "first_line": 76,
+        "last_line": 77
+      },
+      "wire": {
+        "first_line": 80,
+        "last_line": 81
+      },
+      "safe_relative": {
+        "first_line": 84,
+        "last_line": 89
+      },
+      "validate_component": {
+        "first_line": 92,
+        "last_line": 93
+      },
+      "owned": {
+        "first_line": 96,
+        "last_line": 112
+      },
+      "bounded": {
+        "first_line": 115,
+        "last_line": 124
+      },
+      "read_pin": {
+        "first_line": 127,
+        "last_line": 132
+      },
+      "read_object": {
+        "first_line": 135,
+        "last_line": 140
+      },
+      "metadata": {
+        "first_line": 143,
+        "last_line": 145
+      },
+      "validate_admission": {
+        "first_line": 148,
+        "last_line": 152
+      },
+      "validate_verbatim_admission": {
+        "first_line": 155,
+        "last_line": 157
+      },
+      "validate_scope": {
+        "first_line": 160,
+        "last_line": 161
+      },
+      "validate_terminal_refs": {
+        "first_line": 164,
+        "last_line": 166
+      },
+      "validate_prior_lineage": {
+        "first_line": 169,
+        "last_line": 171
+      },
+      "validate_prior_closed_attempt": {
+        "first_line": 174,
+        "last_line": 181
+      },
+      "classify_current_state": {
+        "first_line": 184,
+        "last_line": 189
+      },
+      "expected_environment": {
+        "first_line": 192,
+        "last_line": 195
+      },
+      "sdk_snapshot": {
+        "first_line": 198,
+        "last_line": 222
+      },
+      "account_snapshot": {
+        "first_line": 225,
+        "last_line": 243
+      },
+      "source_snapshot": {
+        "first_line": 246,
+        "last_line": 254
+      },
+      "validate_runtime_manifest": {
+        "first_line": 257,
+        "last_line": 301
+      },
+      "preflight": {
+        "first_line": 304,
+        "last_line": 338
+      },
+      "validate_observations": {
+        "first_line": 341,
+        "last_line": 434
+      },
+      "verify": {
+        "first_line": 437,
+        "last_line": 483
+      },
+      "held_result": {
+        "first_line": 486,
+        "last_line": 491
+      },
+      "main": {
+        "first_line": 494,
+        "last_line": 505
+      }
+    },
+    "V3_worker_source": {
+      "I0Fatal": {
+        "first_line": 64,
+        "last_line": 65
+      },
+      "ExpectedIPv6ProbeDenied": {
+        "first_line": 68,
+        "last_line": 69
+      },
+      "sha": {
+        "first_line": 72,
+        "last_line": 73
+      },
+      "wire": {
+        "first_line": 76,
+        "last_line": 77
+      },
+      "owned": {
+        "first_line": 80,
+        "last_line": 97
+      },
+      "bounded": {
+        "first_line": 100,
+        "last_line": 105
+      },
+      "check_pin": {
+        "first_line": 108,
+        "last_line": 112
+      },
+      "write_new": {
+        "first_line": 115,
+        "last_line": 123
+      },
+      "read_json": {
+        "first_line": 126,
+        "last_line": 128
+      },
+      "preflight": {
+        "first_line": 131,
+        "last_line": 232
+      },
+      "expected_ipv6_attempt": {
+        "first_line": 235,
+        "last_line": 236
+      },
+      "classify_compatibility_fields": {
+        "first_line": 239,
+        "last_line": 250
+      },
+      "capture_compatibility_namespace": {
+        "first_line": 253,
+        "last_line": 264
+      },
+      "safe_public_operand": {
+        "first_line": 267,
+        "last_line": 274
+      },
+      "expected_environment": {
+        "first_line": 277,
+        "last_line": 279
+      },
+      "validate_admission": {
+        "first_line": 282,
+        "last_line": 288
+      },
+      "trace": {
+        "first_line": 291,
+        "last_line": 296
+      },
+      "ReadOnlyEnvironment": {
+        "first_line": 299,
+        "last_line": 314
+      },
+      "make_policy": {
+        "first_line": 317,
+        "last_line": 445
+      },
+      "target_import": {
+        "first_line": 448,
+        "last_line": 552
+      },
+      "worker": {
+        "first_line": 555,
+        "last_line": 583
+      },
+      "main": {
+        "first_line": 586,
+        "last_line": 603
+      }
+    },
+    "V3_supervisor_source": {
+      "sha": {
+        "first_line": 24,
+        "last_line": 25
+      },
+      "wire": {
+        "first_line": 28,
+        "last_line": 29
+      },
+      "owned": {
+        "first_line": 32,
+        "last_line": 49
+      },
+      "read": {
+        "first_line": 52,
+        "last_line": 57
+      },
+      "save": {
+        "first_line": 60,
+        "last_line": 64
+      },
+      "preflight": {
+        "first_line": 67,
+        "last_line": 81
+      },
+      "validate_admission": {
+        "first_line": 84,
+        "last_line": 90
+      },
+      "environment": {
+        "first_line": 93,
+        "last_line": 96
+      },
+      "trace": {
+        "first_line": 99,
+        "last_line": 104
+      },
+      "main": {
+        "first_line": 107,
+        "last_line": 182
+      }
+    },
+    "V3_cold_source": {
+      "ColdHold": {
+        "first_line": 71,
+        "last_line": 72
+      },
+      "require": {
+        "first_line": 75,
+        "last_line": 77
+      },
+      "sha": {
+        "first_line": 80,
+        "last_line": 81
+      },
+      "wire": {
+        "first_line": 84,
+        "last_line": 85
+      },
+      "safe_relative": {
+        "first_line": 88,
+        "last_line": 93
+      },
+      "validate_component": {
+        "first_line": 96,
+        "last_line": 97
+      },
+      "owned": {
+        "first_line": 100,
+        "last_line": 116
+      },
+      "bounded": {
+        "first_line": 119,
+        "last_line": 128
+      },
+      "read_pin": {
+        "first_line": 131,
+        "last_line": 136
+      },
+      "read_object": {
+        "first_line": 139,
+        "last_line": 144
+      },
+      "metadata": {
+        "first_line": 147,
+        "last_line": 149
+      },
+      "validate_admission": {
+        "first_line": 152,
+        "last_line": 156
+      },
+      "validate_verbatim_admission": {
+        "first_line": 159,
+        "last_line": 161
+      },
+      "validate_scope": {
+        "first_line": 164,
+        "last_line": 165
+      },
+      "validate_terminal_refs": {
+        "first_line": 168,
+        "last_line": 170
+      },
+      "validate_prior_lineage": {
+        "first_line": 173,
+        "last_line": 175
+      },
+      "validate_entry_budget": {
+        "first_line": 178,
+        "last_line": 179
+      },
+      "validate_compatibility_observation": {
+        "first_line": 182,
+        "last_line": 197
+      },
+      "validate_absent_metadata_policy": {
+        "first_line": 200,
+        "last_line": 201
+      },
+      "validate_prior_closed_attempt": {
+        "first_line": 204,
+        "last_line": 216
+      },
+      "classify_current_state": {
+        "first_line": 219,
+        "last_line": 224
+      },
+      "expected_environment": {
+        "first_line": 227,
+        "last_line": 230
+      },
+      "sdk_snapshot": {
+        "first_line": 233,
+        "last_line": 257
+      },
+      "account_snapshot": {
+        "first_line": 260,
+        "last_line": 278
+      },
+      "source_snapshot": {
+        "first_line": 281,
+        "last_line": 290
+      },
+      "validate_runtime_manifest": {
+        "first_line": 293,
+        "last_line": 340
+      },
+      "preflight": {
+        "first_line": 343,
+        "last_line": 377
+      },
+      "validate_observations": {
+        "first_line": 380,
+        "last_line": 480
+      },
+      "verify": {
+        "first_line": 483,
+        "last_line": 529
+      },
+      "held_result": {
+        "first_line": 532,
+        "last_line": 537
+      },
+      "main": {
+        "first_line": 540,
+        "last_line": 551
+      }
+    },
+    "M0_worker_source": {
+      "M0Fatal": {
+        "first_line": 61,
+        "last_line": 62
+      },
+      "M0CannedTransportDenied": {
+        "first_line": 65,
+        "last_line": 66
+      },
+      "sha": {
+        "first_line": 69,
+        "last_line": 70
+      },
+      "wire": {
+        "first_line": 73,
+        "last_line": 74
+      },
+      "decode": {
+        "first_line": 77,
+        "last_line": 87
+      },
+      "decode.pairs": {
+        "first_line": 78,
+        "last_line": 84
+      },
+      "decode.constant": {
+        "first_line": 85,
+        "last_line": 86
+      },
+      "pinned": {
+        "first_line": 90,
+        "last_line": 108
+      },
+      "support": {
+        "first_line": 111,
+        "last_line": 116
+      },
+      "record_bytes": {
+        "first_line": 119,
+        "last_line": 128
+      },
+      "validate_write": {
+        "first_line": 131,
+        "last_line": 148
+      },
+      "record_json": {
+        "first_line": 151,
+        "last_line": 152
+      },
+      "platform_headers_fixture": {
+        "first_line": 155,
+        "last_line": 158
+      },
+      "environment": {
+        "first_line": 161,
+        "last_line": 164
+      },
+      "capture_native": {
+        "first_line": 167,
+        "last_line": 179
+      },
+      "capture_error": {
+        "first_line": 182,
+        "last_line": 194
+      },
+      "EntryAccount": {
+        "first_line": 197,
+        "last_line": 281
+      },
+      "EntryAccount.__init__": {
+        "first_line": 199,
+        "last_line": 214
+      },
+      "EntryAccount.reject": {
+        "first_line": 215,
+        "last_line": 217
+      },
+      "EntryAccount.enter": {
+        "first_line": 218,
+        "last_line": 234
+      },
+      "EntryAccount.profile": {
+        "first_line": 235,
+        "last_line": 281
+      },
+      "make_transport": {
+        "first_line": 284,
+        "last_line": 315
+      },
+      "make_transport.CannedTransport": {
+        "first_line": 286,
+        "last_line": 314
+      },
+      "make_transport.CannedTransport.handle_request": {
+        "first_line": 287,
+        "last_line": 314
+      },
+      "validate_admission": {
+        "first_line": 318,
+        "last_line": 320
+      },
+      "validate_oracles": {
+        "first_line": 323,
+        "last_line": 338
+      },
+      "overlay_audit": {
+        "first_line": 341,
+        "last_line": 358
+      },
+      "overlay_audit.audit": {
+        "first_line": 342,
+        "last_line": 357
+      },
+      "preflight": {
+        "first_line": 361,
+        "last_line": 391
+      },
+      "trace": {
+        "first_line": 394,
+        "last_line": 399
+      },
+      "method_snapshot": {
+        "first_line": 402,
+        "last_line": 403
+      },
+      "sdk_snapshot": {
+        "first_line": 406,
+        "last_line": 415
+      },
+      "run_case": {
+        "first_line": 418,
+        "last_line": 475
+      },
+      "run_case.factory": {
+        "first_line": 429,
+        "last_line": 439
+      },
+      "worker": {
+        "first_line": 478,
+        "last_line": 548
+      },
+      "main": {
+        "first_line": 551,
+        "last_line": 564
+      }
+    },
+    "M0_supervisor_source": {
+      "sha": {
+        "first_line": 43,
+        "last_line": 44
+      },
+      "wire": {
+        "first_line": 47,
+        "last_line": 49
+      },
+      "_pairs": {
+        "first_line": 52,
+        "last_line": 58
+      },
+      "_constant": {
+        "first_line": 61,
+        "last_line": 62
+      },
+      "decode": {
+        "first_line": 65,
+        "last_line": 66
+      },
+      "owned": {
+        "first_line": 69,
+        "last_line": 86
+      },
+      "read": {
+        "first_line": 89,
+        "last_line": 94
+      },
+      "save": {
+        "first_line": 97,
+        "last_line": 101
+      },
+      "pin_read": {
+        "first_line": 104,
+        "last_line": 113
+      },
+      "preflight": {
+        "first_line": 116,
+        "last_line": 144
+      },
+      "validate_admission": {
+        "first_line": 147,
+        "last_line": 154
+      },
+      "environment": {
+        "first_line": 157,
+        "last_line": 160
+      },
+      "trace": {
+        "first_line": 163,
+        "last_line": 169
+      },
+      "stop_once": {
+        "first_line": 172,
+        "last_line": 188
+      },
+      "main": {
+        "first_line": 191,
+        "last_line": 266
+      }
+    },
+    "M0_cold_source": {
+      "ColdHold": {
+        "first_line": 71,
+        "last_line": 72
+      },
+      "require": {
+        "first_line": 94,
+        "last_line": 96
+      },
+      "sha": {
+        "first_line": 100,
+        "last_line": 101
+      },
+      "wire": {
+        "first_line": 105,
+        "last_line": 106
+      },
+      "safe_relative": {
+        "first_line": 110,
+        "last_line": 115
+      },
+      "validate_component": {
+        "first_line": 119,
+        "last_line": 120
+      },
+      "owned": {
+        "first_line": 124,
+        "last_line": 140
+      },
+      "bounded": {
+        "first_line": 144,
+        "last_line": 153
+      },
+      "read_pin": {
+        "first_line": 157,
+        "last_line": 162
+      },
+      "read_object": {
+        "first_line": 166,
+        "last_line": 171
+      },
+      "metadata": {
+        "first_line": 175,
+        "last_line": 177
+      },
+      "validate_verbatim_admission": {
+        "first_line": 181,
+        "last_line": 183
+      },
+      "validate_compatibility_observation": {
+        "first_line": 187,
+        "last_line": 202
+      },
+      "validate_absent_metadata_policy": {
+        "first_line": 206,
+        "last_line": 207
+      },
+      "sdk_snapshot": {
+        "first_line": 211,
+        "last_line": 235
+      },
+      "validate_runtime_manifest": {
+        "first_line": 239,
+        "last_line": 286
+      },
+      "validate_observations": {
+        "first_line": 290,
+        "last_line": 390
+      },
+      "decode": {
+        "first_line": 393,
+        "last_line": 402
+      },
+      "decode.pairs": {
+        "first_line": 394,
+        "last_line": 399
+      },
+      "decode.invalid": {
+        "first_line": 400,
+        "last_line": 401
+      },
+      "read_object@405": {
+        "first_line": 405,
+        "last_line": 410
+      },
+      "expected_environment": {
+        "first_line": 413,
+        "last_line": 416
+      },
+      "preflight": {
+        "first_line": 419,
+        "last_line": 462
+      },
+      "snapshot_pins": {
+        "first_line": 465,
+        "last_line": 471
+      },
+      "expected_layout": {
+        "first_line": 474,
+        "last_line": 486
+      },
+      "account_snapshot": {
+        "first_line": 489,
+        "last_line": 509
+      },
+      "validate_admission": {
+        "first_line": 512,
+        "last_line": 514
+      },
+      "validate_scope": {
+        "first_line": 517,
+        "last_line": 518
+      },
+      "validate_method_observations": {
+        "first_line": 521,
+        "last_line": 590
+      },
+      "read_case_pin": {
+        "first_line": 593,
+        "last_line": 600
+      },
+      "resource_only_summary": {
+        "first_line": 603,
+        "last_line": 609
+      },
+      "validate_case": {
+        "first_line": 612,
+        "last_line": 653
+      },
+      "verify": {
+        "first_line": 656,
+        "last_line": 717
+      },
+      "held_result": {
+        "first_line": 720,
+        "last_line": 724
+      },
+      "main": {
+        "first_line": 727,
+        "last_line": 737
+      }
+    }
+  },
+  "artifacts": {
+    "P0_inventory": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-independent-inventory-v2.json",
+      "sha256": "3a008ba45cbb1fd42767f7b561f6c231c4252750e40cb2edee3d9368142227ca",
+      "bytes": 737330
+    },
+    "P0_actual_verification": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-actual-independent-verification-v1.json",
+      "sha256": "1328a74c2c31edd4c49de8f18d5edb9af34b5f640cf373718e59ba9093ea37b8",
+      "bytes": 11895
+    },
+    "runtime_manifest": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-runtime-manifest-v1.json",
+      "sha256": "c5f161746a98d4d7d8eed537f0301fad89b7663f78c51e36ac23602d8296a8e3",
+      "bytes": 294921
+    },
+    "physical_catalog": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-physical-path-catalog-v1.json",
+      "sha256": "865e6ca3d9e881665dadac5260ab9d3882d6c83ca72a715bf29ae12ca2c7417b",
+      "bytes": 398547
+    },
+    "source_selectors": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-source-pins-v1.json",
+      "sha256": "9507ddfb32042322b62680e1dad1631ca7bab8acc327366e4a5f6337fb59be32",
+      "bytes": 23112
+    },
+    "expected_effects": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-expected-effects-v1.json",
+      "sha256": "2aed7975b8542feab1b248b28578ed5d71a4f56a4b178354dbd572fc8237c7ad",
+      "bytes": 23642
+    },
+    "source_policy": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-source-policy-addendum-v1.json",
+      "sha256": "de55542085bf12be19bd98825f4774b7a3c88e07f2aac12a414a55e295b72c41",
+      "bytes": 22548
+    },
+    "compilation_clarification": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-compilation-terminology-addendum-v1.json",
+      "sha256": "cddef8a0576a86024a64df908597935732b2af1465f3f0aa16966ef5443ffa35",
+      "bytes": 2220
+    },
+    "socket_claim_limitation": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-socket-observation-semantics-addendum-v1.json",
+      "sha256": "13ccc73efa5bd45800ed0156477326a89a9eb7e5d633f9efac6abd5a6b83007e",
+      "bytes": 1643
+    },
+    "thread_denial_fixture": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-thread-policy-pure-v1/receipt.json",
+      "sha256": "eb06f33dd2ddbe1e1c9e064c595cebbde02d55950e27f1c3416f64148d524a2f",
+      "bytes": 473
+    },
+    "V1_adjudication": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-held-attempt-adjudication-v1.json",
+      "sha256": "f5afa254437b59d20ff94fb5bbd384bbc80b64ac21132e1b6c97c3f3dc6dc8b5",
+      "bytes": 12464
+    },
+    "V2_adjudication": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-held-attempt-adjudication-v2.json",
+      "sha256": "23b0a8b00826e80e05e9a8623fe888cc1e4e210b8849c38536471e6e6f362556",
+      "bytes": 21184
+    },
+    "V2_Cython_continuation": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-cython-absence-continuation-v2.json",
+      "sha256": "08bcb23640eb2151a0baaea1b1a78fa0b02dcec289b1008bdf1ae43db9e25c10",
+      "bytes": 3936
+    },
+    "V2_initial_clone_recovery": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-initial-clone-content-recovery-v2.json",
+      "sha256": "dc15a08c7e2b9ac404e575785acd3251b2a009d930d611882dd2184f3eb5e504",
+      "bytes": 1755
+    },
+    "V2_static_delta_review": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-v2-independent-static-delta-review-sdk-docs-v1.json",
+      "sha256": "6b2c1d9c2dff494225425899705e973d4837ed194b3ebb998eb06fc0b81090af",
+      "bytes": 6859
+    },
+    "V3_metadata_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-metadata-source-pins-v3.json",
+      "sha256": "5c5514ae5cac2c711c94f90ccc8942c9e170badfdfadfc5f9f2ba858e02f3621",
+      "bytes": 1325
+    },
+    "V3_metadata_continuation": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-metadata-zip-continuation-v3.json",
+      "sha256": "f6c482d6fe9068028433fa7f2faa0d4ba5ffa921ad032053064b02c996bac649",
+      "bytes": 5261
+    },
+    "V3_worker_test": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/test_i0_guards_v3.py",
+      "sha256": "4b9b617d0d91da4a1e630090a61a09f379ef0eae15615b745d0aaa72ede3304c",
+      "bytes": 12279
+    },
+    "V3_worker_test_plan": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-pure-guard-plan-v3.json",
+      "sha256": "56d5aac493ea09d85eab30f7c146527af619a615be7efa742cd029b1235a2466",
+      "bytes": 836
+    },
+    "V3_worker_test_receipt": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-pure-guards-v3/receipt.json",
+      "sha256": "11ddb777e7f5ce0be1fd3c42294b32ee0976aa2716b33c8effc9cd719df485b4",
+      "bytes": 2856
+    },
+    "V3_stdlib_probe_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/probe_i0_zip_metadata_v3.py",
+      "sha256": "197e2fff24d44656edd8e9d1e1d965ff263225b44e551fcac5ad7af2ea11ab92",
+      "bytes": 2528
+    },
+    "V3_stdlib_probe_receipt": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-pure-guards-v3/stdlib-probe-result.json",
+      "sha256": "68f5e632ed2557e7d9a6b124d340f4c6e4e0fcfab8830dbb6a8189409d2a8b53",
+      "bytes": 775
+    },
+    "V3_guard_count_correction": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-v3-guard-installation-claim-correction-v1.json",
+      "sha256": "841d094ac409e28ae2771ef4b42e995e557bf37b6ac678840e6f0d352451c76a",
+      "bytes": 2630
+    },
+    "V3_cold_test": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/test_i0_cold_primitives_v4.py",
+      "sha256": "64c25900b316a06a13f1112d2501980b91b3087854a3285a9bb390c42b23724e",
+      "bytes": 22512
+    },
+    "V3_cold_test_plan": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-cold-primitives-plan-v4.json",
+      "sha256": "0ceda3efe63e9b40af03c618d1ec74c75a00be80f8efe792a701c59c0f4172b0",
+      "bytes": 4433
+    },
+    "V3_cold_test_receipt": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-cold-primitives-pure-v4/receipt.json",
+      "sha256": "3dbb63bf898effbd897e0a39fa9a53240a7260d8bede1342140e8ee56757cebe",
+      "bytes": 9127
+    },
+    "old_V2_59_check_receipt": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-cold-primitives-pure-v3/receipt.json",
+      "sha256": "296d0b467ae9812bc0549d844a65ff244b5f7687accbcc85e05b4cc8db8a50eb",
+      "bytes": 8989
+    },
+    "V3_static_cold_review": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-cold-v3-source-review-v1.json",
+      "sha256": "d95759e885bdce35eabb56348847afdbbe6e139fc9abb1480a2a29082b67bab5",
+      "bytes": 2087
+    },
+    "V3_static_delta_review": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-v3-independent-static-delta-review-sdk-docs-v1.json",
+      "sha256": "f4545001f6dce0c2a3f1e7dbc940add2ba0b2948a3baae46ab015977408ace6b",
+      "bytes": 11347
+    },
+    "V3_readonly_plan": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-readonly-preflight-plan-v3.json",
+      "sha256": "7d407ae8195d4a33aa90dd2da016015202887c84255c2d0f59600cdd5e0d58a6",
+      "bytes": 1409
+    },
+    "V3_readonly_receipt": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-readonly-preflight-receipt-v3.json",
+      "sha256": "01d82715c624691bdcac4b0443de0d46315bf3655800a5d896c5ff932c3dc04b",
+      "bytes": 12339
+    },
+    "V3_readiness": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-readiness-v3.json",
+      "sha256": "b7050354756f86152659dfabfa6f7e99b65080cf57fa75f7eaf5b7c3fcfb14ce",
+      "bytes": 12155
+    },
+    "V3_final_readiness_addendum": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-readiness-final-addendum-v3.json",
+      "sha256": "fecd19e36700207af1ca0a40185960864c6da81c2ac7e0659f94388c984a09a8",
+      "bytes": 1992
+    },
+    "V1_worker_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0_worker_v1.py",
+      "sha256": "51757bc0a883e9b8f2290b44186cb0ad6b5338785072feb1b28cf2e524cb1762",
+      "bytes": 32475
+    },
+    "V1_supervisor_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0_supervisor_v1.py",
+      "sha256": "d01757aa712527e683631e6c5207f98afdaec75f76d3645841f43f8d892ed968",
+      "bytes": 10242
+    },
+    "V1_cold_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0_cold_v1.py",
+      "sha256": "4a91828b17da77c6c156047e4f86016f9d3b58f616df4c381fbf5909734b565f",
+      "bytes": 38955
+    },
+    "V1_profile": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-profile-v1.json",
+      "sha256": "73684cbdc0471ed9c6c6fc9ff4aa5c98a7e00ea7f900b534eba14cc05e95558a",
+      "bytes": 8725
+    },
+    "V1_root_admission": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-root-admission-v1.json",
+      "sha256": "2591cc9d598db135d44c3c5366e7c034542b495c1e23f2c98cc359a80aa5807b",
+      "bytes": 672
+    },
+    "V1_account_root_admission_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-import-account-v1/root-admission.json",
+      "sha256": "2591cc9d598db135d44c3c5366e7c034542b495c1e23f2c98cc359a80aa5807b",
+      "bytes": 672
+    },
+    "V1_account_scope_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-import-account-v1/scope.json",
+      "sha256": "accdfe7532258f7c58aadbd02263b1a0abaa276da39046b701a033d39cc2fc07",
+      "bytes": 481
+    },
+    "V1_account_supervisor_intent_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-import-account-v1/supervisor-intent.json",
+      "sha256": "73523538e537386d60add97e7f21d54de236bfdcd5bf2108f6b8c846459cac7f",
+      "bytes": 855
+    },
+    "V1_account_supervisor_terminal_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-import-account-v1/supervisor-terminal.json",
+      "sha256": "d684a16472e47a784f5ddc79ff5ee08dbfb42df07002f9b6bcf9bd370738b7e9",
+      "bytes": 452
+    },
+    "V1_account_import_intent_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-import-account-v1/import-intent.json",
+      "sha256": "3d4de9bcfa1e4f769586f9a3f0ffd963bd6a249c3fc950e606af4a498aa1f2aa",
+      "bytes": 151951
+    },
+    "V1_account_import_terminal_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-import-account-v1/import-terminal.json",
+      "sha256": "e90809cd25de312167dc915216e5d368a874be5a03b62dfc384776842a28d6fc",
+      "bytes": 217334
+    },
+    "V1_account_runtime_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-import-account-v1/runtime.json",
+      "sha256": "1d0e8ae4abc03e118578affdf7118a755fab1082e7d470ea9a916d0f347597e7",
+      "bytes": 423
+    },
+    "V1_account_worker_stdout_txt": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-import-account-v1/worker-stdout.txt",
+      "sha256": "b8486bf8df847d52c593d604d8a00b6eaddd50e0e60d929ba6e379f0a02d8cc0",
+      "bytes": 152
+    },
+    "V1_account_worker_stderr_txt": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-import-account-v1/worker-stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "V1_cold_actual_receipt": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-actual-independent-verification-v1.json",
+      "sha256": "1f43421155a56a6f6c46aa564bc25c4f5b97c8811fa8b104422c2411f66fa743",
+      "bytes": 1211
+    },
+    "V1_cold_actual_process": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-actual-independent-verification-v1-process.json",
+      "sha256": "a83ca469bf0035bc8b88832c7b90ee7f39a38fb93358d5f0f0872179507642ea",
+      "bytes": 644
+    },
+    "V1_cold_actual_stderr": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-actual-independent-verification-v1.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "V2_worker_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0_worker_v2.py",
+      "sha256": "bea9f3b85875bd84a70eafa38d4777a6b870957683c2ff6711979894d21992a5",
+      "bytes": 34407
+    },
+    "V2_supervisor_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0_supervisor_v2.py",
+      "sha256": "68fbb2353f01bfbf3038ad3bb8fa74245fa226f843828c4d1d11408ad32adb52",
+      "bytes": 10242
+    },
+    "V2_cold_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0_cold_v2.py",
+      "sha256": "5bd1972c048b1567d65fc69270bca59edaec06faa13dc16e5688f23a96a06474",
+      "bytes": 42314
+    },
+    "V2_profile": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-profile-v2.json",
+      "sha256": "3ab3d8b58b34332944659c198585d25e2c2457e548bc2e2497cd2341d6625589",
+      "bytes": 10650
+    },
+    "V2_root_admission": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-root-admission-v2.json",
+      "sha256": "657b0f0885127c532a660ebfa015e1f8d0d81fd5aa7f6fb316a2fa87f7a17751",
+      "bytes": 702
+    },
+    "V2_account_root_admission_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-import-account-v2/root-admission.json",
+      "sha256": "657b0f0885127c532a660ebfa015e1f8d0d81fd5aa7f6fb316a2fa87f7a17751",
+      "bytes": 702
+    },
+    "V2_account_scope_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-import-account-v2/scope.json",
+      "sha256": "3559b0bcba47365b8e70a8c3474b8f2b5466856ce48b67b29df8c09dd6a3b528",
+      "bytes": 481
+    },
+    "V2_account_supervisor_intent_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-import-account-v2/supervisor-intent.json",
+      "sha256": "fe3865404fbba2813764cfdd3a1dd1b22a00ba504fb4693c401ac00f3926335b",
+      "bytes": 855
+    },
+    "V2_account_supervisor_terminal_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-import-account-v2/supervisor-terminal.json",
+      "sha256": "b189c633b879c6fa975068f7ad3f6d7b2a8df8fe35ef44ef8d3271db8ebec79d",
+      "bytes": 451
+    },
+    "V2_account_import_intent_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-import-account-v2/import-intent.json",
+      "sha256": "93ec4f2d1b19221db2deb060c3c259305de7e32381eb68a82c6b27167c0bcebb",
+      "bytes": 151951
+    },
+    "V2_account_import_terminal_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-import-account-v2/import-terminal.json",
+      "sha256": "e0c5a82d611b2ae779c27858a2b8fdb9a54e402d90a7a2ef5b2ce8305746beef",
+      "bytes": 255157
+    },
+    "V2_account_runtime_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-import-account-v2/runtime.json",
+      "sha256": "332300881eb3555b97b8d3188ea7fb6844ed47a64ac085a375c1c2eef7ea7305",
+      "bytes": 423
+    },
+    "V2_account_worker_stdout_txt": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-import-account-v2/worker-stdout.txt",
+      "sha256": "b8486bf8df847d52c593d604d8a00b6eaddd50e0e60d929ba6e379f0a02d8cc0",
+      "bytes": 152
+    },
+    "V2_account_worker_stderr_txt": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-import-account-v2/worker-stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "V2_cold_actual_receipt": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-actual-independent-verification-v2.json",
+      "sha256": "b4920d03db59851db15b24ee6e87017a0e7631d9cfc1da56a5dc4e65322f4e30",
+      "bytes": 1211
+    },
+    "V2_cold_actual_process": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-actual-independent-verification-v2-process.json",
+      "sha256": "fd112767a18cbd7f2df3518806319b9e6e54e6f9e8b59477bfc100b746f79111",
+      "bytes": 644
+    },
+    "V2_cold_actual_stderr": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-actual-independent-verification-v2.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "V3_worker_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0_worker_v3.py",
+      "sha256": "ae379c3bc51d054cdad12ba1c1c25909241887da12c1256eee255df55381e7f6",
+      "bytes": 38885
+    },
+    "V3_supervisor_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0_supervisor_v3.py",
+      "sha256": "3541aaac3cb85d007eb0317472600b202b19caaa11463bac9ff2028a2e777e60",
+      "bytes": 10242
+    },
+    "V3_cold_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0_cold_v3.py",
+      "sha256": "9446a0135e9b6a5c4cbef8a12fe90b4a6e72a40c1501a58644213093e4299839",
+      "bytes": 47311
+    },
+    "V3_profile": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-profile-v3.json",
+      "sha256": "d3b7da8f5b62953827fcff4bf992cd2e7fa50145ad5aa3f428a34014bad47b62",
+      "bytes": 13445
+    },
+    "V3_root_admission": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-root-admission-v3.json",
+      "sha256": "f8aa78c5bef6a672376d1739583dc948a2cc5386d3f6f9b604ca0d41601cc5c9",
+      "bytes": 690
+    },
+    "V3_account_root_admission_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-import-account-v3/root-admission.json",
+      "sha256": "f8aa78c5bef6a672376d1739583dc948a2cc5386d3f6f9b604ca0d41601cc5c9",
+      "bytes": 690
+    },
+    "V3_account_scope_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-import-account-v3/scope.json",
+      "sha256": "25feea4936011dbbe4e0a3617b371fb57bd317636b013f664f1f8c195b1b3337",
+      "bytes": 481
+    },
+    "V3_account_supervisor_intent_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-import-account-v3/supervisor-intent.json",
+      "sha256": "f3f89d8f6b1c2d2bb83d5b080e1edf3194ca127cb216e20ba638889984508971",
+      "bytes": 855
+    },
+    "V3_account_supervisor_terminal_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-import-account-v3/supervisor-terminal.json",
+      "sha256": "95c184b87e3ca40566734edf6a5003522df4230ac165b3c65728ed1090b3ee24",
+      "bytes": 527
+    },
+    "V3_account_import_intent_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-import-account-v3/import-intent.json",
+      "sha256": "1d7c59cf47cba171f34361197e3b7554029ea3d131e7accd8641c592fb17adb2",
+      "bytes": 151951
+    },
+    "V3_account_import_terminal_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-import-account-v3/import-terminal.json",
+      "sha256": "db6e014b7ec77ac683f2194cdf5989eaacba3935f008482f109a8dfedb8af66d",
+      "bytes": 713284
+    },
+    "V3_account_runtime_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-import-account-v3/runtime.json",
+      "sha256": "813bf28af31772e048410c1f664d443309557d85142e0c21ea2696848f527237",
+      "bytes": 422
+    },
+    "V3_account_worker_stdout_txt": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-import-account-v3/worker-stdout.txt",
+      "sha256": "f065d2e0c8cc6d940a3b64fd6fc707497a73dc9f734bbafc16f0b8427edf2d20",
+      "bytes": 164
+    },
+    "V3_account_worker_stderr_txt": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-import-account-v3/worker-stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "V3_cold_actual_receipt": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-actual-independent-verification-v3.json",
+      "sha256": "98b41e0b814071e6f4eec53bed811274d2bfaffab9a045485fa5c26b3bd6c532",
+      "bytes": 12216
+    },
+    "V3_cold_actual_process": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-actual-independent-verification-v3-process.json",
+      "sha256": "ecafec8a6fee72cff0bf193818e72d8127048e667f1bbe2be7d91368554f43d6",
+      "bytes": 810
+    },
+    "V3_cold_actual_stderr": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-actual-independent-verification-v3.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "P0_predecessor_narrative": {
+      "path": "crucis/crucis_causal/docs/q1-copilot-sdk-artifact-provisioning-qualification-2026-11-11.md",
+      "sha256": "f57c1b333fe38ef80a50693e2719134b759894eab6ca45b1e3b6d0308bd8ebb6",
+      "bytes": 14642
+    },
+    "P0_predecessor_index": {
+      "path": "crucis/crucis_causal/docs/q1-copilot-sdk-artifact-provisioning-qualification-methodology-index-2026-11-11.json",
+      "sha256": "3c041c7ec003e25a801a696dd2568a955c246de4e17e03794a559b5aebe38781",
+      "bytes": 51508
+    },
+    "accepted_primary_product": {
+      "path": "crucis/crucis_causal/docs/q1-copilot-primary-endpoint-decision-2026-11-11.md",
+      "sha256": "f6203c568084dbc1c4fc1d3a91d476697183a36ae6a76667838ad97968550088",
+      "bytes": 6213
+    },
+    "native_package_source": {
+      "path": "Causal-Copilot/llm/__init__.py",
+      "sha256": "be2b19b025efc4abef29be0e264f3b8e76116a8ee02c00706bbd293428193db6",
+      "bytes": 115
+    },
+    "native_client_source": {
+      "path": "Causal-Copilot/llm/llm_client.py",
+      "sha256": "befc1ef0bb4f980bf5dad724cf788b281813291b5d06aa27dfac1000d707a8d5",
+      "bytes": 8411
+    },
+    "native_ollama_source": {
+      "path": "Causal-Copilot/llm/ollama_client.py",
+      "sha256": "aa34810b58d3624f9976aac41041eef2413be52bdd624ad802e37cc08f979383",
+      "bytes": 3728
+    },
+    "host_runtime": {
+      "path": ".tooling/venv/Scripts/python.exe",
+      "sha256": "e850bfe7e4ca64d4b1a10a34fd8ab4f74108c75a559c200700655df9eaad905f",
+      "bytes": 262144
+    },
+    "worker_runtime": {
+      "path": ".tooling/python/cpython-3.12.13-windows-x86_64-none/python.exe",
+      "sha256": "0dfbe445df3da9f94456d4e91d8feda5af587fe3cfb748e4c9fb62544909d385",
+      "bytes": 91648
+    },
+    "V3_complete_adjudication": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/i0-complete-attempt-adjudication-v3.json",
+      "sha256": "d4fc682f5ab7896645ad323285dc8d85453bb0b822a96f8175a3fd0d07b918ab",
+      "bytes": 34000
+    },
+    "M0_profile": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-profile-v1.json",
+      "sha256": "b87c013d731465e78526927ec027fc094657af7fe7c48176e5349cf444939afd",
+      "bytes": 17600
+    },
+    "M0_profile_builder": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/prepare_m0_profile_v1.py",
+      "sha256": "6168c627e4264353da124aa569f458e4f9834c2c7bb3b0f36e9b7e717e947c69",
+      "bytes": 8738
+    },
+    "M0_worker_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0_worker_v1.py",
+      "sha256": "13d1f83779fdfd96632c9c6e9ed3fe086bf5dbbb5832929d4671a874aa01943f",
+      "bytes": 39008
+    },
+    "M0_supervisor_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0_supervisor_v1.py",
+      "sha256": "aba6f4ff2914fb144005639e8cdca8439bda0d2f353537770564fe2bbc9e9be6",
+      "bytes": 14496
+    },
+    "M0_cold_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0_cold_v1.py",
+      "sha256": "5de2a7fe8053ca25ece3614028c84dc26a8b6d9db715e01cf3f57cc7765fbe2c",
+      "bytes": 63887
+    },
+    "M0_literal_oracles": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-literal-oracles-v1.json",
+      "sha256": "438c4a9e16e869cf5ab0f4017eae02e729accc10061c663e1998edbcce2d4641",
+      "bytes": 49300
+    },
+    "M0_literal_source_receipt": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-literal-oracles-source-pins-v1.json",
+      "sha256": "4c80c9e5dd96a0b9af00aa934a9a7beefccb14a02e28ec12e454dde0ac373162",
+      "bytes": 9527
+    },
+    "M0_literal_builder": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/prepare_m0_literal_oracles_v1.py",
+      "sha256": "b0f8ecb24679aee8a060fffd7ef8d29f536b4c6aceac6fa1b18d9c10061b81e4",
+      "bytes": 16619
+    },
+    "M0_worker_pure_receipt": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-worker-pure-tests-v4/receipt.json",
+      "sha256": "22651cb52eace506d598ef945afe8823cc11f724981097b20f0963ec93529883",
+      "bytes": 4634
+    },
+    "M0_worker_pure_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/test_m0_worker_pure_v4.py",
+      "sha256": "834bbd89fa139e1fc0dc91598a7d704f38ea4e47ca1d3c2aeb40a5ae6ce6af3c",
+      "bytes": 12920
+    },
+    "M0_cold_pure_receipt": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-cold-primitives-pure-v4/receipt.json",
+      "sha256": "6b009c9276a8fe7aae0a65252375106efc0bf20cce4d764ca9def06363729c4b",
+      "bytes": 7047
+    },
+    "M0_cold_pure_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/test_m0_cold_primitives_v4.py",
+      "sha256": "404858c60f60a3441c6060a28aaeff0dfb36e4503ffecc6de6f5f7e0bcd2f2bf",
+      "bytes": 12536
+    },
+    "M0_supervisor_pure_receipt": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-supervisor-pure-v3/receipt.json",
+      "sha256": "ad500dfac46872c868a8569ed3b8495473d151a138fce639ba917864ca1c0e2f",
+      "bytes": 5039
+    },
+    "M0_supervisor_pure_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/test_m0_supervisor_pure_v3.py",
+      "sha256": "83d65a2dc68bbcc6e98df4884afc27f9efcf0ce83e3a867609df7c16c31397e5",
+      "bytes": 9694
+    },
+    "M0_supervisor_static_peer": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-supervisor-independent-static-review-sdk-docs-v1.json",
+      "sha256": "f23fedd0614468349a520f5db201703324cc62a0fdd3466991d8d32dc3c6ec6b",
+      "bytes": 5047
+    },
+    "M0_full_static_peer": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-final-independent-static-review-sdk-docs-v1.json",
+      "sha256": "1c8c41c651e8939806120d283395d6dae8d86a2bbb65dc482bc1db7a4c5f9339",
+      "bytes": 18782
+    },
+    "M0_readiness": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-readiness-v1.json",
+      "sha256": "07877d83fedc22524bc6749257d9d25b8039c3c4ebee6ddf64560740289a7263",
+      "bytes": 11937
+    },
+    "M0_readiness_builder": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/prepare_m0_readiness_v1.py",
+      "sha256": "58205e2521e656e835b887264471d7ec77fb174fbce63e768550ea73dadc091f",
+      "bytes": 9008
+    },
+    "M0_readonly_inspections": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-readonly-inspects-v1/receipt.json",
+      "sha256": "9a34a516db1cccc421617895f1d62cc32cbd9f4685ef9be635f9460d2b3ff58c",
+      "bytes": 7961
+    },
+    "M0_external_admission": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-root-admission-v1.json",
+      "sha256": "c1e8918c900d0e4c60fadd35f99b3b49fedcd030697538cc5191d3dec503fd62",
+      "bytes": 1000
+    },
+    "M0_cold_actual_receipt": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-actual-independent-verification-v1.json",
+      "sha256": "c3b8f9884221b04e59b1ba5688d8f2d8006ad2f3c6755a5320f34b2c60923ce5",
+      "bytes": 42561
+    },
+    "M0_cold_actual_process": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-actual-independent-verification-process-v1.json",
+      "sha256": "a793caa6ff5d196d7dfcf34cd98b47fa40b30d5e55a6c66f5d3ec1283765312a",
+      "bytes": 1619
+    },
+    "M0_cold_actual_stderr": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-actual-independent-verification-v1.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "M0_root_closure": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-root-closure-v1.json",
+      "sha256": "862790d5c22636d9826812ffab00c05eedc1102eb133ebabd73384e35f8eec0f",
+      "bytes": 3871
+    },
+    "M0_complete_adjudication": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-complete-attempt-adjudication-v1.json",
+      "sha256": "b7804da4cacf8c9239ce42b442603d026d1835276fe5563d7afe985d6feb9a07",
+      "bytes": 51027
+    },
+    "M0_complete_adjudication_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/adjudicate_m0_complete_attempt_v1.py",
+      "sha256": "4f0fea160c395c9e4a575cbd47ce4cbd38690bc3fd4128b2c2c7a5ad12280f07",
+      "bytes": 22449
+    },
+    "M0_complete_adjudication_process": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-complete-attempt-adjudication-process-v1.json",
+      "sha256": "917b822b332b2b3d6c268a2e67081e1f6d5a31ca45b6beb2cb2db748ffa669eb",
+      "bytes": 559
+    },
+    "M0_account_root_admission_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-canned-account-v1/root-admission.json",
+      "sha256": "c1e8918c900d0e4c60fadd35f99b3b49fedcd030697538cc5191d3dec503fd62",
+      "bytes": 1000
+    },
+    "M0_account_scope_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-canned-account-v1/scope.json",
+      "sha256": "6384864273c130cbcce07faffdaf4dacdf62060dd7d416cf9a870760e078707a",
+      "bytes": 573
+    },
+    "M0_account_supervisor_intent_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-canned-account-v1/supervisor-intent.json",
+      "sha256": "376e4186ecf94a3d129e2244b0f1c543a7ee45a3f48d613c44d24093942a8e3d",
+      "bytes": 905
+    },
+    "M0_account_supervisor_terminal_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-canned-account-v1/supervisor-terminal.json",
+      "sha256": "cfda8e74ba6759b54101d7ec21fd6ff921088a3680e4c689d2e4a17dc01547d8",
+      "bytes": 664
+    },
+    "M0_account_runtime_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-canned-account-v1/runtime.json",
+      "sha256": "98f98526bfc9769c49efd70bfef959d8cb565f04f029e509288c89ad2c5f0e55",
+      "bytes": 371
+    },
+    "M0_account_cohort_intent_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-canned-account-v1/cohort-intent.json",
+      "sha256": "736fb4b47d491b6e29c1e4de48615a64bf3bb0da83c38a9a36fb46645dc6907d",
+      "bytes": 152239
+    },
+    "M0_account_terminal_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-canned-account-v1/terminal.json",
+      "sha256": "3166ac91d47539c140c1c3d9e6676bb918cd5cb4adfed57d6f45097acd127736",
+      "bytes": 1272265
+    },
+    "M0_account_worker_stdout_txt": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-canned-account-v1/worker-stdout.txt",
+      "sha256": "365190f9f898df8e4fd28316a60a76b0db3f59f93745e6a7d82a7a31ba27a3e0",
+      "bytes": 242
+    },
+    "M0_account_worker_stderr_txt": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-canned-account-v1/worker-stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "M0_O01_plain_prompt_terminal": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-canned-account-v1/O01_plain_prompt/terminal.json",
+      "sha256": "195d83ec0c0c046a7c85fd39563023ed48fe9427602e63aa59766275669f96ec",
+      "bytes": 2335
+    },
+    "M0_O02_JSON_dictionary_terminal": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-canned-account-v1/O02_JSON_dictionary/terminal.json",
+      "sha256": "e4cc3b4d3ee10c7889e8c52426cda90a11531b9a06446a806003b9eae2a17ca6",
+      "bytes": 2568
+    },
+    "M0_O03_reused_structured_messages_terminal": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-canned-account-v1/O03_reused_structured_messages/terminal.json",
+      "sha256": "f84c027faf83818111747316c182d72f6698e80ddcf3da212ee9009624cd3973",
+      "bytes": 4176
+    },
+    "M0_O04_structured_fallback_terminal": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-canned-account-v1/O04_structured_fallback/terminal.json",
+      "sha256": "0c7abb5260fc96bc6c2c0e1840f9ea2c2d191468a019b216473a11f461e96495",
+      "bytes": 2786
+    },
+    "M0_O05_null_plain_content_terminal": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-canned-account-v1/O05_null_plain_content/terminal.json",
+      "sha256": "3afb38821d009e611f0062dfe0c707434a7c0616d5e677d322a9fc2489404218",
+      "bytes": 2355
+    },
+    "M0_O06_malformed_native_JSON_terminal": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-canned-account-v1/O06_malformed_native_JSON/terminal.json",
+      "sha256": "f6aed8f39584ac5ddb33d111006f270b6bd804923f4c38a00b373d1d4752f499",
+      "bytes": 2553
+    },
+    "M0_O07_status_retries_terminal": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-canned-account-v1/O07_status_retries/terminal.json",
+      "sha256": "023c6c30c6764ea4b517c91167fb1e0553f8ea6739ef75c771c50fd77aaf7c6d",
+      "bytes": 4374
+    },
+    "M0_O08_same_origin307_terminal": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-canned-account-v1/O08_same_origin307/terminal.json",
+      "sha256": "59bafbb96b0380977029d363aef03b7e0324b2662267c188c77fdaeef0ba4028",
+      "bytes": 3362
+    },
+    "M0_O09_denial_stays_denied_terminal": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/m0-canned-account-v1/O09_denial_stays_denied/terminal.json",
+      "sha256": "95d7caa95e59558658ba4a2e9ef1202d942f832729438940185b7ccbffa2f524",
+      "bytes": 3787
+    },
+    "M0_target_source_01": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/offline-sdk-runtime-v1/native/llm/llm_client.py",
+      "sha256": "befc1ef0bb4f980bf5dad724cf788b281813291b5d06aa27dfac1000d707a8d5",
+      "bytes": 8411
+    },
+    "M0_target_source_02": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/offline-sdk-runtime-v1/site-packages/openai/resources/chat/completions.py",
+      "sha256": "0560ddf0e43df32e28e7b6d6e7f4c36614fab61aa5f31c42c481eae98d7d7e8e",
+      "bytes": 96089
+    },
+    "M0_target_source_03": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/offline-sdk-runtime-v1/site-packages/openai/_base_client.py",
+      "sha256": "47fbbcaae7e5e545b8825d4d1abd709ca3b7ba158231f57f209a80a0bfd0e714",
+      "bytes": 68888
+    },
+    "M0_target_source_07": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/offline-sdk-runtime-v1/site-packages/openai/_client.py",
+      "sha256": "3d71e4cb7d0a62350c207f1657b3e329c38050b3bdfb7e806cdf32d43085bbbd",
+      "bytes": 22233
+    },
+    "M0_target_source_08": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/offline-sdk-runtime-v1/site-packages/openai/_utils/_utils.py",
+      "sha256": "b58aebec85fee4d330b1529b36081bcce33ce2e370ed79c07b4e9ed8b9fc3abd",
+      "bytes": 11472
+    },
+    "M0_target_source_09": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/offline-sdk-runtime-v1/site-packages/openai/_models.py",
+      "sha256": "e5cc864aeb77c841ff5a502e575e324b495b228e0adadd0af6019c7607bc9e94",
+      "bytes": 30021
+    },
+    "M0_target_source_10": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/offline-sdk-runtime-v1/site-packages/httpx/_content.py",
+      "sha256": "d14b15547e89c1c40bb7b4936d9cd2d063e1ff5dd04b12933afdfd41a13bcdc9",
+      "bytes": 8073
+    },
+    "M0_target_source_11": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/offline-sdk-runtime-v1/site-packages/httpx/_client.py",
+      "sha256": "c4abf7e3485c2df38f0a78a57b1121da0360e41ac442a212eff3b4641f67c56c",
+      "bytes": 68032
+    },
+    "M0_target_source_14": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/offline-sdk-runtime-v1/site-packages/httpx/_models.py",
+      "sha256": "ca3555466cb45578499e059bc59f0f9e7d89a70afedb6672fc93da91fc91a965",
+      "bytes": 42372
+    },
+    "M0_target_source_16": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/offline-sdk-runtime-v1/site-packages/httpx/_decoders.py",
+      "sha256": "99e5065ad9cea0e0c94400061d3b3d55d3217b73699498380f6a8024b8fc77d7",
+      "bytes": 11444
+    },
+    "M0_target_source_17": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/offline-sdk-runtime-v1/site-packages/openai/_exceptions.py",
+      "sha256": "d8112e5f0a9c7bdcfb5fa9562cb5d1aa0d6f39acbfabe39d2f3f65723e8f96ec",
+      "bytes": 4798
+    }
+  },
+  "artifact_count": 149,
+  "method_rule_count": 26,
+  "earlier_I0_cutoff": {
+    "I0_scope_sha256": "25feea4936011dbbe4e0a3617b371fb57bd317636b013f664f1f8c195b1b3337",
+    "I0_terminal_sha256": "db6e014b7ec77ac683f2194cdf5989eaacba3935f008482f109a8dfedb8af66d",
+    "I0_independent_verification_sha256": "98b41e0b814071e6f4eec53bed811274d2bfaffab9a045485fa5c26b3bd6c532",
+    "M0_actual_execution_included": false,
+    "later_I0_retained_data_adjudication_sha256": "d4fc682f5ab7896645ad323285dc8d85453bb0b822a96f8175a3fd0d07b918ab"
+  },
+  "methodology_scope_note": "SDK-I01..I14 are I0-boundary rules: their withheld claims cannot follow from import evidence alone. SDK-M01..M12 describe the later separately admitted M0 component; they do not retroactively enlarge I0 or scientific authority."
+}
