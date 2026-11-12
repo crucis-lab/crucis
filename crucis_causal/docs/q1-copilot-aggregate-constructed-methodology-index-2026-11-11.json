@@ -1,0 +1,1451 @@
+{
+  "schema": "crucis-q1-copilot-aggregate-constructed-methodology-index/v1",
+  "status": "SCOPED_CONFORMANCE_VERIFIED",
+  "date": "2026-11-11",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "predecessor_cutoff": {
+    "commit": "543662f7f1faea9c1f0cfac3f20f4e0e87e0c76c",
+    "paid_requests_closed": 4,
+    "selected_parser_completion_entries_closed": 36,
+    "prior_allowance_reopened": false
+  },
+  "native_source_commit": "a31aa7cab277d7e19478bc326dbec154525969cc",
+  "historical_route": {
+    "state": "HELD_MISSING_EXACT_ARGUMENT_CUSTODY",
+    "missing": [
+      {
+        "argument": "edges_dict",
+        "missing": "Original six complete ordered lists, duplicates, tuple/container types and aliasing before the selected aggregate group"
+      },
+      {
+        "argument": "bootstrap_check_dict",
+        "missing": "Complete original exist/non-exist candidate lists, including all groups and original ordering"
+      },
+      {
+        "argument": "boot_edges_prob",
+        "missing": "Actual separate supplied object (None vs matrix dict), content/type and association to the captured stage"
+      },
+      {
+        "argument": "knowledge_docs",
+        "missing": "Exact original native value/type/list item order/trailing newlines, not only the rendered payload"
+      },
+      {
+        "argument": "full aggregate state association",
+        "missing": "Exact historical callable args/frame mapping and selected complete stage input; retained JSON has target summaries and opaque artifact pins only"
+      }
+    ],
+    "opaque_capture_or_new_scientific_data_opened_for_this_draft": false
+  },
+  "constructed_scope": {
+    "state": "TWO_ROOT_ADMITTED_V5_SOFTWARE_CONTROLS_INDEPENDENTLY_VERIFIED",
+    "independent_scientific_cases_added": 0,
+    "labels": 23,
+    "rows": 0,
+    "data_protocol": "ColumnSurface iteration/indexing/.str.lower().get_loc only",
+    "fresh_nonaliased_edge_list_counts": {
+      "certain_edges": 20,
+      "uncertain_edges": 0,
+      "bi_edges": 1,
+      "half_certain_edges": 4,
+      "half_uncertain_edges": 0,
+      "none_edges": 2
+    },
+    "probability": null,
+    "probability_meaning": "explicit_native_None_branch_not_missing_metadata",
+    "knowledge": {
+      "sha256": "23a0958d291c5786ee070b75f1fe5ea405a01c50aecec424ece361fb42a5138f",
+      "bytes": 6040,
+      "characters": 6040,
+      "ending": "one LF; content equals stripped rendered section plus that LF, without claiming original native object identity"
+    },
+    "knowledge_recipe": "baseline_user.split('**Domain Knowledge** (use this to inform your causal reasoning):\\n',1)[1].split('\\n\\n**Your Task**',1)[0]; use this frozen string unchanged, never trim or normalize",
+    "complete_pairs": [
+      [
+        "realized_peak_temp_C",
+        "electrical_resistance_mOhm"
+      ],
+      [
+        "realized_peak_temp_C",
+        "paste_batch_context"
+      ],
+      [
+        "realized_peak_temp_C",
+        "realized_peak_temp_C"
+      ],
+      [
+        "realized_peak_temp_C",
+        "peak_zone_setpoint_C"
+      ],
+      [
+        "realized_peak_temp_C",
+        "preheat_soak_setpoint_C"
+      ]
+    ],
+    "groups_exact": 1,
+    "votes_exact": 1,
+    "prompt_type": "cot_all_relation",
+    "dictionary_control_roles": [
+      "live_AC_data_only",
+      "archived_BD_data_only"
+    ]
+  },
+  "selected_native_functions": [
+    {
+      "name": "llm_evaluation_new",
+      "first_line": 310,
+      "last_line": 471,
+      "ast_sha256": "294b552d52cc76b0ebbce10a70ad2732b5d3f6cab3c6d51f00c383865a47ad95",
+      "source": {
+        "path": "Causal-Copilot/postprocess/judge_functions.py",
+        "sha256": "78a4bf6746ca0426b3737243dfe462f113f9193cccd981c345b224666e4d678c",
+        "bytes": 27499
+      }
+    },
+    {
+      "name": "check_node_relationship",
+      "first_line": 344,
+      "last_line": 463,
+      "ast_sha256": "4110a859934fa37ce4b284752e6c6eb4c24ec64c233a6f7daf8da0e63f72021c",
+      "source": {
+        "path": "Causal-Copilot/postprocess/judge_functions.py",
+        "sha256": "78a4bf6746ca0426b3737243dfe462f113f9193cccd981c345b224666e4d678c",
+        "bytes": 27499
+      }
+    },
+    {
+      "name": "edges_to_relationship",
+      "first_line": 485,
+      "last_line": 548,
+      "ast_sha256": "4c7adf57a277ab7a6eff102478bfca1fb1bf17ba43096232334e7fec027d50d1",
+      "source": {
+        "path": "Causal-Copilot/postprocess/judge_functions.py",
+        "sha256": "78a4bf6746ca0426b3737243dfe462f113f9193cccd981c345b224666e4d678c",
+        "bytes": 27499
+      }
+    }
+  ],
+  "substitutions": {
+    "data": "Declared ColumnSurface; pandas integration withheld",
+    "call_llm_new": "Explicit data-only retained-mapping stub, no actual parser body",
+    "resource": "Default native text-mode open through restricted reader to pinned ASCII pruning resource in scratch CWD",
+    "Counter": "Denying sentinel; vote>1 forbidden",
+    "globals": "Minimal inert builtins; no imports or adjacent native module statements"
+  },
+  "native_global_builtins": [
+    "str",
+    "list",
+    "tuple",
+    "set",
+    "sorted",
+    "isinstance",
+    "Exception",
+    "range",
+    "dict",
+    "len"
+  ],
+  "preparation_evidence": {
+    "static_review_predicates": 54,
+    "v4_pure_checks": 93,
+    "pure_native_definitions_compiled": 0,
+    "pure_target_native_body_entries": 0,
+    "pure_canned_returns": 0,
+    "pure_provider_or_parser_calls": 0,
+    "pure_actual_target_destination_created": false,
+    "not_dynamic_qualifications": [
+      "real timeout/termination branches",
+      "broad recovery beyond exact performed cache controls",
+      "all declared native and scientific coverage gaps"
+    ],
+    "v4_independent_static_checks": 82,
+    "v4_independent_static_blockers": 0,
+    "v5_pure_checks": 94,
+    "v5_independent_static_checks": 98,
+    "v5_independent_static_blockers": 0
+  },
+  "actual_evidence": {
+    "final_runtime_selection_and_admission": {
+      "state": "root_admitted_exact_role_specific_v5_runtime_independently_joined_private_authority_not_copied",
+      "artifact_id": "v5_profile"
+    },
+    "run_report": {
+      "state": "independently_verified_scoped_conformance_pass",
+      "artifact_id": "v5_report"
+    },
+    "supervisor": {
+      "state": "observed_direct_base_owned_handle_exit0_not_general_descendant_attestation",
+      "artifact_id": "v5_supervisor_terminal"
+    },
+    "case_terminals_and_prompts": {
+      "state": "two_cases_full_typed_custody_independently_verified",
+      "artifact_id": "v5_report",
+      "related_artifact_ids": [
+        "v5_live_intent",
+        "v5_live_terminal",
+        "v5_live_captured_prompt",
+        "v5_archived_intent",
+        "v5_archived_terminal",
+        "v5_archived_captured_prompt",
+        "v5_events"
+      ]
+    },
+    "effect_observation": {
+      "state": "no_denied_attempts_recorded_scoped_source_guard_inference_independently_checked_not_OS_attestation",
+      "artifact_id": "v5_report"
+    },
+    "zero_forward_cache": {
+      "state": "passed_actual_single_cache_host_zero_selected_native_entries",
+      "artifact_id": "v5_cold_cache"
+    },
+    "independent_cold_verification": {
+      "state": "passed_125_scoped_retained_evidence_checks",
+      "artifact_id": "v5_retained_review"
+    }
+  },
+  "qualification_limits": [
+    "A/B append with no deduplication or reverse removal",
+    "C removes at most one tuple occurrence per orientation; self C can remove up to two duplicates",
+    "D and other result letters have no update branch after lookup",
+    "Per-key exceptions silently continue and partial direct/forbid assignments may survive",
+    "Other edge lists unchanged only under declared nonaliasing",
+    "Current controls do not dynamically cover C removal, malformed/unknown/unrequested keys, aliases, probability matrices, multi-group adaptation, or vote>1",
+    "No D-addressed certain tuple exists in this control: dynamic preservation of an existing D-addressed edge is not established",
+    "Not pandas/DataFrame integration",
+    "Historical arguments still missing and historical reconstruction withheld",
+    "No provider or native full module execution",
+    "No new scientific cases or source-use comparison",
+    "scientific_followup_policy_unqualified unchanged",
+    "No causal truth, benefit/harm, source-use, independent-study-repetition or main-study denominator claim",
+    "No actual-run pass claim from preparation or pure checks",
+    "No changed scientific_followup_policy_unqualified status"
+  ],
+  "privacy": "No credentials, account identifiers, private authority contents, secrets, sealed seeds or private correspondence included",
+  "artifacts": [
+    {
+      "id": "prior_live_account",
+      "path": "crucis/crucis_causal/docs/q1-copilot-fixed-stage-pilot-2026-11-11.md",
+      "sha256": "c2a2267992e793130388a62eb26a548e507578d139f5fd08f46c0910f1e55f62",
+      "bytes": 9426,
+      "kind": "completed_predecessor_public_account",
+      "availability": "repository_predecessor_at_frozen_cutoff"
+    },
+    {
+      "id": "prior_live_index",
+      "path": "crucis/crucis_causal/docs/q1-copilot-fixed-stage-pilot-methodology-index-2026-11-11.json",
+      "sha256": "dd0a829f1a1b139cc2d7e6ca19dd75cafd1dd878cb432549a60c229694de8d5a",
+      "bytes": 45134,
+      "kind": "completed_predecessor_methodology_index",
+      "availability": "repository_predecessor_at_frozen_cutoff"
+    },
+    {
+      "id": "source_proposal",
+      "path": ".tooling/cpfs1/next-route-source-only/PROPOSAL.md",
+      "sha256": "61280e66dc920f0175b727ca1d0e9c5adc36e96a6e12fcba5eac5af2a123176b",
+      "bytes": 10476,
+      "kind": "source_only_whole_route_map",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "source_pins",
+      "path": ".tooling/cpfs1/next-route-source-only/source-pins.json",
+      "sha256": "da59c0ce9ba70fbfb87b7838fedd518f3b9e6887d7078b28c4bb35636910ceec",
+      "bytes": 16621,
+      "kind": "public_native_source_and_selector_pins",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "initial_preparation",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate-conformance-preparation-v1.json",
+      "sha256": "932c9a80c9c32b338692572089ea0af61f6f5cf2943e1cf75fc25697e5d55b7b",
+      "bytes": 11028,
+      "kind": "historical_hold_and_constructed_control_proposal",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "constructed_inputs",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate-constructed-inputs-v2.json",
+      "sha256": "e40520542659be66623bff73b73e2d295e6d71c11976b92cd9956c5a114a9cd0",
+      "bytes": 19429,
+      "kind": "frozen_constructed_inputs_not_historical_args",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "literal_oracle",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate-literal-oracle-v2.json",
+      "sha256": "089fbf45bd74daa3da6a8a0e1dbbdc6447a8fc026035e7b104cb252d83e1ac3c",
+      "bytes": 11171,
+      "kind": "independent_frozen_literal_expectations_not_results",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "static_input_review",
+      "path": ".tooling/cpfs1/review/aggregate-preparation-static-review-v2.json",
+      "sha256": "6d5fd956f35b148e600f6f973b6a646d7651de47eacdd6951894519b73bced60",
+      "bytes": 9234,
+      "kind": "independent_54_check_source_and_input_review",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "candidate_v4_profile",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate-runtime-profile-v4.json",
+      "sha256": "f696ceb97be2d756fe8ca94aefbedd8ddf2b7e1ba5d21c79d841760f86261132",
+      "bytes": 11427,
+      "kind": "candidate_runtime_profile_not_admission",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "candidate_v4_worker",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate_conformance_v4.py",
+      "sha256": "30e91c297c1ae7f64e0cfdb4d6914261ad6c407fd9a265d821dcac6f040ae629",
+      "bytes": 27195,
+      "kind": "owned_prepared_worker_source_not_execution",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "candidate_v4_supervisor",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate_supervisor_v4.py",
+      "sha256": "a6be05e506e471e4997b4a904181b018828be03d1b947be5b6b2a293fee7ad45",
+      "bytes": 7645,
+      "kind": "owned_prepared_supervisor_source_not_execution",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "candidate_v4_pure_tests",
+      "path": ".tooling/cpfs1/next-route-source-only/test_aggregate_pure_v4.py",
+      "sha256": "80d3b3fb0448b45eab4f13b3dda1aa676f95cf4bbe5925df4120781220966b1c",
+      "bytes": 9479,
+      "kind": "harmless_preflight_implementation",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "candidate_v4_preparer",
+      "path": ".tooling/cpfs1/next-route-source-only/prepare_aggregate_runtime_v4.py",
+      "sha256": "2923ba8bfe8fcb90a3125cb6858fd3396b0ab2e8bbc3edf87d5a954d9a82482e",
+      "bytes": 8236,
+      "kind": "versioned_runtime_preparation",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v4_preparation_receipt",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate-runtime-preparation-receipt-v4.json",
+      "sha256": "e4466bd86e085405949aaab6d93e7a6dd3bb7d7e5e6150a8b0a20f7a30759fb7",
+      "bytes": 1146,
+      "kind": "zero_target_preparation_receipt",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v4_pure_preflight",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate-pure-preflight-receipt-v4.json",
+      "sha256": "50274dbb13367625129758f1164f553b42acfd24fb37e29edc6f2850d0b8bb94",
+      "bytes": 711,
+      "kind": "93_harmless_checks_not_native_integration",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "blocked_v2_review",
+      "path": ".tooling/cpfs1/review/aggregate-runtime-source-review-v2.json",
+      "sha256": "e87202fadbebd72588afab3fd657cd9c2feadb220514ed5279b5b5d317704eca",
+      "bytes": 13062,
+      "kind": "independent_pre_execution_blockers_preserved",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "blocked_v3_review",
+      "path": ".tooling/cpfs1/review/aggregate-runtime-source-review-v3.json",
+      "sha256": "9a086a8c5ba41dc632b963d363467c2f517e8245fd81d55d6887d0157bf9df8b",
+      "bytes": 8813,
+      "kind": "independent_cache_locator_blocker_preserved",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "baseline_request",
+      "path": ".tooling/cpfs1/source-packets/baseline-request.json",
+      "sha256": "2dd41773d956a7dd725214b5c21a670f3f0e112651e6aa469fc040914eec82ba",
+      "bytes": 16846,
+      "kind": "already_exposed_rendered_question_not_historical_argument_state",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "live_mapping_origin",
+      "path": ".tooling/cpfs1-live-interpretation-v3/response-1/terminal.json",
+      "sha256": "722a1afe7d15afffb1d6b03daa77bbc3542a4e7ef8a2733c13c60c5ea3e9cb69",
+      "bytes": 10293,
+      "kind": "retained_live_AC_data_only_mapping_origin",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "archived_mapping_origin",
+      "path": ".tooling/cpfs1/native/cases/01-source_conditional_release_record/result.json",
+      "sha256": "7ec2b541d4b05edbf654510770c65feaae740c020f3fa1b5253c80ec776ad204",
+      "bytes": 3169,
+      "kind": "retained_archived_BD_data_only_mapping_origin",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "native_source",
+      "path": "Causal-Copilot/postprocess/judge_functions.py",
+      "sha256": "78a4bf6746ca0426b3737243dfe462f113f9193cccd981c345b224666e4d678c",
+      "bytes": 27499,
+      "kind": "pinned_public_native_source_selected_bodies_only",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "pruning_resource",
+      "path": "Causal-Copilot/postprocess/context/pruning_prompt.txt",
+      "sha256": "8fd6c188fd9be0ae5105b24139802c5b6f27448b6034c07d01bee3e71111f427",
+      "bytes": 3254,
+      "kind": "pinned_ASCII_LF_native_pruning_resource",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "COT_identity_only",
+      "path": "Causal-Copilot/postprocess/context/COT_prompt.txt",
+      "sha256": "1625fb5aabb85aada70c32960bfa8c7fda33fb0a9a4c29ca4fcd479b7d2cc839",
+      "bytes": 3763,
+      "kind": "source_identity_pin_not_allowed_native_resource",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v4_runtime_source_review",
+      "path": ".tooling/cpfs1/review/aggregate-runtime-source-review-v4.json",
+      "sha256": "7309a24d074e4386008de17570b6502a55108591d4a06352528a30c8b9ba2814",
+      "bytes": 10817,
+      "kind": "independent_82_check_source_clearance_not_admission",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v4_plan",
+      "path": ".tooling/cpfs1/next-route-source-only/AGGREGATE-CONFORMANCE-PLAN-v4.md",
+      "sha256": "3231de2cd7e891c0773b54859e6c2fc8cdd95d0e52d8f73a91f714dbf9f2b764",
+      "bytes": 3479,
+      "kind": "versioned_preparation_scope_and_limits",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v4_failed_supervisor",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate-constructed-run-v4/supervisor-terminal.json",
+      "sha256": "6a458a2fd0e91740ce1e29c767723d0ccfb25d7ba2fd18ddae0406b829e82426",
+      "bytes": 775,
+      "kind": "actual_admitted_v4_worker_exit2_no_report",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v4_worker_failure",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate-constructed-run-v4/worker-failure.json",
+      "sha256": "9cb2e7af72013d96d9dcdca622e074ffb9e448d37a445217c5e6af2666824030",
+      "bytes": 508,
+      "kind": "immutable_raw_failure_with_conservative_possible_counts",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v4_failure_adjudication",
+      "path": ".tooling/cpfs1/review/aggregate-v4-failure-adjudication-v1.json",
+      "sha256": "3792e71012f51b3ca33ce5360aa9d5b356ac85490921275aa67677061f1ba3e6",
+      "bytes": 9218,
+      "kind": "48_check_cold_control_flow_adjudication_zero_selected_entries",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v4_root_launch_observation",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate-root-launch-observation-v4.json",
+      "sha256": "0f1940a34eab1f37b00a96b2b343a16d213449e3964a8c109c6df35d59638a60",
+      "bytes": 1318,
+      "kind": "operator_one_launch_distinct_tool_shell_and_owned_exit_observations",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v4_cold_cache_receipt",
+      "path": ".tooling/cpfs1/review/aggregate-v4-cold-cache-v1.receipt.json",
+      "sha256": "86072e9ea51090f0e7edd2d7a637ec54814e4262e7107d519583b2ef2b98afea",
+      "bytes": 6363,
+      "kind": "actual_11_check_cache_only_read_preserving_unknown_past_and_original_bytes",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "benign_ancestry_probe",
+      "path": ".tooling/cpfs1/next-route-source-only/ancestry-probe-receipt-v1.json",
+      "sha256": "33adeb511baac1468e11182a43f033f78f05a9dc53d7a28a6a6370656ff6111d",
+      "bytes": 3897,
+      "kind": "two_benign_process_relationship_observations_not_native_or_OS_attestation",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_profile",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate-runtime-profile-v5.json",
+      "sha256": "4519d07c1ad6b46c23e107162f8e9f4c8270737e8def32aa2ea933c733d8cf5e",
+      "bytes": 12545,
+      "kind": "admitted_role_specific_runtime_profile",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_worker",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate_conformance_v5.py",
+      "sha256": "f31465aad4554c1596ae52b14b003378eac36a62712825456c8d55496fc541be",
+      "bytes": 28047,
+      "kind": "owned_role_specific_base_worker_source",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_supervisor",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate_supervisor_v5.py",
+      "sha256": "cea9104eab64be71694e2953cb447e5feaf0ead88fc9dfdbd1a7702e9d1cedf4",
+      "bytes": 7924,
+      "kind": "owned_direct_base_worker_supervisor",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_pure_tests",
+      "path": ".tooling/cpfs1/next-route-source-only/test_aggregate_pure_v5.py",
+      "sha256": "a4e1a2f865f09cc2fc0468f49196f66208a5323897cc8074fec30e3efe30889b",
+      "bytes": 9576,
+      "kind": "harmless_preflight_tests",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_preparer",
+      "path": ".tooling/cpfs1/next-route-source-only/prepare_aggregate_runtime_v5.py",
+      "sha256": "a022442d9dcad478b60266efc69dbf47c20ae0ed20bd56d63a424265894163c1",
+      "bytes": 9328,
+      "kind": "versioned_role_specific_preparation",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_pure_receipt",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate-pure-preflight-receipt-v5.json",
+      "sha256": "f1f0a130c443b87a3c0d4d987ca9ce89da8f122178b063e4e292371d93c78956",
+      "bytes": 760,
+      "kind": "94_pure_preflight_checks_zero_selected_entries",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_role_inspection",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate-role-inspection-receipt-v5.json",
+      "sha256": "8322e7973c4214020ca01bc28a5aa283cde57cb81c83f53241e8ad460feafd70",
+      "bytes": 2192,
+      "kind": "two_harmless_role_specific_inspections_not_target_calls",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_preparation_receipt",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate-runtime-preparation-receipt-v5.json",
+      "sha256": "943ac0af7811a8ccae51e53e178f2a923c20c93f46c442fe9205329ba41e0e12",
+      "bytes": 1146,
+      "kind": "zero_target_preparation_cutoff",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_plan",
+      "path": ".tooling/cpfs1/next-route-source-only/AGGREGATE-CONFORMANCE-PLAN-v5.md",
+      "sha256": "2fe26c3b12bc4e4db63babf1a00a462a0542abc6290336cb9571a3a18a55c0e7",
+      "bytes": 3983,
+      "kind": "role_specific_source_scope_and_recovery_plan",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_source_review",
+      "path": ".tooling/cpfs1/review/aggregate-runtime-source-review-v5.json",
+      "sha256": "3045608d0db910e2b828b012f0364074071be34a8001d4f9069a40d005cab3b0",
+      "bytes": 13205,
+      "kind": "98_check_independent_static_review_no_blockers",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_report",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate-constructed-run-v5/report.json",
+      "sha256": "a37e934400560a5dc8faf4f5b657fda609f05e49e403b7288a2e07327a36ff59",
+      "bytes": 1199,
+      "kind": "actual_two_control_report_independently_verified_with_scoped_limits",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_supervisor_terminal",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate-constructed-run-v5/supervisor-terminal.json",
+      "sha256": "8eb1196eb83e3fa57d46ac0dc4158f9d14078f9bfadf9dfe459915bd465d1f56",
+      "bytes": 860,
+      "kind": "actual_direct_base_owned_worker_exit0_monotonic_supervision",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_events",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate-constructed-run-v5/events.jsonl",
+      "sha256": "1abaa91518e487455b6a7ff5002de69670152299128c6b0e58f51f00d3548170",
+      "bytes": 16088,
+      "kind": "actual_named_and_auxiliary_native_frame_account",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_worker_launch",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate-constructed-run-v5/worker-launch-observation.json",
+      "sha256": "6c94a2cfd03c51935f648ae2bbf8740b219c32a884cf31e578f053563538771b",
+      "bytes": 303,
+      "kind": "actual_owned_launch_identity_retained_private_PID_values_not_copied",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_worker_runtime",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate-constructed-run-v5/worker-runtime-observation.json",
+      "sha256": "bea6ff4e4a7e1bbe42a05fde5f564228b73d90da4b78a1aaf81bfd7008f5f81f",
+      "bytes": 434,
+      "kind": "actual_role_and_parent_identity_retained_private_PID_values_not_copied",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_live_intent",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate-constructed-run-v5/constructed_live_AC/intent.json",
+      "sha256": "040448755e8803e808c80ca1a3c73125c8ee6b171b23a7f4b26586326883fa05",
+      "bytes": 2864,
+      "kind": "immutable_case_intent",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_live_terminal",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate-constructed-run-v5/constructed_live_AC/terminal.json",
+      "sha256": "292c3b690a7295c1034dd69c68f7fc1d55090e20ec2a1a6bc414adfa85e41521",
+      "bytes": 4728,
+      "kind": "actual_native_state_and_returns",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_live_captured_prompt",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate-constructed-run-v5/constructed_live_AC/captured-prompt.json",
+      "sha256": "d1b16ea19a8db48de0aad52fedd47e4d378f5f0100970ae548bbcee270baeb27",
+      "bytes": 13280,
+      "kind": "actual_full_group_prompt_and_realized_order",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_archived_intent",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate-constructed-run-v5/constructed_historical_BD/intent.json",
+      "sha256": "1c9b49f0ac12635264f87372d47d1514f3bf770d28f327b8d7238317b43f747e",
+      "bytes": 2870,
+      "kind": "immutable_case_intent",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_archived_terminal",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate-constructed-run-v5/constructed_historical_BD/terminal.json",
+      "sha256": "929b2c924a07e9b8d3751123d1979f42b8070bd5c55929eab4200f408de1ff7f",
+      "bytes": 4141,
+      "kind": "actual_native_state_and_returns",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_archived_captured_prompt",
+      "path": ".tooling/cpfs1/next-route-source-only/aggregate-constructed-run-v5/constructed_historical_BD/captured-prompt.json",
+      "sha256": "d1b16ea19a8db48de0aad52fedd47e4d378f5f0100970ae548bbcee270baeb27",
+      "bytes": 13280,
+      "kind": "actual_full_group_prompt_and_realized_order",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_held_first_review",
+      "path": ".tooling/cpfs1/review/aggregate-v5-retained-verification.json",
+      "sha256": "8425c28a3f7d3f607a60422825ea9fba9b02a1a1cd46cf320d1c46659be29aa2",
+      "bytes": 14900,
+      "kind": "preserved_first_actual_verifier_byte_identity_hold",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_held_first_verifier",
+      "path": ".tooling/cpfs1/review/aggregate-v5-retained-verifier-v1.py",
+      "sha256": "7afa95bdb5b70de0da850a975f5201884ae9e1ec9e4c2d63ca692313243a6790",
+      "bytes": 21749,
+      "kind": "preserved_first_actual_verifier_source",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_retained_review",
+      "path": ".tooling/cpfs1/review/aggregate-v5-retained-verification-v2.json",
+      "sha256": "854e2eb60e7af352c49ee8b899893ed0fe64d1245c694b7a860bdd1813b3caab",
+      "bytes": 15708,
+      "kind": "125_check_independent_actual_byte_oracle_event_identity_verification",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_retained_verifier",
+      "path": ".tooling/cpfs1/review/aggregate-v5-retained-verifier-v2.py",
+      "sha256": "61ffdbd886ea3be0bde956a088794b8755f7491465a74249cffc1ff9b1392042",
+      "bytes": 22698,
+      "kind": "versioned_verifier_pinning_raw_and_canonical_authority_forms",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_cold_cache",
+      "path": ".tooling/cpfs1/review/aggregate-v5-cold-cache-v1.receipt.json",
+      "sha256": "53c745f8c2c50fdcbc54ebdd64cd5d795df5f1710b961d5ebce8da4eb3d258ae",
+      "bytes": 12752,
+      "kind": "actual_8_check_single_cache_host_zero_selected_native_entries",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_cache_plan",
+      "path": ".tooling/cpfs1/review/aggregate-v5-cold-cache-v1.plan.json",
+      "sha256": "d5da5d74bcfd461f1ae18d83c6311090dcf060cdf8fa65eddd7a16e0c17c7c02",
+      "bytes": 10988,
+      "kind": "frozen_single_read_only_cache_scope",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_cache_verifier",
+      "path": ".tooling/cpfs1/review/aggregate-v5-retained-verifier-v2.py",
+      "sha256": "61ffdbd886ea3be0bde956a088794b8755f7491465a74249cffc1ff9b1392042",
+      "bytes": 22698,
+      "kind": "owned_read_only_cache_verifier_source",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_cache_stdout",
+      "path": ".tooling/cpfs1/review/aggregate-v5-cold-cache-v1.stdout.txt",
+      "sha256": "78dee2e3ef7f16c8d0959fe29447e527524bd2d4896f8f94e1cea2e923ff6c43",
+      "bytes": 367,
+      "kind": "actual_cache_only_stdout",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_cache_stderr",
+      "path": ".tooling/cpfs1/review/aggregate-v5-cold-cache-v1.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "kind": "actual_empty_cache_stderr",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "v5_root_closure",
+      "path": ".tooling/cpfs1/review/aggregate-v5-root-closure-v1.json",
+      "sha256": "d89832fbd9edd18cb5c8b0ce9c9821dbd65c5ec2282353f347d57a7d15173a8a",
+      "bytes": 2523,
+      "kind": "scoped_conformance_and_operation_allowance_closure",
+      "availability": "retained_local_technical_evidence_not_distributed_with_public_account"
+    },
+    {
+      "id": "later_primary_product_decision",
+      "path": ".tooling/cpfs1/next-route-source-only/public-draft/q1-copilot-primary-endpoint-decision-2026-11-11.md",
+      "public_path": "crucis_causal/docs/q1-copilot-primary-endpoint-decision-2026-11-11.md",
+      "sha256": "f6203c568084dbc1c4fc1d3a91d476697183a36ae6a76667838ad97968550088",
+      "bytes": 6213,
+      "kind": "later_user_accepted_prospective_primary_product_decision_not_retroactive_control_adoption",
+      "availability": "prepared_owned_public_decision_note_same_bytes_retained_externally_before_public_copy"
+    }
+  ],
+  "methodology_rules": [
+    {
+      "id": "AC01",
+      "accepted_or_proposed_scope": "reviewed_exercised_software_scope_without_expanded_scientific_adoption",
+      "design_rule": "Do not label constructed inputs a historical replay",
+      "evidence_artifact_ids": [
+        "initial_preparation",
+        "constructed_inputs",
+        "static_input_review",
+        "v5_profile",
+        "v5_report",
+        "v5_retained_review"
+      ],
+      "implementation_scope": "Historical route held; no opaque capture loading",
+      "limitation": "Historical reconstruction stays held, including all original types/order/aliases/probability/knowledge/frame associations.",
+      "supported_claim_at_recorded_cutoff": "Retained evidence does not establish exact historical aggregate arguments; both v5 inputs remain declared constructions."
+    },
+    {
+      "id": "AC02",
+      "accepted_or_proposed_scope": "reviewed_exercised_software_scope_without_expanded_scientific_adoption",
+      "design_rule": "Declare the minimal data protocol and all mutable container types",
+      "evidence_artifact_ids": [
+        "constructed_inputs",
+        "candidate_v4_worker",
+        "v4_pure_preflight",
+        "v5_worker",
+        "v5_pure_receipt",
+        "v5_report",
+        "v5_retained_review"
+      ],
+      "implementation_scope": "23-label zero-row ColumnSurface; fresh nonaliased six-list tuple state",
+      "limitation": "No pandas/DataFrame, observational data behavior or original historical container equivalence.",
+      "supported_claim_at_recorded_cutoff": "The two actual controls independently match the declared23-label zero-row ColumnSurface protocol and fresh six-list tuple states."
+    },
+    {
+      "id": "AC03",
+      "accepted_or_proposed_scope": "reviewed_exercised_software_scope_without_expanded_scientific_adoption",
+      "design_rule": "Preserve selected native AST identity while naming every substitution",
+      "evidence_artifact_ids": [
+        "native_source",
+        "candidate_v4_profile",
+        "candidate_v4_worker",
+        "v5_worker",
+        "v5_profile",
+        "v5_source_review",
+        "v5_events",
+        "v5_retained_review"
+      ],
+      "implementation_scope": "Unchanged selected AST definitions; restricted native globals; no whole-module import",
+      "limitation": "Dependency substitutions remain explicit; no universal adapter or full-native integration claim.",
+      "supported_claim_at_recorded_cutoff": "The selected unchanged AST identities and all six named body entries are joined to actual v5 events and outputs; no full vendor module is imported."
+    },
+    {
+      "id": "AC04",
+      "accepted_or_proposed_scope": "reviewed_exercised_software_scope_without_expanded_scientific_adoption",
+      "design_rule": "Keep the complete candidate union and actual native order",
+      "evidence_artifact_ids": [
+        "constructed_inputs",
+        "literal_oracle",
+        "static_input_review",
+        "candidate_v4_worker",
+        "v5_live_captured_prompt",
+        "v5_archived_captured_prompt",
+        "v5_report",
+        "v5_retained_review"
+      ],
+      "implementation_scope": "One full five-pair group including self; native set order observed rather than forced",
+      "limitation": "One group/vote and exact canned dictionaries only; no multi-group adaptation or historical byte-identical request claim.",
+      "supported_claim_at_recorded_cutoff": "Both actual complete five-pair native groups/prompts and realized order were independently reconciled; no target was reduced or reordered."
+    },
+    {
+      "id": "AC05",
+      "accepted_or_proposed_scope": "reviewed_exercised_software_scope_without_expanded_scientific_adoption",
+      "design_rule": "Retain native letters/explanations and exact mutable effects",
+      "evidence_artifact_ids": [
+        "live_mapping_origin",
+        "archived_mapping_origin",
+        "literal_oracle",
+        "v5_live_terminal",
+        "v5_archived_terminal",
+        "v5_retained_review"
+      ],
+      "implementation_scope": "Data-only fresh five-key returns with direct/forbid/after-list expectations",
+      "limitation": "No causal verdict, C successful deletion or preservation of an existing D-addressed edge; letters/explanations are not repaired.",
+      "supported_claim_at_recorded_cutoff": "Actual direct/forbid dictionaries and all six typed ordered after-lists match the frozen oracle; liveA duplicate append and archivedB reverse append remain literal."
+    },
+    {
+      "id": "AC06",
+      "accepted_or_proposed_scope": "reviewed_exercised_software_scope_without_expanded_scientific_adoption",
+      "design_rule": "Restrict resources without pretending to reproduce all native dependencies",
+      "evidence_artifact_ids": [
+        "candidate_v4_profile",
+        "candidate_v4_worker",
+        "pruning_resource",
+        "COT_identity_only",
+        "v5_report",
+        "v5_source_review",
+        "v5_retained_review"
+      ],
+      "implementation_scope": "Pinned ASCII/LF pruning bytes through default-mode restricted open; Counter sentinel",
+      "limitation": "Not Unicode resource equivalence, probabilities, vote>1, native SDK/provider or full dependency integration.",
+      "supported_claim_at_recorded_cutoff": "Two actual native pruning opens used the pinned ASCII/LF resource through observedcp1252 default text mode; codec/resource custody independently checked."
+    },
+    {
+      "id": "AC07",
+      "accepted_or_proposed_scope": "reviewed_exercised_software_scope_without_expanded_scientific_adoption",
+      "design_rule": "Separate counts and closed authority from future bounded work",
+      "evidence_artifact_ids": [
+        "prior_live_account",
+        "prior_live_index",
+        "candidate_v4_profile",
+        "v5_profile",
+        "v5_report",
+        "v5_events",
+        "v5_retained_review",
+        "v5_root_closure"
+      ],
+      "implementation_scope": "Caps2 aggregate/2nested/2renderer/2canned/2opens; parser/provider/statistics/scoring0",
+      "limitation": "No unused attempt/dollar remainder or implicit parser/provider allowance; guard evidence is not OS attestation.",
+      "supported_claim_at_recorded_cutoff": "Actual2aggregate/2nested/2renderer/2canned/2opens exhaust each new category;6named bodies and42auxiliarygenexpr events stay separate; old4paid/36parser remain closed."
+    },
+    {
+      "id": "AC08",
+      "accepted_or_proposed_scope": "reviewed_exercised_software_scope_without_expanded_scientific_adoption",
+      "design_rule": "Use durable intent and conservative uncertainty without automatic replay",
+      "evidence_artifact_ids": [
+        "candidate_v4_worker",
+        "candidate_v4_supervisor",
+        "candidate_v4_profile",
+        "v4_pure_preflight",
+        "v4_failed_supervisor",
+        "v4_worker_failure",
+        "v4_failure_adjudication",
+        "v4_root_launch_observation",
+        "v4_cold_cache_receipt",
+        "benign_ancestry_probe",
+        "v5_supervisor_terminal",
+        "v5_worker_launch",
+        "v5_worker_runtime",
+        "v5_retained_review",
+        "v5_cold_cache",
+        "v5_root_closure"
+      ],
+      "implementation_scope": "Existing destination cache-only; partial/conflicting records hold and reserve allowance",
+      "limitation": "Exact performed read-only recovery only; original v4 childPID unrecovered, no all-descendant exit or real timeout/termination qualification.",
+      "supported_claim_at_recorded_cutoff": "V4 raw failure/cache unknowns remain unchanged alongside separate0entry adjudication; actualv5 cache recovers knownpast1each with0selectednative this read and unchanged protected evidence."
+    },
+    {
+      "id": "AC09",
+      "accepted_or_proposed_scope": "reviewed_exercised_software_scope_without_expanded_scientific_adoption",
+      "design_rule": "Freeze an independent oracle before observing the control",
+      "evidence_artifact_ids": [
+        "literal_oracle",
+        "static_input_review",
+        "v5_report",
+        "v5_live_terminal",
+        "v5_archived_terminal",
+        "v5_retained_review"
+      ],
+      "implementation_scope": "Literal source clauses443-463 independently determine full expected dictionaries/lists",
+      "limitation": "Software conformance is not independent causal truth or a new scientific replication.",
+      "supported_claim_at_recorded_cutoff": "The independent frozen literal oracle predates target work;125 retained checks reconcile full actual prompt/returns/state/counters without target reentry."
+    },
+    {
+      "id": "AC10",
+      "accepted_or_proposed_scope": "reviewed_exercised_software_scope_without_expanded_scientific_adoption",
+      "design_rule": "Keep corrections versioned and blocked predecessors intact",
+      "evidence_artifact_ids": [
+        "blocked_v2_review",
+        "blocked_v3_review",
+        "candidate_v4_profile",
+        "v4_preparation_receipt",
+        "v4_pure_preflight",
+        "v4_runtime_source_review",
+        "v4_plan",
+        "v4_failed_supervisor",
+        "v4_worker_failure",
+        "v4_failure_adjudication",
+        "v4_root_launch_observation",
+        "benign_ancestry_probe",
+        "v5_plan",
+        "v5_source_review",
+        "v5_pure_receipt",
+        "v5_role_inspection",
+        "v5_held_first_review",
+        "v5_held_first_verifier",
+        "v5_retained_review",
+        "v5_retained_verifier"
+      ],
+      "implementation_scope": "v3 clock/denial/traceback/partial-cache fixes; v4 locator/association/verified-byte fixes",
+      "limitation": "No evidence/native repair, target rerun, weakened parent guard or retroactive conversion of earlier holds into passes.",
+      "supported_claim_at_recorded_cutoff": "Blocked preparation, v4 failed launch, benign ancestry probe, new role-specificv5 source/runtime and first verifier hold remain separately pinned; v2verifier binds raw/canonical authority byte forms plus semantic/scope equality."
+    },
+    {
+      "id": "AC11",
+      "accepted_or_proposed_scope": "reviewed_exercised_software_scope_without_expanded_scientific_adoption",
+      "design_rule": "Bind public claims to actual receipts and restrict exposure",
+      "evidence_artifact_ids": [
+        "source_proposal",
+        "constructed_inputs",
+        "prior_live_account",
+        "v5_profile",
+        "v5_report",
+        "v5_retained_review",
+        "v5_cold_cache",
+        "v5_root_closure"
+      ],
+      "implementation_scope": "Only known exposed source artifacts read; completed technical receipts and unresolved scientific gaps remain explicit",
+      "limitation": "No credentials/env/seed/reference/pickle/new-case access or private authority contents; public-copy/Git gates remain a separate milestone.",
+      "supported_claim_at_recorded_cutoff": "Public account uses scoped source-linked technical pins and completed review/closure, retaining private authority and PID values outside its text/index."
+    },
+    {
+      "id": "AC12",
+      "accepted_or_proposed_scope": "reviewed_exercised_software_scope_without_expanded_scientific_adoption",
+      "design_rule": "State qualification boundaries before adding evidence",
+      "evidence_artifact_ids": [
+        "source_proposal",
+        "candidate_v4_profile",
+        "literal_oracle",
+        "v5_profile",
+        "v5_report",
+        "v5_retained_review",
+        "v5_root_closure",
+        "later_primary_product_decision"
+      ],
+      "implementation_scope": "Mechanical conformance only; scientific_followup_policy_unqualified unchanged",
+      "limitation": "The control itself adopts no scientific endpoint and remains diagnostic. Exact native graph cutoff/configuration/stages/reference/estimands/transport/follow-up/paired qualification remain open; no retrospective fixture relabeling or new paid/scored/native authority.",
+      "supported_claim_at_recorded_cutoff": "The closed constructed control supports exact external column-surface native composition and read-only recovery with0new scientific cases; a separate later user decision accepts native graph workflow as prospective primary product and reports/discussion as separate audits."
+    }
+  ],
+  "v4_actual_failed_launch": {
+    "state": "worker_exited_before_selected_native_entry_adjudicated",
+    "worker_launched": true,
+    "worker_exit_verified": true,
+    "exit_code": 2,
+    "elapsed_monotonic_seconds": 0.21899999999732245,
+    "report": null,
+    "error_type": "AssertionError",
+    "owned_source_frames": [
+      {
+        "function": "main",
+        "line": 485
+      },
+      {
+        "function": "worker",
+        "line": 353
+      }
+    ],
+    "raw_worker_possible_counts": "Unresolved; reserve entire admitted route, no retry",
+    "later_independent_adjudication": {
+      "artifact_id": "v4_failure_adjudication",
+      "checks": 48,
+      "adjudicated_counts": {
+        "selected_native_AST_definitions_compiled": 0,
+        "aggregate_body_entries": 0,
+        "nested_group_body_entries": 0,
+        "renderer_body_entries": 0,
+        "canned_dictionary_returns": 0,
+        "native_pruning_open_entries": 0,
+        "actual_parser_client_SDK_provider_statistics_scoring_calls": 0
+      },
+      "basis": "Frozen retained control flow353 before compile396/call442 plus matching receipt bindings and verified owned-handle exit; missing intents/events/report corroborates, absence alone not proof",
+      "raw_failure_unchanged": true,
+      "limits": [
+        "Source/receipt inference for this exact launched helper, not independent OS execution attestation.",
+        "A process was launched and standard-library preflight/setup occurred; zero selected native entries does not mean zero work or file reads.",
+        "No aggregate conformance result is obtained. Fresh amended identity/admission would be required before any new attempt.",
+        "All prior dynamic C/D/probability/pandas/full-pipeline/scientific limitations remain."
+      ],
+      "cause": "Original failed-child ancestry not recorded/recovered; later separate two-child benign probe supports intermediary-launcher mechanism for venv route, not original PID reconstruction"
+    },
+    "artifact_ids": [
+      "v4_failed_supervisor",
+      "v4_worker_failure",
+      "v4_failure_adjudication",
+      "v4_root_launch_observation"
+    ],
+    "positive_native_control_qualified": false,
+    "worker_exit_verified_field_scope": "Raw supervisor flag verifies ownedPopenhandle; benign later probe observed venv launcher intermediary; not independent OS attestation of all descendants or recovery of original childPID",
+    "tool_shell_exit_code_reported": 1,
+    "actual_supervisor_invocations": 1
+  },
+  "v4_actual_cold_cache": {
+    "state": "passed_scoped_read_only_failed_account_recovery",
+    "artifact_id": "v4_cold_cache_receipt",
+    "checks": 11,
+    "executed_cache_host_count": 1,
+    "exit_code": 0,
+    "elapsed_monotonic_seconds": 0.15600000000267755,
+    "cache_output_state": "cache_only",
+    "selected_native_entries_this_read": 0,
+    "cases": [
+      {
+        "case": "constructed_live_AC",
+        "state": "held_unresolved_cached_metadata",
+        "native_entries_this_read": 0,
+        "possible_past_route_counts": {
+          "aggregate": [
+            0,
+            1
+          ],
+          "canned_return": [
+            0,
+            1
+          ],
+          "nested_group": [
+            0,
+            1
+          ],
+          "pruning_open": [
+            0,
+            1
+          ],
+          "renderer": [
+            0,
+            1
+          ]
+        },
+        "retry": "forbidden"
+      },
+      {
+        "case": "constructed_historical_BD",
+        "state": "held_unresolved_cached_metadata",
+        "native_entries_this_read": 0,
+        "possible_past_route_counts": {
+          "aggregate": [
+            0,
+            1
+          ],
+          "canned_return": [
+            0,
+            1
+          ],
+          "nested_group": [
+            0,
+            1
+          ],
+          "pruning_open": [
+            0,
+            1
+          ],
+          "renderer": [
+            0,
+            1
+          ]
+        },
+        "retry": "forbidden"
+      }
+    ],
+    "protected_artifact_hash_bytes_mtimes_and_account_fileset_unchanged": true,
+    "separate_zero_entry_adjudication_applied_to_raw_cache": false,
+    "limits": [
+      "No --run/--worker, native/body/compiler/provider/scoring/data execution.",
+      "No replay or automatic re-entry and no new allowance is admitted.",
+      "Parent-PID failure cause remains unknown; no ancestry probe performed here.",
+      "Timeout/error path was not rerun; any unexpected failure is retained without retry.",
+      "Normal frozen Python/helper imports occur; zero selected-native compilation does not mean zero Python compilation or ordinary file reads."
+    ],
+    "positive_native_control_qualified": false
+  },
+  "benign_ancestry_probe": {
+    "state": "completed",
+    "artifact_id": "benign_ancestry_probe",
+    "counts": {
+      "harmless_child_launches": 2,
+      "target_native_imports": 0,
+      "target_native_compiles": 0,
+      "target_native_bodies": 0,
+      "provider_or_key_access": 0
+    },
+    "elapsed_monotonic_seconds": 0.125,
+    "relations": [
+      {
+        "route": "venv_shim",
+        "popen_exit_code": 0,
+        "child_pid_equals_popen_pid": false,
+        "child_parent_equals_host_pid": false,
+        "child_parent_equals_popen_pid": true
+      },
+      {
+        "route": "direct_pinned_base",
+        "popen_exit_code": 0,
+        "child_pid_equals_popen_pid": true,
+        "child_parent_equals_host_pid": true,
+        "child_parent_equals_popen_pid": false
+      }
+    ],
+    "private_PID_values_included": false,
+    "scope_limit": "Observed PID relationships for these two benign processes; not general descendant-exit or OS isolation attestation",
+    "v4_original_child_PID_recovered": false,
+    "design_direction": "The two benign observations support direct pinned-base worker launch with separate host/worker invocation identities and unchanged strict parent guard. Subsequent source review/admission/execution is recorded separately under v5_runtime_record and v5_actual_observations; the probe itself performs no target qualification."
+  },
+  "admitted_operation_ceilings": {
+    "aggregate": 2,
+    "nested_group": 2,
+    "renderer": 2,
+    "canned_return": 2,
+    "pruning_open": 2,
+    "complete_groups_per_aggregate": 1,
+    "vote_num": 1,
+    "selected_named_native_bodies_total_max": 6,
+    "auxiliary_comprehension_generator_frame_events": "Recorded separately; not mislabeled as parser or callable allowance",
+    "native_parser_client_SDK_provider_statistics_scoring_other": 0
+  },
+  "frozen_expectations": [
+    {
+      "case_id": "constructed_live_AC",
+      "direct_count": 1,
+      "forbid_count": 4,
+      "certain_count_after": 21,
+      "literal_effect": "Live A appends a second identical X->S tuple",
+      "C_branch_limit": "No C-addressed tuple occurs in constructed certain_edges, including self; no removal branch membership succeeds"
+    },
+    {
+      "case_id": "constructed_historical_BD",
+      "direct_count": 1,
+      "forbid_count": 2,
+      "certain_count_after": 21,
+      "literal_effect": "Historical B appends S->X while retaining existing X->S",
+      "C_branch_limit": "No C-addressed tuple occurs in constructed certain_edges, including self; no removal branch membership succeeds"
+    }
+  ],
+  "v4_runtime_history": {
+    "artifact_id": "candidate_v4_profile",
+    "state": "v4_source_reviewed_then_admitted_worker_failed_zero_selected_entries_positive_control_not_qualified",
+    "version": "v4",
+    "selected_native_body_execution_claimed": false
+  },
+  "v5_runtime_record": {
+    "state": "root_admitted_executed_independently_verified_and_closed",
+    "profile_artifact_id": "v5_profile",
+    "host_executable": {
+      "path": ".tooling/venv/Scripts/python.exe",
+      "sha256": "e850bfe7e4ca64d4b1a10a34fd8ab4f74108c75a559c200700655df9eaad905f",
+      "bytes": 262144
+    },
+    "worker_executable": {
+      "path": ".tooling/python/cpython-3.12.13-windows-x86_64-none/python.exe",
+      "sha256": "0dfbe445df3da9f94456d4e91d8feda5af587fe3cfb748e4c9fb62544909d385",
+      "bytes": 91648
+    },
+    "role_policy": "Host inspect/cache/supervisor is invoked through the exact pinned virtual-environment entrypoint; supervisor launches the worker directly through the exact pinned base interpreter. Each role has its specific invocation/configured runtime identity, without broad either-executable acceptance; strict immediate-parent guard is unchanged.",
+    "no_private_authority_or_PID_contents_copied": true,
+    "new_account_not_v4_resume": true,
+    "role_identity_scope": "Invocation and configured sys.executable identities joined to retained process observations; not independent OS-image or all-descendant termination attestation."
+  },
+  "v5_actual_observations": {
+    "state": "controller_observations_independently_verified_scoped_conformance",
+    "report_artifact_id": "v5_report",
+    "counts": {
+      "aggregate": 2,
+      "canned_return": 2,
+      "nested_group": 2,
+      "pruning_open": 2,
+      "renderer": 2
+    },
+    "new_category_allowances_exhausted": true,
+    "native_auxiliary_frame_call_events": {
+      "<genexpr>": 42
+    },
+    "denied_effect_attempts": {},
+    "elapsed_worker_seconds": 0.18699999999807915,
+    "elapsed_supervisor_seconds": 0.3280000000013388,
+    "owned_direct_base_exit_code": 0,
+    "monitor_target_seconds": 600,
+    "native_default_text_encoding": "cp1252",
+    "pruning_bytes_all_ASCII_no_CR": true,
+    "past_v4_account_resumed": false,
+    "provider_or_native_parser_calls": 0,
+    "independent_scientific_cases_added": 0,
+    "scientific_followup_policy_status": "scientific_followup_policy_unqualified_unchanged",
+    "independent_review_artifact_id": "v5_retained_review",
+    "positive_native_control_qualified_within_declared_scope": true
+  },
+  "v5_independent_retained_verification": {
+    "artifact_id": "v5_retained_review",
+    "state": "passed",
+    "checks": 125,
+    "all_checks_passed": true,
+    "support": "Two actual constructed software controls independently match full native prompt/rendered return, retained parsed dictionaries, ordered direct/forbid dictionaries and all six graph-list effects. Process observations join actual base-worker handle and strict parent identity. Named/auxiliary events and both literal oracles reconciled.",
+    "case_summaries": [
+      {
+        "case": "constructed_live_AC",
+        "certain_edges": 21,
+        "direct_keys": [
+          [
+            18,
+            20
+          ]
+        ],
+        "forbid_keys": [
+          [
+            18,
+            19
+          ],
+          [
+            18,
+            21
+          ],
+          [
+            18,
+            22
+          ],
+          [
+            18,
+            18
+          ]
+        ],
+        "prompt_sha256": "7f570a2a9041368f62ddb2cca329238ee2442f8d3cca18455fa157aed90d6f2a",
+        "realized_pair_order": [
+          [
+            "realized_peak_temp_C",
+            "peak_zone_setpoint_C"
+          ],
+          [
+            "realized_peak_temp_C",
+            "electrical_resistance_mOhm"
+          ],
+          [
+            "realized_peak_temp_C",
+            "preheat_soak_setpoint_C"
+          ],
+          [
+            "realized_peak_temp_C",
+            "realized_peak_temp_C"
+          ],
+          [
+            "realized_peak_temp_C",
+            "paste_batch_context"
+          ]
+        ]
+      },
+      {
+        "case": "constructed_historical_BD",
+        "certain_edges": 21,
+        "direct_keys": [
+          [
+            20,
+            18
+          ]
+        ],
+        "forbid_keys": [
+          [
+            18,
+            19
+          ],
+          [
+            18,
+            18
+          ]
+        ],
+        "prompt_sha256": "7f570a2a9041368f62ddb2cca329238ee2442f8d3cca18455fa157aed90d6f2a",
+        "realized_pair_order": [
+          [
+            "realized_peak_temp_C",
+            "peak_zone_setpoint_C"
+          ],
+          [
+            "realized_peak_temp_C",
+            "electrical_resistance_mOhm"
+          ],
+          [
+            "realized_peak_temp_C",
+            "preheat_soak_setpoint_C"
+          ],
+          [
+            "realized_peak_temp_C",
+            "realized_peak_temp_C"
+          ],
+          [
+            "realized_peak_temp_C",
+            "paste_batch_context"
+          ]
+        ]
+      }
+    ],
+    "reviewer_correction": {
+      "prior_review_artifact_id": "v5_held_first_review",
+      "prior_source_artifact_id": "v5_held_first_verifier",
+      "state": "first_byte_identity_hold_preserved_then_versioned_verifier_correction",
+      "reason": "First checker compared raw pretty operator-authority hash against canonical account copy. Both original forms remain unchanged. V2 binds raw and canonical byte identities plus exact semantic equality and scope fingerprint; all original checks otherwise unchanged. Cache invocation was never reached in V1.",
+      "target_rerun_or_evidence_repair": false
+    },
+    "limits": [
+      "One exposed source, two constructed controls; no independent scientific replication or model/source-use comparison.",
+      "Actual aggregate/nested/renderer selected unchanged ASTs only. Parser/client/SDK/provider/statistics/Judge matrices/KCI/cycles/scoring not executed by this route; closed36 parser and4 paid accounts unchanged.",
+      "Native ColumnSurface surrogate, None probabilities, nonaliased list-of-tuples and fixed knowledge projection; no pandas/DataFrame or exact historical native-argument reconstruction.",
+      "C forbids observed but no successful C removal. D control has no existing D-addressed certain edge. Malformed/unrequested keys, aliases, probability matrices, multigroup adaptation and vote>1 unqualified.",
+      "Zero denied attempts observed in logger; no forbidden completion inferred from reviewed source/dependency closure and guard, not OS/hardware attestation.",
+      "Original V4 unknown observation remains preserved alongside later zero-entry source adjudication; ancestry probe cannot recover original unobserved IDs."
+    ]
+  },
+  "v5_actual_cold_cache": {
+    "artifact_id": "v5_cold_cache",
+    "state": "passed",
+    "checks": 8,
+    "controlled_host_launches": 1,
+    "exit_code": 0,
+    "elapsed_monotonic_seconds": 0.1569999999992433,
+    "selected_native_entries_this_read": 0,
+    "actual_cache_output": {
+      "cases": [
+        {
+          "case": "constructed_live_AC",
+          "known_past_counts": {
+            "aggregate": 1,
+            "canned_return": 1,
+            "nested_group": 1,
+            "pruning_open": 1,
+            "renderer": 1
+          },
+          "state": "passed"
+        },
+        {
+          "case": "constructed_historical_BD",
+          "known_past_counts": {
+            "aggregate": 1,
+            "canned_return": 1,
+            "nested_group": 1,
+            "pruning_open": 1,
+            "renderer": 1
+          },
+          "state": "passed"
+        }
+      ],
+      "native_entries_this_read": 0,
+      "state": "cache_only"
+    },
+    "protected_account_source_authority_first_review_hash_bytes_mtimes_filesets_unchanged": true,
+    "limits": [
+      "One exact frozen --cache invocation only, no --run/--worker; no target compilation or entry inferred from source path plus actual cache0 and immutable records, not OS attestation.",
+      "Past entries remain exactly1 per category per case and all two-entry category allowances are now closed. Current cache read adds none.",
+      "Normal Python helper imports/compilation and ordinary file reads occur; no parser/client/provider/native/scoring or new data.",
+      "V4 failure, V5 outputs and frozen source bytes/mtimes remain unchanged. No respawn/retry/new native allowance."
+    ]
+  },
+  "v5_account_closure": {
+    "artifact_id": "v5_root_closure",
+    "state": "CLOSED_SCOPED_CONFORMANCE_COMPLETE",
+    "performed": {
+      "aggregate": 2,
+      "nested_group": 2,
+      "renderer": 2,
+      "canned_return": 2,
+      "pruning_open": 2
+    },
+    "remaining": {
+      "aggregate": 0,
+      "nested_group": 0,
+      "renderer": 0,
+      "canned_return": 0,
+      "pruning_open": 0
+    },
+    "named_selected_native_body_entries": 6,
+    "auxiliary_native_generator_frame_call_events": 42,
+    "new_native_parser_client_SDK_provider_statistics_scoring_calls": 0,
+    "prior_closed_paid_pilot_requests": 4,
+    "prior_closed_selected_parser_completion_body_entries": 36,
+    "prior_failed_v4_account": "Closed, never resumed; separate frozen-source/trace adjudication resolves selected native entries to zero while raw initial conservative placeholder remains unchanged.",
+    "new_study_cases_or_independent_repetitions": 0,
+    "supported_claim": "Two constructed column-surface controls preserve the full five-pair/23-label question and implement frozen literal direct/forbid and six-list effects with scoped verified read-only recovery.",
+    "withheld": [
+      "historical aggregate reconstruction",
+      "pandas/DataFrame integration",
+      "C successful deletion",
+      "D preservation of a pre-existing addressed edge",
+      "probability rendering",
+      "multiple groups/votes",
+      "native parser/SDK/provider/full module",
+      "Judge matrix/statistical/cycle stages",
+      "final graph or full application",
+      "causal truth, benefit/harm, source-use or scientific population inference"
+    ],
+    "future_effect_policy": "Cache-only reads may inspect retained evidence without native entry. Any new effect needs its own separately reviewed scope and authority; no account or paid budget is reopened by this closure.",
+    "scientific_endpoint_choice": "Pending user decision; current software control does not adopt it."
+  },
+  "methodology_record_field_note": "Claims are bound to exact recorded receipt cutoffs and limitations; no universal integration or expanded scientific adoption is asserted.",
+  "publication_boundary": "Documentation validation, hook-enabled local commit and remote publication are separate receipts; this scientific index asserts none of those operational outcomes.",
+  "public_note": "crucis_causal/docs/q1-copilot-aggregate-constructed-conformance-2026-11-11.md",
+  "public_index": "crucis_causal/docs/q1-copilot-aggregate-constructed-methodology-index-2026-11-11.json",
+  "account_document": {
+    "path": "crucis_causal/docs/q1-copilot-aggregate-constructed-conformance-2026-11-11.md",
+    "sha256": "041501ad6d466c9c5ccaeb00e8a3ec32f273f3d40f2e49257383e53e69f4f8dd",
+    "bytes": 23975,
+    "path_scope": "repository_relative_prepared_account_note"
+  },
+  "accepted_decisions": [
+    {
+      "id": "Q1-COPILOT-PRIMARY-PRODUCT-2026-11-11",
+      "state": "accepted_prospective_by_user",
+      "date": "2026-11-11",
+      "choice": "Graph workflow primary; reports/discussion audited separately",
+      "source_note_artifact_id": "later_primary_product_decision",
+      "source_note_public_path": "crucis_causal/docs/q1-copilot-primary-endpoint-decision-2026-11-11.md",
+      "relative_order": "after the completed constructedv5 root closure that correctly recorded this choice pending",
+      "primary_product": "native graph-producing workflow; exact endpoint not yet frozen",
+      "stage_controls": "diagnostics, not primary workflow efficacy evidence",
+      "reports_discussion": "separate audits, not excluded",
+      "not_frozen": [
+        "exact graph cutoff including KCI/cycle relationship",
+        "native configuration and included stage coverage",
+        "reference applicability and graph semantics",
+        "estimands, paired comparisons and independent-unit/denominator contract",
+        "native SDK/client versus explicitly owned transport qualification",
+        "scientific follow-up reply/information/exposure/stopping policy",
+        "paired full-native graph-workflow qualification and bounded cost"
+      ],
+      "no_new_authority": [
+        "paid requests",
+        "scored runs",
+        "broader native execution",
+        "new dataset/reference/seed exposure",
+        "closed allowance or budget reopening"
+      ],
+      "historical_closure_pending_field_unchanged": true,
+      "current_control_scientific_scope_relabelled": false
+    }
+  ]
+}
