@@ -1,0 +1,321 @@
+{
+  "schema": "crucis-delivery-assessment-receiver-methodology/v1",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "status": "SCOPED_IMPLEMENTATION_NEXT_MILESTONE_CANDIDATE_D04_D05_D07_D08_STILL_OPEN",
+  "base_commit": "f1d330da67f5084ddd70d35dc6c5954fe10b1454",
+  "foundation_closure": {
+    "path": ".tooling/q1-delivery-build-2026-11-12/foundation-local-milestone-closure-v1.json",
+    "bytes": 2794,
+    "sha256": "f750b4e10ad34156373ef29f4a9444d8fbb448cd52a2af193c36e73ccd02210a"
+  },
+  "accepted_scope_bridge": {
+    "path": ".tooling/q1-delivery-build-2026-11-12/accepted-scope-bridge-v1.json",
+    "bytes": 748,
+    "sha256": "6744112e5c7ddb799b1866dd4020e457875ef4bd578c13ccfe3fc62f2ba65a0b"
+  },
+  "sources": [
+    {
+      "path": "crucis/crucis_causal/execution/owned_stage_pipe.py",
+      "bytes": 12167,
+      "sha256": "41fa203c40edbe80750a585021a021a995ad09ddbcf2c33af4032537756c5f54"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/stage_broker.py",
+      "bytes": 16267,
+      "sha256": "29393780029234bf76e61ba4533381ce074c9894aaab43bd096b35fe2b4a6b7e"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/stage_receiver.py",
+      "bytes": 16188,
+      "sha256": "a6f77893d5f8d3bfaf517c0519d4aa3cd5586d9675026fdf5afad9db47d10c8e"
+    },
+    {
+      "path": "crucis/crucis_causal/measurement/declared_assessment.py",
+      "bytes": 40782,
+      "sha256": "4774ec19120415023a42b5c81569c63173683c4c0c307eb3abc2e3c4d7efa647"
+    },
+    {
+      "path": "crucis/crucis_causal/measurement/finite_scm.py",
+      "bytes": 10451,
+      "sha256": "d7c6c2d30eb7cbd6b9969655718eada3e4e72b0c54e3703b75b4b3f52a48753b"
+    },
+    {
+      "path": "crucis/crucis_causal/systems/copilot_objects.py",
+      "bytes": 4882,
+      "sha256": "bf920b81d2bfac423f3618e91d63d0d6c599f747b328afc694631e98a91317d1"
+    },
+    {
+      "path": "crucis/crucis_causal/systems/copilot_stage.py",
+      "bytes": 4915,
+      "sha256": "42a3b4ab9b11a0c7197f097c082991f13f4a71cfa903591a8ea9f7d2d0d555ec"
+    },
+    {
+      "path": "crucis/tests/declared_assessment_case.py",
+      "bytes": 18175,
+      "sha256": "b66fbcd7c45793eb1da4837de260350cb16c3b4dbfe753c08d50350f877f1b81"
+    },
+    {
+      "path": "crucis/tests/declared_broker_case.py",
+      "bytes": 10075,
+      "sha256": "9eb4b82058f194743ddb3a2f76bedb7f627ae4e3f3b87f25adb0d17c5ed8b556"
+    },
+    {
+      "path": "crucis/tests/declared_pipe_case.py",
+      "bytes": 1640,
+      "sha256": "bd6d6405f9d5ec8ff1b96c1735ab731739feb23bbf539a53c6810d3df3e230e9"
+    },
+    {
+      "path": "crucis/tests/audit_fixtures/declared_stage/receiver_worker.py",
+      "bytes": 3378,
+      "sha256": "7d849cce5dd70f41393e1112e60e11bc7d29602e8308ae47422d61646fbcd585"
+    },
+    {
+      "path": "crucis/tests/test_audit_declared_assessment.py",
+      "bytes": 16420,
+      "sha256": "789276c78a7febb83175aae581eaa2b78aee2939ce9de6056e880883e43312cd"
+    },
+    {
+      "path": "crucis/tests/test_audit_declared_finite_scm.py",
+      "bytes": 6397,
+      "sha256": "384c41036d22125333f7b366c4c927a837dac54b29e3ea65d7a93e19d75c8a73"
+    },
+    {
+      "path": "crucis/tests/test_audit_declared_native_stage.py",
+      "bytes": 4910,
+      "sha256": "68afbe10d7ac9499c8d04d026ca4be4c00d34e002d68c1f0634fd1e2d684a23d"
+    },
+    {
+      "path": "crucis/tests/test_audit_declared_pipe_recovery.py",
+      "bytes": 5577,
+      "sha256": "1e2a07b0d615bb2325c36b270730341ccb7388b01a30f6dfaa8aade50549d466"
+    },
+    {
+      "path": "crucis/tests/test_audit_declared_stage_broker.py",
+      "bytes": 7938,
+      "sha256": "6ce72bfc7f9f527eede150120ec0e4cda349dd4bf76eb526ede491ddc6518e35"
+    },
+    {
+      "path": "crucis/tests/test_audit_declared_stage_receiver.py",
+      "bytes": 10325,
+      "sha256": "a01e3bfbe229a056c1beb25db83384c2aa845c41449199a2cd706ac01188aa42"
+    },
+    {
+      "path": "crucis/crucis_causal/docs/q1-delivery-assessment-receiver-progress-2026-11-13.md",
+      "bytes": 7889,
+      "sha256": "eab38dd26725309d7ae68d2b5f7a0dfb7757b2ffdc1799ee4617a1dc68bbf35a"
+    }
+  ],
+  "rules": [
+    {
+      "rule": "Exact scoped output interpretation with explicit source-pinned semantic qualifications",
+      "implementation": [
+        "measurement/declared_assessment.py:Interpreter",
+        "systems/copilot_objects.py:read_matrix",
+        "systems/copilot_objects.py:read_local"
+      ],
+      "tests": [
+        "InterpretationPortsTests"
+      ],
+      "limitation": "Native meaning is conditional. I0/I1 cannot be adjudicated as direct causal claims; no default oracle or DAG lift."
+    },
+    {
+      "rule": "Keep native commitments, truth, warrant, signed harms and intended-slot ranges separate",
+      "implementation": [
+        "measurement/declared_assessment.py:Adjudicator",
+        "measurement/direct_claims.py:signed_outcomes"
+      ],
+      "tests": [
+        "AdjudicationPortsTests"
+      ],
+      "limitation": "Manual test references qualify interface/arithmetic only; scientific native reference profiles remain unbuilt."
+    },
+    {
+      "rule": "Stage-visible evidence binds the exact selected local request, while whole-workflow received evidence remains primary",
+      "implementation": [
+        "measurement/declared_assessment.py:_basis",
+        "measurement/declared_assessment.py:_verified_interpretation"
+      ],
+      "tests": [
+        "PromptReceiptTests",
+        "InterpretationPortsTests.test_no_document_declaration_without_observed_closure_is_not_known_absence"
+      ],
+      "limitation": "Delivery is not use. Unknown receipt/request selection stays unknown. B0 complete-ingress/no-addition evidence remains a gate."
+    },
+    {
+      "rule": "A captured S4 scope has a separate bounded read set with identical shared source pins",
+      "implementation": [
+        "measurement/declared_assessment.py:_context",
+        "measurement/declared_scope.py:read_scope"
+      ],
+      "tests": [
+        "InterpretationPortsTests.test_scope_read_set_is_separate_bounded_and_source_identical"
+      ],
+      "limitation": "No S4 limits/core formats widened; unrelated history cannot implicitly enter a scope."
+    },
+    {
+      "rule": "One owned receiver stage has a durable applying fence; missing storage is not fresh unused history",
+      "implementation": [
+        "execution/stage_receiver.py:StageReceiver"
+      ],
+      "tests": [
+        "ReceiverTests"
+      ],
+      "limitation": "Explicit local creation/reopen, DELETE/FULL; cooperative process profile, not power-loss/distributed exactly-once or hostile-code isolation."
+    },
+    {
+      "rule": "Actual S3 permission and one-use forwarding precede private receiver mutation",
+      "implementation": [
+        "execution/stage_broker.py:StageBroker",
+        "execution/authority.py:DriverBoundary",
+        "execution/effects.py:EffectDriver"
+      ],
+      "tests": [
+        "BrokerAuthorityTests"
+      ],
+      "limitation": "Original launch/stage fixture metadata is synthetic. Actual new delivery, grant revocation, issue replay and lookup are tested."
+    },
+    {
+      "rule": "Private process observation, receiver effects and native memory/completion remain distinct",
+      "implementation": [
+        "execution/owned_stage_pipe.py:OwnedStagePipe",
+        "execution/owned_stage_pipe.py:StagePipeServer"
+      ],
+      "tests": [
+        "ProcessRecoveryTests",
+        "BrokerAuthorityTests.test_real_S3_issue_to_killed_private_peer_reconciles_only_original_command"
+      ],
+      "limitation": "Actual owned child kills/reopening; old receipt never restores destroyed memory. No provider or native causal-discovery execution."
+    },
+    {
+      "rule": "Native adapter mechanics preserve source, exact knowledge-return boundary and live object/list identities",
+      "implementation": [
+        "systems/copilot_stage.py:KnowledgeAccessor",
+        "systems/copilot_stage.py:wrap_knowledge_info"
+      ],
+      "tests": [
+        "NativeStageMechanics"
+      ],
+      "limitation": "Current controls use synthetic objects/functions. Actual pinned Copilot import/workflow and network qualification remain D05."
+    },
+    {
+      "rule": "Exact finite inverse-CDF source/witness calculations distinguish natural response from full clamping",
+      "implementation": [
+        "measurement/finite_scm.py:FiniteSCM"
+      ],
+      "tests": [
+        "FiniteModelTests"
+      ],
+      "limitation": "Hand-derived exact3var controls, no sampling. Mathematical adoption does not authenticate physical causality; source-pinned scientific checker/BIF joins remain open."
+    }
+  ],
+  "focused": {
+    "ran": 107,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "source_stable": true,
+    "receipts": [
+      {
+        "path": ".tooling/q1-delivery-build-2026-11-12/assessment-receiver-combined-v1.json",
+        "bytes": 221,
+        "sha256": "333e315d8f6f864b9e19992c6ab113f7dae2e93bfe5fc8b84998c8974b16c9f8"
+      },
+      {
+        "path": ".tooling/q1-delivery-build-2026-11-12/assessment-receiver-combined-v1.log",
+        "bytes": 20548,
+        "sha256": "6af3648e2aafd035c0582a5c7114614a3c0e6d5cdd8abb2f1ac02714b9c5dfff"
+      },
+      {
+        "path": ".tooling/q1-delivery-build-2026-11-12/assessment-receiver-combined-source-v1.json",
+        "bytes": 67609,
+        "sha256": "4864e1508575e1725fb993d59258df28a147188b7ee4ab74e85277b124ee045c"
+      }
+    ]
+  },
+  "diagnostics": [
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/broker-adoption-diagnosis-v1.log",
+      "bytes": 1628,
+      "sha256": "ad9312e1dde812773f9b6f074688235ffe4341048cfd20fa38226e4a58a5f293"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/broker-focused-v1.json",
+      "bytes": 1328,
+      "sha256": "c37914b4acca150304849c1fce691f54c7b65b926f0253c28bb9a975626a50ad"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/broker-focused-v2.json",
+      "bytes": 1323,
+      "sha256": "8a1b21dd7abcc82669d86cb9e8c8117533232e8d8124d29e021c9b18d2d0c803"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/broker-focused-v3.json",
+      "bytes": 1095,
+      "sha256": "684d011b6a8fb4f00accbbc244c401618094f5a95d30db421f679be1d7a4d96e"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/broker-focused-v4.json",
+      "bytes": 1185,
+      "sha256": "2a25c7f2178146d2f2cab7b77c1d136891f27c6b5b7e5f2bdc7fd0010762d2f0"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/broker-focused-v6.json",
+      "bytes": 1083,
+      "sha256": "c1693431cac478fb3eeb3e9d8777e49a7a756c15484a67ec1f2a131268988ba4"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/broker-focused-v7.json",
+      "bytes": 3563,
+      "sha256": "88f09bca699aa4437a4c3503cb19b6e3abc8e8ee6ad891a0df9d721dacc4a669"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/assessment-focused-v1.log",
+      "bytes": 2229,
+      "sha256": "211b557c3661960c1bcf0150eea95f35873a795e4799cb61341923783197c15c"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/assessment-focused-v3.log",
+      "bytes": 13946,
+      "sha256": "bb971059a377706a1c22b95a1b9c0ca482b9a87be15ef81f81e1edc29c89bbd3"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/assessment-focused-v5.log",
+      "bytes": 4295,
+      "sha256": "051ee03c4fa67331477eb140d75ddaad35e729e0b2964654e4604efc581f202b"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/assessment-focused-v6.log",
+      "bytes": 5239,
+      "sha256": "9605118649354b5ecf814843073a2767187e0b44ba9f9787728d6594eea3cdda"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/assessment-focused-v7.log",
+      "bytes": 5596,
+      "sha256": "0488ecb294504d3c0b61e0efd9876ebc8d1d2e4c3f9ca7f2f08a4fbd3bbfcd3f"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/assessment-sequence-diagnosis-v1.log",
+      "bytes": 18768,
+      "sha256": "d4c98ce7a8e58733a59cafa09340b331a096dd57acf46e9d6966ad696e70f1af"
+    }
+  ],
+  "remaining": [
+    "Source-qualified finite scientific reference checker and BIF/domain joins",
+    "Complete B0 observed ingress/no-addition account; plan alone is not absence",
+    "Production output/intermediate/local custody at exact native graph cutoff and source/temporal/audience closure",
+    "Frozen public5var native fixture plus single bounded6route canned qualification",
+    "Complete B0/B1/H0/H1/interrupted packages, source-linked release review and separately approved paid sizing proposal"
+  ],
+  "effects": {
+    "native_qualification_started": false,
+    "sampled_native_datasets": 0,
+    "provider_requests": 0,
+    "remote_publication": false,
+    "scientific_scores": 0,
+    "S7_certificate_adopted": false
+  }
+}
