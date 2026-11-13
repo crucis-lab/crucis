@@ -14,6 +14,7 @@ import threading
 import time
 
 from . import api, codec
+from crucis_causal._support.native_json import loads as native_json
 from .model import ExecutionError, canonical, digest, identity
 from .registry import _verify_implementation
 
@@ -80,7 +81,7 @@ class OwnedStagePipe:
         except queue.Empty as exc: raise PipeError('crucis.stage_pipe_read_timeout') from exc
         if isinstance(raw, PipeError): raise raw
         self._retain('received', raw)
-        try: value = codec.loads(raw, _LIMITS)
+        try: value = native_json(raw, _LIMITS, nullable=('/value/delivery_command',))
         except ExecutionError as exc: raise PipeError('crucis.stage_pipe_json_unqualified', raw) from exc
         if not isinstance(value, dict): raise PipeError('crucis.stage_pipe_frame_grammar', raw)
         return raw, value
@@ -203,7 +204,7 @@ class StagePipeServer:
             raw = self.incoming.readline(FRAME_BYTES + 1)
             if not raw: return 'control_eof'
             if len(raw) > FRAME_BYTES or not raw.endswith(b'\n'): raise ExecutionError('crucis.stage_pipe_frame_bound')
-            value = codec.loads(raw, _LIMITS)
+            value = native_json(raw, _LIMITS, nullable=('/arguments/delivery_command',))
             if not isinstance(value, dict): raise ExecutionError('crucis.stage_pipe_request_grammar')
             self.current_request = value.get('request_id')
             try: result, ok = self._dispatch(value), True

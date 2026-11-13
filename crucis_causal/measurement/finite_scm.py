@@ -138,8 +138,12 @@ class FiniteSCM:
         for key, parents, rows in self.mechanisms:
             table = dict(rows)
             for i, parent in enumerate(parents):
-                if any(a[i] != b[i] and all(a[j] == b[j] for j in range(len(parents)) if j != i) and table[a] != table[b] for a in table for b in table):
-                    result.append((parent, key))
+                groups = {}
+                for given, probabilities in rows:
+                    others = given[:i] + given[i+1:]
+                    if others in groups and groups[others] != probabilities:
+                        result.append((parent, key)); break
+                    groups[others] = probabilities
         return tuple(result)
 
     def refactor(self, order, *, zero_prefix=None, budget=None):

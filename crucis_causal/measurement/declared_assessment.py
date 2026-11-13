@@ -10,6 +10,7 @@ from dataclasses import dataclass, replace
 import inspect
 
 from crucis_causal.execution import api, stage_records as records
+from crucis_causal._support.native_json import loads as native_json
 from crucis_causal.execution.model import ExecutionError, canonical, digest, qualified
 from crucis_causal.execution.registry import key, _verify_implementation
 from crucis_causal.execution.recovery import copied_pin
@@ -409,6 +410,11 @@ def _basis(basis, context):
     match = match_run(plan['scientific']['run'], plan['native']['request'], plan['native']['attempt'], plan['native']['handoff'], records.resolver_for(context.read))
     comparison = records.typed(context.comparison, 'Comparison', context.read)
     if match.trial != comparison['trial']: raise ExecutionError('crucis.evidence_plan_trial_mismatch')
+    trial, tpid = _record(match.trial, context.read)
+    condition_ref = qualified(trial['payload']['condition'], tpid)
+    condition, cpid = _record(condition_ref, context.read)
+    if condition_ref != plan['scientific']['condition'] or qualified(condition['payload']['information'], cpid) != plan['scientific']['information_policy'] or qualified(trial['payload']['task'], tpid) != plan['scientific']['task']:
+        raise ExecutionError('crucis.evidence_scientific_policy_mismatch')
     if value['scope_kind'] == 'workflow_received' and value['recipient'] != plan['recipients']['native_entry']:
         raise ExecutionError('crucis.workflow_basis_recipient_mismatch')
     frontier, fpid = _record(context.frontier, context.read)
@@ -457,8 +463,8 @@ def _basis(basis, context):
             observation = records.typed(ref, 'DeliveryObservation', context.read)
             if observation['plan'] != context.plan or observation['result']['state'] != 'known': continue
             if value['scope_kind'] == 'workflow_received' and observation['facet'] == 'mutation' and observation['result']['value'] == 'one_append_observed':
-                stage = records.typed(observation['stage_binding'], 'StageBinding', context.read)
-                if stage['attempt'] == plan['native']['attempt']: received = True
+                from .delivery_evidence import mutation
+                if mutation(ref, observation, plan, context, known_at): received = True
             elif value['scope_kind'] == 'recipient_visible' and observation['facet'] == 'prompt_reach' and observation['result']['value'] in ('included_exactly', 'not_included_in_complete_capture'):
                 # Prompt reach additionally needs a recipient-correlated observed
                 # presentation; an insertion receipt alone cannot prove visibility.
@@ -477,13 +483,16 @@ def _basis(basis, context):
                     # call cannot warrant this selected local answer.
                     if captured != selected_request: continue
                     raw = records.artifact(captured, context.read)
-                    try: body = records.codec.loads(raw, context.read.limits)
+                    try: body = native_json(raw, context.read.limits, nullable=None, numbers=True)
                     except ExecutionError: continue
                     messages = body.get('messages') if isinstance(body, dict) else None
                     if not isinstance(messages, list) or not messages or any(not isinstance(m, dict) or not isinstance(m.get('content'), str) for m in messages): continue
                     included = any(raw_document.decode('utf-8') in m['content'] for m in messages)
                     if observation['result']['value'] == 'included_exactly' and included: received = True
                     elif observation['result']['value'] == 'not_included_in_complete_capture' and not included: absent = True
+    elif value['scope_kind'] == 'workflow_received':
+        from .delivery_evidence import no_document
+        absent = no_document(value, plan, context, known_at)
     if value['admitted_premises'] and not received:
         raise ExecutionError('crucis.received_premise_unestablished')
     if received and document is not None and value['admitted_premises'] != [document['record']]:

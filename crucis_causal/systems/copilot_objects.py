@@ -10,6 +10,7 @@ import json
 import numpy as np
 
 from crucis_causal.execution import stage_records as records
+from crucis_causal._support.native_json import loads as native_json
 from crucis_causal.execution.model import ExecutionError, canonical
 from .copilot_interpretation import CONVERTED, RAW_FCI, decode_converted, decode_raw_fci
 
@@ -65,7 +66,7 @@ def read_matrix(native, context, decoder):
 
 def read_local(native, context):
     if native['native_family'] != SELECTED_LOCAL: raise ExecutionError('crucis.local_product_family_mismatch')
-    value = records.codec.loads(records.artifact(native['artifact'], context), context.limits)
+    value = native_json(records.artifact(native['artifact'], context), context.limits, nullable=('/token',))
     fields = {'contract', 'left', 'right', 'token', 'request', 'response', 'parsed'}
     if not isinstance(value, dict) or set(value) != fields or value['contract'] != SELECTED_LOCAL:
         raise ExecutionError('crucis.selected_local_object_grammar')
