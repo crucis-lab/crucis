@@ -16,8 +16,8 @@ from crucis_causal.measurement import delivery_evidence as delivery
 
 
 class EvidenceFixture:
-    def __init__(self):
-        self.f = f = Fixture(); x = f.x
+    def __init__(self, fixture=None):
+        self.f = f = fixture if fixture is not None else Fixture(); x = f.x
         self.pin = implementation(Path(delivery.__file__).read_bytes()); f.add(self.pin.source_view)
         resolver = records.resolver_for(x.read()); launch, lpid = resolver.record(x.plan['native']['launch_intent'], x.plan['native']['launch_intent']['package_id'])
         b = Builder('Synthetic delivery command for actual cooperative mutation')

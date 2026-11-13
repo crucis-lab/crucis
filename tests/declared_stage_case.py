@@ -233,7 +233,8 @@ def build(condition='H1'):
         domain=domain_body, questions=[n(q) for q in questions], all_views=all_views, registry=registry, read=read)
 
 
-def bind_stage(case, *, edit_plan=None, edit_stage=None, edit_before=None):
+def bind_stage(case, *, edit_plan=None, edit_stage=None, edit_before=None,
+               entry_profile=ENTRY, comparison_condition='H1'):
     """Materialize a complete synthetic stage/delivery metadata closure."""
     x = case
     def add(view):
@@ -253,10 +254,10 @@ def bind_stage(case, *, edit_plan=None, edit_stage=None, edit_before=None):
     account = base.add('account', {'purpose': 'execute', 'target': target, 'related_accounts': index()})
     frontier = base.add('frontier', {'local_records': index([target, account]), 'source_positions': index(), 'selection_rule': contract('crucis.fixture.fixed')})
     invocation = {'kind': 's3.native_invocation', 'recipient': known(x.native_entry), 'channel': contract('crucis.fixture.local_control'),
-        'native_contract': ENTRY, 'native': {'schedule': x.schedule_ref}}
-    invocation_ref, invocation_store = typed_document(base, ENTRY, invocation)
+        'native_contract': entry_profile, 'native': {'schedule': x.schedule_ref}}
+    invocation_ref, invocation_store = typed_document(base, entry_profile, invocation)
     add(invocation_store)
-    x.registry.payloads.register(ENTRY, lambda value: copy.deepcopy(value))
+    x.registry.payloads.register(entry_profile, lambda value: copy.deepcopy(value))
     launch_roles = [{'role': 's3.role.' + name, 'members': index(values)} for name, values in
         [('request', [x.request]), ('attempt', [x.attempt]), ('binding', [native_binding]), ('presentations', []), ('scientific_binding', [x.run])]]
     launch_parameters = [{'key': name, 'value': value} for name, value in {
@@ -266,9 +267,9 @@ def bind_stage(case, *, edit_plan=None, edit_stage=None, edit_before=None):
     launch = base.add('effect_command', {'account': account, 'operation': contract('s3.op.launch'), 'binding': launch_binding,
         'targets': scope(x.run), 'dependencies': index([x.pin.reference]), 'admission': unknown(), 'frontier': frontier})
     comparison = {'id': identity(), 'contract': records.selected('Comparison'), 'source': x.source, 'source_case': x.case, 'trial': x.trial,
-        'source_block_key': 'synthetic_protocol_unit', 'lineage': [x.case], 'condition': 'H1', 'route': 'declared_delivery_variant',
+        'source_block_key': 'synthetic_protocol_unit', 'lineage': [x.case], 'condition': comparison_condition, 'route': 'declared_delivery_variant',
         'endpoint': contract('crucis.fixture.graph_return'), 'questions': x.questions, 'weights_policy': {'state': 'unknown', 'reason': 'not_registered', 'basis': []},
-        'cluster_policy': {'state': 'unknown', 'reason': 'not_registered', 'basis': []}, 'planned_arms': ['H0', 'H1'],
+        'cluster_policy': {'state': 'unknown', 'reason': 'not_registered', 'basis': []}, 'planned_arms': ['B0', 'B1'] if comparison_condition in ('B0', 'B1') else ['H0', 'H1'],
         'baseline_sharing': 'none', 'missingness_policy': contract('crucis.fixture.keep_intended'), 'primary_questions': x.questions[:1], 'diagnostic_questions': x.questions[1:]}
     comp_ref, comp_store = typed_document(base, records.selected('Comparison'), comparison); add(comp_store)
     disposition = base.add('disposition', {'kind': 'held', 'operations': index([launch]), 'requirements': requirements, 'frontier': frontier, 'basis': []})
@@ -301,8 +302,14 @@ def bind_stage(case, *, edit_plan=None, edit_stage=None, edit_before=None):
     plan_view = add(frame3(p, p_root, tuple(x.all_views.values())))
     plan_ref = qualified(plan_r, plan_view.package_id)
     observed = Builder('D01 synthetic positive association and stage binding')
+    descriptor_validity, descriptor_validity_store = typed_document(observed, contract('s3.payload.validity'),
+        {'owner': observed.producer, 'scope': scope(x.attempt), 'epoch': 'fixture-epoch',
+         'valid_from': known(time_at(0)), 'valid_until': known(time_at(30)),
+         'receiver_check': contract('crucis.fixture.live_receiver'), 'revocation': contract('crucis.fixture.local_fence')})
+    add(descriptor_validity_store)
     subject_desc, desc_store = typed_document(observed, contract('s3.payload.native_descriptor'),
-        {'identity': {'authority': 'fixture', 'namespace': 'fixture', 'native_id': 'job-1'}, 'kind': 's3.fixture_job', 'reference': unknown()})
+        {'authority': 'fixture', 'namespace': 'fixture', 'native_id': 'job-1', 'incarnation': known('fixture-incarnation'),
+         'identity_rule': contract('crucis.fixture.explicit_identity'), 'validity': descriptor_validity, 'basis': [launch]})
     add(desc_store)
     subject = observed.add('native_subject', {'descriptor': subject_desc, 'origin_attempt': x.attempt, 'scope': scope(x.attempt), 'basis': [launch]})
     obs_frontier = observed.add('frontier', {'local_records': index([subject]), 'source_positions': index(), 'selection_rule': contract('crucis.fixture.stage_cutoff')})
@@ -321,7 +328,7 @@ def bind_stage(case, *, edit_plan=None, edit_stage=None, edit_before=None):
         'capture_time': known(time_at(5)), 'source': source1('observed'), 'event': unknown()})
     observation_view = add(frame1(obs_native, [observation], tuple(x.all_views.values())))
     before = {'contract': BEFORE, 'attempt': x.attempt, 'native_subject': qualified(subject, observed.package_id), 'stage_occurrence': identity(),
-        'boundary': BOUNDARY, 'ordinal': '1', 'captured_at': time_at(5), 'native_source': x.schedule['stage']['native_source'],
+        'boundary': x.schedule['stage']['boundary'], 'ordinal': '1', 'captured_at': time_at(5), 'native_source': x.schedule['stage']['native_source'],
         'field_name': 'global_state.user_data.knowledge_docs', 'field_type': 'list', 'documents': ['Original generated fixture text'],
         'state_identity': 'fixture-state-1', 'domain_order': ['V1', 'V2', 'V3', 'V4', 'V5'], 'owner_epoch': 'fixture-epoch',
         'ownership': qualified(ownership, observed.package_id), 'original_launch': launch}
@@ -331,7 +338,7 @@ def bind_stage(case, *, edit_plan=None, edit_stage=None, edit_before=None):
     before_view = add(frame1(before_b, [before_r]))
     stage = {'id': identity(), 'contract': records.selected('StageBinding'), 'source': x.source, 'plan': plan_ref,
         'native_subject': qualified(subject, observed.package_id), 'attempt': x.attempt, 'stage_occurrence': before['stage_occurrence'],
-        'observed_boundary': BOUNDARY, 'ordinal': '1', 'before_state': qualified(before_r, before_view.package_id), 'before_state_contract': BEFORE,
+        'observed_boundary': x.schedule['stage']['boundary'], 'ordinal': '1', 'before_state': qualified(before_r, before_view.package_id), 'before_state_contract': BEFORE,
         'observation': qualified(observation, observation_view.package_id), 'frontier': qualified(obs_frontier, observed.package_id),
         'ownership': qualified(ownership, observed.package_id), 'window': window, 'launch_intent': launch,
         'association': qualified(association, observed.package_id)}

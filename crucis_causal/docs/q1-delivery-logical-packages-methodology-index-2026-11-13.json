@@ -1,0 +1,191 @@
+{
+  "schema": "crucis-q1-logical-package-methodology/v1",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "status": "INTERMEDIATE LOGICAL PACKAGE CONTROLS; native D05 and complete D07/D08 remain open",
+  "sources": [
+    {
+      "path": "crucis/tests/declared_assessment_case.py",
+      "bytes": 18641,
+      "sha256": "ce02991a2891b005a64c0bf539db9c2fca22e7aa33608a19fa5133c2c24a9635"
+    },
+    {
+      "path": "crucis/tests/declared_stage_case.py",
+      "bytes": 39155,
+      "sha256": "dd73851d06b12ca46ddbcd0f0da3633e696b5a9dfe68186938e4838de400a8e5"
+    },
+    {
+      "path": "crucis/tests/declared_delivery_evidence_case.py",
+      "bytes": 6184,
+      "sha256": "cf2ee1752daa6674fde7d7358add3d5d3ec70394bada49c3ed580048dfbb0487"
+    },
+    {
+      "path": "crucis/tests/declared_package_case.py",
+      "bytes": 10324,
+      "sha256": "97e93ca921b3850c971311ab930a06d284ad0fd9b48c1fb309d66a0b68fa2285"
+    },
+    {
+      "path": "crucis/tests/test_audit_declared_packages.py",
+      "bytes": 9194,
+      "sha256": "217218a85ba78290e7bf43d1ccafd726aafbfe6199acb99409c9c4fedd5f05f7"
+    },
+    {
+      "path": "crucis/tests/audit_fixtures/declared_stage/compiled_case.py",
+      "bytes": 27634,
+      "sha256": "d41360febb86949745fc05c0bc3594baa0d9403509b711e770dfb8ba973d4512"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/stage_recording.py",
+      "bytes": 5087,
+      "sha256": "d664cf58ea341a85e9836b3e0c78b5957bc036e1408bae7f54e1faa32f139ab0"
+    },
+    {
+      "path": "crucis/crucis_causal/measurement/declared_assessment.py",
+      "bytes": 41486,
+      "sha256": "9c183c4bbccd242f25380094577fe4fe2031b8c7581509a1b69dee81525a883c"
+    },
+    {
+      "path": "crucis/crucis_causal/measurement/controlled_reference.py",
+      "bytes": 14254,
+      "sha256": "0c9eff551d674dd8da3e6d795656a62224e194914242e82c848fb2928433a443"
+    },
+    {
+      "path": "crucis/crucis_causal/measurement/delivery_evidence.py",
+      "bytes": 13453,
+      "sha256": "77ebf4d6fae341305d405738e12e1e0a9c43e9a58e718e267a7d2e666d061f07"
+    }
+  ],
+  "focused_validation": {
+    "receipt": {
+      "path": ".tooling/q1-delivery-build-2026-11-12/logical-package-regression-v1.log",
+      "bytes": 45890,
+      "sha256": "ebaea4edef0568d30ee9ec6aef2698e885324a4c90699f8b4a3227bb816bb16b"
+    },
+    "tests_run": 247,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "package_integration_tests": 8,
+    "scope": "Declared-delivery regression including synthetic output/control objects and real cooperative process/storage mechanisms. No native Copilot graph workflow or provider call.",
+    "source_check": "Five changed/new Python sources compared to the retained during-run snapshot; full staged-tree source stability remains a separate required gate."
+  },
+  "rules_to_support": [
+    {
+      "rule": "H0/H1 preserve original case/domain/R; comments are separate fallible treatments",
+      "implementation": [
+        "tests/audit_fixtures/declared_stage/compiled_case.py:build_common",
+        "tests/audit_fixtures/declared_stage/compiled_case.py:build"
+      ],
+      "test": "LogicalPackages.test_harm_packages_share_original_R_case_and_domain_not_fallible_comment",
+      "supports": "Exact identity in these logical packages; not shared B0 or independent native repetitions."
+    },
+    {
+      "rule": "Availability/permission alone cannot establish received evidence",
+      "implementation": [
+        "tests/declared_package_case.py:package_fixture",
+        "crucis_causal/measurement/delivery_evidence.py:mutation"
+      ],
+      "test": "LogicalPackages.test_complete_packages_have_no_interpretation_or_reference_holds",
+      "supports": "Actual cooperative list mutation and receipt joined to the explicitly supplied synthetic source qualification; no native Copilot delivery claim."
+    },
+    {
+      "rule": "Truth, warrant and answer resolution are distinct",
+      "implementation": [
+        "crucis_causal/measurement/controlled_reference.py:ControlledFiniteChecker",
+        "crucis_causal/measurement/declared_assessment.py:Adjudicator"
+      ],
+      "test": "LogicalPackages.test_direct_benefit_and_total_overreach_have_distinct_signed_accounts",
+      "supports": "Hand-derived direct benefit and total/direct overreach under the declared toy finite model, with reverse diagnostics separate."
+    },
+    {
+      "rule": "Unknown output is not an empty graph; known nonidentification can permit S=0",
+      "implementation": [
+        "tests/declared_package_case.py:MissingFixture",
+        "tests/declared_package_case.py:missing_package"
+      ],
+      "test": "LogicalPackages.test_interrupted_slot_has_zero_only_where_warrant_establishes_nonidentification",
+      "supports": "No fabricated NativeObject/Interpretation/Adjudication; intended questions and justified ranges survive in a logical SlotAccount, not a reproduced native crash."
+    },
+    {
+      "rule": "Freeze exact evidence closure before separately authorized local publication",
+      "implementation": [
+        "crucis_causal/execution/stage_recording.py:Recorder",
+        "tests/test_audit_declared_packages.py:publication_environment"
+      ],
+      "test": "LogicalPackages.test_all_four_exact_packages_commit_to_actual_local_store",
+      "supports": "Four exact owned synthetic packages committed to actual local storage; no remote publication or generic public-data permission."
+    },
+    {
+      "rule": "Restricted dependency blocks full claim closure",
+      "test": "LogicalPackages.test_denied_reference_dependency_blocks_freeze_without_storage_effect",
+      "supports": "A denied analytic reference blocks the full freeze with zero manifest commits; not a complete S6 redacted-report acceptance claim."
+    },
+    {
+      "rule": "Lost manifest acknowledgement is resolved by original identity, never by invented output",
+      "test": "LogicalPackages.test_missing_slot_manifest_reply_loss_reconciles_same_committed_bytes",
+      "supports": "Actual local manifest commit followed by controlled reply loss and exact original lookup; one committed publication, with product still unknown."
+    }
+  ],
+  "corrected_fixture_failures": [
+    {
+      "receipt": {
+        "path": ".tooling/q1-delivery-build-2026-11-12/logical-packages-focused-v1.log",
+        "bytes": 5141,
+        "sha256": "b8e802c0143474e6d7030e0b236de0b3e843cf65b0fa129bbf34318fc15d9aa0"
+      },
+      "cause": "Hardcoded old fixture boundary disagreed with supplied compiled schedule; fixed before-state/StageBinding identifiers."
+    },
+    {
+      "receipt": {
+        "path": ".tooling/q1-delivery-build-2026-11-12/logical-packages-focused-v4.log",
+        "bytes": 5420,
+        "sha256": "3ee1d8afe2b7c8fb9c048c37e33296aee25849c28b286bfeae3dac06aaf9a255"
+      },
+      "cause": "Fixture audience policy used S3 default version instead of actual S2 policy version."
+    },
+    {
+      "receipt": {
+        "path": ".tooling/q1-delivery-build-2026-11-12/logical-packages-focused-v5.log",
+        "bytes": 5380,
+        "sha256": "6c7844955056bd4b41938fe4c4ad75de79cce7c2b542963c25eb2fe33c65c7b7"
+      },
+      "cause": "Older synthetic native_descriptor body did not match existing built-in S3 grammar; fixture now supplies existing descriptor plus validity."
+    }
+  ],
+  "external_no_effect_controls": [
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/native-route-guards-v2.json",
+      "bytes": 3905,
+      "sha256": "f218f2093d429d754703282d60c27faf1a19e856c164bde8ef3b18c3d00b7013"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/native-metadata-dry-control-v1/receipt.json",
+      "bytes": 1687,
+      "sha256": "c47d4c39914118897428b3f4b73f71d3efe32e06cf4199d91698a2b4e5620090"
+    }
+  ],
+  "native_gate": {
+    "state": "HELD",
+    "scope": "Fresh actual clock evidence remains unresolved. Synthetic clocks are used only in explicitly labeled no-effect/logical controls, never to clear native launch."
+  },
+  "required_not_claimed": [
+    "Native D05 window and each route/cutoff/source/counter acceptance",
+    "Native B0 and matched D07 package joins",
+    "Final D08 support/receipts review",
+    "New separate paid sizing approval"
+  ],
+  "unchanged": [
+    "S1/S2/S3/S4 core formats",
+    "Q01 scoring and denominators",
+    "scientific thresholds",
+    "historical hashes/certificates",
+    "paper contract"
+  ],
+  "provider_requests": 0,
+  "independent_scientific_units": 0,
+  "actual_native_workflows": 0,
+  "full_staged_and_enabled_hook_gates": "Required separately; not claimed by this focused regression receipt."
+}

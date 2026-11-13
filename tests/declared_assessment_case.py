@@ -28,8 +28,10 @@ def npy(matrix):
 
 
 class Fixture:
-    def __init__(self, *, matrix=None, order=None, capture='complete', modes=('direct_positive', 'closed_negative'), local=None):
-        self.x = x = case.bind_stage(case.build())
+    def __init__(self, *, matrix=None, order=None, capture='complete', modes=('direct_positive', 'closed_negative'), local=None, case_value=None, initial_ingress=True):
+        # An explicitly supplied, already-bound logical execution preserves its
+        # original case/condition/attempt identities across package controls.
+        self.x = x = case_value if case_value is not None else case.bind_stage(case.build())
         self.captured = scopes.capture(x)
         x.all_views[self.captured.artifact_view.package_id] = self.captured.artifact_view
         self.pin = implementation(Path(assessment.__file__).read_bytes())
@@ -60,9 +62,10 @@ class Fixture:
         presentation = b.add('presentation', {'information_contract': {'name': 'crucis.initial_cue', 'version': '0.1.0-proposal.1'},
             'payload': known({'artifact': x.document['condition_document']['rendered_document'], 'selector': not_applicable()}),
             'endpoint': not_applicable(), 'domain': known(x.domain['variables']), 'schema': not_applicable(),
-            'recipient': x.native_entry, 'state': 'delivered', 'attempt': x.attempt, 'source': source1('observed')})
-        view = self.add(case.frame1(b, [output, presentation], tuple(x.all_views.values())))
-        self.artifact, self.output, self.ingress = [qualified(r, view.package_id) for r in (artifact, output, presentation)]
+            'recipient': x.native_entry, 'state': 'delivered', 'attempt': x.attempt, 'source': source1('observed')}) if initial_ingress else None
+        view = self.add(case.frame1(b, [output, *([presentation] if presentation else [])], tuple(x.all_views.values())))
+        self.artifact, self.output = [qualified(r, view.package_id) for r in (artifact, output)]
+        self.ingress = qualified(presentation, view.package_id) if presentation else None
         self.native_value = {'id': identity(), 'contract': records.selected('NativeObject'),
             'source': {**x.source, 'basis': [x.handoff]}, 'output': self.output, 'artifact': self.artifact,
             'attempt': x.attempt, 'stage': x.plan['comparison'] and {'name': 'crucis.fixture.graph_return', 'version': records.VERSION},
@@ -71,7 +74,7 @@ class Fixture:
             'family_assurance': {'state': 'unknown', 'reason': 'no_class_lift', 'basis': []}}
         self.native = self.typed('NativeObject', self.native_value)
         frontier_b = Builder('Complete selected protocol cutoff')
-        frontier = frontier_b.add('frontier', {'local_records': index([self.ingress, self.native]),
+        frontier = frontier_b.add('frontier', {'local_records': index([*([self.ingress] if self.ingress else []), self.native]),
             'source_positions': index(), 'selection_rule': {'name': 'crucis.fixture.fixed_cutoff', 'version': records.VERSION}})
         fv = self.add(case.frame3(frontier_b, self.projection(frontier_b, [frontier]), tuple(x.all_views.values())))
         self.frontier = qualified(frontier, fv.package_id)
@@ -81,10 +84,10 @@ class Fixture:
             self.qualifier, tuple(self.qualifications)))
         self.basis_value = {'id': identity(), 'contract': records.selected('EvidenceBasis'), 'source': x.source,
             'scope_kind': 'workflow_received', 'recipient': x.native_entry, 'frontier': self.frontier,
-            'admitted_premises': [x.document['condition_document']['record']],
-            'fallible_claims': [x.document['condition_document']['interpretation']],
+            'admitted_premises': [x.document['condition_document']['record']] if initial_ingress else [],
+            'fallible_claims': [x.document['condition_document']['interpretation']] if initial_ingress else [],
             'delivery_observations': [], 'exclusions': [], 'audience': x.plan['recipients']['audience'],
-            'policy': assessment.BASIS_POLICY, 'ingress_observations': [self.ingress]}
+            'policy': assessment.BASIS_POLICY, 'ingress_observations': [self.ingress] if self.ingress else []}
         self.basis = self.typed('EvidenceBasis', self.basis_value)
 
     def add(self, view):
