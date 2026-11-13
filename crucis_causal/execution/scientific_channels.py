@@ -66,6 +66,20 @@ def _same(resolver, left, anchor, right):
     if pid != target_pid or record != target: raise ExecutionError('crucis.scientific_reference_mismatch')
 
 
+def _same_account_record(resolver, left, anchor, right):
+    """Journal revisions retain an immutable account in different snapshots.
+
+    Only this account comparison crosses snapshot identities. Resolve both exact
+    references and require the complete immutable record, including its ID and
+    provenance, to agree; matching account labels or payloads is insufficient.
+    Other scientific premises continue to require their original package pins.
+    """
+    record, _ = resolver.record(left, anchor)
+    target, _ = _record(resolver, right)
+    if record['record_type'] != 's3.account' or target['record_type'] != 's3.account' or record != target:
+        raise ExecutionError('crucis.scientific_reference_mismatch')
+
+
 def _channels(match, resolver):
     run, pid = _record(resolver, match.run)
     trial, tpid = resolver.record(run['payload']['trial'], pid)
@@ -366,7 +380,7 @@ class ScientificChannelRegistry:
         root = root_of(view, resolver)
         _same(resolver, root['audience'], view.package_id, plan['recipients']['audience'])
         launch, launch_pid = _record(resolver, plan['native']['launch_intent'])
-        _same(resolver, launch['payload']['account'], launch_pid, qualified(root['account'], view.package_id))
+        _same_account_record(resolver, launch['payload']['account'], launch_pid, qualified(root['account'], view.package_id))
         _before_state(plan, stage, validity, context)
         roles = {r['role']: r['members']['members'] for r in binding.record['payload']['roles']}
         for role in ('decision', 'actions', 'responses', 'endpoint', 'presentations'):

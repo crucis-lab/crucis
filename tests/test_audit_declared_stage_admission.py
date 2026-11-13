@@ -14,7 +14,8 @@ from crucis_causal.execution.model import ExecutionError, contract, identity, re
 from crucis_causal.execution.registry import supplied_callable
 from crucis_causal.execution.scientific import match_run
 from crucis_causal.execution.scientific_channels import (CHANNEL_POLICY, DeclaredLaunchAdmission,
-    DeclaredStageDocumentRule, ScientificChannelRegistry, ScientificCoordinator, _domain)
+    DeclaredStageDocumentRule, ScientificChannelRegistry, ScientificCoordinator, _domain,
+    _same, _same_account_record)
 
 
 def registry(x):
@@ -125,6 +126,44 @@ class StageAdmissionTests(unittest.TestCase):
         x = self.good
         context = replace(x.read(), access=api.supplied_read(()))
         with self.assertRaisesRegex(ExecutionError, 'read_denied'): registry(x).delivery(x.binding, x.view, context)
+
+    def account_snapshots(self, edit=None):
+        x = self.good
+        original = x.all_views[x.plan['native']['launch_intent']['package_id']]
+        account = next(r for r in original.records if r['record_type'] == 's3.account')
+        package = original.package
+        package['package_id'] = identity()
+        target = next(r for r in package['records'] if r['id'] == account['id'])
+        if edit is not None: edit(target)
+        if target['id'] != account['id']:
+            # Keep references to the original account intact while also carrying
+            # a genuinely distinct account with the same payload.
+            package['records'].append(copy.deepcopy(account))
+        later = codec.parse_snapshot(codec.dumps(package, case.L), case.L)
+        resolver = codec.Resolver((*x.read().views, later), limits=case.L)
+        return resolver, reference(account['id'], 'account', original.package_id), reference(target['id'], 'account', later.package_id)
+
+    def test_immutable_account_survives_different_journal_snapshot_pins(self):
+        resolver, before, later = self.account_snapshots()
+        _same_account_record(resolver, before, before['package_id'], later)
+        with self.assertRaisesRegex(ExecutionError, 'scientific_reference_mismatch'):
+            _same(resolver, before, before['package_id'], later)
+
+    def test_different_account_identity_rejects_even_with_same_payload(self):
+        resolver, before, later = self.account_snapshots(lambda r: r.update(id=identity()))
+        with self.assertRaisesRegex(ExecutionError, 'scientific_reference_mismatch'):
+            _same_account_record(resolver, before, before['package_id'], later)
+
+    def test_changed_account_content_rejects_across_snapshots(self):
+        with self.assertRaisesRegex(ExecutionError, 'record_identity_conflict'):
+            resolver, before, later = self.account_snapshots(lambda r: r['payload'].update(purpose='observe'))
+            _same_account_record(resolver, before, before['package_id'], later)
+
+    def test_account_exception_cannot_compare_nonaccount_records(self):
+        x = self.good
+        ref = x.stage['native_subject']
+        with self.assertRaisesRegex(ExecutionError, 'scientific_reference_mismatch'):
+            _same_account_record(codec.Resolver(x.read().views, limits=case.L), ref, ref['package_id'], ref)
 
 
 if __name__ == '__main__': unittest.main()

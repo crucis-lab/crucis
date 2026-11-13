@@ -1,0 +1,204 @@
+{
+  "schema": "crucis-q1-protocol-integration-methodology/v1",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "status": "INTERMEDIATE; native qualification and final acceptance open",
+  "sources": [
+    {
+      "path": "crucis/crucis_causal/execution/scientific_channels.py",
+      "bytes": 32832,
+      "sha256": "b978e41a3652765e15f0242284e22d99ab1662b6ec44accbd133c1830339baaf"
+    },
+    {
+      "path": "crucis/tests/test_audit_declared_stage_admission.py",
+      "bytes": 10239,
+      "sha256": "cbab5cabf8b8a91298378bf7ef14edd3ecf2f1d3aca807017c4223babca6d477"
+    },
+    {
+      "path": "crucis/tests/test_audit_declared_protocol_integration.py",
+      "bytes": 6711,
+      "sha256": "dfa633b37f3402fe105cc872ff0a930bf54d3f09e0b90705dad098d5227b16d0"
+    },
+    {
+      "path": "crucis/tests/audit_fixtures/declared_stage/compiled_case.py",
+      "bytes": 27634,
+      "sha256": "d41360febb86949745fc05c0bc3594baa0d9403509b711e770dfb8ba973d4512"
+    },
+    {
+      "path": "crucis/tests/audit_fixtures/declared_stage/runtime_case.py",
+      "bytes": 28539,
+      "sha256": "f0a234af5d56d91875656bc46e297c6e3011ef14bed41941e4b80c334b0e060b"
+    },
+    {
+      "path": "crucis/tests/audit_fixtures/declared_stage/protocol_worker.py",
+      "bytes": 1610,
+      "sha256": "fa6b237e2089532dc5ce1b1514103db599d94e727451e4f15322cba9fbcaf755"
+    },
+    {
+      "path": "crucis/tests/test_audit_declared_shared_case.py",
+      "bytes": 4855,
+      "sha256": "68fe728f7b2fb699e3246d8030d0ded6e6e54723dfba6ba54e3023dfe25056fb"
+    }
+  ],
+  "retained_external_receipts": [
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/account-snapshot-focused-v3.log",
+      "bytes": 119,
+      "sha256": "dc8c098d50e46f0555357f787cb568a59324bbc9ebd9bd395f60b77beeba967d"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/public-protocol-focused-v2.json",
+      "bytes": 219,
+      "sha256": "a9502b5fc888e606d29717a25367dcf8920e31de0f0e26d5a405f3b8cf2ae434"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/public-protocol-focused-v2.log",
+      "bytes": 516,
+      "sha256": "081354171ec34c3447f715fe44cd78c6ad647b88a2c8db2f4a6a8bc200f8533f"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/public-shared-case-focused-v1.json",
+      "bytes": 219,
+      "sha256": "74b4809285004790148cdb183815c9a95ff7868b7cade48a7f73a6a0fca094fb"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/public-shared-case-focused-v1.log",
+      "bytes": 868,
+      "sha256": "ba8785018eea855cb2255b7b2c615594cbe71c149d976fd26b1462b0c4e7d540"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/paired-case-control-v1.json",
+      "bytes": 17812,
+      "sha256": "e4fe1cac82a93525055d2d67739ae8eac70264e17d62cab1f440ba42e30ed37e"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/controlled-fixture-v1/pre-draw-freeze.json",
+      "bytes": 2869,
+      "sha256": "102b8430d22aebfc35ed7415ba149a414834bbb0b778e23d7d40c3de0dd63544"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/controlled-fixture-v1/generation-receipt.json",
+      "bytes": 724,
+      "sha256": "01cfe6358940f5838369cb2d290f4ad405f66ff335626c0467e5c4d56bde812d"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/environment-probe-v1/receipt.json",
+      "bytes": 500,
+      "sha256": "542386c94671454b97330c79d4c2efebfd50d13c2db18c3f3b0fed106bfa0fe6"
+    }
+  ],
+  "focused_validation": {
+    "admission_tests_run": 14,
+    "process_integration_tests_run": 2,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "source_stability": "Full staged-tree validation supplies the authoritative stable source check; these retained focused logs do not independently record a before/after manifest.",
+    "shared_case_tests_run": 4,
+    "total_tests_run": 20
+  },
+  "chains": [
+    {
+      "rule": "Durable account identity survives immutable journal revisions",
+      "implementation": "scientific_channels._same_account_record; only s3.account permits different snapshot IDs, complete record and ID must agree",
+      "tests": [
+        "test_immutable_account_survives_different_journal_snapshot_pins",
+        "test_different_account_identity_rejects_even_with_same_payload",
+        "test_changed_account_content_rejects_across_snapshots",
+        "test_account_exception_cannot_compare_nonaccount_records"
+      ],
+      "supports": "Actual later delivery can refer to the same immutable execution account without replacing its original launch package",
+      "limits": [
+        "No weakening of premise/source package pins",
+        "No change to core wire formats, scoring or clock requirements"
+      ]
+    },
+    {
+      "rule": "Prelaunch intent, actual live permission and observed native effect remain separate",
+      "implementation": "Public compiled_case/runtime_case fixtures use actual S1/S2/S3 compilers, local owner, journal, NativeDriver and durable receiver",
+      "tests": [
+        "test_actual_compiled_no_document_resume_has_zero_additions",
+        "test_actual_compiled_delivery_appends_once_before_same_process_resumes"
+      ],
+      "supports": "Owned synthetic process really reads the bound literal input, reaches its declared pause, appends zero or one documents and resumes once; repeated same transmission does not respawn",
+      "limits": [
+        "Synthetic actor, not Copilot",
+        "Synthetic clock accuracy premise",
+        "Intentionally missing graph; no native efficacy or scientific unit"
+      ]
+    },
+    {
+      "rule": "A paired contrast binds actual source/case/domain/record identities; attempts do not become independent cases",
+      "implementation": "Optional shared source and separate shared analytic artifact in public compiled_case test fixture",
+      "tests": [
+        "test_original_case_and_domain_shared_but_trials_and_attempts_distinct",
+        "test_harm_arms_share_exact_R_artifact_but_have_distinct_fallible_interpretations",
+        "test_changed_input_case_or_source_cannot_reuse_common_identity",
+        "test_changed_analytic_premise_cannot_reuse_shared_R"
+      ],
+      "supports": "Four actual S2 compiler/handoff closures share one source case/domain; H0/H1 share exact R and have distinct fallible claims; original attempts remain distinct",
+      "limits": [
+        "Literal metadata fixture, not a native paired comparison",
+        "No mathematical eligibility or independent-unit claim",
+        "This bounded fixture requires fixed initial query/input/config and separately staged information"
+      ]
+    },
+    {
+      "rule": "Source and generation choices fixed before an exposed development draw",
+      "implementation": "External pre-draw freeze pins exact source/maps/generator/seed271828/N1000",
+      "receipts": [
+        "controlled-fixture-v1/pre-draw-freeze.json",
+        "controlled-fixture-v1/generation-receipt.json"
+      ],
+      "supports": "One prospective exact-integer draw with all binary categories observed; no seed search, resampling or native RNG modification",
+      "limits": [
+        "One development fixture, zero independent study units",
+        "No native route or causal efficacy claim"
+      ]
+    },
+    {
+      "rule": "Actual environment evidence complements transport test doubles",
+      "implementation": "External cached-image stdlib probe inspected no-network/readonly/no-mount configuration and tested external connect",
+      "receipts": [
+        "environment-probe-v1/receipt.json"
+      ],
+      "supports": "Specified Docker profile observed; actual connect returned ENETUNREACH;191packageversions captured",
+      "limits": [
+        "No native algorithm imports or fits",
+        "No universal isolation claim"
+      ]
+    },
+    {
+      "rule": "A stale clock receipt cannot authorize present dispatch",
+      "implementation": "systems/windows_time.py strict current-status guard; failed current preflights retained outside public tree",
+      "supports": "Native launch held when actual current local source reports stale synchronization data",
+      "limits": [
+        "Resync permission pending",
+        "No clock setting or server configuration changed",
+        "No native qualification window begun"
+      ]
+    }
+  ],
+  "implementation_or_design_changes": {
+    "existing_implementation_correction": "Immutable account comparison only; exact complete record equality remains mandatory",
+    "new_scientific_rule": false,
+    "core_wire_change": false
+  },
+  "provider_requests": 0,
+  "native_copilot_workflows": 0,
+  "native_window_started": false,
+  "paid_authority": false,
+  "publication_authority": false,
+  "review_cutoff_utc": "2026-11-13T14:11:00Z",
+  "source_cleanup": {
+    "scope": "Trailing blank lines removed from owned new fixture after explicit Git diff check; AST identical",
+    "previous_sha256": "e4c6fe08644fadf60a91365b92653230203d2a9673c52e1f692cddce66cae5ef",
+    "current_sha256": "d41360febb86949745fc05c0bc3594baa0d9403509b711e770dfb8ba973d4512",
+    "prior_test_source_retained": ".tooling/q1-delivery-build-2026-11-12/compiled-case-before-eof-cleanup-v1.py",
+    "scientific_or_wire_change": false,
+    "full_staged_tree_gate_still_required": true
+  }
+}
