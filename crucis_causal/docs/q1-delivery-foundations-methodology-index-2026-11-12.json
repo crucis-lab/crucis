@@ -1,0 +1,329 @@
+{
+  "schema": "crucis-declared-evidence-foundation-methodology/v2",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "implementation_base": "55b4b63fbc80de9c19c19f52c3b2a51beaf35736",
+  "status": "D01_SCOPED_ADMISSION_CAPTURED_SCOPE_BRIDGE_AND_D02_PURE_FOUNDATIONS_IMPLEMENTED_REMAINING_BUNDLES_OPEN",
+  "design": [
+    {
+      "path": "crucis/crucis_causal/docs/q1-delivery-interpretation-d00-review-2026-11-12.md",
+      "bytes": 14011,
+      "sha256": "c4361e703e4178a81af4967a26b61221867dfa56b2cdb4cda5efc184448c92f6"
+    },
+    {
+      "path": "crucis/crucis_causal/docs/q1-delivery-interpretation-d00-catalog-2026-11-12.json",
+      "bytes": 312387,
+      "sha256": "4b1794e55a6cefdaadac5a3cbe546b6585959e161d484e084e5079dd0b850a2e"
+    }
+  ],
+  "approval": {
+    "path": ".tooling/q1-delivery-build-2026-11-12/build-approval-v1.json",
+    "bytes": 1280,
+    "sha256": "31fcc4ede9615feaacf789c23f1e36540705dedd7797264d3169feaee7f9a71c"
+  },
+  "sources": [
+    {
+      "path": "crucis/crucis_causal/execution/scientific_channels.py",
+      "bytes": 32091,
+      "sha256": "5f0b24247b5c258b144ce4ba9e0296529ae8a493efb53a27e76ff8b509b814e1"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/stage_boundary.py",
+      "bytes": 3704,
+      "sha256": "576542a92fa9b8876cda80aab26bdbf532a61c6599a1d329206b2546f9f44dfc"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/stage_document.catalog.json",
+      "bytes": 16663,
+      "sha256": "28790792e6a4ef7d5f440f72c76faa8b29cd252004d8fe49ea5520a71b412534"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/stage_records.py",
+      "bytes": 15304,
+      "sha256": "61f3420fa421bad38300160c5eb6f82e2d1b1b1fa7ae31bfff13bd655d92b908"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/stage_rendering.py",
+      "bytes": 2851,
+      "sha256": "39e94fd9a540e32941eef90197343b80559963e5028f648a0f57cdac38c77698"
+    },
+    {
+      "path": "crucis/crucis_causal/measurement/direct_claims.py",
+      "bytes": 4657,
+      "sha256": "647df30edea4ca87b38d525d6f34ae2f1b04438c7d812e922bd5967cd6fdb745"
+    },
+    {
+      "path": "crucis/crucis_causal/systems/copilot_interpretation.py",
+      "bytes": 6285,
+      "sha256": "c2482fa2e2acecadc629c365abc94eda3cbf26182a78d8bc88227c318d3c6157"
+    },
+    {
+      "path": "crucis/tests/declared_stage_case.py",
+      "bytes": 38406,
+      "sha256": "76230bf9d17d9eed04183615eec023f2ed75d5195e09f8d83384e5c8409a973b"
+    },
+    {
+      "path": "crucis/tests/test_audit_declared_stage_admission.py",
+      "bytes": 7858,
+      "sha256": "2e8efb139ed1ea61000afb928a5d039597cfd314361447af1b9b7b053c657141"
+    },
+    {
+      "path": "crucis/tests/test_audit_declared_stage_records.py",
+      "bytes": 13559,
+      "sha256": "52c95789ef67b5964b73d30491a7745134807afc72017be6cd4c01089a81a5a8"
+    },
+    {
+      "path": "crucis/tests/test_audit_declared_direct_claims.py",
+      "bytes": 9253,
+      "sha256": "745333ae27d6406b68f68fb8397e8141460cb7c826c181fab996e1ded204d74a"
+    },
+    {
+      "path": "crucis/crucis_causal/docs/q1-delivery-implementation-log-2026-11-12.md",
+      "bytes": 7865,
+      "sha256": "c73c76b526f69b135ffd7373f24b325d0ed8e7d66b593efd7b04f1c442e05637"
+    },
+    {
+      "path": "crucis/crucis_causal/docs/q1-delivery-s4-scope-projection-review-2026-11-12.md",
+      "bytes": 7433,
+      "sha256": "f14174a41b4aec782a2087d681af8c74b6d376a310754c7f43441d51c213b3f9"
+    },
+    {
+      "path": "crucis/crucis_causal/measurement/declared_scope.py",
+      "bytes": 10927,
+      "sha256": "90cb0a485531a25d44dfc4717e04db8319670a6f28ffc435eb92b1839b838908"
+    },
+    {
+      "path": "crucis/tests/declared_scope_case.py",
+      "bytes": 4616,
+      "sha256": "715a81d4d25bf8a9d25930368bda5b873ba10a3040f5a727e9ac0104c3ec3c83"
+    },
+    {
+      "path": "crucis/tests/test_audit_declared_scope_bridge.py",
+      "bytes": 7753,
+      "sha256": "14a8b1d75ca1880f82e2c4ee66eea8f4d87a92557a46b2dbc7939e62096f7979"
+    }
+  ],
+  "rules": [
+    {
+      "rule": "Default scientific follow-up holds; explicit pure eligibility is separate from live owner/issue permission.",
+      "implementation": [
+        "execution/scientific_channels.py:ScientificCoordinator",
+        "execution/scientific_channels.py:ScientificChannelRegistry",
+        "execution/scientific_channels.py:DeclaredStageDocumentRule"
+      ],
+      "tests": [
+        "test_audit_declared_stage_records.StageRecordsTests.test_original_and_optin_without_registry_hold_visible_scientific_delivery",
+        "test_audit_declared_stage_admission.StageAdmissionTests.test_common_coordinator_revalidates_optin_but_original_default_still_holds",
+        "test_audit_declared_stage_admission.StageAdmissionTests.test_fallible_H1_overreach_is_admissible_not_a_trusted_premise"
+      ],
+      "limit": "Real S1/S2/S3 metadata and pure coordinator evaluation only; native receiver and physical authority boundaries remain D03/D06."
+    },
+    {
+      "rule": "Schedule precedes launch planning; exact attempt/channel/payload/stage and original clock remain bound.",
+      "implementation": [
+        "execution/scientific_channels.py:DeclaredLaunchAdmission",
+        "execution/stage_records.py",
+        "execution/stage_boundary.py:check_bounds"
+      ],
+      "tests": [
+        "test_audit_declared_stage_admission.StageAdmissionTests.test_launch_checks_actual_S2_schedule_without_future_plan_dependency",
+        "test_audit_declared_stage_admission.StageAdmissionTests.test_expired_or_uncertain_captured_stage_cannot_be_admitted",
+        "test_audit_declared_stage_admission.StageAdmissionTests.test_wrong_boundary_attempt_channel_payload_and_nonadaptivity_hold"
+      ],
+      "limit": "No live native qualification or provider effect established by a metadata check."
+    },
+    {
+      "rule": "Admission-critical bytes and bound source pins must be actual supplied bytes, not stale caches or copied metadata.",
+      "implementation": [
+        "execution/scientific_channels.py:ScientificChannelRegistry.delivery"
+      ],
+      "tests": [
+        "test_audit_declared_stage_admission.StageAdmissionTests.test_stripped_critical_metadata_rejects_same_other_bytes",
+        "test_audit_declared_stage_admission.StageAdmissionTests.test_stale_bound_views_cannot_restore_stripped_critical_metadata",
+        "test_audit_declared_stage_admission.StageAdmissionTests.test_denied_read_scope_is_not_recreated_from_metadata"
+      ],
+      "limit": "Does not prove physical isolation, hostile-code resistance or native comprehension."
+    },
+    {
+      "rule": "Native cue rendering follows explicit variable/value maps and keeps evaluator metadata out of native payloads.",
+      "implementation": [
+        "execution/stage_rendering.py:render_document",
+        "execution/scientific_channels.py:_domain",
+        "execution/scientific_channels.py:_document"
+      ],
+      "tests": [
+        "test_audit_declared_stage_records.StageRecordsTests.test_rendered_categories_and_names_follow_explicit_maps",
+        "test_audit_declared_stage_admission.StageAdmissionTests.test_injective_complete_variable_and_value_maps_are_checked"
+      ],
+      "limit": "A rendered analytic premise is conditional on its admitted source/class, not physical ground truth."
+    },
+    {
+      "rule": "Truth and evidence warrant are separate; missing capture keeps ranges and signs remain mutually exclusive.",
+      "implementation": [
+        "measurement/direct_claims.py:signed_outcomes",
+        "measurement/direct_claims.py:paired_contrast",
+        "measurement/direct_claims.py:absolute_levels"
+      ],
+      "tests": [
+        "test_audit_declared_direct_claims.DirectClaimTests.test_hand_worked_signed_truth_and_support_table",
+        "test_audit_declared_direct_claims.DirectClaimTests.test_missing_native_with_known_indeterminate_warrant_keeps_capture_uncertainty",
+        "test_audit_declared_direct_claims.DirectClaimTests.test_sign_exclusivity_gives_unit_all_sign_bound_not_two",
+        "test_audit_declared_direct_claims.DirectClaimTests.test_always_positive_and_withholding_controls_expose_absolute_levels",
+        "test_audit_declared_direct_claims.DirectClaimTests.test_lead_harm_mask_excludes_reverse_diagnostic_without_dropping_it"
+      ],
+      "limit": "Pure independently hand-specified logic controls; reference qualification and full scope-bound assessment interfaces remain open."
+    },
+    {
+      "rule": "Native syntax and objects are preserved; no arbitrary graph completion, missing-to-D conversion or native repair.",
+      "implementation": [
+        "systems/copilot_interpretation.py"
+      ],
+      "tests": [
+        "test_audit_declared_direct_claims.DirectClaimTests.test_partial_circle_associated_empty_and_mixed_families_stay_distinct",
+        "test_audit_declared_direct_claims.DirectClaimTests.test_raw_conversion_loss_is_a_correspondence_difference_not_native_repair",
+        "test_audit_declared_direct_claims.DirectClaimTests.test_local_A_B_C_D_missing_and_competing_occurrences"
+      ],
+      "limit": "I0 syntax primitives, not a universal I1-I4 direct-causal meaning/profile qualification."
+    },
+    {
+      "rule": "An explicit CapturedScope preserves S4 bytes/native references, checks separate inner/outer access and closure, and does not widen existing core formats.",
+      "implementation": [
+        "measurement/declared_scope.py:read_scope",
+        "execution/stage_records.py:artifact",
+        "execution/stage_records.py:selected"
+      ],
+      "tests": [
+        "test_audit_declared_scope_bridge.CapturedScopeTests.test_real_S4_scope_keeps_its_original_non_UUID_identity_and_exact_bytes",
+        "test_audit_declared_scope_bridge.CapturedScopeTests.test_inner_semantic_access_is_not_minted_by_outer_artifact_access",
+        "test_audit_declared_scope_bridge.CapturedScopeTests.test_original_artifact_identity_and_claimed_hash_must_match",
+        "test_audit_declared_scope_bridge.CapturedScopeTests.test_unwrapped_dependency_on_its_own_capture_is_rejected_before_use",
+        "test_audit_declared_scope_bridge.CapturedScopeTests.test_changed_native_S4_mask_requires_new_matching_scope"
+      ],
+      "review": {
+        "path": ".tooling/q1-delivery-build-2026-11-12/scope-projection-review-v1.json",
+        "bytes": 2262,
+        "sha256": "d4416004db1f59a4c716dfe88bfb02e67eceb6f353840630d85ec147d90ab186"
+      },
+      "limit": "The supported bridge is scoped to premeasurement direct-question snapshots and exact expected domain/questions/mask/audience. Structural checks do not establish exposure timing, native meaning, causal correctness or registration."
+    }
+  ],
+  "focused_validation": {
+    "ran": 44,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "receipts": [
+      {
+        "path": ".tooling/q1-delivery-build-2026-11-12/foundations-focused-v5.json",
+        "bytes": 220,
+        "sha256": "6d7416e77ddd39378cc444f680d635f120ea821d347e25e4a59f9b9ea60eb202"
+      },
+      {
+        "path": ".tooling/q1-delivery-build-2026-11-12/foundations-focused-v5.log",
+        "bytes": 8157,
+        "sha256": "ae9dd884aff41f2c5b71021d865a8989c0940cb7a721bdab1407040df5376a3f"
+      }
+    ],
+    "scope": "10 closed-codec/registry,10 compiler-backed admission,12 syntax/logic and12 captured-scope controls; zero native/provider/scientific runs."
+  },
+  "prior_failed_receipts": [
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/d01-unit-v1.json",
+      "bytes": 2773,
+      "sha256": "cd5c459c5a4876661cac6092d8a3770d91658782390f3f2aaa42bfccf1321839"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/d01-unit-v1.log",
+      "bytes": 4522,
+      "sha256": "85208d797a8ba8cd8cf3d56a133475d22db39b12bf8633400583d0dba6286a3a"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/d01-admission-v1.json",
+      "bytes": 866,
+      "sha256": "8b0b64794d7fbec0888ce0781a1f31e480c39d1861c9d490ba866a369afbb99f"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/d01-admission-v1.log",
+      "bytes": 2571,
+      "sha256": "ceaba4ac1d6346ec40240c388556487a84223037708ccdb7600ade1c8c6f4b42"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/d02-scope-bridge-v1.json",
+      "bytes": 1380,
+      "sha256": "7790f9b0ed89b28409301d5ef818a9e9dbf840833602259f72071ea015c7c8de"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/d02-scope-bridge-v1.log",
+      "bytes": 1404,
+      "sha256": "2c3ca5158fb522f934835aaf6c5a3cfb9ec74ddac263d2e2c6726e5d0423a177"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/d02-scope-bridge-v2.json",
+      "bytes": 1674,
+      "sha256": "714d70429094969b69ace793052d5d5ec4ac96ffca7bf4cacb4e9d30aece0a53"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/d02-scope-bridge-v2.log",
+      "bytes": 1680,
+      "sha256": "2edf64ef843434138406ed9ae4ef11ec1534189260383cdd00e131759fe0c559"
+    }
+  ],
+  "scientific_units": 0,
+  "native_qualification_runs": 0,
+  "provider_requests": 0,
+  "native_qualification_clock_started": false,
+  "open": [
+    "D02 exact scope-bound interfaces",
+    "D03 physical receiver",
+    "D04 complete package projection",
+    "D05 bounded native/canned qualification",
+    "D06 physical recovery",
+    "D07 complete acceptance",
+    "D08 release review"
+  ],
+  "full_gate_receipts": "Recorded outside checkout for the immutable staged tree and enabled-hook commit; a focused pass is not a full-gate receipt.",
+  "accepted_correction": {
+    "path": ".tooling/q1-delivery-build-2026-11-12/accepted-scope-bridge-v1.json",
+    "bytes": 748,
+    "sha256": "6744112e5c7ddb799b1866dd4020e457875ef4bd578c13ccfe3fc62f2ba65a0b"
+  },
+  "predecision_candidate": {
+    "path": ".tooling/q1-delivery-build-2026-11-12/pre-scope-decision-candidate-v1/translation.json",
+    "bytes": 7441,
+    "sha256": "891ba45dcfd676704b628604b42a762df8ed5e45d8b9aedcab1cd75fefe7c4e1"
+  },
+  "test_discovery_correction": {
+    "schema": "crucis-test-discovery-correction/v1",
+    "prior_tree": "d9e719c58b5c392e190022abe61baa41f6f929bd",
+    "receipt": {
+      "path": ".tooling/q1-delivery-build-2026-11-12/foundation-staged-conformance-receipts/milestone-gate-xpp0kx1c-tests.json",
+      "bytes": 5097,
+      "sha256": "aa9a0e310bf0fb428b836c126689378e3fef1322c9d80c662def944c3da8dc8f"
+    },
+    "actual_test_count": 643,
+    "expected_with_new_controls": 687,
+    "cause": "tests/run_tests.py:13 defaults to test_audit_*.py; four new test_declared_* modules were excluded.",
+    "correction": "Rename only the four new owned modules to match the existing gate; preserve runner and original sources.",
+    "test_module_renames": {
+      "test_declared_stage_records": "test_audit_declared_stage_records",
+      "test_declared_stage_admission": "test_audit_declared_stage_admission",
+      "test_declared_direct_claims": "test_audit_declared_direct_claims",
+      "test_declared_scope_bridge": "test_audit_declared_scope_bridge"
+    },
+    "prior_owned_manifest": {
+      "path": ".tooling/q1-delivery-build-2026-11-12/foundation-owned-manifest-v2.json",
+      "bytes": 4803,
+      "sha256": "cc07d587eb76f2f27388ed0394af023a73d77877677fa7640c1b51b5f059e8ed"
+    },
+    "archive": ".tooling/q1-delivery-build-2026-11-12/pre-discovery-candidate-v2",
+    "scope": "The earlier configured gate passed 643 baseline tests; 44 focused tests were separate. No new-test full-suite coverage is claimed for that gate.",
+    "corrects_citation_in": {
+      "path": ".tooling/q1-delivery-build-2026-11-12/foundation-discovery-diagnosis-v1.json",
+      "bytes": 1470,
+      "sha256": "c60f28f399d935464cf9ceeda3535179246041ee66be784e22b904f1d8296966"
+    }
+  }
+}
