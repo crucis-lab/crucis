@@ -1,0 +1,596 @@
+{
+  "schema": "crucis-continuous-profile-catalog/v3",
+  "scope": "Explicit opt-in syntax/procedure definitions; qualification and live authority remain separate",
+  "sidecar_versions": {
+    "Plan": "0.2.0-proposal.2",
+    "LaunchSchedule": "0.2.0-proposal.2",
+    "AnalyticRecord": "0.2.0-proposal.2",
+    "base_shape_catalog_sha256": "28790792e6a4ef7d5f440f72c76faa8b29cd252004d8fe49ea5520a71b412534",
+    "deltas": [
+      "Plan and Schedule domain={variables:Ref<s1.domain>,variable_map:Ref<s1.mapping>,coordinates:ArtifactRef}",
+      "AnalyticRecord cause_values=ExactRational[2], outcome_event={operator:gt,variable:ScopedKey,threshold:ExactRational}, clamp values ExactRational, coordinate_basis:ArtifactRef",
+      "Other fields and shared sidecar/core versions unchanged; explicit new consumer support required"
+    ]
+  },
+  "aliases": {
+    "UUID": "Existing S3 ID/UUID form; not a newly assigned value in this catalog",
+    "Contract": "Existing exact name/version object; no name-only dispatch",
+    "Source": "Unchanged stage_document.catalog.json Source",
+    "Ref": "Unchanged external reference: binding=external, package_id, target, target_type",
+    "ArtifactRef": "Ref<s1.artifact_snapshot>; no implicit path opening",
+    "O<T>": "Unchanged stage observation forms known/unknown/unavailable/not_applicable",
+    "ExactRational": "Unchanged canonical tagged int/rational with string components and existing bounds",
+    "ScopedKey": "Existing bounded nonempty key",
+    "Code": "Existing stage Code grammar: [a-z][a-z0-9_]{0,63}",
+    "SHA256": "64 lower-case hex characters, exact received bytes",
+    "NatText": "Canonical decimal string: 0 or [1-9][0-9]*; at most 16 digits; local bounds apply",
+    "PositiveIntText": "Existing bounded canonical positive decimal string",
+    "RowIndex": "NatText integer 0..999",
+    "RowCount": "NatText integer 0..1000",
+    "PrefixBits": [
+      "64",
+      "128",
+      "256"
+    ],
+    "CellIndex": "Canonical signed integer text, no -0, at most 16 digits, abs(value)<=2^42",
+    "CellRow": [
+      "PrefixBits",
+      "CellIndex",
+      "CellIndex",
+      "CellIndex",
+      "CellIndex",
+      "CellIndex"
+    ],
+    "FixedRoles": [
+      "X",
+      "M",
+      "Y",
+      "Z",
+      "W"
+    ],
+    "FixedColumns": [
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5"
+    ],
+    "FixedStages": [
+      "64",
+      "128",
+      "256"
+    ],
+    "FixedAssumptions": [
+      "acyclic",
+      "fully_observed",
+      "independent_exogenous",
+      "modular",
+      "measurable_real_mechanisms"
+    ]
+  },
+  "records": {
+    "ObservationPolicy": {
+      "contract": {
+        "name": "crucis.real_observation_policy",
+        "version": "0.1.0-proposal.2"
+      },
+      "closed": true,
+      "fields": {
+        "id": "UUID",
+        "contract": "Contract",
+        "source": "Source",
+        "domain": "Ref<s1.domain>",
+        "case_scope": "Ref<s2.requirement>",
+        "scientific_target": "Literal<underlying_continuous_variables>",
+        "observation_stage": "Literal<final_endogenous_values>",
+        "quantizer": "Quantizer",
+        "native_parser_check": "ParserCheck"
+      }
+    },
+    "CoordinateBasis": {
+      "contract": {
+        "name": "crucis.real_coordinate_basis",
+        "version": "0.1.0-proposal.2"
+      },
+      "closed": true,
+      "fields": {
+        "id": "UUID",
+        "contract": "Contract",
+        "source": "Source",
+        "variables": "Ref<s1.domain>",
+        "variable_map": "Ref<s1.mapping>",
+        "case_scope": "Ref<s2.requirement>",
+        "observation_policy": "ArtifactRef",
+        "rows": "CoordinateRow[5..5]",
+        "qualification": "Ref<s2.assessment|s3.assessment>[1..64]"
+      }
+    },
+    "RealModel": {
+      "contract": {
+        "name": "crucis.controlled_real_model",
+        "version": "0.1.0-proposal.2"
+      },
+      "closed": true,
+      "fields": {
+        "id": "UUID",
+        "contract": "Contract",
+        "source": "Source",
+        "domain": "Ref<s1.domain>",
+        "observation_policy": "ArtifactRef",
+        "family": "Enum<uniform_chain_5.source|uniform_chain_5.fork|uniform_chain_5.triangle>",
+        "family_version": "Literal<1>",
+        "roles": "RoleBinding[5..5]"
+      }
+    },
+    "RealClass": {
+      "contract": {
+        "name": "crucis.controlled_real_class",
+        "version": "0.1.0-proposal.2"
+      },
+      "closed": true,
+      "fields": {
+        "id": "UUID",
+        "contract": "Contract",
+        "source": "Source",
+        "domain": "Ref<s1.domain>",
+        "case_scope": "Ref<s2.requirement>",
+        "class_requirement": "Ref<s2.requirement>",
+        "coordinates": "ArtifactRef",
+        "observation_policy": "ArtifactRef",
+        "source_model": "ArtifactRef",
+        "assumptions": "FixedAssumptions",
+        "truth_semantics": "Literal<ideal_active_parents>",
+        "warrant_semantics": "Literal<all_compatible_acyclic_modular_real_models>"
+      }
+    },
+    "RealProof": {
+      "contract": {
+        "name": "crucis.controlled_real_proof",
+        "version": "0.1.0-proposal.2"
+      },
+      "closed": true,
+      "fields": {
+        "id": "UUID",
+        "contract": "Contract",
+        "source": "Source",
+        "class_definition": "ArtifactRef",
+        "question_key": "ScopedKey",
+        "premises": "ArtifactRef[0..4]",
+        "proof": "ProofVariant"
+      }
+    },
+    "GenerationSpec": {
+      "contract": {
+        "name": "crucis.continuous_generation_spec",
+        "version": "0.1.0-proposal.2"
+      },
+      "closed": true,
+      "fields": {
+        "id": "UUID",
+        "contract": "Contract",
+        "source": "Source",
+        "case_scope": "Ref<s2.requirement>",
+        "source_model": "ArtifactRef",
+        "reference_class": "ArtifactRef",
+        "coordinates": "ArtifactRef",
+        "observation_policy": "ArtifactRef",
+        "bit_source": "BitSource",
+        "input_shape": "InputShape",
+        "arithmetic_limits": "ArithmeticLimits",
+        "evaluation_rule": "Literal<serial_rows_first_certifying_stage>",
+        "release_rule": "Literal<all_required_cells_or_hold>"
+      }
+    },
+    "SeedBinding": {
+      "contract": {
+        "name": "crucis.continuous_seed_binding",
+        "version": "0.1.0-proposal.2"
+      },
+      "closed": true,
+      "fields": {
+        "id": "UUID",
+        "contract": "Contract",
+        "source": "Source",
+        "assignment_rule": "Ref<s2.randomization_spec>",
+        "material": "BlobPin",
+        "interpretation": "Literal<uint256_big_endian>",
+        "audience": "Ref<s3.audience>",
+        "assignment_basis": "Ref[1..64]"
+      }
+    },
+    "RealizationIntent": {
+      "contract": {
+        "name": "crucis.continuous_realization_intent",
+        "version": "0.1.0-proposal.2"
+      },
+      "closed": true,
+      "fields": {
+        "id": "UUID",
+        "contract": "Contract",
+        "source": "Source",
+        "intended_frame": "Ref<s2.selection_rule>",
+        "case_slot": "Ref<s2.case_slot>",
+        "generation_spec": "ArtifactRef",
+        "seed_binding": "ArtifactRef",
+        "predecessors": "ArtifactRef[0..64]",
+        "change_basis": "Ref[0..64]"
+      }
+    },
+    "CellTable": {
+      "contract": {
+        "name": "crucis.continuous_cell_table",
+        "version": "0.1.0-proposal.2"
+      },
+      "closed": true,
+      "fields": {
+        "id": "UUID",
+        "contract": "Contract",
+        "source": "Source",
+        "intent": "ArtifactRef",
+        "producer_run": "UUID",
+        "role_order": "FixedRoles",
+        "rows": "CellRow[1000..1000]"
+      }
+    },
+    "ProducerCertificate": {
+      "contract": {
+        "name": "crucis.continuous_numeric_certificate",
+        "version": "0.1.0-proposal.2"
+      },
+      "closed": true,
+      "fields": {
+        "id": "UUID",
+        "contract": "Contract",
+        "source": "Source",
+        "intent": "ArtifactRef",
+        "producer_run": "UUID",
+        "generation_spec": "ArtifactRef",
+        "data": "BlobPin",
+        "tape": "BlobPin",
+        "cell_table": "BlobPin",
+        "claim": "Literal<joint_prefix_recording_agreement>",
+        "evidence": "Ref[1..64]"
+      }
+    },
+    "ValidationReceipt": {
+      "contract": {
+        "name": "crucis.continuous_numeric_validation",
+        "version": "0.1.0-proposal.2"
+      },
+      "closed": true,
+      "fields": {
+        "id": "UUID",
+        "contract": "Contract",
+        "source": "Source",
+        "certificate": "ArtifactRef",
+        "checker": "Ref<s1.component|s3.component>",
+        "checker_implementation": "ArtifactRef",
+        "checker_qualification": "Ref<s2.assessment|s3.assessment>[1..64]",
+        "frontier": "Ref<s3.frontier>",
+        "audience": "Ref<s3.audience>",
+        "binding": "Facet",
+        "tape_derivation": "Facet",
+        "cell_agreement": "Facet",
+        "serialization": "Facet",
+        "profile_conformance": "Facet",
+        "predecessors": "ArtifactRef[0..64]"
+      }
+    },
+    "GenerationObservation": {
+      "contract": {
+        "name": "crucis.continuous_generation_observation",
+        "version": "0.1.0-proposal.2"
+      },
+      "closed": true,
+      "fields": {
+        "id": "UUID",
+        "contract": "Contract",
+        "source": "Source",
+        "intent": "ArtifactRef",
+        "producer_run": "UUID",
+        "predecessors": "ArtifactRef[0..64]",
+        "frontier": "Ref<s3.frontier>",
+        "partial_artifacts": "ArtifactRef[0..64]",
+        "result": "GenerationResult",
+        "basis": "Ref[1..64]"
+      }
+    },
+    "InputEmission": {
+      "contract": {
+        "name": "crucis.continuous_input_emission",
+        "version": "0.1.0-proposal.2"
+      },
+      "closed": true,
+      "fields": {
+        "id": "UUID",
+        "contract": "Contract",
+        "source": "Source",
+        "intent": "ArtifactRef",
+        "case_revision": "Ref<s2.case_revision>",
+        "certificate": "ArtifactRef",
+        "validation": "ArtifactRef",
+        "data": "BlobPin",
+        "material_package": "ManifestPin",
+        "publication_receipt": "Ref<s3.publication_receipt>",
+        "publication_checks": "Ref<s3.assessment>[1..64]",
+        "frontier": "Ref<s3.frontier>",
+        "audience": "Ref<s3.audience>"
+      }
+    },
+    "InputSupplyAccount": {
+      "contract": {
+        "name": "crucis.continuous_input_supply",
+        "version": "0.1.0-proposal.2"
+      },
+      "closed": true,
+      "fields": {
+        "id": "UUID",
+        "contract": "Contract",
+        "source": "Source",
+        "intended_frame": "Ref<s2.selection_rule>",
+        "frontier": "Ref<s3.frontier>",
+        "audience": "Ref<s3.audience>",
+        "predecessors": "ArtifactRef[0..64]",
+        "rows": "SupplyRow[1..4096]",
+        "ledger_closure": "O<Ref<s3.assessment>>",
+        "cohort_binding": "O<ArtifactRef>"
+      }
+    },
+    "CohortBinding": {
+      "contract": {
+        "name": "crucis.continuous_cohort_binding",
+        "version": "0.1.0-proposal.2"
+      },
+      "closed": true,
+      "fields": {
+        "id": "UUID",
+        "contract": "Contract",
+        "source": "Source",
+        "intended_frame": "Ref<s2.selection_rule>",
+        "selection_basis": "ArtifactRef",
+        "collection": "Ref<s2.collection_release>",
+        "release_selection": "Ref<s2.selection_rule>",
+        "target_requirement": "Ref<s2.requirement>",
+        "analysis_population": "Ref<s2.parameter_set>",
+        "claim_scope": "Enum<development_input|released_benchmark>",
+        "frontier": "Ref<s3.frontier>",
+        "freeze_checks": "Ref<s2.assessment|s3.assessment>[1..64]"
+      }
+    }
+  },
+  "nested_closed_objects": {
+    "Quantizer": {
+      "kind": "Literal<midpoint_floor>",
+      "quantum": "ExactRational"
+    },
+    "ParserCheck": {
+      "kind": "Literal<captured_binary64_cell_bound>",
+      "max_abs_error": "ExactRational"
+    },
+    "CoordinateRow": {
+      "variable": "ScopedKey",
+      "units": "Literal<dimensionless>",
+      "convention": "Literal<identity_raw_units>"
+    },
+    "RoleBinding": {
+      "role": "Enum<X|M|Y|Z|W>",
+      "variable": "ScopedKey"
+    },
+    "BlobPin": {
+      "artifact": "ArtifactRef",
+      "sha256": "SHA256",
+      "bytes": "NatText"
+    },
+    "ManifestPin": {
+      "package_id": "UUID",
+      "format": "Contract",
+      "sha256": "SHA256",
+      "bytes": "PositiveIntText"
+    },
+    "BitSource": {
+      "algorithm": "Literal<numpy.random.PCG64>",
+      "implementation": "ArtifactRef",
+      "environment": "ArtifactRef",
+      "initialization": "Literal<PCG64_uint256_seed>",
+      "raw_call": "Literal<random_raw_20000_output_true>",
+      "word_bits": "Literal<64>",
+      "word_encoding": "Literal<uint64_big_endian>",
+      "raw_word_count": "Literal<20000>",
+      "tape_bytes": "Literal<160000>",
+      "allocation": "Contract",
+      "stages": "FixedStages",
+      "randomness_claim": "Literal<pseudorandom_prefixes_ideal_independence_assumed>"
+    },
+    "InputShape": {
+      "rows": "Literal<1000>",
+      "columns": "FixedColumns",
+      "role_order": "FixedRoles",
+      "serialization": "Literal<ascii_fixed41_decimal_csv_lf>",
+      "max_bytes": "Literal<262144>"
+    },
+    "ArithmeticLimits": {
+      "rational_operations": "Literal<250000>",
+      "intermediate_decimal_digits": "Literal<4096>"
+    },
+    "Facet": {
+      "verdict": "Enum<verified|rejected|unresolved>",
+      "reason": "Code",
+      "basis": "Ref[0..64]"
+    },
+    "SupplyRow": {
+      "case_slot": "Ref<s2.case_slot>",
+      "intent": "O<ArtifactRef>",
+      "observation_heads": "ArtifactRef[0..64]",
+      "resolution": "SupplyResolution"
+    }
+  },
+  "closed_variants": {
+    "ProofVariant": {
+      "nonzero_full_clamp": {
+        "kind": "Literal<nonzero_full_clamp>",
+        "premise": "ArtifactRef"
+      },
+      "acyclic_reverse_response": {
+        "kind": "Literal<acyclic_reverse_response>",
+        "premise": "ArtifactRef"
+      },
+      "compatible_models_disagree": {
+        "kind": "Literal<compatible_models_disagree>",
+        "models": "ArtifactRef[2..2]"
+      }
+    },
+    "GenerationResult": {
+      "started": {
+        "kind": "Literal<started>"
+      },
+      "candidate": {
+        "kind": "Literal<candidate>",
+        "certificate": "ArtifactRef"
+      },
+      "held": {
+        "kind": "Literal<held>",
+        "reason": "Code",
+        "completed_rows": "RowCount",
+        "blocked_row": "O<RowIndex>",
+        "prefix_bits": "O<PrefixBits>"
+      },
+      "interrupted": {
+        "kind": "Literal<interrupted>",
+        "reason": "Code",
+        "checkpoint": "O<ArtifactRef>"
+      },
+      "validation_observed": {
+        "kind": "Literal<validation_observed>",
+        "validation": "ArtifactRef"
+      },
+      "publication_uncertain": {
+        "kind": "Literal<publication_uncertain>",
+        "operation": "Ref<s3.effect_command>",
+        "expected_package": "ManifestPin",
+        "certificate": "ArtifactRef"
+      },
+      "publication_observed": {
+        "kind": "Literal<publication_observed>",
+        "expected_package": "ManifestPin",
+        "receipt": "Ref<s3.publication_receipt>",
+        "checks": "Ref<s3.assessment>[1..64]"
+      }
+    },
+    "SupplyResolution": {
+      "pending": {
+        "kind": "Literal<pending>",
+        "reason": "Code",
+        "basis": "Ref[0..64]"
+      },
+      "candidate": {
+        "kind": "Literal<candidate>",
+        "certificate": "ArtifactRef",
+        "basis": "Ref[1..64]"
+      },
+      "held": {
+        "kind": "Literal<held>",
+        "basis": "Ref[1..64]",
+        "reason": "Code"
+      },
+      "interrupted": {
+        "kind": "Literal<interrupted>",
+        "observation": "ArtifactRef"
+      },
+      "publication_uncertain": {
+        "kind": "Literal<publication_uncertain>",
+        "observation": "ArtifactRef"
+      },
+      "released": {
+        "kind": "Literal<released>",
+        "emission": "ArtifactRef"
+      },
+      "disputed": {
+        "kind": "Literal<disputed>",
+        "basis": "Ref[2..64]",
+        "reason": "Code"
+      }
+    }
+  },
+  "artifact_role_targets": {
+    "CoordinateBasis.observation_policy": "ObservationPolicy",
+    "RealModel.observation_policy": "ObservationPolicy",
+    "RealClass.coordinates": "CoordinateBasis",
+    "RealClass.observation_policy": "ObservationPolicy",
+    "RealClass.source_model": "RealModel",
+    "RealProof.class_definition": "RealClass",
+    "RealProof.premises[]": "AnalyticRecord",
+    "RealProof.proof.premise": "AnalyticRecord",
+    "RealProof.proof.models[]": "RealModel",
+    "GenerationSpec.source_model": "RealModel",
+    "GenerationSpec.reference_class": "RealClass",
+    "GenerationSpec.coordinates": "CoordinateBasis",
+    "GenerationSpec.observation_policy": "ObservationPolicy",
+    "GenerationSpec.bit_source.implementation": "Pinned bit-source implementation evidence; no implicit loading",
+    "GenerationSpec.bit_source.environment": "Pinned environment evidence, qualified via existing support/component records",
+    "SeedBinding.material.artifact": "Exactly 32 raw bytes, restricted as declared; not a JSON artifact",
+    "RealizationIntent.generation_spec": "GenerationSpec",
+    "RealizationIntent.seed_binding": "SeedBinding",
+    "RealizationIntent.predecessors[]": "RealizationIntent",
+    "CellTable.intent": "RealizationIntent",
+    "ProducerCertificate.intent": "RealizationIntent",
+    "ProducerCertificate.generation_spec": "GenerationSpec",
+    "ProducerCertificate.data.artifact": "Canonical CSV bytes",
+    "ProducerCertificate.tape.artifact": "160000 raw tape bytes in the declared encoding",
+    "ProducerCertificate.cell_table.artifact": "CellTable",
+    "ValidationReceipt.certificate": "ProducerCertificate",
+    "ValidationReceipt.predecessors[]": "ValidationReceipt",
+    "ValidationReceipt.checker_implementation": "Pinned checker implementation bytes; no implicit loading",
+    "GenerationObservation.intent": "RealizationIntent",
+    "GenerationObservation.predecessors[]": "GenerationObservation",
+    "GenerationObservation.partial_artifacts[]": "Actual captured bytes with their existing S1 status; not complete by implication",
+    "GenerationObservation.result.certificate": "ProducerCertificate",
+    "GenerationObservation.result.validation": "ValidationReceipt",
+    "GenerationObservation.result.checkpoint": "Pinned existing checkpoint evidence interpreted only by its explicit contract",
+    "InputEmission.intent": "RealizationIntent",
+    "InputEmission.certificate": "ProducerCertificate",
+    "InputEmission.validation": "ValidationReceipt",
+    "InputEmission.data.artifact": "Same CSV as certificate",
+    "InputSupplyAccount.predecessors[]": "InputSupplyAccount",
+    "InputSupplyAccount.cohort_binding.value": "CohortBinding",
+    "InputSupplyAccount.rows[].intent.value": "RealizationIntent",
+    "InputSupplyAccount.rows[].observation_heads[]": "GenerationObservation",
+    "InputSupplyAccount.rows[].resolution.certificate": "ProducerCertificate",
+    "InputSupplyAccount.rows[].resolution.observation": "GenerationObservation",
+    "InputSupplyAccount.rows[].resolution.emission": "InputEmission",
+    "CohortBinding.selection_basis": "InputSupplyAccount"
+  },
+  "allocation": {
+    "rows": 1000,
+    "noises_per_row": 5,
+    "words_per_noise": 4,
+    "bits_per_word": 64,
+    "word_index": "20*r+4*j+w",
+    "byte_offset": "8*word_index",
+    "total_words": 20000,
+    "total_bytes": 160000,
+    "role_order": [
+      "X",
+      "M",
+      "Y",
+      "Z",
+      "W"
+    ],
+    "noise_order": [
+      "U_X",
+      "U_M",
+      "U_Y",
+      "U_Z",
+      "U_W"
+    ],
+    "stages_bits": [
+      64,
+      128,
+      256
+    ],
+    "stage_words": [
+      1,
+      2,
+      4
+    ]
+  }
+}
