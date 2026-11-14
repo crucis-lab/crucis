@@ -2,6 +2,17 @@
 
 Tickets: DLV-09, DLV-10, INF-06
 
+## NumPy PCG64 test vectors
+
+`tests/data/continuous/pcg64-testset-1.csv` and `pcg64-testset-2.csv` retain
+unchanged public known-answer data from NumPy v2.3.5. Their exact upstream URLs,
+byte hashes and scope are in that directory's `NOTICE.md`; the NumPy copyright,
+BSD redistribution conditions and disclaimer are retained in `LICENSE.txt`.
+These are test assets, separate from the installed NumPy dependency. They fix
+the expected first 1,000 raw words for each of two public test seeds; they do
+not prove statistical independence or independently verify NumPy's entire
+20,000-word implementation. Crucis original code remains Apache-2.0.
+
 ## NOTEARS reference implementation
 
 `crucis_causal/_support/notears_linear.py` adapts the linear NOTEARS reference algorithm
