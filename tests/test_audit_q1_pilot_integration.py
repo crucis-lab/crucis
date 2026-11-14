@@ -10,6 +10,7 @@ from crucis_causal.q1_pilot.evidence import _comparison_counts, verify_report
 from crucis_causal.q1_pilot.manifest import make_manifest
 from crucis_causal.q1_pilot.pilot import read_json, rehearse, verify_rehearsal
 from crucis_causal.q1_pilot.scheduler import PilotError, read_journal, run_pilot
+from crucis_causal.q1_pilot.timing import RECEIPT, REHEARSAL
 
 
 class PilotIntegrationTests(unittest.TestCase):
@@ -49,8 +50,16 @@ class PilotIntegrationTests(unittest.TestCase):
             verify_report(self.manifest, corrupted, self.report, self.late)
 
     def test_real_timeout_and_reconciliation_hold_admission_at_short_test_timeout(self):
+        self.assertEqual(self.timing['contract'],REHEARSAL)
         self.assertEqual(self.timing['largest_block']['follow_ups'], 2)
         timeout = self.timing['timeout']
+        raw=timeout['receipt']['timing_receipt']
+        self.assertEqual(raw['contract'],RECEIPT)
+        self.assertEqual(raw['disposition'],'deadline_timeout')
+        self.assertEqual(raw['settlement'],'settled')
+        deadline=next(e for e in raw['events'] if e['kind']=='deadline_observed')
+        self.assertGreaterEqual(int(deadline['stamp']['value']),int(raw['limits']['work_ns']))
+        self.assertTrue(deadline['process_alive'])
         diagnostics = {'timeout': timeout}
         if not timeout['settled_and_debited']:
             # Class cleanup removes these files. Retain the actual predicate

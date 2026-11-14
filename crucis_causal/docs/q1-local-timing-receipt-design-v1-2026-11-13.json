@@ -1,0 +1,638 @@
+{
+  "schema": "crucis-q1-bounded-freeze-design-catalog/v1",
+  "status": "DESIGN FREEZE CANDIDATE; not installed or implemented; no execution authority",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "review": "q1-continuous-profile-bounded-freeze-2026-11-13.md",
+  "contracts": {
+    "local_receipt": {
+      "name": "crucis.q1_pilot.local_deadline_receipt",
+      "version": "1.0.0"
+    },
+    "rehearsal": {
+      "name": "crucis.q1_pilot.timing_rehearsal",
+      "version": "1.0.0"
+    }
+  },
+  "aliases": {
+    "Contract": "Closed {name,version}; exact literal selected above.",
+    "UUID": "Canonical lower-case UUID string.",
+    "SHA256": "Exactly 64 lower-case hexadecimal characters.",
+    "Nat": "Canonical decimal text 0|[1-9][0-9]*, <=20 digits, <=2^64-1.",
+    "PositiveNs": "Nat >0, <=120000000000; local stage limits also apply.",
+    "OffsetNs": "Canonical signed decimal text, no -0, range [-2^63,2^63-1]. Negative/regressing samples are retained but cannot qualify a deadline.",
+    "ReturnCode": "Canonical signed decimal text, no -0, range [-2^31,2^32-1].",
+    "Seq": "Nat in 0..255; event position equals seq.",
+    "Code": "[a-z][a-z0-9_]{0,63}; descriptive, never arbitrary executable content.",
+    "Text256": "UTF-8 string 1..256 bytes, no control characters.",
+    "B64": "Canonical padded RFC4648 base64, ASCII, <=10924 bytes; decoded bytes <=8192.",
+    "Bool": "JSON boolean only.",
+    "Stamp": "One closed variant below; new local wire form, not a claim to reuse the S3 O<T> encoding.",
+    "Capture": "One closed stream variant below.",
+    "Event": "One closed event variant below; cannot select or execute a driver.",
+    "Stage": "Enum<plan|simulate|finish|collect_late>",
+    "Program": "Closed object below; controlled_helper is invalid for development-clock admission.",
+    "Clock": "Closed object below.",
+    "Limits": "Closed object below.",
+    "CollectionPolicy": "Closed object below; binds the separately supplied live collection context, never grants authority.",
+    "DisplayInt": "JSON integer, not boolean/float, 0..2^53-1; retained legacy summary display shape, not receipt quantities.",
+    "BuildPins": "Closed SHA256 map of manifest.py, policies.py, scheduler.py, runner.py, worker.py, evidence.py, pilot.py, timing.py.",
+    "ArmClock": "Closed legacy summary shape below.",
+    "LargestBlock": "Closed legacy summary shape below.",
+    "TimeoutOutput": "Closed legacy envelope below with new timing_receipt; only complete known elapsed summaries.",
+    "TimeoutSummary": "Closed summary shape below.",
+    "RecoverySummary": "Closed summary shape below.",
+    "JournalPins": "Closed SHA256 map of qualification, timeout, recovery.",
+    "TrueValue": "JSON true only, never the string true or integer1."
+  },
+  "closed_records": {
+    "LocalTimingReceipt": {
+      "contract": "Contract",
+      "execution_id": "UUID",
+      "attempt_id": "SHA256",
+      "stage": "Stage",
+      "input_sha256": "SHA256",
+      "runtime_sha256": "SHA256",
+      "runner_sha256": "SHA256",
+      "timing_sha256": "SHA256",
+      "program": "Program",
+      "clock": "Clock",
+      "limits": "Limits",
+      "input_bytes": "Nat",
+      "creation_state": "Enum<not_entered|handle_observed|unconfirmed>",
+      "events": "Event[1..256]",
+      "stdout": "Capture",
+      "stderr": "Capture",
+      "disposition": "Enum<completed|deadline_timeout|guard_abort|creation_failed|unresolved>",
+      "reason": "Code",
+      "settlement": "Enum<settled|unconfirmed>",
+      "collection_policy": "CollectionPolicy"
+    },
+    "Program": {
+      "kind": "Enum<owned_q1_worker|controlled_helper>",
+      "source_sha256": "SHA256",
+      "command_sha256": "SHA256"
+    },
+    "Clock": {
+      "scope": "UUID",
+      "name": "Literal<perf_counter_ns>",
+      "implementation": "Text256",
+      "monotonic": "Bool",
+      "adjustable": "Bool",
+      "resolution_ns": "Nat"
+    },
+    "Limits": {
+      "work_ns": "PositiveNs",
+      "settlement_ns": "PositiveNs",
+      "max_waits": "Literal<64>",
+      "input_byte_cap": "Literal<262144>",
+      "stream_capture_byte_cap": "Literal<8192>",
+      "receipt_byte_cap": "Literal<65536>"
+    },
+    "CollectionPolicy": {
+      "kind": "Enum<work_only|owned_qualification_window>",
+      "basis_sha256": "SHA256"
+    },
+    "TimingRehearsal": {
+      "contract": "Contract",
+      "manifest_sha256": "SHA256",
+      "build_sha256": "BuildPins",
+      "runtime_sha256": "SHA256",
+      "largest_block": "LargestBlock",
+      "timeout": "TimeoutSummary",
+      "recovery": "RecoverySummary",
+      "journal_sha256": "JournalPins",
+      "development_admission": "Bool"
+    },
+    "ArmClock": {
+      "arm": "Enum<routine|selective|immediate>",
+      "policy_ms": "DisplayInt",
+      "follow_up_ms": "DisplayInt",
+      "fits": "Bool"
+    },
+    "LargestBlock": {
+      "block": "Literal<q-useful_action>",
+      "arms": "ArmClock[3..3]",
+      "follow_ups": "DisplayInt",
+      "elapsed_ms": "DisplayInt",
+      "receipt_ms": "DisplayInt",
+      "disposition": "Enum<adjudicable|recoverable_gap|held>"
+    },
+    "TimeoutOutput": {
+      "status": "Literal<recoverable_gap>",
+      "settled": "TrueValue",
+      "reason": "Literal<local_subprocess_timeout>",
+      "input_sha256": "SHA256",
+      "elapsed_ms": "DisplayInt",
+      "timeout_ms": "DisplayInt",
+      "test_delay_seconds": "DisplayInt",
+      "timing_receipt": "LocalTimingReceipt"
+    },
+    "TimeoutSummary": {
+      "attempt_id": "SHA256",
+      "receipt": "TimeoutOutput",
+      "settled_and_debited": "Bool"
+    },
+    "RecoverySummary": {
+      "attempt_id": "SHA256",
+      "same_attempt_and_wave": "Bool"
+    }
+  },
+  "stamp_variants": {
+    "known": {
+      "state": "Literal<known>",
+      "value": "OffsetNs"
+    },
+    "unknown": {
+      "state": "Literal<unknown>",
+      "reason": "Code"
+    },
+    "unavailable": {
+      "state": "Literal<unavailable>",
+      "reason": "Code"
+    },
+    "not_applicable": {
+      "state": "Literal<not_applicable>",
+      "reason": "Code"
+    }
+  },
+  "capture_variants": {
+    "complete": {
+      "state": "Literal<complete>",
+      "base64": "B64",
+      "bytes": "Nat",
+      "sha256": "SHA256"
+    },
+    "prefix": {
+      "state": "Literal<prefix>",
+      "base64": "B64",
+      "bytes": "Nat",
+      "sha256": "SHA256",
+      "reason": "Code"
+    },
+    "unavailable": {
+      "state": "Literal<unavailable>",
+      "reason": "Code"
+    }
+  },
+  "event_variants": {
+    "creation_started": {
+      "seq": "Seq",
+      "kind": "Literal<creation_started>",
+      "stamp": "Stamp"
+    },
+    "creation_finished": {
+      "seq": "Seq",
+      "kind": "Literal<creation_finished>",
+      "stamp": "Stamp",
+      "pid": "Nat"
+    },
+    "input_started": {
+      "seq": "Seq",
+      "kind": "Literal<input_started>",
+      "stamp": "Stamp"
+    },
+    "input_finished": {
+      "seq": "Seq",
+      "kind": "Literal<input_finished>",
+      "stamp": "Stamp",
+      "bytes": "Nat"
+    },
+    "wait_started": {
+      "seq": "Seq",
+      "kind": "Literal<wait_started>",
+      "stamp": "Stamp",
+      "phase": "Enum<work|cleanup>",
+      "allowance_ns": "PositiveNs"
+    },
+    "wait_finished": {
+      "seq": "Seq",
+      "kind": "Literal<wait_finished>",
+      "stamp": "Stamp",
+      "outcome": "Enum<completed|timer_expired|error>",
+      "reason": "Code"
+    },
+    "deadline_observed": {
+      "seq": "Seq",
+      "kind": "Literal<deadline_observed>",
+      "stamp": "Stamp",
+      "process_alive": "Bool"
+    },
+    "cancel_requested": {
+      "seq": "Seq",
+      "kind": "Literal<cancel_requested>",
+      "stamp": "Stamp",
+      "trigger": "Enum<deadline|guard>",
+      "reason": "Code"
+    },
+    "exit_observed": {
+      "seq": "Seq",
+      "kind": "Literal<exit_observed>",
+      "stamp": "Stamp",
+      "returncode": "ReturnCode"
+    },
+    "reaped": {
+      "seq": "Seq",
+      "kind": "Literal<reaped>",
+      "stamp": "Stamp"
+    },
+    "streams_closed": {
+      "seq": "Seq",
+      "kind": "Literal<streams_closed>",
+      "stamp": "Stamp"
+    },
+    "guard": {
+      "seq": "Seq",
+      "kind": "Literal<guard>",
+      "stamp": "Stamp",
+      "reason": "Code"
+    },
+    "finished": {
+      "seq": "Seq",
+      "kind": "Literal<finished>",
+      "stamp": "Stamp"
+    }
+  },
+  "constraints": {
+    "decode": [
+      "All objects/variants closed. No duplicate fields, JSON floats, null missingness, coercion, unknown contract/version or silent legacy fallback.",
+      "Receipt <=65536 received UTF-8 bytes; nesting <=12, total JSON values <=4096. Enforce before unbounded allocation; preserve original bytes.",
+      "Capture decoded length and hash match exact captured bytes. Prefix means only retained prefix, never total produced output or EOF. Complete requires observed EOF.",
+      "Limits fixed as declared; accepted capture bounds are not proof of OS memory/disk quotas or total process-output bounds."
+    ],
+    "identity": [
+      "attempt_id is the existing q1 pilot opaque SHA256 identity, not a newly invented scientific unit. stage/input match the exact dispatched request including any declared test delay.",
+      "program.source_sha256 and command_sha256 match the explicitly trusted program and canonical argv. Never run a command selected from a receipt.",
+      "runtime_sha256 preserves the existing runtime identity algorithm; source pins bind the actual runner/timing implementation. If helper is factored, preserve hash semantics.",
+      "One execution_id and one clock scope per callback. Native retry prevention comes from the existing coordinator/journal; no new global deduplication store.",
+      "Collection basis is the hash of the catalogued canonical policy definition. The new rehearsal expects owned_qualification_window; this consistency check is not proof of historical authority or actual whole-window enforcement. The caller/outer qualification receipt must establish those separately."
+    ],
+    "clock": [
+      "First profile requires perf_counter_ns with reported monotonic=true, adjustable=false and 0<resolution_ns<=1000. Cap is an operational support limit, not elapsed tolerance or an accuracy theorem.",
+      "resolution_ns is ceil(10^9 * reported resolution seconds), evaluated using its exact float ratio; no down-rounding.",
+      "Known offsets are relative to the sample immediately before creation entry; that origin is 0. Raw negative/regressing values remain representable evidence but fail timing qualification.",
+      "A qualified sequence has known, nonnegative, nondecreasing samples and one clock scope. A changed/unknown counter holds timing; no epoch comparison across restarts.",
+      "Clock property metadata alone does not certify the runtime; actual tests and pinned platform support are required."
+    ],
+    "events": [
+      "seq is contiguous from 0; creation_started/creation_finished/input_started/input_finished/deadline_observed/cancel_requested/exit_observed/reaped/streams_closed each at most one; finished exactly once last.",
+      "At most one Popen entry, one actual input send, 64 communication waits and one cancellation request. Waits pair in order and never overlap; no resend after an early timeout.",
+      "Creation precedes one input-send attempt on the owned handle. A work wait may encompass input and output; a known input_finished can interleave that wait. It proves only completed local writing, never child reading/comprehension. PID is descriptive; never cancel/reconnect by a reused PID.",
+      "deadline_observed requires known stamp >=work_ns and records observed process_alive. An internal wait timer expiry alone is not this event.",
+      "Deadline-triggered cancellation requires deadline_observed. Guard-triggered early cancellation records its separate reason and never becomes deadline_timeout.",
+      "exit_observed retains actual return code. reaped follows exit_observed; streams_closed means bounded collection resources actually closed. Cancellation does not establish either.",
+      "Reserve trace capacity for guards/cancellation/settlement/finish. Trace exhaustion holds; never truncate it into a complete qualified history."
+    ],
+    "deadlines": [
+      "work_ns is min(caller allowance converted downward to integer ns, optional explicit slow-test limit). No extension on repeated waits. simulate<=60000000000; other stages<=120000000000.",
+      "settlement_ns is an absolute offset cap from the same origin, <=120000000000 and >=work_ns. Cleanup is additionally limited by existing caller/wave/receipt authority; this field grants none.",
+      "A wait has allowance<=remaining qualified phase budget. Convert ns to float seconds without rounding upward beyond the remaining allowance.",
+      "Process creation may not be interruptible. If it returns beyond the deadline, do not send work; record creation overshoot, request owned cleanup and hold admission.",
+      "If a work wait expires before the qualified deadline, continue only on the existing process with remaining allowance. No busy spin: use bounded blocking waits/backoff within remaining budget; 64-wait cap aborts under its own reason.",
+      "If work/output completes beyond work_ns, retain late evidence and withhold on-time success. Compare known work-completion offset to work_ns, not rounded milliseconds.",
+      "No unbounded context-manager exit/wait/communicate in cleanup. If a deadline, pipe or cleanup cannot be qualified, preserve uncertainty and hold.",
+      "CollectionContext is explicitly injected trusted context, not data loaded from receipt: basis_sha256 SHA256 and remaining_ns()->int live callback. Its basis matches the receipt and expected qualification context.",
+      "Without CollectionContext, collection_policy=work_only and settlement_ns=work_ns; there is no implicit extra cleanup grant. With context, settlement_ns=min(120000000000, initial remaining_ns). If this is below work_ns, hold before creation.",
+      "Recheck live collection remaining before blocking/cancellation/cleanup; use the smaller remaining bound. A later larger allowance cannot extend the frozen cap. Missing/broken authority/context holds.",
+      "rehearse creates one explicitly bounded owned-qualification collection context for its approved900-second test window, shared by its LocalRunner instances. This additional local bound neither replaces nor extends existing scheduler/UTC permissions.",
+      "Input writing and output collection must not block deadline observation indefinitely. Observe their completions on the controller clock; a background operation completing is recorded when observed, not backdated. Failed/unclosed I/O stays unconfirmed.",
+      "The rehearse caller wraps its runner callbacks with one shared qualification-window counter: reserve at most256 potential child entries before invoking the driver; abort before callback when exhausted. Preflight-without-child can conservatively consume a reservation. Waits/reconciliation do not acquire new entries. This is a bounded test controller in pilot.py, not a new scientific debit or durable admission engine."
+    ],
+    "derivation": [
+      "not_entered requires no creation_started. handle_observed requires creation_finished. Entry without qualified returned-handle evidence is unconfirmed; a Popen exception alone is not proof no child/effect.",
+      "settled iff trusted evidence proves no process entry, or child exit/reap and collection-resource closure. Otherwise unconfirmed. This attests only the owned child/resources, never descendants.",
+      "deadline_timeout requires a qualified deadline_observed with process_alive=true, and no earlier qualified completion. A race after that observation does not prove cancellation caused exit.",
+      "completed requires a reaped child and complete stream captures. A valid body received late maps to recoverable_gap/local_result_late, not an on-time ok.",
+      "deadline_timeout plus settled maps to recoverable_gap/local_subprocess_timeout/settled=true. Unknown cleanup maps to unconfirmed, never settled by assumption.",
+      "Timing/creation/clock uncertainty forces unconfirmed qualification even if a separately known child settlement can be retained. Wrapper settled=true only when the receipt establishes it.",
+      "Legacy elapsed_ms=ceil(known final nonnegative offset/10^6), timeout_ms=floor(work_ns/10^6); unknown elapsed is legacy null and cannot pass arithmetic. All qualification first validates the new receipt.",
+      "Derived status/settlement cannot be trusted as independent observations; cold verification reconstructs them from qualified trace, exact captures, identity and component evidence.",
+      "On-time q1 success additionally requires final finished offset<=work_ns, not only a completed work wait. Keep existing caller wall-clock checks as well.",
+      "Terminal reasons must match an admitted pair to qualify this profile. Other descriptive Code values remain retainable evidence but hold qualification; they do not select new behavior.",
+      "The legacy settled boolean mirrors known receipt settlement only; false is absence of that assertion, not proof of an active process. Timing uncertainty may remain even with a known settled child."
+    ],
+    "recovery": [
+      "Persist completed output/timing via existing durable receipt/journal paths before acknowledging it. Lost reply reuses identical stored receipt and attempt, without calling LocalRunner again.",
+      "No final durable receipt means effects/timing stay unknown. A new process/clock cannot invent the old finish time, reattach by PID, or relaunch automatically.",
+      "Unknown versions and old receipts remain inspectable as legacy material, never promoted into new deadline qualification. No editing old hashes or reconstructing ns from old ms."
+    ]
+  },
+  "rehearsal_summary": {
+    "contract": {
+      "name": "crucis.q1_pilot.timing_rehearsal",
+      "version": "1.0.0"
+    },
+    "fields": [
+      "contract",
+      "manifest_sha256",
+      "build_sha256",
+      "runtime_sha256",
+      "largest_block",
+      "timeout",
+      "recovery",
+      "journal_sha256",
+      "development_admission"
+    ],
+    "unchanged_shape_basis": "Existing q1_pilot.pilot._timing return shape, plus explicit contract; all nested existing fields retained.",
+    "rules": [
+      "New summary requires new local receipt version on all relevant LocalRunner outputs; old versionless timing.json cannot grant new development admission.",
+      "Keep known-answer39, expected debit2, one original attempt/wave, reconciliation, original manifest/selection and current runtime/build checks.",
+      "Preserve policy120000ms, followup60000ms, block540000ms and receipt60000ms bounds. Also require corresponding exact qualified durations; legacy rounded displays cannot relax a gate.",
+      "Block/receipt journal wall-clock checks and regression holds remain; summing local durations cannot hide coordinator pauses or substitute for UTC authority/environment qualification.",
+      "Short50ms tests always fail development admission. Full timeout work_ns must be in [59000000000,60000000000], qualified deadline observed, settlement complete, final offset<=120000000000.",
+      "build_sha256 additionally includes timing.py. Existing policies/simulator/scientific results remain unchanged. New build needs fresh qualification; old run authority stays consumed.",
+      "Arm list covers all three distinct arms exactly once. Keep legacy integer display fields and new exact checks; no string/float coercion in the legacy fields.",
+      "The complete TimingRehearsal shape is emitted only with the structural evidence needed to derive its metrics. A held run may have only its journal/receipts and no complete summary; missing evidence never manufactures metrics.",
+      "Cold verifier computes the expected collection-policy fingerprint from the fixed profile, not from the receipt itself. Actual whole-window enforcement/authority needs its outer qualification evidence; the summary alone does not prove it."
+    ]
+  },
+  "owned_T00": {
+    "modify": [
+      {
+        "path": "crucis_causal/q1_pilot/runner.py",
+        "scope": "Keep callable and request semantics; explicit deadline, owned process, bounded capture and versioned timing receipt."
+      },
+      {
+        "path": "crucis_causal/q1_pilot/pilot.py",
+        "scope": "New summary dispatch and cold timing assessment; include timing.py in build identity; preserve scientific/policy/scheduler and all envelope checks."
+      },
+      {
+        "path": "tests/test_audit_q1_pilot_integration.py",
+        "scope": "Strengthen version/deadline/settlement checks; retain 39 answers, two debits, same attempt/wave and short-rehearsal admission rejection."
+      }
+    ],
+    "add": [
+      {
+        "path": "crucis_causal/q1_pilot/timing.py",
+        "scope": "Narrow local receipt codec/clock/deadline helpers; pure assessment and runtime identity helper; no coordinator or authority engine."
+      },
+      {
+        "path": "tests/test_audit_q1_pilot_timing.py",
+        "scope": "Controlled-clock/handle, codec, boundary and fault tests."
+      },
+      {
+        "path": "tests/test_audit_q1_pilot_timing_process.py",
+        "scope": "Real bounded owned-child fixtures; never Copilot Main or provider."
+      }
+    ],
+    "documentation": [
+      "crucis_causal/docs/q1-local-timing-implemented-scope.md"
+    ],
+    "prohibited": [
+      "crucis_causal/q1_pilot/scheduler.py",
+      "crucis_causal/q1_pilot/policies.py",
+      "crucis_causal/q1_pilot/manifest.py",
+      "crucis_causal/q1_pilot/evidence.py",
+      "crucis_causal/q1_pilot/worker.py",
+      "crucis_causal/q1_pilot/__main__.py",
+      ".commit-policy.json",
+      "tools/hooks",
+      "tools/commit_gate.py",
+      "tests/run_tests.py",
+      "crucis_causal/execution/catalog.json",
+      "crucis_causal/experiments/catalog.json",
+      "crucis_causal/measurement/catalog.json"
+    ]
+  },
+  "fixtures": {
+    "clock_groups": [
+      {
+        "id": "TF01",
+        "cases": "47/49/50/51 ms deadline boundaries and equality; no padded receipt"
+      },
+      {
+        "id": "TF02",
+        "cases": "Early wake then existing wait; 64/65 wait bounds; no second launch/input/debit"
+      },
+      {
+        "id": "TF03",
+        "cases": "Exit before/equal/after deadline and exit/cancel race"
+      },
+      {
+        "id": "TF04",
+        "cases": "Coarse/adjustable/unknown/regressing/changing clock and lost timestamp"
+      },
+      {
+        "id": "TF05",
+        "cases": "Kill failure, unknown exit/reap, open pipes, exhausted cleanup, process-creation overshoot; blocked input write and unobserved writer completion"
+      },
+      {
+        "id": "TF06",
+        "cases": "Duplicate/missing fields, unknown versions, >byte/value/depth caps, bad b64/hash/length/identity/program"
+      },
+      {
+        "id": "TF07",
+        "cases": "Changed attempt/input/build/runtime, prefix mistaken for complete, false settled/deadline flags"
+      },
+      {
+        "id": "TF08",
+        "cases": "Lost durable reply versus missing final receipt, new clock scope, no automatic relaunch"
+      }
+    ],
+    "real_process_cases": [
+      {
+        "id": "TP01",
+        "program": "controlled helper reads all stdin then emits immediate bounded JSON",
+        "work_ns": "2000000000",
+        "expected": "Actual completion/exit/closure; no forced deadline inference",
+        "input": "Exactly262144bytes: ASCII double quote, 262142 ASCII a bytes, ASCII double quote; public controlled bytes, no sampled data."
+      },
+      {
+        "id": "TP02",
+        "program": "controlled helper sleeps3seconds before reading stdin/output",
+        "work_ns": "50000000",
+        "expected": "Observed qualified deadline/owned cancellation/exit/settlement; short-only qualification Input backpressure must not suppress deadline observation; retain partial/unknown write evidence.",
+        "input": "Exactly262144bytes: ASCII double quote, 262142 ASCII a bytes, ASCII double quote; public controlled bytes, no sampled data."
+      },
+      {
+        "id": "TP03",
+        "program": "controlled helper emits exactly8193 stdout bytes then exits",
+        "work_ns": "2000000000",
+        "expected": "Retained bounded prefix/output-limit hold; no full-output or deadline claim"
+      },
+      {
+        "id": "TP04",
+        "program": "controlled helper emits malformed JSON then exits",
+        "work_ns": "2000000000",
+        "expected": "Known process settlement and rejected response, not native scientific error"
+      }
+    ],
+    "real_process_caps": {
+      "launches": "4",
+      "collection_window_seconds": "30",
+      "paid_requests": "0",
+      "automatic_retries": "0",
+      "streams_captured_per_child": "2",
+      "captured_bytes_per_stream": "8192"
+    },
+    "full_duration": {
+      "id": "TQ01",
+      "program": "Existing owned q1 pilot rehearse with original14 qualification blocks, timeout and recovery branches",
+      "timeout_seconds": "60",
+      "max_launches": "256",
+      "window_seconds": "900",
+      "automatic_retries": "0",
+      "paid_requests": "0",
+      "authorization": "Only after explicit T00 bounded build/test go; never a development-wave command."
+    },
+    "PCG_vectors": [
+      {
+        "url": "https://raw.githubusercontent.com/numpy/numpy/v2.3.5/numpy/random/tests/data/pcg64-testset-1.csv",
+        "bytes": 23839,
+        "sha256": "c41d340e99271944d30b10ebf4be9a368f47b3eb1fcc431b5124b8b75d534df1",
+        "seed_hex": "0xdeadbeaf",
+        "words": 1000,
+        "first_four_words_hex": [
+          "0x60d24054e17a0698",
+          "0xd5e79d89856e4f12",
+          "0xd254972fe64bd782",
+          "0xf1e3072a53c72571"
+        ]
+      },
+      {
+        "url": "https://raw.githubusercontent.com/numpy/numpy/v2.3.5/numpy/random/tests/data/pcg64-testset-2.csv",
+        "bytes": 23845,
+        "sha256": "3537734cabc6d94eff5b253f228414b4ccd4de412f0c7dfd0a09d1e95ce14e4c",
+        "seed_hex": "0x0",
+        "words": 1000,
+        "first_four_words_hex": [
+          "0xa30febcfd9c2825f",
+          "0x4510bdf882d9d721",
+          "0xa7d3da94ecde8b8",
+          "0x43b27b61342f01d"
+        ]
+      },
+      {
+        "url": "https://raw.githubusercontent.com/numpy/numpy/v2.3.5/numpy/random/tests/test_direct.py",
+        "bytes": 19919,
+        "sha256": "fae816d1ca6e6211521950ed01ba44cbfb8593e706d09285a4fa50303c85261e"
+      }
+    ],
+    "continuous_full_size": [
+      {
+        "id": "CF01",
+        "public_seed_hex": "0xdeadbeaf",
+        "seed_encoding": "32-byte zero-padded unsigned big endian",
+        "role": "Fixed full-size test realization, not study seed assignment"
+      },
+      {
+        "id": "CF02",
+        "public_seed_hex": "0x0",
+        "seed_encoding": "32 zero bytes",
+        "role": "Fixed full-size test realization, not study seed assignment"
+      }
+    ],
+    "continuous_controls": [
+      {
+        "id": "CF03",
+        "role": "Deliberate tape/cell boundary controls, no claimed PCG stream",
+        "cases": "Stage64 success; negative/exact boundaries; forced128/256 refinement; at-cap hold; full-size duplicate-value rows; no valid tape-derivation facet by assumption."
+      },
+      {
+        "id": "CF04",
+        "role": "Single-fault variants",
+        "cases": "One bit/word/order/cell/CSV/pin/source/domain/role/version/resource counter at a time; expected reject/hold fixed before execution."
+      },
+      {
+        "id": "CF05",
+        "role": "Recovery variants",
+        "cases": "Interrupted capture/validation/publication, competing receipts, all10 slots accounted,8 releases/2 holds,6 assessable pairs and later dispute."
+      }
+    ],
+    "fixture_policy": [
+      "No fixture is executed or new random bits produced by this catalog. Public CSV vectors were read/hash-pinned only; do not import/execute upstream Python.",
+      "First1000 PCG words for each seed are independently published known answers. Full20000-word tape conformity uses independently invoked pinned trusted PCG64, not a claim of independent RNG algorithm validation.",
+      "NumPy v2.3.5 is vector provenance, not a forced dependency upgrade or a claim that that version supports Python3.10. Pin actual compatible implementation/environment and pass KATs in each supported package environment.",
+      "Before future build fixture use, vendor the pinned upstream data with attribution/third-party notices as required. No changing expected vectors to match new output.",
+      "Only CF01/CF02 are base full-size seeded numerical fixtures. All repeated computations/replays stay those fixture identities and are counted. At most64 full tape derivations and128 full-file checks per test/gate run; failures hold, no search for a passing seed.",
+      "Expected full cell output is derived by the independently specified checker; no golden CSV hash is claimed before construction. If no complete positive fixture qualifies, preserve holds and stop that gate pending explicit versioned review.",
+      "All fixtures carry test_fixture scope; prohibit native launch and development/benchmark membership. Correct fixture publication demonstrates mechanics only.",
+      "Hand-constructed tapes may test numerical facets but cannot pass PCG derivation by a mock or fabricated certificate. No fixture seed reaches sealed stores or native payloads.",
+      "No production development input is included in build fixture authority; that requires a separate case/frame/seed assignment and execution grant.",
+      "Recomputation under a new producer_run must reproduce tape/CSV data bytes for the same intent. CellTable and ProducerCertificate bind execution identity and may have different bytes. Lost publication acknowledgement reconciles original package/command bytes, never a substituted recomputation."
+    ]
+  },
+  "authorization": {
+    "current": "design only",
+    "runtime_implemented": false,
+    "fixtures_executed": false,
+    "scientific_inputs_generated": false,
+    "native_or_provider_runs": false
+  },
+  "validation_boundary": "Field tables and future acceptance expectations only; this catalog is not a registered runtime codec or evidence that T00/RC1-RC5 passes.",
+  "interfaces": {
+    "preserved": "LocalRunner.__call__(stage,payload,timeout_seconds); existing scientific/coordinator/registry interfaces unchanged.",
+    "constructor": "LocalRunner(*,slow_step=None,timeout_limit=None,collection_context=None)",
+    "trusted_context": "CollectionContext(basis_sha256:SHA256,remaining_ns:Callable[[],int]); basis identifies the declared policy, not an authority or process owner. Injected only by trusted caller.",
+    "pure_decode": "decode_timing_receipt(raw:bytes)->LocalTimingReceipt; ValueError for malformed/unsupported input, retaining source bytes separately.",
+    "pure_verification": "verify_timing_receipt(receipt,*,expected_attempt_id,expected_stage,expected_input_sha256,expected_runtime_sha256,expected_build,expected_program,expected_collection_basis)->TimingAssessment",
+    "assessment": "Closed {integrity:verified|rejected|unresolved, deadline:reached|not_reached|unresolved, on_time:yes|no|unresolved, settlement:settled|unconfirmed, reasons:Code[1..64]}; evidence assessment, never execution permission.",
+    "loading": "Registries choose exact trusted code. No dynamic plugin/import, no global clock or version switching."
+  },
+  "collection_policy_fingerprints": {
+    "work_only": {
+      "definition": {
+        "name": "crucis.q1_pilot.work_only_collection",
+        "version": "1.0.0"
+      },
+      "sha256": "d80d9c0430cc816c5ec4ea2b794bd105d28aa461fc1896891fd0a71fe35c8625"
+    },
+    "owned_qualification_window": {
+      "definition": {
+        "name": "crucis.q1_pilot.owned_qualification_collection",
+        "version": "1.0.0",
+        "window_ns": "900000000000",
+        "max_launches": "256",
+        "automatic_retries": "0",
+        "provider_requests": "0"
+      },
+      "sha256": "85841f3675b30c6638b2c5938bcae4c043afac6f79dc13622a23b3be10fca792"
+    }
+  },
+  "record_contracts": {
+    "LocalTimingReceipt": {
+      "name": "crucis.q1_pilot.local_deadline_receipt",
+      "version": "1.0.0"
+    },
+    "TimingRehearsal": {
+      "name": "crucis.q1_pilot.timing_rehearsal",
+      "version": "1.0.0"
+    }
+  },
+  "admitted_terminal_reasons": {
+    "completed": [
+      "completed",
+      "result_late",
+      "subprocess_error",
+      "invalid_response"
+    ],
+    "deadline_timeout": [
+      "deadline_reached"
+    ],
+    "guard_abort": [
+      "input_limit",
+      "output_limit",
+      "wait_limit",
+      "trace_limit",
+      "clock_unqualified",
+      "clock_regression",
+      "collection_exhausted",
+      "creation_overshoot"
+    ],
+    "creation_failed": [
+      "creation_error"
+    ],
+    "unresolved": [
+      "creation_unconfirmed",
+      "cleanup_unconfirmed",
+      "clock_unavailable",
+      "clock_changed",
+      "timestamp_unavailable",
+      "receipt_unavailable",
+      "authority_unavailable"
+    ]
+  }
+}
