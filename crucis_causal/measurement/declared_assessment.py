@@ -54,6 +54,7 @@ class ProcedureContext:
     reference_policy: dict | None = None
     product: dict | None = None
     plan: dict | None = None
+    record_codec: object = records
 
 
 @dataclass(frozen=True, slots=True)
@@ -122,7 +123,7 @@ def _context(context):
         _record(ref, context.read)
     for ref in context.implementations: records.artifact(ref, context.read)
     comparison = records.typed(context.comparison, 'Comparison', context.read)
-    if context.plan is not None and records.typed(context.plan, 'Plan', context.read)['comparison'] != context.comparison:
+    if context.plan is not None and getattr(context,'record_codec',records).typed(context.plan, 'Plan', context.read)['comparison'] != context.comparison:
         raise ExecutionError('crucis.procedure_plan_comparison_mismatch')
     return comparison
 
@@ -190,7 +191,7 @@ def _attempt_comparison(native, comparison, read):
 
 
 def _native_plan(native, context):
-    if context.plan is not None and native['attempt'] != records.typed(context.plan, 'Plan', context.read)['native']['attempt']:
+    if context.plan is not None and native['attempt'] != getattr(context,'record_codec',records).typed(context.plan, 'Plan', context.read)['native']['attempt']:
         raise ExecutionError('crucis.native_plan_attempt_mismatch')
 
 
@@ -400,11 +401,11 @@ def _basis(basis, context):
     # Generic external-source proof profiles can be registered later; native
     # generated text does not authenticate itself by entering a document store.
     for premise in value['admitted_premises']:
-        records.loads('AnalyticRecord', records.artifact(premise, context.read))
+        getattr(context,'record_codec',records).loads('AnalyticRecord', records.artifact(premise, context.read))
     if value['admitted_premises'] and not (value['ingress_observations'] or value['delivery_observations']):
         raise ExecutionError('crucis.received_premise_evidence_missing')
     if context.plan is None: raise ExecutionError('crucis.evidence_plan_binding_required')
-    plan = records.typed(context.plan, 'Plan', context.read)
+    plan = getattr(context,'record_codec',records).typed(context.plan, 'Plan', context.read)
     if plan['comparison'] != context.comparison: raise ExecutionError('crucis.evidence_comparison_mismatch')
     from crucis_causal.execution.scientific import match_run
     match = match_run(plan['scientific']['run'], plan['native']['request'], plan['native']['attempt'], plan['native']['handoff'], records.resolver_for(context.read))

@@ -31,8 +31,8 @@ class FixedClock:
 
 
 class Environment:
-    def __init__(self, root, *, transport_factory=None):
-        self.x = x = case.bind_stage(case.build())
+    def __init__(self, root, *, transport_factory=None, case_value=None):
+        self.x = x = case.bind_stage(case.build()) if case_value is None else case_value
         self.pin = implementation(Path(stage_broker.__file__).read_bytes())
         x.all_views[self.pin.source_view.package_id] = self.pin.source_view
         self.accessor_pin = implementation(Path(inspect.getsourcefile(Memory)).read_bytes())
@@ -73,7 +73,10 @@ class Environment:
             ({'resource': contract('s3.fixture_work'), 'unit': contract('fixture_unit'), 'quantity': number('1'),
                 'aggregation': contract('s3.aggregation.replace_then_disjoint_members')},), contract('s3.owner.same_request_exact_replay'), '0')
         self.boundary = DriverBoundary(self.journal, self.jctx, ((self.owner, self.octx),))
-        channels = ScientificChannelRegistry(); channels.register(CHANNEL_POLICY, x.pin, DeclaredStageDocumentRule(x.pin))
+        profile = getattr(x, 'scalar_profile', None)
+        channels = ScientificChannelRegistry(record_codecs=() if profile is None else (profile.records,))
+        channels.register(CHANNEL_POLICY if profile is None else profile.policy, x.pin,
+            DeclaredStageDocumentRule(x.pin, profile=None if profile is None else profile.profile))
         self.memory = Memory(x.before)
         accessor = StageAccessor(self.accessor_pin, supplied_callable(self.memory.read), supplied_callable(self.memory.append), supplied_callable(self.memory.advance))
         self.receiver = StageReceiver(root / 'receiver.sqlite', x.before, x.schedule['bounds'], 'one_by_policy', accessor,

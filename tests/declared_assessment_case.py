@@ -28,11 +28,11 @@ def npy(matrix):
 
 
 class Fixture:
-    def __init__(self, *, matrix=None, order=None, capture='complete', modes=('direct_positive', 'closed_negative'), local=None, case_value=None, initial_ingress=True):
+    def __init__(self, *, matrix=None, order=None, capture='complete', modes=('direct_positive', 'closed_negative'), local=None, case_value=None, initial_ingress=True, scope_capture=None):
         # An explicitly supplied, already-bound logical execution preserves its
         # original case/condition/attempt identities across package controls.
         self.x = x = case_value if case_value is not None else case.bind_stage(case.build())
-        self.captured = scopes.capture(x)
+        self.captured = (scope_capture or scopes.capture)(x)
         x.all_views[self.captured.artifact_view.package_id] = self.captured.artifact_view
         self.pin = implementation(Path(assessment.__file__).read_bytes())
         self.add(self.pin.source_view)
@@ -95,9 +95,10 @@ class Fixture:
         return view
 
     def typed(self, shape, body):
-        records.validate(shape, body)
+        selected_records = getattr(self.x, 'record_codec', records)
+        selected_records.validate(shape, body)
         b = Builder('Synthetic exact ' + shape)
-        ref, store = typed_document(b, records.selected(shape), body)
+        ref, store = typed_document(b, selected_records.selected(shape), body)
         self.add(store)
         root = self.projection(b, [ref])
         v = self.add(case.frame3(b, root, tuple(self.x.all_views.values())))
@@ -137,7 +138,7 @@ class Fixture:
             audience=self.x.plan['recipients']['audience'], source={'producer': self.qualifier, 'implementation': self.pin.reference,
                 'basis': [self.x.handoff], 'basis_kind': 'derived'}, frontier=self.frontier,
             occurrence=identity(), checks=(self.x.handoff,), implementations=(self.pin.reference,), meanings=self.meanings,
-            plan=self.x.plan_ref)
+            plan=self.x.plan_ref, record_codec=getattr(self.x, 'record_codec', records))
         values.update(kwargs)
         return assessment.ProcedureContext(**values)
 

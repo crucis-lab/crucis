@@ -72,7 +72,7 @@ class StageBroker:
         return validity['scientific_plan'], validity['stage_binding']
 
     def _preflight_capture(self, plan_ref, stage_ref, context):
-        plan = records.typed(plan_ref, 'Plan', context)
+        plan = self.scientific_channels._plan_records(plan_ref, context).typed(plan_ref, 'Plan', context)
         stage = records.typed(stage_ref, 'StageBinding', context)
         before = decode_before(records.artifact(stage['before_state'], context))
         parts = plan['document'].get('condition_document')
@@ -119,7 +119,7 @@ class StageBroker:
     def execute(self, call):
         arguments = call.invocation
         if set(arguments) != {'plan', 'stage', 'original_command'}: raise ExecutionError('crucis.stage_broker_arguments')
-        plan = records.typed(arguments['plan'], 'Plan', call.context.read)
+        plan = self.scientific_channels._plan_records(arguments['plan'], call.context.read).typed(arguments['plan'], 'Plan', call.context.read)
         stage = records.typed(arguments['stage'], 'StageBinding', call.context.read)
         before = decode_before(records.artifact(stage['before_state'], call.context.read))
         parts = plan['document'].get('condition_document')

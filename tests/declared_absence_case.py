@@ -36,13 +36,13 @@ from crucis_causal.measurement import delivery_evidence as delivery
 
 
 class AbsenceFixture(Fixture):
-    def __init__(self):
-        super().__init__(); old=self.x; self.previous_information=copy.deepcopy(old.information)
+    def __init__(self, *, case_value=None):
+        super().__init__(case_value=case_value); old=self.x; self.previous_information=copy.deepcopy(old.information)
         writer,d,spec=DeclaredTrialTests.prepare_spec(SimpleNamespace(x=old),'B0')
         b=B1('Actual controlled neutral query; no curated record')
         query=capture_bytes(b,b'Discover relationships among the supplied neutral variables.',format_contract=c1('text'))
         schedule=copy.deepcopy(old.schedule); schedule['id']=identity(); schedule['document']={'disposition':'none_by_condition'}
-        schedule_artifact=capture_bytes(b,canonical(schedule),format_contract=records.selected('LaunchSchedule'))
+        schedule_artifact=capture_bytes(b,canonical(schedule),format_contract=getattr(old,'record_codec',records).selected('LaunchSchedule'))
         v=self.add(case.frame1(b,[query,schedule_artifact])); query=qualified(query,v.package_id); schedule_ref=qualified(schedule_artifact,v.package_id)
         writer.base=writer.base.with_view(parse2(v.source_bytes,case.L2)); writer.access=ReadAccess(frozenset(set(writer.access.packages)|{v.package_id}))
         with d.records.begin(d.author,d.clock) as tx:
@@ -85,6 +85,8 @@ class AbsenceFixture(Fixture):
         old.schedule=schedule; old.schedule_ref=schedule_ref
         old.registry=SuppliedRegistryContext(ExactDriverRegistry(),ExactDecisionRegistry(),PayloadRegistry())
         records.install(old.registry.payloads)
+        selected_records=getattr(old,'record_codec',records)
+        if selected_records is not records:selected_records.install(old.registry.payloads)
         old.read=lambda:api.PinnedReadContext(tuple(old.all_views.values()),api.supplied_read(old.all_views),old.registry,case.L)
         case.bind_stage(old,edit_plan=lambda p:p.update(document={'disposition':'none_by_condition'}))
         # The reusable protocol fixture's display condition is H1. Materialize
@@ -161,5 +163,6 @@ class AbsenceFixture(Fixture):
             'exclusions':[],'audience':x.plan['recipients']['audience'],'policy':self.basis_value['policy'],'ingress_observations':selected_ingress}
         ref=self.typed('EvidenceBasis',basis)
         context=SimpleNamespace(read=x.read(),plan=x.plan_ref,comparison=x.plan['comparison'],audience=x.plan['recipients']['audience'],
-            source=source,checks=tuple(checks) if qualify else (),frontier=front,product=None)
+            source=source,checks=tuple(checks) if qualify else (),frontier=front,product=None,
+            record_codec=getattr(x,'record_codec',records))
         return ref,basis,context

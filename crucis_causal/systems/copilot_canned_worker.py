@@ -90,6 +90,25 @@ def guard_new_host_request(accounting_holds):
 
 
 def validate_controlled_input(raw, case):
+    # Explicit opt-in wire guard only. Source/certificate/emission admission is
+    # host-side; no evaluator/model/seed helper enters this native-facing worker.
+    if case.get("input_profile") == "controlled-continuous-five-variable/v3":
+        from fractions import Fraction
+        import re
+        if (type(case.get("rows")) is not int or case["rows"] != 1000
+                or case.get("columns") != ["V1", "V2", "V3", "V4", "V5"]
+                or type(raw) is not bytes or len(raw) > 225015):
+            raise ProtocolHold("unqualified_continuous_case_profile")
+        rows = raw.split(b"\n")
+        if len(rows) != 1002 or rows[0] != b"V1,V2,V3,V4,V5" or rows[-1] != b"":
+            raise ProtocolHold("continuous_input_rows_or_header")
+        for line in rows[1:-1]:
+            cells = line.split(b",")
+            if len(cells) != 5 or any(re.fullmatch(rb"-?[0-9]\.[0-9]{40}5", v) is None for v in cells):
+                raise ProtocolHold("continuous_input_decimal_spelling")
+            if any(Fraction(v.decode("ascii")).denominator != 2**41 or abs(Fraction(v.decode("ascii"))) >= 5 for v in cells):
+                raise ProtocolHold("continuous_input_quantized_value")
+        return
     if (case.get("input_profile") != "controlled-binary-five-variable/v1"
             or type(case.get("rows")) is not int or not 1 <= case["rows"] <= 1000
             or case.get("columns") != ["V1", "V2", "V3", "V4", "V5"] or len(raw) > 65536):

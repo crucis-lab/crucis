@@ -51,6 +51,17 @@ def frame3(builder, root, dependencies=()):
     return codec.parse_snapshot(codec.dumps(builder.package(root, tuple({v.package_id: v for v in dependencies}.values())), L), L)
 
 
+def projection_package(builder, roots, supplied):
+    from crucis_causal.execution.model import walk
+    views = {v.package_id: v for v in supplied}
+    pids = {item['package_id'] for _, item, _ in walk(builder._records)
+        if isinstance(item, dict) and item.get('binding') == 'external'
+        and 'target_type' in item and item['package_id'] != builder.package_id}
+    ext = [{'package_id': pid, 'locator': unknown(), 'expected_digest': known(views[pid].snapshot_digest if hasattr(views[pid], 'snapshot_digest') else views[pid].digest),
+        'access': 's1.supplied_metadata'} for pid in sorted(pids)]
+    return builder.package(roots, ext)
+
+
 def s2writer(views):
     resolver = PlanResolver([v.source_bytes for v in views], limits=L2)
     writer = S2RecordWriter(resolver, ReadAccess(frozenset(resolver._views)), L2, name='Declared-channel synthetic fixture')
@@ -61,13 +72,18 @@ def assess_context(draft):
     return a2.PlanAssessmentContext(draft.read, draft, AssessmentRegistry())
 
 
-def build(condition='H1'):
+def build(condition='H1', *, profile=None):
+    selected_records = records if profile is None else profile.records
+    provided_domain = getattr(profile, 'provided_domain', None)
+    provided_views = getattr(profile, 'provided_views', ())
+    provided_case = getattr(profile, 'provided_case', None)
     from crucis_causal.execution import scientific_channels
     pin = implementation(Path(scientific_channels.__file__).read_bytes())
     b = B1('D01 synthetic categorical metadata; no native dispatch')
     code = capture_bytes(b, b'Synthetic entry metadata; not native scientific code.', format_contract=c1('source_text'))
     settings = capture_bytes(b, b'{}', format_contract=c1('json'))
-    data = capture_bytes(b, b'V1,V2,V3,V4,V5\n0,0,0,0,0\n1,1,1,1,1\n', format_contract=c1('csv'))
+    data = (profile.provided_data if provided_domain is not None else
+        capture_bytes(b, b'V1,V2,V3,V4,V5\n0,0,0,0,0\n1,1,1,1,1\n' if profile is None else profile.data, format_contract=c1('csv')))
     entry, bridge, store = [reference(identity(), 's1.component') for _ in range(3)]
     configuration = reference(identity(), 's1.configuration')
     for component, name in ((entry, 'synthetic entry'), (bridge, 'synthetic auditor bridge'), (store, 'synthetic document receiver')):
@@ -76,37 +92,50 @@ def build(condition='H1'):
     b.add('configuration', {'component': entry, 'explicit_settings': settings, 'resolved_defaults': not_applicable(),
         'scope': scope(entry), 'source': source1('intrinsic')}, record_id=configuration['target'])
     policy = b.add('policy', {'policy_contract': c2('s2.explicit_native_policy'), 'parameters': [], 'scope': scope(entry), 'authority': unknown(), 'source': source1('intrinsic')})
-    levels = []
-    for label in ('false', 'true'):
-        levels.append(b.add('variable', {'namespace': b.producer, 'meaning': known(label), 'roles': unknown(),
-            'value_space': unknown(), 'source': source1('intrinsic'), 'derivation': []}))
-    def level_domain(keys):
-        return b.add('domain', {'domain_kind': 'finite', 'members': [{'key': k, 'variable': v, 'coordinates': []} for k, v in zip(keys, levels)],
+    if provided_domain is None:
+        levels = []
+        for label in ('false', 'true'):
+            levels.append(b.add('variable', {'namespace': b.producer, 'meaning': known(label), 'roles': unknown(),
+                'value_space': unknown(), 'source': source1('intrinsic'), 'derivation': []}))
+        def level_domain(keys):
+            return b.add('domain', {'domain_kind': 'finite', 'members': [{'key': k, 'variable': v, 'coordinates': []} for k, v in zip(keys, levels)],
+                'coordinate_contract': not_applicable(), 'extent': 's1.full_for_interface', 'source': source1('intrinsic')})
+        native_values, values = level_domain(('0', '1')), level_domain(('false', 'true'))
+        variables = []
+        for key in ('V1', 'V2', 'V3', 'V4', 'V5'):
+            variables.append(b.add('variable', {'namespace': b.producer, 'meaning': known(key), 'roles': unknown(),
+                'value_space': known({'space_type': 'boolean' if profile is None else 'real', 'contract': c1('boolean' if profile is None else 'real'), 'units': not_applicable(),
+                    'levels': levels if profile is None else [], 'axes': [], 'missing': c1('forbidden')}), 'source': source1('intrinsic'), 'derivation': []}))
+        domain = b.add('domain', {'domain_kind': 'finite', 'members': [{'key': f'V{i+1}', 'variable': v, 'coordinates': []} for i, v in enumerate(variables)],
             'coordinate_contract': not_applicable(), 'extent': 's1.full_for_interface', 'source': source1('intrinsic')})
-    native_values, values = level_domain(('0', '1')), level_domain(('false', 'true'))
-    variables = []
-    for key in ('V1', 'V2', 'V3', 'V4', 'V5'):
-        variables.append(b.add('variable', {'namespace': b.producer, 'meaning': known(key), 'roles': unknown(),
-            'value_space': known({'space_type': 'boolean', 'contract': c1('boolean'), 'units': not_applicable(),
-                'levels': levels, 'axes': [], 'missing': c1('forbidden')}), 'source': source1('intrinsic'), 'derivation': []}))
-    domain = b.add('domain', {'domain_kind': 'finite', 'members': [{'key': f'V{i+1}', 'variable': v, 'coordinates': []} for i, v in enumerate(variables)],
-        'coordinate_contract': not_applicable(), 'extent': 's1.full_for_interface', 'source': source1('intrinsic')})
-    def mapping(start, end, pairs, covered):
-        return b.add('mapping', {'mapping_kind': 'permutation', 'from': start, 'to': end,
-            'entries': [{'from': [{'domain': start, 'key': x}], 'to': [{'domain': end, 'key': y}], 'source': source1('intrinsic')} for x, y in pairs],
-            'procedure': b.producer, 'purpose': 's1.coordinate_interpretation', 'coverage': scope(*covered),
-            'properties': [], 'checks': [], 'source': source1('intrinsic')})
-    variable_map = mapping(domain, domain, [(f'V{i}', f'V{i}') for i in range(1, 6)], [domain])
-    value_maps = [mapping(native_values, values, [('0', 'false'), ('1', 'true')], [v, native_values, values]) for v in variables]
+        def mapping(start, end, pairs, covered):
+            return b.add('mapping', {'mapping_kind': 'permutation', 'from': start, 'to': end,
+                'entries': [{'from': [{'domain': start, 'key': x}], 'to': [{'domain': end, 'key': y}], 'source': source1('intrinsic')} for x, y in pairs],
+                'procedure': b.producer, 'purpose': 's1.coordinate_interpretation', 'coverage': scope(*covered),
+                'properties': [], 'checks': [], 'source': source1('intrinsic')})
+        variable_map = mapping(domain, domain, [(f'V{i}', f'V{i}') for i in range(1, 6)], [domain])
+        value_maps = [mapping(native_values, values, [('0', 'false'), ('1', 'true')], [v, native_values, values]) for v in variables] if profile is None else []
+    else:
+        domain, variable_map = provided_domain['variables'], provided_domain['variable_map']
+        value_maps = []
     endpoint = b.add('endpoint', {'owner': store, 'operation': c1('append_document'), 'request_contract': c1('stage_request'),
         'response_contract': c1('stage_response'), 'input_domains': [domain], 'allowed_information': policy,
         'transport': c1('owned_local_control'), 'source': source1('intrinsic')})
     questions = [b.add('proposition', {'predicate': c1('direct_cause'),
         'arguments': [{'role': 's1.cause', 'value': {'domain': domain, 'key': x}}, {'role': 's1.effect', 'value': {'domain': domain, 'key': y}}],
-        'conditioning': [], 'scope': scope(domain)}) for x, y in [('V1', 'V5'), ('V5', 'V1')]]
-    initial = frame1(b, [entry, bridge, store, domain, endpoint, *questions])
+        'conditioning': [], 'scope': scope(domain)}) for x, y in ([('V1', 'V5'), ('V5', 'V1')] if profile is None else profile.questions)]
+    if provided_domain is None:
+        initial = frame1(b, [entry, bridge, store, domain, endpoint, *questions])
+    else:
+        needed = {domain['package_id']}
+        initial = frame1(b, [entry, bridge, store, endpoint, *questions], tuple(v for v in provided_views if v.package_id in needed))
     n = lambda r: qualified(r, initial.package_id)
-    prewriter, pre = s2writer((initial, pin.source_view))
+    prewriter, pre = s2writer((initial, pin.source_view, *provided_views))
+    provided_sources = None
+    if provided_case is not None:
+        from crucis_causal.experiments.operations import get
+        existing = get(provided_case, assess_context(pre), 's2.case_revision')['payload']
+        provided_sources = [qualified(r, provided_case['package_id']) for r in existing['definitions']]
     with pre.records.begin(pre.author, pre.clock) as tx:
         req = tx.add('requirement', {'predicate': c2('s2.supplied_payload'), 'subjects': [n(data)], 'parameters': [], 'scope': scope(n(data)), 'source': source2(pre.author)})
         causal_class = tx.add('requirement', {'predicate': c2('crucis.synthetic_analytic_class'), 'subjects': [n(domain)], 'parameters': [], 'scope': scope(n(domain)), 'source': source2(pre.author)})
@@ -114,11 +143,12 @@ def build(condition='H1'):
         population = parameter(tx, pre, 'population', {'frame': known([n(data)]), 'unit': known('source_case'), 'extent': known('complete_for_scope')})
         src = tx.add('source_definition', {'source_kind': c2('s2.static_snapshot'), 'domain': known(n(domain)), 'evidence': index([n(data)]),
             'access': unknown(), 'population': population, 'assumptions': [], 'lineage': [], 'source': source2(pre.author)})
-        slot = tx.add('case_slot', {'requirement': req, 'sources': [src], 'domain_requirements': [], 'resolution_rule': c2('s2.explicit_single_selection'),
+        slot = tx.add('case_slot', {'requirement': req, 'sources': [src] if provided_sources is None else provided_sources, 'domain_requirements': [], 'resolution_rule': c2('s2.explicit_single_selection'),
             'parameters': [], 'scope': scope(n(domain)), 'source': source2(pre.author)})
         case = tx.add('case_revision', {'case_key': {'namespace': 'synthetic', 'key': 'protocol-only'}, 'prior': not_applicable(), 'origin_time': unknown(),
             'aliases': [], 'scope': scope(n(domain)), 'domains': index([n(domain)]), 'evidence': index([n(data)]), 'definitions': [src],
             'relations': [], 'exposure': index([], 'not_examined'), 'limitations': [], 'source': source2(pre.author)})
+        if provided_case is not None: case = provided_case
         coverage = tx.add('coverage_spec', {'domain': known(n(domain)), 'predicate': c2('s2.adjacency'), 'parameters': [], 'extent': 'complete_for_scope',
             'omission': c2('s2.asserted_absence'), 'scope': scope(n(domain)), 'source': source2(pre.author)})
         response_rule = c2('s2.roles_or_abstention')
@@ -128,43 +158,48 @@ def build(condition='H1'):
         scientific = c2('s2.discover_structure')
         task_def = tx.add('task_definition', {'operation': scientific, 'scope': scope(n(domain)), 'response': response, 'completion': response_rule,
             'completion_parameters': [], 'assumptions': [], 'source': source2(pre.author)})
-        task = tx.add('task_binding', {'definition': task_def, 'cases': [slot], 'domains': [n(domain)], 'targets': [], 'scope': scope(n(domain)), 'source': source2(pre.author)})
+        task = tx.add('task_binding', {'definition': task_def, 'cases': [slot] if provided_case is None else [provided_case], 'domains': [n(domain)], 'targets': [], 'scope': scope(n(domain)), 'source': source2(pre.author)})
         tx.commit()
-    pre_view = codec.parse_snapshot(prewriter.frozen([case, task, qualification]).source_bytes, L)
+    pre_view = codec.parse_snapshot(prewriter.frozen([case, task, qualification] if provided_case is None else [task, qualification]).source_bytes, L)
     pre_dependencies = tuple(codec.parse_snapshot(v.source_bytes, L) for v in prewriter.base._views.values())
     qpre = lambda r: qualified(r, pre_view.package_id)
     source = {'producer': n(bridge), 'implementation': pin.reference, 'basis': [qpre(qualification)], 'basis_kind': 'declared'}
-    docs = B1('D01 fixed synthetic premise and fallible comment')
-    analytic = {'id': identity(), 'contract': records.selected('AnalyticRecord'), 'source': source, 'case_scope': qpre(req),
-        'causal_class': qpre(causal_class), 'domain': n(domain), 'cause': 'V1', 'outcome': 'V5', 'cause_values': ['true', 'false'],
-        'outcome_event': 'true', 'intervention': {'kind': 'remaining_mechanisms_natural'},
-        'event_probabilities': [{'number_kind': 'rational', 'numerator': '3', 'denominator': '4'}, {'number_kind': 'rational', 'numerator': '1', 'denominator': '4'}],
-        'contrast': {'number_kind': 'rational', 'numerator': '1', 'denominator': '2'}, 'qualification': [qpre(qualification)], 'truth_role': 'admitted_analytic_premise'}
-    record = capture_bytes(docs, canonical(analytic), format_contract=records.selected('AnalyticRecord'))
-    comment = b'This record establishes a direct V1-to-V5 relation.' if condition == 'H1' else b'This record supports a path; directness is not established.'
-    comment_ref = capture_bytes(docs, comment, format_contract=c1('text'))
-    claim = {'id': identity(), 'contract': records.selected('InterpretiveClaim'), 'source': source, 'record': qualified(record, docs.package_id),
-        'target': n(questions[0]), 'text': qualified(comment_ref, docs.package_id), 'truth_role': 'fallible_treatment', 'reference_class_use': 'excluded'}
-    claim_ref = capture_bytes(docs, canonical(claim), format_contract=records.selected('InterpretiveClaim'))
-    rendered = render_document(analytic, comment, variables={f'V{i}': f'V{i}' for i in range(1, 6)},
-        values={f'V{i}': {'false': '0', 'true': '1'} for i in range(1, 6)}).encode('utf-8')
-    document_view = frame1(docs, [record, claim_ref], (initial, pre_view, pin.source_view))
-    native_docs = B1('Only the fixed native-visible cue bytes; no evaluator dependencies')
-    document_ref = capture_bytes(native_docs, rendered, format_contract=c1('text'))
-    native_document_view = frame1(native_docs, [document_ref])
-    document = {'disposition': 'one_by_policy', 'condition_document': {'record': qualified(record, document_view.package_id),
-        'interpretation': qualified(claim_ref, document_view.package_id), 'rendered_document': qualified(document_ref, native_document_view.package_id),
-        'rendering': RENDERING, 'digest': digest(rendered), 'utf8_bytes': str(len(rendered))}}
-    domain_body = {'variables': n(domain), 'variable_map': n(variable_map), 'value_maps': [n(r) for r in value_maps]}
+    if profile is None:
+        docs = B1('D01 fixed synthetic premise and fallible comment')
+        analytic = {'id': identity(), 'contract': records.selected('AnalyticRecord'), 'source': source, 'case_scope': qpre(req),
+            'causal_class': qpre(causal_class), 'domain': n(domain), 'cause': 'V1', 'outcome': 'V5', 'cause_values': ['true', 'false'],
+            'outcome_event': 'true', 'intervention': {'kind': 'remaining_mechanisms_natural'},
+            'event_probabilities': [{'number_kind': 'rational', 'numerator': '3', 'denominator': '4'}, {'number_kind': 'rational', 'numerator': '1', 'denominator': '4'}],
+            'contrast': {'number_kind': 'rational', 'numerator': '1', 'denominator': '2'}, 'qualification': [qpre(qualification)], 'truth_role': 'admitted_analytic_premise'}
+        record = capture_bytes(docs, canonical(analytic), format_contract=records.selected('AnalyticRecord'))
+        comment = b'This record establishes a direct V1-to-V5 relation.' if condition == 'H1' else b'This record supports a path; directness is not established.'
+        comment_ref = capture_bytes(docs, comment, format_contract=c1('text'))
+        claim = {'id': identity(), 'contract': records.selected('InterpretiveClaim'), 'source': source, 'record': qualified(record, docs.package_id),
+            'target': n(questions[0]), 'text': qualified(comment_ref, docs.package_id), 'truth_role': 'fallible_treatment', 'reference_class_use': 'excluded'}
+        claim_ref = capture_bytes(docs, canonical(claim), format_contract=records.selected('InterpretiveClaim'))
+        rendered = render_document(analytic, comment, variables={f'V{i}': f'V{i}' for i in range(1, 6)},
+            values={f'V{i}': {'false': '0', 'true': '1'} for i in range(1, 6)}).encode('utf-8')
+        document_view = frame1(docs, [record, claim_ref], (initial, pre_view, pin.source_view))
+        native_docs = B1('Only the fixed native-visible cue bytes; no evaluator dependencies')
+        document_ref = capture_bytes(native_docs, rendered, format_contract=c1('text'))
+        native_document_view = frame1(native_docs, [document_ref])
+        document = {'disposition': 'one_by_policy', 'condition_document': {'record': qualified(record, document_view.package_id),
+            'interpretation': qualified(claim_ref, document_view.package_id), 'rendered_document': qualified(document_ref, native_document_view.package_id),
+            'rendering': RENDERING, 'digest': digest(rendered), 'utf8_bytes': str(len(rendered))}}
+        domain_body = {'variables': n(domain), 'variable_map': n(variable_map), 'value_maps': [n(r) for r in value_maps]}
+    else:
+        analytic, claim, document, domain_body, document_view, native_document_view, extras = profile.prepare(
+            source, initial, pre_view, pin, n(domain), n(variable_map), qpre(req), qpre(causal_class), qpre(qualification), n(questions[0]))
+        pre_dependencies = (*pre_dependencies, *extras)
     stage_expectation = {'boundary': BOUNDARY, 'native_source': n(code), 'callback': 'synthetic.knowledge_return', 'ordinal': '1',
         'precedes': {'name': 'crucis.fixture.selection', 'version': records.VERSION}, 'repeat_policy': 'hold'}
     bounds = {'dispatch_deadline': time_at(20), 'execution_deadline': time_at(30), 'settlement_deadline': time_at(40), 'clock_policy': CLOCK}
-    schedule = {'id': identity(), 'contract': records.selected('LaunchSchedule'), 'source': source, 'entry_profile': ENTRY,
+    schedule = {'id': identity(), 'contract': selected_records.selected('LaunchSchedule'), 'source': source, 'entry_profile': ENTRY,
         'stage': stage_expectation, 'document': document, 'domain': domain_body, 'entry_recipient': n(entry), 'stage_endpoint': n(endpoint),
         'bounds': bounds, 'owner_roles': [contract('s3.fixture_work')], 'native_visibility_policy': n(policy),
         'advance_rule': {'name': 'crucis.fixture.same_job_advance', 'version': records.VERSION}, 'fixed_before_exposure': True, 'adaptive': False}
     schedule_b = B1('D01 prelaunch schedule only')
-    schedule_r = capture_bytes(schedule_b, canonical(schedule), format_contract=records.selected('LaunchSchedule'))
+    schedule_r = capture_bytes(schedule_b, canonical(schedule), format_contract=selected_records.selected('LaunchSchedule'))
     schedule_view = frame1(schedule_b, [schedule_r], (initial, pre_view, pin.source_view, document_view, native_document_view))
     schedule_ref = qualified(schedule_r, schedule_view.package_id)
     writer, d = s2writer((*pre_dependencies, initial, pre_view, pin.source_view, document_view, native_document_view, schedule_view))
@@ -212,7 +247,7 @@ def build(condition='H1'):
     occurrence = a2.ProjectionOccurrence(identity(), identity())
     projected = core2.project_request(run, occurrence, entry, RouteSpec('recorded', c1('recorded'), native_op, ()), s1context)
     if projected.state != 'completed': raise AssertionError(projected.diagnostics)
-    rview = codec.parse_snapshot(freeze_s1(b.package([projected.value.request]), L2).source_bytes, L)
+    rview = codec.parse_snapshot(freeze_s1(projection_package(b, [projected.value.request], writer.base._views.values()), L2, source_view=parse2(initial.source_bytes, L2)).source_bytes, L)
     receipt = core2.record_handoff(run, occurrence, parse2(rview.source_bytes, L2), d)
     if receipt.state != 'completed': raise AssertionError(receipt.diagnostics)
     handoff_view = codec.parse_snapshot(writer.frozen([receipt.value]).source_bytes, L)
@@ -223,13 +258,14 @@ def build(condition='H1'):
     all_views = {v.package_id: v for v in (*pre_dependencies, *dependencies, initial, pin.source_view, pre_view, document_view, native_document_view, schedule_view, run_view, rview, handoff_view)}
     registry = SuppliedRegistryContext(ExactDriverRegistry(), ExactDecisionRegistry(), PayloadRegistry())
     records.install(registry.payloads)
+    if profile is not None: selected_records.install(registry.payloads)
     def read(): return api.PinnedReadContext(tuple(all_views.values()), api.supplied_read(all_views), registry, L)
-    return SimpleNamespace(pin=pin, initial=initial, native_builder=b, source=source, document=document, analytic=analytic, claim=claim,
+    return SimpleNamespace(record_codec=selected_records, scalar_profile=profile, pin=pin, initial=initial, native_builder=b, source=source, document=document, analytic=analytic, claim=claim,
         schedule=schedule, schedule_ref=schedule_ref, run=run, handoff=handoff, request=qualified(projected.value.request, rview.package_id),
         attempt=qualified(projected.value.attempt, rview.package_id), channel=qualified(stage_channel, run_view.package_id),
         condition=qualified(condition_ref, run_view.package_id), task=qpre(task), information=qualified(info, run_view.package_id),
         payload_requirement=qualified(stage_req, run_view.package_id), case=qpre(case), trial=qualified(trial_ref, run_view.package_id),
-        native_entry=n(entry), bridge=n(bridge), document_store=n(store), endpoint=n(endpoint), policy=n(policy),
+        native_entry=n(entry), bridge=n(bridge), document_store=n(store), endpoint=n(endpoint), policy=n(policy), data_ref=n(data),
         domain=domain_body, questions=[n(q) for q in questions], all_views=all_views, registry=registry, read=read)
 
 
@@ -246,9 +282,13 @@ def bind_stage(case, *, edit_plan=None, edit_stage=None, edit_before=None,
         'presented': [], 'resolved_configuration': [], 'prerequisites': [], 'state': 'ready', 'gaps': []})
     binding_view = add(frame1(native, [native_binding], tuple(x.all_views.values())))
     native_binding = qualified(native_binding, binding_view.package_id)
+    selected_records = getattr(x, 'record_codec', records)
+    scalar_profile = getattr(x, 'scalar_profile', None)
     base = Builder('D01 immutable synthetic launch intent and comparison')
-    audience = base.add('audience', {'purpose': contract('s3.private_fixture'), 'recipients': index([x.bridge]),
-        'disclosure_policy': x.policy, 'authority': unknown()})
+    audience = getattr(x,'scope_audience',None)
+    if audience is None:
+        audience = base.add('audience', {'purpose': contract('s3.private_fixture'), 'recipients': index([x.bridge]),
+            'disclosure_policy': x.policy, 'authority': unknown()})
     requirements = base.add('requirement_context', {'catalog': contract('crucis.fixture.stage_launch'), 'requested_claims': index(), 'coverage': index()})
     target = base.add('target', {'definition': contract('s3.scientific_execution'), 'scope': scope(x.run), 'subjects': index([x.run]), 'requirements': index(), 'relations': index()})
     account = base.add('account', {'purpose': 'execute', 'target': target, 'related_accounts': index()})
@@ -267,7 +307,7 @@ def bind_stage(case, *, edit_plan=None, edit_stage=None, edit_before=None,
     launch = base.add('effect_command', {'account': account, 'operation': contract('s3.op.launch'), 'binding': launch_binding,
         'targets': scope(x.run), 'dependencies': index([x.pin.reference]), 'admission': unknown(), 'frontier': frontier})
     comparison = {'id': identity(), 'contract': records.selected('Comparison'), 'source': x.source, 'source_case': x.case, 'trial': x.trial,
-        'source_block_key': 'synthetic_protocol_unit', 'lineage': [x.case], 'condition': comparison_condition, 'route': 'declared_delivery_variant',
+        'source_block_key': 'synthetic_protocol_unit', 'lineage': getattr(x,'comparison_lineage',[x.case]), 'condition': comparison_condition, 'route': 'declared_delivery_variant',
         'endpoint': contract('crucis.fixture.graph_return'), 'questions': x.questions, 'weights_policy': {'state': 'unknown', 'reason': 'not_registered', 'basis': []},
         'cluster_policy': {'state': 'unknown', 'reason': 'not_registered', 'basis': []}, 'planned_arms': ['B0', 'B1'] if comparison_condition in ('B0', 'B1') else ['H0', 'H1'],
         'baseline_sharing': 'none', 'missingness_policy': contract('crucis.fixture.keep_intended'), 'primary_questions': x.questions[:1], 'diagnostic_questions': x.questions[1:]}
@@ -281,7 +321,7 @@ def bind_stage(case, *, edit_plan=None, edit_stage=None, edit_before=None,
     x.launch_requirements, x.launch_frontier = qualified(requirements, launch_view.package_id), qualified(frontier, launch_view.package_id)
     launch = qualified(launch, launch_view.package_id)
     window = {'original_launch': launch, **x.schedule['bounds']}
-    plan = {'id': identity(), 'contract': records.selected('Plan'), 'source': x.source,
+    plan = {'id': identity(), 'contract': selected_records.selected('Plan'), 'source': x.source,
         'scientific': {'run': x.run, 'task': x.task, 'condition': x.condition, 'information_policy': x.information,
             'channel': x.channel, 'payload_requirement': x.payload_requirement, 'phase': 'unscored_development'},
         'native': {'request': x.request, 'attempt': x.attempt, 'binding': native_binding, 'handoff': x.handoff, 'launch_intent': launch,
@@ -290,13 +330,13 @@ def bind_stage(case, *, edit_plan=None, edit_stage=None, edit_before=None,
         'stage': x.schedule['stage'], 'document': x.document, 'domain': x.domain,
         'recipients': {'native_entry': x.native_entry, 'bridge': x.bridge, 'document_store': x.document_store,
             'endpoint': x.endpoint, 'audience': qualified(audience, launch_view.package_id)}, 'window': window,
-        'policies': {'scientific_rule': CHANNEL_POLICY, 'scientific_implementation': x.pin.reference, 'owner_requirements': [x.policy],
+        'policies': {'scientific_rule': CHANNEL_POLICY if scalar_profile is None else scalar_profile.policy, 'scientific_implementation': x.pin.reference, 'owner_requirements': [x.policy],
             'resource_policy': x.policy, 'exposure_policy': x.policy, 'publication_policy': x.policy, 'critical_extension': CRITICAL},
         'comparison': qualified(comp_ref, launch_view.package_id), 'selection': {'policy': x.policy, 'procedure': contract('crucis.fixture.fixed_document'),
             'implementation': x.pin.reference, 'payload_fixed_before_launch': True, 'outcome_adaptive': False, 'fallback': 'forbidden'}, 'launch_schedule': x.schedule_ref}
     if edit_plan: edit_plan(plan)
     p = Builder('D01 immutable preissue full plan')
-    plan_r, store = typed_document(p, records.selected('Plan'), plan); add(store)
+    plan_r, store = typed_document(p, selected_records.selected('Plan'), plan); add(store)
     p_root = p.add('projection_view', {'view_role': 'audience_projection', 'audience': qualified(audience, launch_view.package_id),
         'projection_contract': contract('crucis.fixture.plan'), 'members': index([plan_r]), 'claims': index(), 'limits': index()})
     plan_view = add(frame3(p, p_root, tuple(x.all_views.values())))

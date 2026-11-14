@@ -90,7 +90,7 @@ def _channels(match, resolver):
     return trial, tpid, condition, cpid, information, ipid
 
 
-def channel_schedule(channel, channel_pid, context):
+def channel_schedule(channel, channel_pid, context, *, record_codec=records):
     resolver = records.resolver_for(context)
     refs = channel['payload']['parameters']
     if len(refs) != 1: raise ExecutionError('crucis.single_stage_schedule_required')
@@ -104,7 +104,7 @@ def channel_schedule(channel, channel_pid, context):
     if binding['key'] != 'schedule' or binding['role'] != 'crucis.stage_schedule' or binding['value']['state'] != 'known':
         raise ExecutionError('crucis.stage_schedule_grammar_unqualified')
     ref = qualified(binding['value']['value'], ppid)
-    schedule = records.loads('LaunchSchedule', records.artifact(ref, context))
+    schedule = record_codec.loads('LaunchSchedule', records.artifact(ref, context))
     from .stage_boundary import check_bounds
     check_bounds(schedule['bounds'])
     return ref, schedule
@@ -254,14 +254,16 @@ def _document(plan, context):
 
 class DeclaredStageDocumentRule:
     """Exact, pure scientific eligibility for one fixed stage-document channel."""
-    def __init__(self, implementation):
+    def __init__(self, implementation, *, profile=None):
         self.implementation = copied_pin(implementation)
+        self.profile = profile
 
     def check(self, request, context):
         try:
             if not isinstance(request, ScientificDeliveryRequest): raise ExecutionError('crucis.scientific_request_required')
             resolver = records.resolver_for(context)
-            plan, stage = records.validate('Plan', request.plan), records.validate('StageBinding', request.stage)
+            selected_records = records if self.profile is None else self.profile.records
+            plan, stage = selected_records.validate('Plan', request.plan), records.validate('StageBinding', request.stage)
             match = match_run(request.run, plan['native']['request'], plan['native']['attempt'], request.handoff, resolver)
             trial, tpid, condition, cpid, information, ipid = _channels(match, resolver)
             s = plan['scientific']
@@ -279,10 +281,15 @@ class DeclaredStageDocumentRule:
             _same(resolver, value['recipient']['value'], channel_pid, plan['recipients']['document_store'])
             _same(resolver, value['domain']['value'], channel_pid, plan['domain']['variables'])
             _same(resolver, value['payload_requirement']['value'], channel_pid, s['payload_requirement'])
-            schedule_ref, schedule = channel_schedule(channel, channel_pid, context)
+            schedule_ref, schedule = channel_schedule(channel, channel_pid, context, record_codec=selected_records)
             if schedule_ref != plan['launch_schedule']: raise ExecutionError('crucis.schedule_identity_mismatch')
-            _schedule_equal(plan, schedule); _window_equal(plan, stage, schedule); _domain(plan, resolver)
-            parts, raw, analytic, claim = _document(plan, context)
+            _schedule_equal(plan, schedule); _window_equal(plan, stage, schedule)
+            if self.profile is None:
+                _domain(plan, resolver)
+                parts, raw, analytic, claim = _document(plan, context)
+            else:
+                self.profile.domain(plan, context)
+                parts, raw, analytic, claim = self.profile.document(plan, context)
             requirement, rpid = _record(resolver, s['payload_requirement'])
             if [qualified(r, rpid) for r in requirement['payload']['subjects']] != [parts['rendered_document']]:
                 raise ExecutionError('crucis.stage_payload_requirement_mismatch')
@@ -292,7 +299,7 @@ class DeclaredStageDocumentRule:
                 raise ExecutionError('crucis.route_condition_mismatch')
             # Payload occurrence IDs differ from typed wrapper IDs. Resolve the
             # actual reference regardless of whether labels happen to coincide.
-            if records.typed(stage['plan'], 'Plan', context) != plan: raise ExecutionError('crucis.stage_plan_mismatch')
+            if selected_records.typed(stage['plan'], 'Plan', context) != plan: raise ExecutionError('crucis.stage_plan_mismatch')
             native_binding, nbpid = _record(resolver, plan['native']['binding'])
             _same(resolver, native_binding['payload']['request'], nbpid, plan['native']['request'])
             launch, lpid = _record(resolver, request.launch)
@@ -327,14 +334,29 @@ class DeclaredStageDocumentRule:
             endpoint, epid = _record(resolver, plan['recipients']['endpoint'])
             _same(resolver, endpoint['payload']['owner'], epid, plan['recipients']['document_store'])
             _verify_implementation(self.implementation)
-            return api.CallResult('completed', ScientificDeliveryMatch(input_tuple(request), CHANNEL_POLICY,
+            policy = CHANNEL_POLICY if self.profile is None else self.profile.policy
+            return api.CallResult('completed', ScientificDeliveryMatch(input_tuple(request), policy,
                 self.implementation.reference, stage['frontier'], s['condition'], TIMING))
         except ExecutionError as exc:
             return api.rejected(exc.code)
 
 
 class ScientificChannelRegistry:
-    def __init__(self): self._rules = {}
+    def __init__(self, *, record_codecs=()):
+        self._rules = {}
+        codecs = {key(records.selected('Plan')): records}
+        for selected in record_codecs:
+            identity = key(selected.selected('Plan'))
+            if identity in codecs: raise ExecutionError('crucis.duplicate_scientific_record_codec')
+            codecs[identity] = selected
+        self._record_codecs = codecs
+
+    def _plan_records(self, ref, context):
+        resolver = records.resolver_for(context)
+        record, _ = _record(resolver, ref)
+        selected = self._record_codecs.get(key(record['payload'].get('payload_contract')))
+        if selected is None: raise ExecutionError('crucis.scientific_record_codec_unavailable')
+        return selected
 
     def register(self, policy, implementation, rule):
         _verify_implementation(implementation)
@@ -372,7 +394,7 @@ class ScientificChannelRegistry:
         validity_ref = parameters['validity']['value']
         validity = resolver.payload(validity_ref, pid, context.registry.payloads)
         records.validate('StageActionValidity', validity)
-        plan = records.typed(validity['scientific_plan'], 'Plan', context)
+        plan = self._plan_records(validity['scientific_plan'], context).typed(validity['scientific_plan'], 'Plan', context)
         stage = records.typed(validity['stage_binding'], 'StageBinding', context)
         if stage['plan'] != validity['scientific_plan']: raise ExecutionError('crucis.stage_plan_mismatch')
         if plan['policies']['critical_extension'] != CRITICAL:
@@ -418,9 +440,10 @@ class DeclaredLaunchAdmission:
     This evaluator establishes its narrow prerequisite only. It refuses a request
     for additional claims rather than fabricating their evidence.
     """
-    def __init__(self, entry_profile):
+    def __init__(self, entry_profile, *, profile=None):
         key(entry_profile)
         self.entry_profile = copy.deepcopy(entry_profile)
+        self.profile = profile
 
     def evaluate(self, binding, requirement_context, frontier, read):
         try:
@@ -447,7 +470,8 @@ class DeclaredLaunchAdmission:
                 channel, cpid = resolver.record(ref, ipid)
                 parameters = channel['payload']['parameters']
                 if parameters:
-                    schedule_ref, schedule = channel_schedule(channel, cpid, read)
+                    selected_records = records if self.profile is None else self.profile.records
+                    schedule_ref, schedule = channel_schedule(channel, cpid, read, record_codec=selected_records)
                     schedules.append((channel, cpid, schedule_ref, schedule))
             if len(schedules) != 1: raise ExecutionError('crucis.single_stage_schedule_required')
             channel, cpid, schedule_ref, schedule = schedules[0]
@@ -457,7 +481,8 @@ class DeclaredLaunchAdmission:
             _same(resolver, channel['payload']['recipient']['value'], cpid, qualified(endpoint['payload']['owner'], epid))
             if channel['payload']['domain']['state'] != 'known': raise ExecutionError('crucis.stage_domain_unknown')
             _same(resolver, channel['payload']['domain']['value'], cpid, schedule['domain']['variables'])
-            _domain(schedule, resolver)
+            if self.profile is None: _domain(schedule, resolver)
+            else: self.profile.domain(schedule, read)
             disposition = schedule['document']['disposition']
             permitted = channel['payload']['disposition'] in ('permitted', 'required')
             if permitted != (disposition == 'one_by_policy') or channel['payload']['disposition'] == 'unresolved':
