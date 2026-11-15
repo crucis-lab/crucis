@@ -1,0 +1,360 @@
+{
+  "schema": "crucis-q1-native-preparation-methodology/v1",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "status": "implemented and controlled-fixture-qualified; native launch not authorized",
+  "approved_design": {
+    "path": "crucis/crucis_causal/docs/q1-free-native-qualification-proposal-2026-11-14.md",
+    "bytes": 23964,
+    "sha256": "6e39d75d571feed690e13533167c2fd443e847246685caff2fc6c87a0399ab69"
+  },
+  "approval": "User approved bounds and autonomous preparations, with no native or paid runs",
+  "input": {
+    "bytes": 222467,
+    "column_names": [
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5"
+    ],
+    "columns": 5,
+    "path": ".tooling/q1-development-input-2026-11-14/attempt-v2/input.csv",
+    "rows": 1000,
+    "sha256": "77108ce56a89c3e3694ecab3ead9d5d96aa5d2d246689956d15785b67dd42c5f"
+  },
+  "manifest": {
+    "path": ".tooling/q1-free-native-preparation-2026-11-15/prepared-v7/manifest.json",
+    "bytes": 1643649,
+    "sha256": "ec80f148fb1c26b5033cd8cb09459b38dddb1060ddba41a075c6641ea31b693d"
+  },
+  "preparation_receipt": {
+    "path": ".tooling/q1-free-native-preparation-2026-11-15/prepared-v7/preparation-receipt.json",
+    "bytes": 6433,
+    "sha256": "0f47a06fc22532d2fcd1766304560f5bf9eadb93e8830a09e6c190ab9e9a05f3"
+  },
+  "implementation": [
+    {
+      "path": "crucis/crucis_causal/systems/copilot_numeric_observer.py",
+      "bytes": 7406,
+      "sha256": "a4ae0828898a308b77f332121ceb0fa42fa99a23954cbda822a30ef6418d0c64"
+    },
+    {
+      "path": "crucis/crucis_causal/systems/copilot_canned_worker.py",
+      "bytes": 49756,
+      "sha256": "106f98bcbeb2e5b40b9b65496fd2246ee6e60432558db2e9065d6bc3fa8031e3"
+    },
+    {
+      "path": "crucis/crucis_causal/continuous/admission.py",
+      "bytes": 7066,
+      "sha256": "e892e5cc5a4cf1c22862fe2422877c00f10a795bc05f64235674ca0b1024ed72"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/qualification_control.py",
+      "bytes": 16536,
+      "sha256": "b7af63ab3216ee32a40809e28276ab3d834c9ef58ed89e1c8c27be1fc9c39649"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/qualification_storage.py",
+      "bytes": 3918,
+      "sha256": "a3867387adff7317516a9a9873b4e5e2f5705747907451a92ad6c4a5ea8a38fc"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/qualification_lifecycle.py",
+      "bytes": 3487,
+      "sha256": "cf2b2b7c042bf2371816d2d77d66885ebe5d5bacb78b1f96a4e6f827676a19d4"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/fit_budget.py",
+      "bytes": 5076,
+      "sha256": "12267923e63f683171ba51890ea2520d11a800164487949767dd27695494f2bc"
+    },
+    {
+      "path": "crucis/crucis_causal/q1_pilot/native_manifest.py",
+      "bytes": 19197,
+      "sha256": "d6df516aded14fdef8c8fba8eb82716eaa8498a36028c57ef9cbae264dce9e1e"
+    },
+    {
+      "path": "crucis/crucis_causal/q1_pilot/qualification_process.py",
+      "bytes": 1794,
+      "sha256": "8a0a2924c13ecc407ac31f93d8de816e6e3219b403caec3d7f87ccd6f76dd004"
+    },
+    {
+      "path": "crucis/tests/test_audit_native_preparations.py",
+      "bytes": 26909,
+      "sha256": "4e89fc978fa992a9fcdaedf3972d12535ee40438d1fd9e9a6f9000efa98baf2a"
+    }
+  ],
+  "staged_controls": {
+    "path": ".tooling/q1-free-native-preparation-2026-11-15/staged-controls-v1.json",
+    "bytes": 445,
+    "sha256": "3b9eedd193b8530ad4ce0858fb06eebc1054e24908b348809e442847301d20b3"
+  },
+  "native_slot_plans": [
+    {
+      "slot": "N01",
+      "route": "PC",
+      "product": "stock",
+      "condition": "B0",
+      "plan_sha256": "d6242f992da82c48f6077453311b37e01c45cc8dfcad93529e2d088ff765c6b3",
+      "scope_sha256": "3db74e1d5ab0425493e6a77e31c063ed4676381c578914d6f6c4f52a6b098956",
+      "document_disposition": "none_by_condition",
+      "container_recipe": {
+        "path": ".tooling/q1-free-native-preparation-2026-11-15/prepared-v7/N01/container-recipe.json",
+        "bytes": 2258,
+        "sha256": "be4850a8bc174939056348bd30bbc2d62e0f81210359d13041dee23cccb3525b"
+      }
+    },
+    {
+      "slot": "N02",
+      "route": "PC",
+      "product": "delivered",
+      "condition": "B1",
+      "plan_sha256": "76b960b9fc3abda6a9cfab96a005414063d5e5f09c5f6163bd08f49e5ff9c9f4",
+      "scope_sha256": "d44fa94ea87956692ec648bf05c97d4af0876b61ef43826b7e7b9da5270da6d8",
+      "document_disposition": "one_by_policy",
+      "container_recipe": {
+        "path": ".tooling/q1-free-native-preparation-2026-11-15/prepared-v7/N02/container-recipe.json",
+        "bytes": 2258,
+        "sha256": "86e370d57682b66aa440069e8846ee92852edffd479fda23e440f34180b6dcf3"
+      }
+    },
+    {
+      "slot": "N03",
+      "route": "GES",
+      "product": "stock",
+      "condition": "B1",
+      "plan_sha256": "10a40414fea5b751f87fad9efe03226efd44d7cb85c85e264773f4a2332f8f41",
+      "scope_sha256": "016320dc6b8feff3ead6973a5e5bbe16b6a7b339cec547d2cf47bfa6fa6994fe",
+      "document_disposition": "forbidden_by_route",
+      "container_recipe": {
+        "path": ".tooling/q1-free-native-preparation-2026-11-15/prepared-v7/N03/container-recipe.json",
+        "bytes": 2258,
+        "sha256": "0a4876448cd827003ad5d99d368737f958ba34c2e5ab7c7300df3721f8144a7e"
+      }
+    },
+    {
+      "slot": "N04",
+      "route": "FCI",
+      "product": "stock",
+      "condition": "H0",
+      "plan_sha256": "675a935eb8e0f0e92c3871f530777ed66b25cdab11319bdda02bd04491ce2752",
+      "scope_sha256": "854dc787885bc11a6e16529464d020854ad76a77a8ef72b210399791fb6bb3c4",
+      "document_disposition": "forbidden_by_route",
+      "container_recipe": {
+        "path": ".tooling/q1-free-native-preparation-2026-11-15/prepared-v7/N04/container-recipe.json",
+        "bytes": 2258,
+        "sha256": "81574b2aef5bf4a4451622e12fdde7b89d23e7ef0476b433148cd65b6e8bd4ab"
+      }
+    },
+    {
+      "slot": "N05",
+      "route": "IAMBnPC",
+      "product": "stock",
+      "condition": "H1",
+      "plan_sha256": "0826c1dac2e7070de0d7bb675463140c0f8b7a0d9e1824f046a7de0e85f8fa12",
+      "scope_sha256": "a7dd5403c835337bc16ddb6771b8bf3357222cb4f42c87fed76fd6ceebf4cc82",
+      "document_disposition": "forbidden_by_route",
+      "container_recipe": {
+        "path": ".tooling/q1-free-native-preparation-2026-11-15/prepared-v7/N05/container-recipe.json",
+        "bytes": 2258,
+        "sha256": "327cf9fb75fd6ab8f987ea19736936a7b7e6d22b3601489fcc8a5d3f97231133"
+      }
+    },
+    {
+      "slot": "N06",
+      "route": "XGES",
+      "product": "delivered",
+      "condition": "H0",
+      "plan_sha256": "faf08c5280e49ea8521b122075ab052464c07f9965494f671d23fe3602c03f15",
+      "scope_sha256": "6e965086443a14eaa4caafb130de8cd8d76d1bc1aeeb37c210bbd3f60b171105",
+      "document_disposition": "one_by_policy",
+      "container_recipe": {
+        "path": ".tooling/q1-free-native-preparation-2026-11-15/prepared-v7/N06/container-recipe.json",
+        "bytes": 2258,
+        "sha256": "bf3279a40068414642fb4ffba50437624c388373adbc9d62c996f5d6432db455"
+      }
+    },
+    {
+      "slot": "N07",
+      "route": "FGES",
+      "product": "delivered",
+      "condition": "H1",
+      "plan_sha256": "92dc1bb86ab7390fa91bfbca88df62723eb8a47ce2b88d99a77755c3f8f0642d",
+      "scope_sha256": "e4d04298792879b2fd669298c3b1007e1b2cbbb648f4e2121016b8332f4e2580",
+      "document_disposition": "one_by_policy",
+      "container_recipe": {
+        "path": ".tooling/q1-free-native-preparation-2026-11-15/prepared-v7/N07/container-recipe.json",
+        "bytes": 2258,
+        "sha256": "be5138a225a3b51af84ce3b22776f9954846213ade9b71c07b98561cc659d9f1"
+      }
+    },
+    {
+      "slot": "N08",
+      "route": "PC",
+      "product": "delivered",
+      "condition": "B0",
+      "plan_sha256": "05e1e55e79ca6096e1f3a82960e2f1889e9f50aab28bd5a3f1a230b83ee53248",
+      "scope_sha256": "cd2b134f4a574996de70f10ae528b6d34f9a1e2e9b21488cb89b95f76f441b24",
+      "document_disposition": "none_by_condition",
+      "container_recipe": {
+        "path": ".tooling/q1-free-native-preparation-2026-11-15/prepared-v7/N08/container-recipe.json",
+        "bytes": 2258,
+        "sha256": "92c5cf23c80cff2e0fd6dc0ca1313cdfc153c38fc0d6fc530ff53ead7f56fadd"
+      }
+    }
+  ],
+  "expected_proof_context": "bc001bd0e75144a83de724d47c30c09fbd2ea0c7d2201bf210c7e94b714c9f48",
+  "proof_frontier": {
+    "binding": "external",
+    "package_id": "85ff1dea-f124-4af6-aeae-232d820ccf05",
+    "target": "50a6f303-7a9e-48a7-a491-f9d4c8cd93c5",
+    "target_type": "s3.frontier"
+  },
+  "original_emission": {
+    "binding": "external",
+    "package_id": "27fe5be4-5ad3-499a-92b1-6eea7f06f232",
+    "target": "7643aa15-c403-4a2c-b78d-45893ff49218",
+    "target_type": "s1.artifact_snapshot"
+  },
+  "original_cohort": {
+    "binding": "external",
+    "package_id": "9ee5b840-24f3-42aa-80bb-00b0c2bf528f",
+    "target": "fb6178f9-ae64-4cdf-9fff-b0f6d13da7c5",
+    "target_type": "s1.artifact_snapshot"
+  },
+  "software_entries": 292,
+  "unchanged_prior_manifest_entries": 673,
+  "changed_prior_entries": [
+    "crucis_causal/execution/fit_budget.py",
+    "crucis_causal/systems/copilot_canned_worker.py"
+  ],
+  "controlled_receipts": [
+    {
+      "path": ".tooling/m2-preparations-focus-host-final.json",
+      "bytes": 220,
+      "sha256": "952d44a6066201620ab0c538fd831318bbdbc3367e0103b7aef78cbece668cda"
+    },
+    {
+      "path": ".tooling/m2-legacy-fit-host-v1.json",
+      "bytes": 219,
+      "sha256": "40c4033720bd561de58f50cf32d84c350116499ce69baa16f19780e418bebda5"
+    },
+    {
+      "path": ".tooling/m2-legacy-continuous-host-v1.json",
+      "bytes": 219,
+      "sha256": "b0502b795db82e165698f202603df4f01e2d1e168c0c2955f80b6273843d782e"
+    },
+    {
+      "path": ".tooling/m2-legacy-capture-host-v1.json",
+      "bytes": 219,
+      "sha256": "b2fad1a409d03890c786fe9f606fe8a8dc91f47e2fe1cc0cbe98298dda8a2872"
+    }
+  ],
+  "gates": {
+    "receipt_root": ".tooling/q1-free-native-preparation-2026-11-15/build-validated-host-v1",
+    "status": "Consult staged/hook verified.json and closure.json for actual completion",
+    "expected_tests": 972,
+    "expected_availability_skips": 26
+  },
+  "lineage": [
+    {
+      "rule": "Complete finite parser/preprocessing observations; unwind is not success",
+      "implementation": [
+        "crucis_causal/systems/copilot_numeric_observer.py",
+        "crucis_causal/systems/copilot_canned_worker.py"
+      ],
+      "test_methods": [
+        "test_real_trace_distinguishes_normal_none_and_exception_unwind",
+        "test_handled_exception_then_actual_return_remains_explicit",
+        "test_complete_trace_composes_with_actual_parser_gate_without_producer",
+        "test_native_readers_copy_before_mutation_and_capture_only_scaler_attributes"
+      ],
+      "supports": "Pinned observer captures exact binary64 values and native attributes without extra fits",
+      "withholds": "Actual Copilot capture and transform equivalence until native execution"
+    },
+    {
+      "rule": "One source-bound proof; no restart of uncertain work",
+      "implementation": [
+        "crucis_causal/continuous/admission.py",
+        "crucis_causal/q1_pilot/qualification_process.py"
+      ],
+      "test_methods": [
+        "test_shared_proof_one_backend_and_all_context_changes_hold",
+        "test_partial_proof_failure_and_concurrent_consumers_never_retry",
+        "test_development_label_cannot_install_an_arbitrary_success_callback",
+        "test_installed_backend_calls_core_once_and_requires_one_of_one_cohort"
+      ],
+      "supports": "Durable once-only orchestration and exact context reuse; production path invokes unchanged core",
+      "withholds": "Actual M2 development proof; backend wiring test uses controlled mocked records"
+    },
+    {
+      "rule": "Durable capacity and actual connection/file accounting",
+      "implementation": [
+        "crucis_causal/execution/qualification_control.py",
+        "crucis_causal/execution/qualification_storage.py",
+        "crucis_causal/execution/qualification_lifecycle.py",
+        "crucis_causal/execution/fit_budget.py"
+      ],
+      "test_methods": [
+        "test_concurrent_global_reservations_and_explicit_eight_fit_profile",
+        "test_atomic_counter_partial_storage_and_terminal_reserve",
+        "test_real_S3_database_quota_on_every_connection_and_partial_artifact",
+        "test_actual_owner_and_publication_metadata_keep_page_caps",
+        "test_retained_partial_stage_cannot_reenter_or_reclaim_budget"
+      ],
+      "supports": "Atomic reservation, explicit eight-slot profile, bounded S3 stores, retained partial effects and terminal headroom",
+      "withholds": "Hostile writer/OS disk quota, universal process/host failure guarantee"
+    },
+    {
+      "rule": "Original identity, authority, epoch and collection closure",
+      "implementation": [
+        "crucis_causal/execution/qualification_control.py",
+        "crucis_causal/execution/qualification_lifecycle.py",
+        "crucis_causal/q1_pilot/qualification_process.py"
+      ],
+      "test_methods": [
+        "test_actual_owned_identity_lost_replies_never_duplicate_create_start_remove",
+        "test_native_scope_proof_gate_stale_clock_revocation_and_takeover_ABA",
+        "test_conflicting_receipts_hold_without_erasing_original_history",
+        "test_owned_timing_helper_uses_one_process_reservation_without_native_code"
+      ],
+      "supports": "Reconciliation-only retries, fenced stale coordinators, explicit conflicts and owned helper collection",
+      "withholds": "Actual Docker engine/Copilot lifecycle; fixture engine is in-memory"
+    },
+    {
+      "rule": "Frozen eight-slot scope and no-provider requested boundary",
+      "implementation": [
+        "crucis_causal/q1_pilot/native_manifest.py"
+      ],
+      "test_methods": [
+        "test_manifest_exact_routes_scopes_cues_and_allocation",
+        "test_requested_container_boundary_rejects_network_mount_and_credentials"
+      ],
+      "supports": "Pinned native-side views, request/document distinctions, exact zero-provider configuration recipe",
+      "withholds": "Live isolation, package/image availability, current UTC and no-provider native-path observations"
+    }
+  ],
+  "no_execution": {
+    "new_development_inputs": 0,
+    "development_seed_reads": 0,
+    "full_development_proof_replays": 0,
+    "Copilot_Main_calls": 0,
+    "native_discovery_fits": 0,
+    "container_starts": 0,
+    "provider_requests": 0,
+    "provider_spend_usd": "0"
+  },
+  "custody": "Workspace-local operational artifacts; not a public data/native-source release",
+  "still_required": [
+    "explicit native-window go",
+    "current qualified clock/authority/image/environment/disk/mount preflight",
+    "install actual S3 owner-guarded native ports and captured proof read context",
+    "execute at most one cold helper and eight slots under original limits",
+    "actual parser, normalization, route, delivery, output and cleanup receipts",
+    "separate approval for any paid pilot"
+  ]
+}

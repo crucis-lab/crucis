@@ -26,16 +26,24 @@ def _connect(path):
             raise FitBudgetError('fit_budget.journal_profile')
         db.execute('PRAGMA synchronous=FULL')
         if db.execute('PRAGMA synchronous').fetchone()[0] != 2: raise FitBudgetError('fit_budget.sync_profile')
+        if db.execute("SELECT COUNT(*) FROM sqlite_master WHERE type='table' AND name='profile'").fetchone()[0]:
+            if db.execute('SELECT name FROM profile').fetchall()!=[('crucis.q1.free_native.eight/v1',)]:
+                raise FitBudgetError('fit_budget.profile_identity')
+            if db.execute('PRAGMA max_page_count=96').fetchone()[0]!=96:raise FitBudgetError('fit_budget.page_capacity')
         return db
     except BaseException:
         db.close(); raise
 
 
-def create(path,maximum,workflows):
-    if type(maximum) is not int or not 1 <= maximum <= 144 or type(workflows) is not dict or not 1 <= len(workflows) <= 6:
+def create(path,maximum,workflows,*,profile='legacy-six/v1'):
+    if profile not in ('legacy-six/v1','crucis.q1.free_native.eight/v1'):
+        raise FitBudgetError('fit_budget.unregistered_profile')
+    bound,slots,per_workflow=(144,6,144) if profile=='legacy-six/v1' else (192,8,24)
+    if type(maximum) is not int or not 1 <= maximum <= bound or type(workflows) is not dict or not 1 <= len(workflows) <= slots:
         raise FitBudgetError('fit_budget.explicit_ceiling_required')
-    if any(type(k) is not str or not k or type(v) is not int or not 1 <= v <= 144 for k,v in workflows.items()):
+    if any(type(k) is not str or not k or type(v) is not int or not 1 <= v <= per_workflow for k,v in workflows.items()):
         raise FitBudgetError('fit_budget.workflow_limits')
+    if profile!='legacy-six/v1' and any(len(k)>64 for k in workflows):raise FitBudgetError('fit_budget.workflow_identity_size')
     path=Path(path).resolve()
     if str(path).startswith('\\\\'): raise FitBudgetError('fit_budget.local_store_required')
     with path.open('xb'): pass
@@ -45,6 +53,8 @@ def create(path,maximum,workflows):
         db.execute('PRAGMA application_id='+str(APPLICATION)); db.execute('BEGIN IMMEDIATE')
         db.execute('CREATE TABLE limits (id TEXT PRIMARY KEY, maximum INTEGER NOT NULL)')
         db.execute('CREATE TABLE entries (id INTEGER PRIMARY KEY, workflow TEXT NOT NULL, producer TEXT NOT NULL, process_id TEXT NOT NULL)')
+        if profile!='legacy-six/v1':
+            db.execute('CREATE TABLE profile(name TEXT NOT NULL)');db.execute('INSERT INTO profile VALUES (?)',(profile,))
         db.execute('INSERT INTO limits VALUES (?,?)',('',maximum))
         db.executemany('INSERT INTO limits VALUES (?,?)',sorted(workflows.items())); db.execute('COMMIT')
     finally: db.close()

@@ -190,10 +190,17 @@ def main():
     # Only stdlib mechanical helpers enter the native input mount. Their exact
     # bytes are pinned here; no Crucis evaluator/reference/core package is mounted.
     helper_root = Path("/probe")
+    helper_names={"private_actuator.py", "copilot_live_list.py", "fit_budget.py", "copilot_bootstrap_observer.py"}
+    numeric_plan=plan.get('numerical_observer')
+    if numeric_plan is not None:
+        if (set(numeric_plan)!={'profile','targets'} or numeric_plan['profile']!='crucis.copilot.numeric_observation/v1'
+                or plan['case'].get('input_profile')!='controlled-continuous-five-variable/v3'):
+            raise ProtocolHold('numeric_observer_explicit_profile')
+        helper_names.add('copilot_numeric_observer.py')
     for name, expected in plan["mechanical_helpers"].items():
-        if name not in ("private_actuator.py", "copilot_live_list.py", "fit_budget.py", "copilot_bootstrap_observer.py") or sha((helper_root/name).read_bytes()) != expected:
+        if name not in helper_names or sha((helper_root/name).read_bytes()) != expected:
             raise ProtocolHold("mechanical_helper_identity_changed")
-    if set(plan["mechanical_helpers"]) != {"private_actuator.py", "copilot_live_list.py", "fit_budget.py", "copilot_bootstrap_observer.py"}:
+    if set(plan["mechanical_helpers"]) != helper_names:
         raise ProtocolHold("mechanical_helper_set")
     # Explicit source directory for joblib children to import owned audit helpers.
     sys.path.insert(0,str(helper_root))
@@ -517,6 +524,21 @@ def main():
         ("postprocess/judge.py", "forward", 133): "postJudge_development_cutoff",
     }
     state_roles = {"initialized", "loaded_data", "statistics_completed", "algorithm_filter_completed", "algorithm_rerank_completed", "hyperparameters_completed", "Programming_completed", "postJudge_development_cutoff"}
+    numeric_observer=None
+    if numeric_plan is not None:
+        from copilot_numeric_observer import NumericObserver,NativeReaders
+        expected_numeric={'parser':('main.py','load_real_world_data',104),
+            'query':('main.py','process_user_query',125),
+            'imputation':('preprocess/stat_info_functions.py','imputation',442),
+            'statistics':('preprocess/stat_info_functions.py','stat_info_collection',819)}
+        if set(numeric_plan['targets'])!=set(expected_numeric):raise ProtocolHold('numeric_target_roles')
+        for role,key in expected_numeric.items():
+            t=numeric_plan['targets'][role]
+            if ((t.get('path'),t.get('name'),t.get('first_line'))!=key
+                    or t.get('sha256')!=source_pins[key[0]]['sha256']):raise ProtocolHold('numeric_target_source')
+        numeric_readers=NativeReaders(pd.DataFrame,encode)
+        numeric_observer=NumericObserver(native,numeric_plan['targets'],plan['case']['sha256'],
+            numeric_readers.read,numeric_readers.parameters,evidence.save)
     def observer(frame, event, arg):
         nonlocal stage_count, cutoff, actual_stage_pauses, local_call_count
         if time.monotonic() - started > 570: raise ProtocolHold("worker_active_clock")
@@ -633,6 +655,9 @@ def main():
         sys.argv = [str(native / "main.py"), "--data-file", "/input/input.csv", "--simulation_mode", "offline", "--data_mode", "real", "--initial_query", plan["native_query"]]
         args = native_main.parse_args()
         evidence.save("native-parsed-args", encode(vars(args)))
+        if numeric_observer is not None:
+            if sys.gettrace() is not None:raise ProtocolHold('numeric_existing_trace_not_owned')
+            sys.settrace(numeric_observer.trace)
         sys.setprofile(observer)
         main_attempts += 1
         native_main.main(args)
@@ -643,6 +668,12 @@ def main():
         failure = {"type": type(exc).__name__, "traceback": traceback.format_exc(limit=24)}
     finally:
         sys.setprofile(None)
+        if numeric_observer is not None:sys.settrace(None)
+    if numeric_observer is not None:
+        numeric_summary=numeric_observer.summary()
+        evidence.save('numeric-summary',numeric_summary)
+        if not numeric_summary['complete']:
+            status='held_numeric_observation_incomplete'
     changed = []
     for rel, pin in source_pins.items():
         path = native / rel
