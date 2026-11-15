@@ -1,0 +1,221 @@
+{
+  "schema": "crucis-q1-M2-window-methodology-index/v1",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "date": "2026-11-15",
+  "status": "prior_window_closed_held_corrected_preparation_offline_qualified_not_launched",
+  "historical_window": {
+    "helper_exit": 1,
+    "helper_elapsed_seconds": "87.5927322",
+    "all_eight_undispatched": true,
+    "native_fits": 0,
+    "new_inputs": 0,
+    "provider_requests": 0,
+    "provider_spend_usd": "0",
+    "consumed_reservations": {
+      "cold_process": 1,
+      "cold_proof": 1
+    },
+    "proof_context_read": true,
+    "numerical_entry_evidence": "source and captured traceback; child exited without direct numerical counters",
+    "collection_closed_current": true,
+    "prior_closure_snapshot_before_close_collection": true,
+    "original_M1_counters": {
+      "check": 3,
+      "derive": 4,
+      "lookup": 3,
+      "producer": 1,
+      "publication": 1,
+      "seed": 1
+    }
+  },
+  "input": {
+    "rows": 1000,
+    "variables": 5,
+    "bytes": 222467,
+    "sha256": "77108ce56a89c3e3694ecab3ead9d5d96aa5d2d246689956d15785b67dd42c5f",
+    "new_realization": false
+  },
+  "corrected_binding": {
+    "version": "crucis-M2-installed-campaign-binding/v1.2",
+    "freeze": {
+      "path": ".tooling/q1-free-native-execution-2026-11-15/live-v2/live-freeze.json",
+      "bytes": 4543,
+      "sha256": "4fba0c44a2fb45878ee3ba77e57cb02a1d7d57c1e34d9f72ca923c843e390962"
+    },
+    "source_files": {
+      "support.py": "0cddc39fc7f34b7cce23a46d2cc7240b3d5ec2c3a2e1d9b702655aca91c7fa56",
+      "metadata.py": "96a1e1e936e53e2e4a525b352406b8006eb969c8f9a0ff68eec18d3a029519df",
+      "author_live.py": "d833a778dbbb7a89ed98a64edeb5a24eb0a0724c78dd58a05a055b4211ad0cdf",
+      "runtime_live.py": "52460b5a8533efec9155cfb5bbc6a01303d1035ac9ae85766e7413b65913ed22",
+      "preparer_real.py": "a0ccbfddbf947c45ccee36351140aea6d278615aba24aaff68bcb7a9df7250df",
+      "live_clock.py": "d9621c72d5cb66bb8bc9d11ef2cfef945ec6ee8cb1e22c86cec09f2f196b9230",
+      "proof_live.py": "dbbff8661021f58ca18141259b897fc0eb75d71bba1df7741246f7bb8b5e7ba9",
+      "historical_packets.py": "d4ff54fdb47c9469edd8d7ddcff52cd66752c93448b90cef48cf0b6f269ebddb",
+      "cached_proof.py": "c4e9e7c140cfab5574022b227e915cab13f821c9508597070cc9d3ab9ebea740",
+      "private_layout.py": "18148b76b194510de8859a55041c6d7144d724325d9e2b4cbe83380b3c05cf06",
+      "docker_port.py": "79929b2bdd9e345d20dd58b69a06a84aebf213efe6f3ba1714e75a6fc22da45f",
+      "collect_live.py": "dafe6fbb11cdad522e6cfd9e217d7e015a47873807c26ab443d170b9b92e158c",
+      "settle_live.py": "826d79407bd98fe64a0babd83b48cce94cadc0ba8af87880500486cb31fd6ae9",
+      "retain_views.py": "2922f67023769069310a367d5221f6e77c60c435fb03afdd2170ad1a2a30e103",
+      "run_window.py": "e2a0c9a65f3ddfc563b75f754480c95d938136a6de7e30d9eabea0e33f7a6ec2",
+      "publication_readback.py": "346329d3d409116c065677c4aa7b6e47a3879aeaa7aad08858ab2e01bd4a9d6f"
+    },
+    "source_scientific_manifest_unchanged": true,
+    "fresh_roots": "prepared-v8",
+    "native_window_opened": false
+  },
+  "methodology": [
+    {
+      "rule": "A launch intent and reservation do not establish a successful proof or native effect",
+      "implementation": [
+        "crucis_causal/continuous/admission.py",
+        "crucis_causal/execution/qualification_control.py",
+        "crucis_causal/q1_pilot/qualification_process.py"
+      ],
+      "receipts": [
+        "postclosure-audit-v1.json"
+      ],
+      "supports": "Closed hold; reservations consumed; later slots undispatched",
+      "limitation": "Not a numerical rejection or Copilot result"
+    },
+    {
+      "rule": "Read the original configured publication store by exact identity before cold dispatch",
+      "implementation": [
+        "external/live-v2/publication_readback.py"
+      ],
+      "receipts": [
+        "corrected-readback-controls-v1.json"
+      ],
+      "supports": "Exact original blob and SQL/receipt agreement; wrong path denied without fallback or SDK effect",
+      "limitation": "Metadata readback is not numerical validation"
+    },
+    {
+      "rule": "Retain original case/source/slot/data identities; distinguish table payload from case selection",
+      "implementation": [
+        "external/live-v2/metadata.py",
+        "external/live-v2/author_live.py"
+      ],
+      "receipts": [
+        "corrected-metadata-controls-v6/receipt.json"
+      ],
+      "supports": "Eight actual generic S1/S2/S3 planning/admission paths; original identities retained",
+      "limitation": "Explicit fixture clock; launcher refuses; no native issue"
+    },
+    {
+      "rule": "Exit evidence precedes stdout interpretation; no implicit restart",
+      "implementation": [
+        "external/live-v2/run_window.py",
+        "external/live-v2/proof_live.py"
+      ],
+      "receipts": [
+        "corrected-helper-controls-v1.json"
+      ],
+      "supports": "Actual failed capture and three inert exit variants classified",
+      "limitation": "No corrected full cold check observed"
+    },
+    {
+      "rule": "Evaluator proof/history state never enters native mounts; owner settlement and custody remain separate",
+      "implementation": [
+        "external/live-v2/private_layout.py",
+        "external/live-v2/settle_live.py",
+        "external/live-v2/retain_views.py"
+      ],
+      "receipts": [
+        "corrected-private-window-controls-v1/receipt.json",
+        "corrected-settlement-controls-v1/receipt.json"
+      ],
+      "supports": "Negative mount/unverified-input controls; two never-issued owner closures",
+      "limitation": "Controlled copy/metadata; not actual kernel or running-container cleanup evidence"
+    },
+    {
+      "rule": "Case families, independent units and endpoint adjudicability constrain study sizing",
+      "implementation": [
+        "crucis_causal/docs/q1-study-six-step-plan-2026-11-14.md"
+      ],
+      "receipts": [
+        "free-supply-sizing-v2.json",
+        "dependency-matrix-v1.json"
+      ],
+      "supports": "Retained source identities and hypothetical sizing sensitivity",
+      "limitation": "No new native-ready independent blocks, measured variance or adopted N"
+    }
+  ],
+  "receipts": [
+    {
+      "path": ".tooling/q1-free-native-execution-2026-11-15/live-v1/live-freeze.json",
+      "bytes": 4014,
+      "sha256": "7cdbaed882f4c25cdc40d8e5d149f19cc544c80b981727af38b6ac33735732a0"
+    },
+    {
+      "path": ".tooling/q1-free-native-execution-2026-11-15/live-v2/live-freeze.json",
+      "bytes": 4543,
+      "sha256": "4fba0c44a2fb45878ee3ba77e57cb02a1d7d57c1e34d9f72ca923c843e390962"
+    },
+    {
+      "path": ".tooling/q1-free-native-execution-2026-11-15/postclosure-audit-v1.json",
+      "bytes": 2162,
+      "sha256": "59fdd12901571040e9b98fde500033f71f1424af8e178f41b03935ab8554bf6a"
+    },
+    {
+      "path": ".tooling/q1-free-native-execution-2026-11-15/corrected-metadata-controls-v6/receipt.json",
+      "bytes": 5318,
+      "sha256": "cd001d01934c75ffdfd04a6d7f994072303654665c7b1cab4623ecb952117bad"
+    },
+    {
+      "path": ".tooling/q1-free-native-execution-2026-11-15/corrected-settlement-controls-v1/receipt.json",
+      "bytes": 1531,
+      "sha256": "7b761a50e18814f603fd1c9bcae9bda21a989f2bfeed1890d6799b6210289e41"
+    },
+    {
+      "path": ".tooling/q1-free-native-execution-2026-11-15/corrected-private-window-controls-v1/receipt.json",
+      "bytes": 433,
+      "sha256": "646617e1c855925740d75d170f39f9e4c44f5379fe578ee0a67f98c248a8787f"
+    },
+    {
+      "path": ".tooling/q1-free-native-execution-2026-11-15/corrected-readback-controls-v1.json",
+      "bytes": 708,
+      "sha256": "9fee86d816dd9f19ae5b017ee8b414cdce1f57e06d8b8f1a076746d75cf5e664"
+    },
+    {
+      "path": ".tooling/q1-free-native-execution-2026-11-15/corrected-helper-controls-v1.json",
+      "bytes": 1240,
+      "sha256": "0eda1e70905fdb2516e265e6d17b9fbe648dfeaefd2f7dc1bb81d8810b5afa32"
+    },
+    {
+      "path": ".tooling/q1-free-native-execution-2026-11-15/free-supply-sizing-v2.json",
+      "bytes": 13199,
+      "sha256": "faf843a854c60ff7118846b60778b8a4e879b8fe71ecfd555ba84735d0c59dba"
+    },
+    {
+      "path": ".tooling/q1-free-native-execution-2026-11-15/dependency-matrix-v1.json",
+      "bytes": 13184,
+      "sha256": "ce1912444bf95baa9ee8b5d7cb995116d38b7bd5703649de446234d80c587ca3"
+    }
+  ],
+  "clock_configuration_restored": true,
+  "repository_validation": {
+    "required": "Exact staged-tree full gate then enabled hook; results in containing validated local commit receipt",
+    "expected_tests": 972,
+    "expected_skips": 26,
+    "expected_unchanged_predecessor_sources": 684,
+    "expected_added_sources": [
+      "crucis_causal/docs/q1-native-window-methodology-index-2026-11-15.json"
+    ],
+    "private_receipt_root": ".tooling/q1-free-native-preparation-2026-11-15/window-closure-validated-host-v1"
+  },
+  "remaining": [
+    "new corrected free-window authorization and current preflight",
+    "actual one cold check under unchanged 110/120 second caps",
+    "native parser/normalization/route/delivery/output/isolation/cleanup observations",
+    "separate bounded paid feasibility approval",
+    "independent-case/cluster qualification and measured sizing",
+    "prospective study freeze and bounded study waves"
+  ],
+  "changed_scientific_rules": false,
+  "changed_core_formats": false,
+  "remote_actions": false
+}
