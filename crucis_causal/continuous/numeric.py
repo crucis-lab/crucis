@@ -1,12 +1,13 @@
 """RC2 exact prefix producer. No entropy, case selection or native execution.
 
-Only the source recipe uniform_chain_5.source is realized. The caller supplies
+Only explicitly selected trusted source recipes are realized; witnesses cannot generate. The caller supplies
 the complete raw tape; NumPy initialization is a separate pinned effect.
 """
 from dataclasses import dataclass
 from fractions import Fraction as F
 from hashlib import sha256
 
+from .recipes import LEGACY, CHAIN, recipe, cell_limit, csv_limit
 from crucis_causal.execution.model import ExecutionError
 from crucis_causal.measurement.calculation import ArithmeticBudget,CalculationHold
 from crucis_causal.measurement.codec import Limits
@@ -48,22 +49,28 @@ def enclosure(k,bits,j,budget):
     return lower,upper
 
 
-def certify_row(tape,row,bits,budget):
+def certify_row(tape,row,bits,budget,*,family=CHAIN,profile=LEGACY):
+    selected=recipe(family,profile=profile)
     noise=[enclosure(k,bits,j,budget) for j,k in enumerate(prefixes(tape,row,bits))]
-    x=noise[0]
-    m=tuple(budget.add(x[i],noise[1][i]) for i in (0,1))
-    y=tuple(budget.add(m[i],noise[2][i]) for i in (0,1))
+    values={}
+    for role,parents in selected.mechanisms:
+        bounds=noise[role]
+        for parent in parents:
+            bounds=tuple(budget.add(values[parent][i],bounds[i]) for i in (0,1))
+        values[role]=bounds
     cells=[]
-    for lo,hi in (x,m,y,noise[3],noise[4]):
+    for j in range(5):
+        lo,hi=values[j]
         a=budget.multiply(lo,2**40);b=budget.multiply(hi,2**40)
         p,q=a.numerator//a.denominator,b.numerator//b.denominator
         if p!=q:return None
+        if abs(p)>selected.bounds[j]*2**40:raise ExecutionError('crucis.real_role_cell_bound')
         cells.append(p)
     return tuple(cells)
 
 
-def decimal_cell(k):
-    if type(k) is not int or abs(k)>2**42:raise ExecutionError('crucis.real_cell_index_bound')
+def decimal_cell(k,*,profile=LEGACY):
+    if type(k) is not int or abs(k)>cell_limit(profile):raise ExecutionError('crucis.real_cell_index_bound')
     # Exact terminating decimal of (2*k+1)/2**41; no float/Decimal context.
     n=(2*k+1)*5**41
     sign='-' if n<0 else '';digits=str(abs(n)).zfill(42)
@@ -71,14 +78,15 @@ def decimal_cell(k):
     return sign+digits[0]+'.'+digits[1:]
 
 
-def serialize(rows):
+def serialize(rows,*,profile=LEGACY):
     if len(rows)!=ROWS:raise ExecutionError('crucis.real_partial_file')
-    raw=HEADER+''.join(','.join(decimal_cell(int(k)) for k in row[1:])+'\n' for row in rows).encode('ascii')
-    if len(raw)>225015:raise ExecutionError('crucis.real_csv_bound')
+    raw=HEADER+''.join(','.join(decimal_cell(int(k),profile=profile) for k in row[1:])+'\n' for row in rows).encode('ascii')
+    if len(raw)>csv_limit(profile):raise ExecutionError('crucis.real_csv_bound')
     return raw
 
 
-def produce(tape,*,limits=Limits(),interrupt=None):
+def produce(tape,*,limits=Limits(),interrupt=None,family=CHAIN,profile=LEGACY):
+    recipe(family,profile=profile)
     if type(tape) is not bytes or len(tape)!=TAPE_BYTES:raise ExecutionError('crucis.real_tape_shape')
     budget=ArithmeticBudget(limits);rows=[];row=0;bits=64
     try:
@@ -86,13 +94,13 @@ def produce(tape,*,limits=Limits(),interrupt=None):
             if interrupt is not None and interrupt(row):
                 return Candidate(tuple(rows),None,'interrupted',len(rows),row,None,budget.operations)
             for bits in STAGES:
-                cells=certify_row(tape,row,bits,budget)
+                cells=certify_row(tape,row,bits,budget,family=family,profile=profile)
                 if cells is not None:
                     rows.append(tuple(map(str,(bits,*cells))));break
             else:return Candidate(tuple(rows),None,'precision_cap',len(rows),row,256,budget.operations)
     except CalculationHold as exc:
         return Candidate(tuple(rows),None,exc.issue.code.removeprefix('s4.'),len(rows),row,bits,budget.operations)
-    return Candidate(tuple(rows),serialize(rows),'candidate',ROWS,None,None,budget.operations)
+    return Candidate(tuple(rows),serialize(rows,profile=profile),'candidate',ROWS,None,None,budget.operations)
 
 
 def pin(raw):

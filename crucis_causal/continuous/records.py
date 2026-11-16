@@ -4,6 +4,7 @@ Only the three explicitly versioned scalar sidecars override existing shapes.
 Shared records and default categorical decoding retain their original behavior.
 """
 import copy
+from dataclasses import dataclass
 from fractions import Fraction
 from functools import lru_cache
 import json
@@ -17,19 +18,22 @@ from crucis_causal.execution import api, codec, stage_records as base
 from crucis_causal.execution.model import ExecutionError, canonical, walk
 from crucis_causal.execution.schema import object_schema
 
+from .recipes import LEGACY, DIVERSE, version, cell_limit
+
 ROLES = ('X', 'M', 'Y', 'Z', 'W')
 COLUMNS = ('V1', 'V2', 'V3', 'V4', 'V5')
 QUANTUM = Fraction(1, 2**40)
 PARSE_BOUND = Fraction(1, 2**42)
 
 
-@lru_cache(maxsize=1)
-def catalog():
-    return json.loads(Path(__file__).with_name('catalog.json').read_bytes())
+@lru_cache(maxsize=2)
+def catalog(profile=LEGACY):
+    version(profile)
+    return json.loads(Path(__file__).with_name('catalog.json' if profile==LEGACY else 'catalog_v4.json').read_bytes())
 
 
-def selected(shape):
-    c = catalog()
+def selected(shape, *, profile=LEGACY):
+    c = catalog(profile)
     if shape in c['records']: return copy.deepcopy(c['records'][shape]['contract'])
     if shape in c['sidecar_versions']:
         return {**base.selected(shape), 'version': c['sidecar_versions'][shape]}
@@ -60,9 +64,9 @@ def _fields(fields):
     return object_schema({key: _type(value) for key,value in fields.items()})
 
 
-@lru_cache(maxsize=1)
-def definitions():
-    c = catalog(); defs = copy.deepcopy(base._definitions())
+@lru_cache(maxsize=2)
+def definitions(profile=LEGACY):
+    c = catalog(profile); defs = copy.deepcopy(base._definitions())
     # New BlobPin digests are raw hex. Existing sidecar DocumentBytes continues
     # using the unchanged S3 Digest object through its own SHA256 definition.
     defs['HexDigest'] = {'type':'string','pattern':r'^[0-9a-f]{64}(?![\s\S])'}
@@ -79,12 +83,12 @@ def definitions():
         defs[name] = {'oneOf': [_fields(fields) for fields in variants.values()]}
     for name, spec in c['records'].items():
         defs[name] = _fields(spec['fields'])
-        defs[name]['properties']['contract'] = {'const': selected(name)}
+        defs[name]['properties']['contract'] = {'const': selected(name, profile=profile)}
     defs['RealDomain'] = object_schema({'variables': base._ref(['s1.domain']),
         'variable_map': base._ref(['s1.mapping']), 'coordinates': _type('ArtifactRef')})
     for name in ('Plan', 'LaunchSchedule', 'AnalyticRecord'):
         defs[name] = copy.deepcopy(base._definitions()[name])
-        defs[name]['properties']['contract'] = {'const': selected(name)}
+        defs[name]['properties']['contract'] = {'const': selected(name, profile=profile)}
         if name != 'AnalyticRecord':
             defs[name]['properties']['domain'] = _type('RealDomain')
         else:
@@ -102,17 +106,17 @@ def definitions():
 
 
 @lru_cache(maxsize=32)
-def _validator(shape):
-    if shape not in catalog()['records'] and shape not in ('Plan', 'LaunchSchedule', 'AnalyticRecord'):
+def _validator(shape, profile=LEGACY):
+    if shape not in catalog(profile)['records'] and shape not in ('Plan', 'LaunchSchedule', 'AnalyticRecord'):
         raise ExecutionError('crucis.real_shape_not_registered')
-    return Draft202012Validator({'$defs': definitions(), '$ref': '#/$defs/' + shape})
+    return Draft202012Validator({'$defs': definitions(profile), '$ref': '#/$defs/' + shape})
 
 
 def _unique(values, code):
     if len({canonical(v) for v in values}) != len(values): raise ExecutionError(code)
 
 
-def _invariants(shape, value):
+def _invariants(shape, value, profile=LEGACY):
     for _, item, _ in walk(value):
         if not isinstance(item, dict): continue
         if item.get('number_kind') in ('int', 'rational'):
@@ -137,7 +141,7 @@ def _invariants(shape, value):
         if {r['role'] for r in value['roles']} != set(ROLES) or len({r['variable'] for r in value['roles']}) != 5:
             raise ExecutionError('crucis.real_role_bijection')
     if shape == 'CellTable':
-        if any(abs(int(k)) > 2**42 for row in value['rows'] for k in row[1:]):
+        if any(abs(int(k)) > cell_limit(profile) for row in value['rows'] for k in row[1:]):
             raise ExecutionError('crucis.real_cell_index_bound')
     if shape == 'GenerationObservation' and value['result']['kind'] == 'held':
         result = value['result']
@@ -166,50 +170,50 @@ def _invariants(shape, value):
             raise ExecutionError('crucis.real_clamp_domain')
 
 
-def validate(shape, value):
-    if shape not in catalog()['records'] and shape not in ('Plan', 'LaunchSchedule', 'AnalyticRecord'):
+def validate(shape, value, *, profile=LEGACY):
+    if shape not in catalog(profile)['records'] and shape not in ('Plan', 'LaunchSchedule', 'AnalyticRecord'):
         return base.validate(shape, value)
     raw = canonical(value)
     cap = 262144 if shape == 'CellTable' else 16777216
     if len(raw) > cap: raise ExecutionError('crucis.real_record_byte_bound')
     parsed = codec.loads(raw, api.Limits())
-    error = next(_validator(shape).iter_errors(parsed), None)
+    error = next(_validator(shape, profile).iter_errors(parsed), None)
     if error: raise ExecutionError('crucis.real_record_grammar', '/' + '/'.join(map(str, error.absolute_path)))
     codec._semantics({'records': [], 'payload': parsed})
-    _invariants(shape, parsed)
+    _invariants(shape, parsed, profile)
     return parsed
 
 
-def loads(shape, raw):
+def loads(shape, raw, *, profile=LEGACY):
     if type(raw) is not bytes or len(raw) > (262144 if shape == 'CellTable' else 16777216):
         raise ExecutionError('crucis.real_record_byte_bound')
-    return validate(shape, codec.loads(raw, api.Limits()))
+    return validate(shape, codec.loads(raw, api.Limits()), profile=profile)
 
 
-def install(payloads):
+def install(payloads, *, profile=LEGACY):
     """Opt in to these versions; default categorical registry is untouched."""
-    if any(payloads.supports(selected(shape)) for shape in ('Plan','LaunchSchedule','AnalyticRecord')):
+    if any(payloads.supports(selected(shape, profile=profile)) for shape in ('Plan','LaunchSchedule','AnalyticRecord')):
         raise ExecutionError('crucis.real_duplicate_codec_binding')
     for shape in ('Plan', 'LaunchSchedule', 'AnalyticRecord'):
-        payloads.register(selected(shape), lambda value, shape=shape: validate(shape, value))
+        payloads.register(selected(shape, profile=profile), lambda value, shape=shape: validate(shape, value, profile=profile))
 
 
-def typed(ref, shape, context):
+def typed(ref, shape, context, *, profile=LEGACY):
     if shape not in ('Plan', 'LaunchSchedule', 'AnalyticRecord'): return base.typed(ref, shape, context)
     resolver = base.resolver_for(context)
     record,pid = resolver.record(ref, ref['package_id']); resolver.closure(pid)
-    if record['record_type'] != 's3.typed_payload' or record['payload']['payload_contract'] != selected(shape):
+    if record['record_type'] != 's3.typed_payload' or record['payload']['payload_contract'] != selected(shape, profile=profile):
         raise ExecutionError('crucis.real_typed_shape')
-    return validate(shape, resolver.payload(ref, ref['package_id'], context.registry.payloads))
+    return validate(shape, resolver.payload(ref, ref['package_id'], context.registry.payloads), profile=profile)
 
 
-def artifact(ref, shape, context):
+def artifact(ref, shape, context, *, profile=LEGACY):
     resolver = base.resolver_for(context)
     record,pid = resolver.record(ref, ref['package_id']); resolver.closure(pid)
     if (record['record_type'] != 's1.artifact_snapshot' or record['payload']['format'].get('state') != 'known'
-            or record['payload']['format']['value'] != selected(shape)):
+            or record['payload']['format']['value'] != selected(shape, profile=profile)):
         raise ExecutionError('crucis.real_artifact_format')
-    value=loads(shape, base.artifact(ref, context))
+    value=loads(shape, base.artifact(ref, context), profile=profile)
     # Provenance is part of this capture's admission. Semantic references (in
     # particular a restricted seed) are resolved by their individual facets;
     # decoding their metadata must not fabricate access or an all-facets pass.
@@ -217,3 +221,41 @@ def artifact(ref, shape, context):
         if isinstance(item,dict) and item.get('binding')=='external' and 'target_type' in item:
             resolver.record(item,item['package_id']);resolver.closure(item['package_id'])
     return value
+
+
+@dataclass(frozen=True)
+class RecordCodec:
+    """Trusted opt-in binding; legacy module/defaults do not promote records."""
+    profile: str
+
+    def __post_init__(self):version(self.profile)
+    ROLES=ROLES
+    COLUMNS=COLUMNS
+    QUANTUM=QUANTUM
+    PARSE_BOUND=PARSE_BOUND
+    base=base
+    def catalog(self):return catalog(self.profile)
+    def selected(self,shape):return selected(shape,profile=self.profile)
+    def validate(self,shape,value):return validate(shape,value,profile=self.profile)
+    def loads(self,shape,raw):return loads(shape,raw,profile=self.profile)
+    def install(self,payloads):return install(payloads,profile=self.profile)
+    def typed(self,ref,shape,context):return typed(ref,shape,context,profile=self.profile)
+    def artifact(self,ref,shape,context):return artifact(ref,shape,context,profile=self.profile)
+
+
+def for_profile(profile):return RecordCodec(version(profile))
+
+
+def profile_of(record):
+    """Recognize only exact registered contract identities, never a suffix."""
+    for profile in (LEGACY,DIVERSE):
+        for shape in (*catalog(profile)['records'],'Plan','LaunchSchedule','AnalyticRecord'):
+            if record.get('contract')==selected(shape,profile=profile):return profile
+    raise ExecutionError('crucis.real_profile_unavailable')
+
+
+def coherent(*values, record_codec=None):
+    profiles={profile_of(value) for value in values}
+    if len(profiles)!=1 or record_codec is not None and profiles!={getattr(record_codec,'profile',LEGACY)}:
+        raise ExecutionError('crucis.real_mixed_profile_join')
+    return next(iter(profiles))

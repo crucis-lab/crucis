@@ -8,6 +8,7 @@ from fractions import Fraction as F
 from hashlib import sha256
 import re
 
+from .recipes import LEGACY, CHAIN, recipe, cell_limit, csv_limit
 from crucis_causal.execution.model import ExecutionError
 from crucis_causal.measurement.calculation import ArithmeticBudget,CalculationHold
 from crucis_causal.measurement.codec import Limits
@@ -25,11 +26,20 @@ class NumericCheck:
     operations: int
 
 
-def _row(tape,r,b,budget):
+# Independently derived expanded noise forms. Do not read the producer's
+# recursive parent program or its registry total-noise matrix to decide a cell.
+EXPANDED={
+ 'uniform_chain_5.source':(COEFFICIENTS,CONSTANTS),
+ 'uniform_branch_5.source':(((4,0,0,0,0),(4,2,0,0,0),(4,2,2,0,0),(4,2,0,2,0),(0,0,0,0,2)),(-2,-3,-4,-4,-1)),
+ 'uniform_collider_5.source':(((4,0,0,0,0),(4,2,0,2,0),(4,2,2,2,0),(0,0,0,2,0),(0,0,0,0,2)),(-2,-4,-5,-1,-1)),
+}
+
+
+def _row(tape,r,b,budget,*,family=CHAIN):
     # Direct coefficients, rather than producer's recursive mechanism bounds.
     ks=[int.from_bytes(tape[160*r+32*j:160*r+32*j+b//8],'big') for j in range(5)]
     out=[]
-    for coefficients,constant in zip(COEFFICIENTS,CONSTANTS):
+    for coefficients,constant in zip(*EXPANDED[family]):
         lower=F(constant);upper=F(constant)
         for k,c in zip(ks,coefficients):
             if c:
@@ -42,19 +52,22 @@ def _row(tape,r,b,budget):
     return out
 
 
-def check(tape,rows,data,*,limits=Limits()):
+def check(tape,rows,data,*,limits=Limits(),family=CHAIN,profile=LEGACY):
+    selected=recipe(family,profile=profile)
     budget=ArithmeticBudget(limits)
     if type(tape) is not bytes or len(tape)!=160000:return NumericCheck('rejected','unresolved','tape_shape',0)
     if type(rows) not in (list,tuple) or len(rows)!=1000:return NumericCheck('rejected','unresolved','partial_cell_table',0)
-    if type(data) is not bytes or len(data)>225015:return NumericCheck('unresolved','rejected','csv_shape',0)
+    if type(data) is not bytes or len(data)>csv_limit(profile):return NumericCheck('unresolved','rejected','csv_shape',0)
     try:
         for r,entry in enumerate(rows):
             if type(entry) not in (list,tuple) or len(entry)!=6 or any(type(x) is not str for x in entry):
                 return NumericCheck('rejected','unresolved','cell_shape',budget.operations)
-            if entry[0] not in ('64','128','256') or any(not re.fullmatch(r'0|-?[1-9][0-9]{0,15}',x) or abs(int(x))>2**42 for x in entry[1:]):
+            if entry[0] not in ('64','128','256') or any(not re.fullmatch(r'0|-?[1-9][0-9]{0,15}',x) or abs(int(x))>cell_limit(profile) for x in entry[1:]):
                 return NumericCheck('rejected','unresolved','cell_quantity',budget.operations)
+            if any(abs(int(x))>bound*2**40 for x,bound in zip(entry[1:],selected.bounds)):
+                return NumericCheck('rejected','unresolved','source_role_bound',budget.operations)
             for b in (64,128,256):
-                expected=_row(tape,r,b,budget)
+                expected=_row(tape,r,b,budget,family=family)
                 if expected is not None:break
             if expected is None or b!=int(entry[0]) or expected!=list(map(int,entry[1:])):
                 return NumericCheck('rejected','unresolved','first_cell_mismatch',budget.operations)

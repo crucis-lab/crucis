@@ -4,6 +4,7 @@ from hashlib import sha256
 
 from crucis_causal.execution.model import ExecutionError,canonical
 from . import records,checker,bit_source
+from .recipes import recipe, LEGACY
 
 FACETS=('binding','tape_derivation','cell_agreement','serialization','profile_conformance')
 
@@ -19,16 +20,19 @@ class MaterialAssessment:
 
 
 def assess(certificate,table,spec,intent,seed_binding,model,observation,*,
-        references,data,tape,cell_bytes,seed,pcg_pin,implementation_bytes,environment_bytes):
+        references,data,tape,cell_bytes,seed,pcg_pin,implementation_bytes,environment_bytes,record_codec=records):
     """No producer flags are trusted; absence of seed affects replay only.
 
     `references` binds the exact seven records, not paths to reopen. Capture,
     source qualification, audience closure and publication are later gates.
     """
+    records=record_codec
     for name,value in (('ProducerCertificate',certificate),('CellTable',table),
             ('GenerationSpec',spec),('RealizationIntent',intent),('SeedBinding',seed_binding),
             ('RealModel',model),('ObservationPolicy',observation)):
         records.validate(name,value)
+    from .records import coherent
+    wire_profile=coherent(certificate,table,spec,intent,seed_binding,model,observation,record_codec=records)
     expected={'certificate','cell_table','generation_spec','intent','seed_binding','source_model','observation_policy'}
     if set(references)!=expected:raise ExecutionError('crucis.real_material_reference_roles')
     bound=(certificate['intent']==references['intent']==table['intent']
@@ -42,7 +46,10 @@ def assess(certificate,table,spec,intent,seed_binding,model,observation,*,
         and checker.blob_matches(tape,certificate['tape'])
         and checker.blob_matches(cell_bytes,certificate['cell_table'])
         and cell_bytes==canonical(table))
-    profile=(model['family']=='uniform_chain_5.source'
+    try:
+        recipe(model['family'],profile=wire_profile);source_supported=True
+    except ExecutionError:source_supported=False
+    profile=(source_supported
         and spec['observation_policy']==model['observation_policy']
         and observation['domain']==model['domain']
         and observation['case_scope']==spec['case_scope']
@@ -65,7 +72,8 @@ def assess(certificate,table,spec,intent,seed_binding,model,observation,*,
             except (ImportError,OSError):
                 derivation='unresolved';reasons.append('bit_source_runtime_unavailable')
     else:reasons.append('seed_unavailable_for_audience')
-    numeric=checker.check(tape,table['rows'],data)
+    numeric=(checker.check(tape,table['rows'],data,family=model['family'],profile=wire_profile) if source_supported
+        else checker.NumericCheck('unresolved','unresolved','source_recipe_unavailable',0))
     reasons.append(numeric.reason)
     return MaterialAssessment(tuple(zip(FACETS,('verified' if bound else 'rejected',derivation,
         numeric.cell_agreement,numeric.serialization,'verified' if profile else 'rejected'))),tuple(reasons),numeric.operations)
