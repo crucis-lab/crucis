@@ -1,0 +1,107 @@
+"""Opt-in multi-input v2 records; science and live authority are separate gates."""
+from copy import deepcopy
+from functools import lru_cache
+import json
+from pathlib import Path
+
+from crucis_causal.execution import proof_records as core
+from crucis_causal.execution import stage_records as stage
+from crucis_causal.execution.model import ExecutionError, canonical, digest
+from . import records, recipes
+
+VERSION=core.VERSION
+FIXTURE={'name':'crucis.multi_input.controlled_fixture','version':VERSION}
+DEVELOPMENT={'name':'crucis.q1.multi_input_development','version':VERSION}
+MATERIAL_FACETS=('binding','tape_derivation','cell_agreement','serialization','profile_conformance',
+    'publication','dependency_closure','checker_binding','scope_eligibility')
+
+
+def catalog(): return json.loads(Path(__file__).with_name('multi_input_catalog.json').read_bytes())
+
+
+@lru_cache(maxsize=1)
+def codec():
+    generic=core.catalog(); specific=catalog()
+    shapes={**generic['shapes'],**specific['shapes']}
+    bodies={**generic['records'],**specific['records']}
+    formats={s:core.selected(s) for s in bodies}
+    foreign=records.for_profile(recipes.DIVERSE)
+    for name in ('RealModel','GenerationSpec','RealizationIntent','InputEmission',
+            'InputSupplyAccount','CohortBinding','AnalyticRecord'):
+        formats[name]=foreign.selected(name)
+    formats['InterpretiveClaim']=stage.selected('InterpretiveClaim')
+    for name,body in bodies.items():
+        header={'id':'UUID','contract':'Contract','source':'Source',
+            'predecessors':'BoundArtifact<'+name+'>[0..64]','change_basis':'Ref[0..64]'}
+        if name.endswith('Assessment'):header['conflicts_with']='BoundArtifact<'+name+'>[0..64]'
+        shapes[name]={**header,**body}
+    return core.PayloadCodec(shapes,formats,record_shapes=bodies)
+
+
+def selected(shape):
+    if shape not in codec().record_shapes:raise ExecutionError('proof.unknown_record_shape')
+    return deepcopy(codec().formats[shape])
+
+
+def unique(values, code):
+    if len({canonical(x) for x in values})!=len(values):raise ExecutionError(code)
+
+
+def context_digest(value):
+    body={k:v for k,v in value.items() if k!='context_digest'}
+    return digest(canonical({'kind':'crucis.multi_input.proof_set_context','version':VERSION,'spec':body}))
+
+
+def validate(shape,value):
+    v=codec().validate(shape,value)
+    for key in ('predecessors','change_basis','conflicts_with'):
+        if key in v:unique(v[key],'proof.duplicate_history')
+    if shape=='TrancheSpec':
+        profile=v['study_policy']['profile']
+        if profile not in (FIXTURE,DEVELOPMENT):raise ExecutionError('proof.unregistered_study_profile')
+        scope='test_fixture' if profile==FIXTURE else 'development_input'
+        exposure='controlled_fixture' if profile==FIXTURE else 'exposed_development'
+        if (v['scope'],v['study_policy']['exposure'])!=(scope,exposure):raise ExecutionError('proof.fixture_scope_mismatch')
+        unique([s['input_key'] for s in v['slots']],'proof.duplicate_occurrence')
+        unique([s['case_slot'] for s in v['slots']],'proof.duplicate_slot')
+        unique([s['key'] for s in v['strata']],'proof.duplicate_stratum')
+    if shape in ('MaterialSpec','ProofSetSpec'):
+        policy=v['verification_policy'] if shape=='MaterialSpec' else v['context']['verification_policy']
+        if tuple(policy['required_facets'])!=MATERIAL_FACETS:raise ExecutionError('proof.facet_set_mismatch')
+    if shape=='VerificationIntent':
+        if int(v['work_ns'])>=int(v['total_ns']):raise ExecutionError('proof.phase_deadline_order')
+        if v['anchor']['domain']!=v['outer_window']['anchor']['domain'] or v['anchor']['epoch']!=v['outer_window']['anchor']['epoch']:
+            raise ExecutionError('proof.clock_epoch_mismatch')
+        if v['purpose']['kind']=='window_cold_phase':
+            if (v['work_ns'],v['total_ns'])!=('110000000000','120000000000'):raise ExecutionError('proof.phase_bounds_changed')
+            unique([c['check_key'] for c in v['purpose']['checks']],'proof.duplicate_check')
+            unique([c['input_key'] for c in v['purpose']['checks']],'proof.duplicate_occurrence')
+    if shape=='VerificationObservation':
+        unique([c['check_key'] for c in v['checks']],'proof.duplicate_check')
+        for c in v['checks']:
+            if c['state']=='result_recorded' and (c['result']['state']!='known' or not c['commit_evidence']):
+                raise ExecutionError('proof.result_commit_unestablished')
+            if c['state']=='not_started' and c['result']['state']=='known':raise ExecutionError('proof.result_without_entry')
+    if shape=='PopulationAssessment':
+        unique([m['input_key'] for m in v['members']],'proof.duplicate_occurrence')
+        unique([m['case_slot'] for m in v['members']],'proof.duplicate_slot')
+    if shape=='ProofSetSpec':
+        unique([m['input_key'] for m in v['selected']],'proof.duplicate_occurrence')
+        unique([d['key'] for d in v['context']['dependencies']],'proof.duplicate_dependency')
+        if v['context_digest']!=context_digest(v):raise ExecutionError('proof.context_digest_mismatch')
+        expected=1 if v['purpose']=='paid_development_sizing' else 3
+        if v['purpose']!='controlled_fixture' and len(v['selected'])!=expected:raise ExecutionError('proof.selected_count')
+    if shape=='WindowManifest':
+        keys=[s['slot_key'] for s in v['workflow_slots']];unique(keys,'proof.duplicate_workflow')
+        unique([(d['input_key'],d['product'],d['condition']) for d in v['documents']],'proof.duplicate_document')
+        if v['dispatch_order']['state']=='known':
+            order=v['dispatch_order']['value']['slots']
+            if len(set(order))!=8 or set(order)!=set(keys):raise ExecutionError('proof.dispatch_order_mismatch')
+        unique([c['key'] for c in v['limits']['counters']],'proof.duplicate_counter')
+    if shape=='ReadinessAssessment':unique([r['input_key'] for r in v['cold_results']],'proof.duplicate_result')
+    return v
+
+
+def loads(shape,raw): return validate(shape,codec().loads(shape,raw))
+def dumps(shape,value): return codec().dumps(shape,validate(shape,value))
+def resolver(read): return core.BoundResolver(read,codec())

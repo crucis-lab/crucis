@@ -162,7 +162,29 @@ def material_role_packages(refs,read,*,record_codec=records):
     return required
 
 
+@dataclass
+class VerificationDiagnostics:
+    """Actual observed arithmetic only; never a reported pass or launch grant."""
+    material: object = None
+
+
+@dataclass(frozen=True)
+class VerifiedEmission:
+    data_sha256: str
+    scope: str
+    material: object
+
+
 def verify_emission(ref,read,*,commit,accepted_checker,scope,record_codec=records):
+    value=verify_emission_detailed(ref,read,commit=commit,accepted_checker=accepted_checker,
+        scope=scope,record_codec=record_codec)
+    return value.data_sha256,value.scope
+
+
+def verify_emission_detailed(ref,read,*,commit,accepted_checker,scope,record_codec=records,diagnostics=None):
+    """Same verification/order as the tuple API, retaining the one actual result."""
+    if diagnostics is not None and not isinstance(diagnostics,VerificationDiagnostics):
+        raise ExecutionError('crucis.real_diagnostic_type')
     records=record_codec
     from crucis_causal.execution.registry import _verify_implementation
     _verify_implementation(accepted_checker)
@@ -184,6 +206,7 @@ def verify_emission(ref,read,*,commit,accepted_checker,scope,record_codec=record
     for q in v['checker_qualification']:
         positive(q,CHECKER_QUALIFICATION,[v['checker'],v['checker_implementation']],read)
     result,p,i,b=assess_captured(e['certificate'],read,record_codec=records)
+    if diagnostics is not None:diagnostics.material=result
     if not result.all_verified:raise ExecutionError('crucis.real_cold_validation_held')
     if e['intent']!=p['intent'] or e['data']!=p['data']:
         raise ExecutionError('crucis.real_emission_material_mismatch')
@@ -224,4 +247,4 @@ def verify_emission(ref,read,*,commit,accepted_checker,scope,record_codec=record
     required=material_role_packages((e['certificate'],e['validation'],e['case_revision'],e['data']['artifact']),read,record_codec=records)
     if not required<={v.package_id for v in resolver.closure(view.package_id)}:
         raise ExecutionError('crucis.real_material_role_not_in_package')
-    return e['data']['sha256'],scope
+    return VerifiedEmission(e['data']['sha256'],scope,result)

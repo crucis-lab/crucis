@@ -1,0 +1,20 @@
+{
+  "version":"0.1.0-design.2",
+  "shapes": {
+    "Facet":{"state":"Enum<verified|rejected|unresolved|disputed>","reasons":"Code[1..64]","basis":"Ref[1..64]"},
+    "ClockStamp":{"domain":"ScopedKey","epoch":"UUID","tick_ns":"NatText","evidence":"Ref<s3.effect_observation|s3.assessment>[1..64]"},
+    "OuterWindow":{"operation":"Ref<s3.effect_command>","anchor":"ClockStamp","active_ns":"PositiveIntText","total_ns":"PositiveIntText"},
+    "ReleaseContext":{"kind":"Literal<release_check>","material_spec":"BoundArtifact<MaterialSpec>","generation_operation":"Ref<s3.effect_command>","check_key":"UUID"},
+    "ColdCheck":{"input_key":"UUID","material_spec":"BoundArtifact<MaterialSpec>","release_proof":"BoundArtifact<MaterialAssessment>","check_key":"UUID"},
+    "ColdContext":{"kind":"Literal<window_cold_phase>","manifest":"BoundArtifact<WindowManifest>","proof_set":"BoundArtifact<ProofSetSpec>","window_id":"UUID","control_store_id":"UUID","owner":"Ref<s3.component>","owner_epoch":"NatText","checks":"ColdCheck[1..3]"},
+    "EntryObservation":{"state":"Enum<not_entered|entered>","at":"ClockStamp","evidence":"Ref<s3.effect_observation|s3.owner_receipt>[1..64]"},
+    "CheckObservation":{"check_key":"UUID","input_key":"UUID","state":"Enum<not_started|started_unknown|result_recorded|disputed>","result":"O<BoundArtifact<MaterialAssessment>>","work_finished":"O<ClockStamp>","durable_result":"O<ClockStamp>","commit_evidence":"Ref<s3.effect_observation|s3.publication_receipt>[0..64]","basis":"Ref[1..64]"},
+    "SettlementObservation":{"state":"Enum<settled|disputed>","at":"ClockStamp","evidence":"Ref<s3.effect_observation|s3.owner_receipt>[1..64]"},
+    "ColdResult":{"input_key":"UUID","result":"BoundArtifact<MaterialAssessment>"}
+  },
+  "records": {
+    "VerificationIntent":{"operation_id":"UUID","purpose":["ReleaseContext","ColdContext"],"executor":"Ref<s3.component>","resource_basis":"Ref<s3.owner_receipt>[1..64]","authority_basis":"Ref<s3.assessment|s3.effect_command>[1..64]","clock_qualification":"Ref<s3.assessment>[1..64]","anchor":"ClockStamp","work_ns":"PositiveIntText","total_ns":"PositiveIntText","outer_window":"OuterWindow"},
+    "VerificationObservation":{"intent":"BoundArtifact<VerificationIntent>","entry":"O<EntryObservation>","checks":"CheckObservation[1..3]","worker_settlement":"O<SettlementObservation>","collection":"Enum<open|closed>","frontier":"Ref<s3.frontier>","audience":"Ref<s3.audience>"},
+    "ReadinessAssessment":{"manifest":"BoundArtifact<WindowManifest>","population":"BoundArtifact<PopulationAssessment>","phase_observation":"BoundArtifact<VerificationObservation>","cold_results":"ColdResult[0..3]","facets":{"population":"Facet","selection":"Facet","cold_coverage":"Facet","timeliness":"Facet","settlement":"Facet","dependency_context":"Facet","native_projection":"Facet","document_bindings":"Facet","versions":"Facet","prerequisite_context":"Facet"},"procedure":"BoundBlob","frontier":"Ref<s3.frontier>","audience":"Ref<s3.audience>"}
+  }
+}
