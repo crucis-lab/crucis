@@ -1,0 +1,12 @@
+{
+  "contract": "crucis.multi_input.joined_controls/v1",
+  "scope": "controlled_fixture_only",
+  "six_account": {"occurrences": 6, "required_material_proofs": 6, "replacement": false},
+  "free_shape": {"selected_inputs": 3, "cold_workers": 1, "cold_checks": 3, "workflows": 8, "native_permission": false},
+  "paid_shape": {"selected_inputs": 1, "cold_workers": 1, "cold_checks": 1, "workflows": 8, "physical_provider_entries": 0, "native_permission": false},
+  "partial_results": ["result_recorded", "started_unknown", "not_started"],
+  "unknown_entry": "original_identity_reconcile_only",
+  "takeover": "old_readiness_not_current_authority",
+  "storage": {"item_bytes": 16777216, "aggregate_bytes": 67108864, "source_shards_maximum": 4},
+  "timing": {"work_ns": "110000000000", "total_ns": "120000000000", "cutoffs": "strict_before"}
+}

@@ -18,6 +18,10 @@ PROFILES={LEGACY:PROFILE,DIVERSE:'controlled-continuous-five-variable/v4'}
 
 def guard_csv(raw,*,profile=LEGACY):
     version(profile)
+    if profile==DIVERSE:
+        from crucis_causal._support.continuous_wire import guard,WireError
+        try:return guard(raw)
+        except WireError as exc:raise ExecutionError(exc.code) from exc
     if type(raw) is not bytes or len(raw)>csv_limit(profile):raise ExecutionError('crucis.real_csv_bound')
     lines=raw.split(b'\n')
     if len(lines)!=1002 or lines[0]!=b'V1,V2,V3,V4,V5' or lines[-1]!=b'':

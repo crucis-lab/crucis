@@ -89,9 +89,30 @@ def guard_new_host_request(accounting_holds):
         raise ProtocolHold("prior_host_accounting_hold_no_new_request")
 
 
-def validate_controlled_input(raw, case):
+def load_continuous_v4_guard(plan,root):
+    """Load only the exact pinned neutral helper, before importing native code."""
+    import importlib.util
+    path=Path(root)/'continuous_wire.py'
+    expected=plan.get('mechanical_helpers',{}).get('continuous_wire.py')
+    if (not expected or path.is_symlink() or not path.is_file()
+            or sha(path.read_bytes())!=expected):
+        raise ProtocolHold('v4_wire_helper_identity')
+    spec=importlib.util.spec_from_file_location('crucis_owned_continuous_wire',path)
+    module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+    if module.PROFILE!='controlled-continuous-five-variable/v4':raise ProtocolHold('v4_wire_helper_profile')
+    return module.guard
+
+
+def validate_controlled_input(raw, case, *, wire_guard=None):
     # Explicit opt-in wire guard only. Source/certificate/emission admission is
     # host-side; no evaluator/model/seed helper enters this native-facing worker.
+    if case.get('input_profile')=='controlled-continuous-five-variable/v4':
+        if (type(case.get('rows')) is not int or case['rows']!=1000
+                or case.get('columns')!=['V1','V2','V3','V4','V5'] or wire_guard is None):
+            raise ProtocolHold('v4_wire_guard_not_installed')
+        try:wire_guard(raw)
+        except ValueError as exc:raise ProtocolHold(str(exc)) from exc
+        return
     if case.get("input_profile") == "controlled-continuous-five-variable/v3":
         from fractions import Fraction
         import re
@@ -182,7 +203,9 @@ def main():
     raw_input = Path("/input/input.csv").read_bytes()
     if sha(raw_input) != plan["case"]["sha256"] or len(raw_input) != plan["case"]["bytes"]:
         raise ProtocolHold("DEV_input_binding")
-    validate_controlled_input(raw_input, plan["case"])
+    v4_guard=(load_continuous_v4_guard(plan,Path('/probe'))
+        if plan['case'].get('input_profile')=='controlled-continuous-five-variable/v4' else None)
+    validate_controlled_input(raw_input, plan["case"],wire_guard=v4_guard)
     if any(os.environ.get(k) for k in ("HTTP_PROXY", "HTTPS_PROXY", "ALL_PROXY", "NETRC", "SSLKEYLOGFILE")):
         raise ProtocolHold("unsupported_ambient_transport_configuration")
     if os.environ.get("OPENAI_API_KEY") != "crucis-rehearsal-dummy-not-a-real-key" or os.environ.get("LLM_PROVIDER") != "openai" or os.environ.get("LLM_MODEL") != plan["model"]:
@@ -191,10 +214,11 @@ def main():
     # bytes are pinned here; no Crucis evaluator/reference/core package is mounted.
     helper_root = Path("/probe")
     helper_names={"private_actuator.py", "copilot_live_list.py", "fit_budget.py", "copilot_bootstrap_observer.py"}
+    if v4_guard is not None:helper_names.add('continuous_wire.py')
     numeric_plan=plan.get('numerical_observer')
     if numeric_plan is not None:
         if (set(numeric_plan)!={'profile','targets'} or numeric_plan['profile']!='crucis.copilot.numeric_observation/v1'
-                or plan['case'].get('input_profile')!='controlled-continuous-five-variable/v3'):
+                or plan['case'].get('input_profile') not in ('controlled-continuous-five-variable/v3','controlled-continuous-five-variable/v4')):
             raise ProtocolHold('numeric_observer_explicit_profile')
         helper_names.add('copilot_numeric_observer.py')
     for name, expected in plan["mechanical_helpers"].items():

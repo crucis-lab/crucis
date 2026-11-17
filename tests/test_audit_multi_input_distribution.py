@@ -1,0 +1,74 @@
+"""MI11 wheel isolation for new records, catalogs and neutral helpers."""
+import hashlib
+import json
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+from tempfile import TemporaryDirectory
+import unittest
+import zipfile
+import importlib.util
+
+
+class Distribution(unittest.TestCase):
+    def test_installed_wheel_resources_and_no_checkout_or_research_import(self):
+        repo=Path(__file__).resolve().parents[1]
+        with TemporaryDirectory(prefix='mi-wheel-isolation-') as temp:
+            root=Path(temp);source=root/'crucis';source.mkdir()
+            for name in ('pyproject.toml','README.md','LICENSE','NOTICE','THIRD_PARTY_NOTICES.md'):
+                shutil.copyfile(repo/name,source/name)
+            shutil.copytree(repo/'LICENSES',source/'LICENSES')
+            shutil.copytree(repo/'crucis_causal',source/'crucis_causal',ignore=shutil.ignore_patterns('__pycache__','*.pyc','docs'))
+            built=subprocess.run([sys.executable,'-B','-m','build','--no-isolation','--wheel',
+                '--outdir',str(root/'wheels'),str(source)],capture_output=True,text=True,timeout=90)
+            self.assertEqual(built.returncode,0,built.stdout+built.stderr)
+            wheels=list((root/'wheels').glob('*.whl'));self.assertEqual(len(wheels),1)
+            required=('crucis_causal/execution/proof_records.catalog.json','crucis_causal/execution/proof_process.catalog.json',
+                'crucis_causal/continuous/multi_input_catalog.json','crucis_causal/_support/continuous_wire.py')
+            with zipfile.ZipFile(wheels[0]) as archive:
+                for name in required:self.assertEqual(archive.read(name),(repo/name).read_bytes())
+            installed=root/'installed'
+            command=([sys.executable,'-B','-m','pip','install','--no-deps','--no-index'] if importlib.util.find_spec('pip') else
+                [shutil.which('uv'),'pip','install','--offline','--no-deps','--python',sys.executable])
+            self.assertIsNotNone(command[0],'local pip or uv installer required for the wheel isolation gate')
+            install=subprocess.run([*command,'--target',str(installed),str(wheels[0])],
+                capture_output=True,text=True,timeout=60)
+            self.assertEqual(install.returncode,0,install.stdout+install.stderr)
+            probe=root/'probe.py'
+            probe.write_text('''import sys,pathlib,importlib.abc,json
+target=pathlib.Path(sys.argv[1]).resolve();sys.path.insert(0,str(target))
+class Block(importlib.abc.MetaPathFinder):
+ def find_spec(self,fullname,path=None,target=None):
+  if fullname.split('.')[0] in {'audit','analysis','harness','score','cc_graph','lineage','partial_stages','probe_io'}:raise ImportError(fullname)
+sys.meta_path.insert(0,Block())
+class NoProfiles(importlib.abc.MetaPathFinder):
+ def find_spec(self,fullname,path=None,target=None):
+  if fullname.startswith(('crucis_causal.continuous','crucis_causal.q1_pilot')):raise ImportError('generic execution imported a profile')
+no_profiles=NoProfiles();sys.meta_path.insert(0,no_profiles)
+from crucis_causal.execution.proof_control import ProofSetControl
+from crucis_causal.execution.qualification_control import QualificationHold
+try:object.__new__(ProofSetControl).install_readiness({'ready':True})
+except QualificationHold:pass
+else:raise AssertionError('record minted readiness')
+sys.meta_path.remove(no_profiles)
+from crucis_causal.continuous import multi_input_records as wire,proof_verifier,proof_set_admission
+from crucis_causal.execution import proof_process,proof_control,proof_phase
+from crucis_causal._support import continuous_wire
+assert len(wire.codec().record_shapes)==9
+assert proof_process.receipt_codec().shapes['OwnedProofReceipt']
+assert continuous_wire.PROFILE=='controlled-continuous-five-variable/v4'
+for name,module in list(sys.modules.items()):
+ if name.startswith('crucis_causal') and getattr(module,'__file__',None):assert pathlib.Path(module.__file__).resolve().is_relative_to(target),(name,module.__file__)
+assert proof_phase.runtime_manifest()
+print(json.dumps({'installed_shapes':9,'native_entries':0,'provider_entries':0,'checkout_imports':False}))
+''',encoding='utf8')
+            result=subprocess.run([sys.executable,'-I','-B',str(probe),str(installed)],cwd=root,capture_output=True,text=True,timeout=30)
+            self.assertEqual(result.returncode,0,result.stdout+result.stderr)
+            self.assertEqual(json.loads(result.stdout)['installed_shapes'],9)
+
+
+if __name__=='__main__':unittest.main()
+
+# Full-suite fixture accounting is isolated; focused invocations stay direct.
+from multi_input_isolation import load_tests

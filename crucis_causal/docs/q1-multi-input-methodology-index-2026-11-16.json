@@ -1,0 +1,453 @@
+{
+  "schema": "crucis.multi_input.methodology_index/v1",
+  "date": "2026-11-17",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "contract": {
+    "name": "crucis.multi_input",
+    "version": "0.1.0-design.2"
+  },
+  "authority": {
+    "implementation_and_controlled_fixtures": true,
+    "study_input_or_assignment": false,
+    "native_application": false,
+    "provider_request_or_spend": false,
+    "clock_adjustment": false,
+    "remote_write": false
+  },
+  "receipt": {
+    "id": "mi-current-isolated-qualification-2026-11-17",
+    "scope": "all current controlled MI cases, actual isolated ordinary regression process, exact test identities and stable source",
+    "sha256": "b8bc13e381ef33fe07b34dd4efdbe5d68da1b65d31b2f6872bbc429824bad7bb",
+    "child_reply_sha256": "5fdaf745e4295e21518c1ebeb1f4d396be0d1d5bebde21550d774ac32d03d550",
+    "host_receipt_sha256": "ca1e9a4efa655c0b90035d2607caa8f7ba2cd0b5c454d7b2e90e2d7def234151",
+    "ran": 70,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "parent_fixture_counts_before": {
+      "derivations": 0,
+      "full_checks": 0
+    },
+    "parent_fixture_counts_after": {
+      "derivations": 0,
+      "full_checks": 0
+    },
+    "child_fixture_counts": {
+      "derivations": 17,
+      "full_checks": 16
+    },
+    "fixture_caps": {
+      "derivations": 64,
+      "full_checks": 128
+    }
+  },
+  "bundles": [
+    {
+      "bundle": "MI00",
+      "rule": "Explicit adopted build scope and controlled fixture identity",
+      "design_status": "accepted_implementation_authorized",
+      "design_reference": "crucis_causal/docs/q1-multi-input-build-contract-2026-11-16.md",
+      "implementation": [
+        {
+          "path": "tests/fixtures/multi-input-v2/manifest.json",
+          "sha256": "4975887465f7cbf50b8f814149f39378b0802acfdd46ab5fdc673a60034d4f74"
+        },
+        {
+          "path": "crucis_causal/docs/q1-multi-input-build-contract-2026-11-16.md",
+          "sha256": "fed776e13457ff24e94e3a24006180899fef82acd1316da7bd9c913740b544d3"
+        },
+        {
+          "path": "crucis_causal/docs/q1-multi-input-design-catalog-2026-11-16.json",
+          "sha256": "2e2c38e3de83ad34bfe4c8abb7a68ad1ee500c072faa5b8264f89d7f7929cc7f"
+        }
+      ],
+      "scoped_tests": [],
+      "receipt": "mi-current-isolated-qualification-2026-11-17",
+      "claim_scope": "Controlled implementation and adverse/recovery behavior only",
+      "limitation": "No scientific or physical execution authority is conveyed by a fixture."
+    },
+    {
+      "bundle": "MI01",
+      "rule": "Closed versioned payloads and bounded exact-byte references",
+      "design_status": "accepted_implementation_authorized",
+      "design_reference": "crucis_causal/docs/q1-multi-input-build-contract-2026-11-16.md",
+      "implementation": [
+        {
+          "path": "crucis_causal/execution/proof_records.py",
+          "sha256": "4178c9adb0539f46006430035974bc33ffd88b46c3adc8df549769007ccdc1a7"
+        },
+        {
+          "path": "crucis_causal/execution/proof_records.catalog.json",
+          "sha256": "6853eb8fcf3b4184abe3bbb2c3f325f4a4094d9b2537eaa3e4368124cca050fb"
+        },
+        {
+          "path": "crucis_causal/continuous/multi_input_records.py",
+          "sha256": "62f7b7867a82817d2cf72199c2ba78d9ce299a53d60ba7b0b89a2f9bec0647de"
+        },
+        {
+          "path": "crucis_causal/continuous/multi_input_catalog.json",
+          "sha256": "cab2f56dff7c0f957573d826bc2d4d53bde2be0f131e8da498a6171e58e9b7e8"
+        }
+      ],
+      "scoped_tests": [
+        {
+          "path": "tests/test_audit_multi_input_records.py",
+          "sha256": "cc05e502499993cebd03e29640fa11497e43bf42626fc661f023a900f40562cf"
+        }
+      ],
+      "receipt": "mi-current-isolated-qualification-2026-11-17",
+      "claim_scope": "Controlled implementation and adverse/recovery behavior only",
+      "limitation": "Syntax and exact content binding do not establish evidence credibility."
+    },
+    {
+      "bundle": "MI02",
+      "rule": "Original durable check/phase identity, quotas, ownership and clock",
+      "design_status": "accepted_implementation_authorized",
+      "design_reference": "crucis_causal/docs/q1-multi-input-build-contract-2026-11-16.md",
+      "implementation": [
+        {
+          "path": "crucis_causal/execution/proof_control.py",
+          "sha256": "ea75655d9f91a564456d79ee4dc826ef83ce10c0873012ce6850228d1066ae65"
+        },
+        {
+          "path": "crucis_causal/execution/proof_history.py",
+          "sha256": "d3d482be89183422b083dd559e8c399a3e10ce499aba4f8baaaa3b0c3eea8550"
+        }
+      ],
+      "scoped_tests": [
+        {
+          "path": "tests/test_audit_multi_input_control.py",
+          "sha256": "3796f89b858e019a89d501b9d728b092bcc20731574de6dafa985e05b986233c"
+        },
+        {
+          "path": "tests/test_audit_multi_input_history.py",
+          "sha256": "05953f79d701be7bed3b392bf03f6448407841345b5c7f0eb8169d675d9b1c08"
+        },
+        {
+          "path": "tests/test_audit_multi_input_persistence.py",
+          "sha256": "ec31204c9b50287829d6045e4b78f0e328ced42074830cc8ab7bbc4416b1ebd0"
+        }
+      ],
+      "receipt": "mi-current-isolated-qualification-2026-11-17",
+      "claim_scope": "Controlled implementation and adverse/recovery behavior only",
+      "limitation": "Local transactions do not prove remote settlement; opaque readiness does not grant native authority."
+    },
+    {
+      "bundle": "MI03",
+      "rule": "At most one actual material computation and separate observed facets",
+      "design_status": "accepted_implementation_authorized",
+      "design_reference": "crucis_causal/docs/q1-multi-input-build-contract-2026-11-16.md",
+      "implementation": [
+        {
+          "path": "crucis_causal/continuous/packages.py",
+          "sha256": "399d39593b17d3b7ac45e9979c05590c268d8a151221a9f536982b2fda6a00ae"
+        },
+        {
+          "path": "crucis_causal/continuous/material_admission.py",
+          "sha256": "da656f8314bd97076e18e82e2239201f536cb0cc29ba8042301e7b4fcbb68d78"
+        }
+      ],
+      "scoped_tests": [
+        {
+          "path": "tests/test_audit_multi_input_material.py",
+          "sha256": "0e99a58485b69865f6678246aa10171edab0ec48ba1569d5445acfb7f3ffc550"
+        }
+      ],
+      "receipt": "mi-current-isolated-qualification-2026-11-17",
+      "claim_scope": "Controlled implementation and adverse/recovery behavior only",
+      "limitation": "Missing seed access can leave derivation unresolved while other cell/serialization checks remain available."
+    },
+    {
+      "bundle": "MI04",
+      "rule": "Every intended occurrence remains accounted for; order and source joins are explicit",
+      "design_status": "accepted_implementation_authorized",
+      "design_reference": "crucis_causal/docs/q1-multi-input-build-contract-2026-11-16.md",
+      "implementation": [
+        {
+          "path": "crucis_causal/continuous/population_admission.py",
+          "sha256": "37a2b5df9ae5efaf75e963b01c5c25c40fa85e408f6f5d74e7d1f546ef6bb084"
+        },
+        {
+          "path": "crucis_causal/q1_pilot/multi_input_population.py",
+          "sha256": "b961b65b6a86b468360f547863978d5d950bf6dccfcbec2f940717415164d510"
+        }
+      ],
+      "scoped_tests": [
+        {
+          "path": "tests/test_audit_multi_input_assignment.py",
+          "sha256": "72901646af93ba365bf17f5e5f5941dc6ab4e4a1d1a99101b5c395b1e994186e"
+        },
+        {
+          "path": "tests/test_audit_multi_input_population.py",
+          "sha256": "0a636b642b27957bc30a6365de1139ca3880a9b5749cec28ff254f26261a87fc"
+        }
+      ],
+      "receipt": "mi-current-isolated-qualification-2026-11-17",
+      "claim_scope": "Controlled implementation and adverse/recovery behavior only",
+      "limitation": "Fixed reused public tapes and simulated assignment/release metadata do not establish scientific independence or actual pre-exposure registration."
+    },
+    {
+      "bundle": "MI05",
+      "rule": "One owned isolated aggregate worker, strict original 110/120-second limits and durable result captures",
+      "design_status": "accepted_implementation_authorized",
+      "design_reference": "crucis_causal/docs/q1-multi-input-build-contract-2026-11-16.md",
+      "implementation": [
+        {
+          "path": "crucis_causal/execution/proof_phase.py",
+          "sha256": "94a4a8b482e38a175e90bbe265b6e715ade4a2c646d6aca77cea8e3337d9e833"
+        },
+        {
+          "path": "crucis_causal/execution/proof_phase_worker.py",
+          "sha256": "cc95ab8766cac06fc233c2b526087b0e7dbb57a834e25cf02ae806642cc8fbde"
+        },
+        {
+          "path": "crucis_causal/execution/proof_process.py",
+          "sha256": "a55f61b2c53cdcae4a6764a934302b6c20075121c327a8645e1c528caf4bd49b"
+        },
+        {
+          "path": "crucis_causal/execution/proof_process.catalog.json",
+          "sha256": "21d0a356b394a547f52ed6a3f42a712b0a7c7bb88f5eb1ef5c667bdbf1d096c3"
+        },
+        {
+          "path": "crucis_causal/continuous/proof_verifier.py",
+          "sha256": "2276591b6c095eea3b8c20646ddcb1a2786b7b433242cd44d3c4625482fc0f05"
+        }
+      ],
+      "scoped_tests": [
+        {
+          "path": "tests/test_audit_multi_input_phase.py",
+          "sha256": "c2ca70aa365f179e4c92ae6ec809362016b6440e3db4bf6192c0982f468a18cb"
+        },
+        {
+          "path": "tests/test_audit_multi_input_phase_process.py",
+          "sha256": "773302274cd6d1fdfc2f880a68fea47abe5698fcc9e2708919b64f59114fc903"
+        },
+        {
+          "path": "tests/test_audit_multi_input_phase_guards.py",
+          "sha256": "53bd2431f88f2a629b3dde418269cefa98850554462b3a00dbf244707332e96c"
+        },
+        {
+          "path": "tests/test_audit_multi_input_storage.py",
+          "sha256": "9fd193fb0953c0ddf169a908134d647f61c96c940d520b7dc533ed270112b866"
+        }
+      ],
+      "receipt": "mi-current-isolated-qualification-2026-11-17",
+      "claim_scope": "Controlled implementation and adverse/recovery behavior only",
+      "limitation": "A recorded receipt requires installed capture-provenance qualification; unknown process entry/transmission/settlement cannot qualify as completion.",
+      "additional_receipt": "mi-storage-boundaries-2026-11-17"
+    },
+    {
+      "bundle": "MI06",
+      "rule": "All-selected pure join and exact current owner/store/epoch/input readiness",
+      "design_status": "accepted_implementation_authorized",
+      "design_reference": "crucis_causal/docs/q1-multi-input-build-contract-2026-11-16.md",
+      "implementation": [
+        {
+          "path": "crucis_causal/continuous/proof_set_admission.py",
+          "sha256": "c7ae4417877d20993de8034a1f3913191d02ceff5581dd5d25777d637ba56228"
+        },
+        {
+          "path": "crucis_causal/execution/proof_control.py",
+          "sha256": "ea75655d9f91a564456d79ee4dc826ef83ce10c0873012ce6850228d1066ae65"
+        }
+      ],
+      "scoped_tests": [
+        {
+          "path": "tests/test_audit_multi_input_readiness.py",
+          "sha256": "e9787e53f6d5f903858c9d3c9804fac13448857864af8564a287e61ec00a6530"
+        }
+      ],
+      "receipt": "mi-current-isolated-qualification-2026-11-17",
+      "claim_scope": "Controlled implementation and adverse/recovery behavior only",
+      "limitation": "The installed policy/capture ports are trusted host responsibilities; wire metadata cannot mint their authority."
+    },
+    {
+      "bundle": "MI07",
+      "rule": "Neutral explicit v4 input boundary preserving legacy defaults",
+      "design_status": "accepted_implementation_authorized",
+      "design_reference": "crucis_causal/docs/q1-multi-input-build-contract-2026-11-16.md",
+      "implementation": [
+        {
+          "path": "crucis_causal/_support/continuous_wire.py",
+          "sha256": "003e8bccf49f726210c46831dfc56875df2a902eb402d4a63a48a2200b93e3d6"
+        },
+        {
+          "path": "crucis_causal/continuous/input.py",
+          "sha256": "7a7809f4f9aa42a6532ecbbcfebc52ed35d2b4ede11105bcf82a235804c70036"
+        },
+        {
+          "path": "crucis_causal/systems/copilot_canned_worker.py",
+          "sha256": "6c82ff1745dd7b230ece974ff7bd6a00fd2f9661c060c21068e437a50ea49792"
+        }
+      ],
+      "scoped_tests": [
+        {
+          "path": "tests/test_audit_multi_input_wire.py",
+          "sha256": "25bf55bf9c43183b4d4c9aa5e7c19a6cc14a7d9f7dd52e4f16332083b635eb0c"
+        },
+        {
+          "path": "tests/test_audit_multi_input_worker_boundary.py",
+          "sha256": "f77cabeffb7162310b65e37288a0ca8a36b43f39f2a868b32127f0cc37c4aec3"
+        }
+      ],
+      "receipt": "mi-current-isolated-qualification-2026-11-17",
+      "claim_scope": "Controlled implementation and adverse/recovery behavior only",
+      "limitation": "Receiver-boundary fixtures invoke no native Main, fit, Docker or provider SDK."
+    },
+    {
+      "bundle": "MI08",
+      "rule": "Exact input/product/task/document/order and free/paid manifest-host joins",
+      "design_status": "accepted_implementation_authorized",
+      "design_reference": "crucis_causal/docs/q1-multi-input-build-contract-2026-11-16.md",
+      "implementation": [
+        {
+          "path": "crucis_causal/q1_pilot/multi_input_realization.py",
+          "sha256": "240fa11d8b613a890955ec19e34edbc0ff1d4b48524ba4f3aa80440a4825e2c9"
+        },
+        {
+          "path": "crucis_causal/q1_pilot/multi_input_manifest.py",
+          "sha256": "0c20bb301a1aedc193d52103868e476e35703932ded9ecc1e04581b9a4fc4e63"
+        },
+        {
+          "path": "crucis_causal/q1_pilot/multi_input_host.py",
+          "sha256": "46f4f2cf951317f8b692f5ea3b086f53af73c490552728136ab77ae74070c361"
+        }
+      ],
+      "scoped_tests": [
+        {
+          "path": "tests/test_audit_multi_input_manifest.py",
+          "sha256": "c1c8cb2612edf768d9b246cd48bf8b1b5af76b8c6a680d47463cc0f09339b14d"
+        },
+        {
+          "path": "tests/test_audit_multi_input_host.py",
+          "sha256": "354a70bc29bac85146030eeb08762c0e324737d91e6a2bfca86a4a6be939ac93"
+        }
+      ],
+      "receipt": "mi-current-isolated-qualification-2026-11-17",
+      "claim_scope": "Controlled implementation and adverse/recovery behavior only",
+      "limitation": "Paid-plan fixtures establish neither a selected account nor provider permission, route isolation, cost or liability settlement."
+    },
+    {
+      "bundle": "MI09",
+      "rule": "Actual S4 sidecars to exact S5 decisions and faithful S6 verdicts; generic S7 scoped comparison",
+      "design_status": "accepted_implementation_authorized",
+      "design_reference": "crucis_causal/docs/q1-multi-input-build-contract-2026-11-16.md",
+      "implementation": [
+        {
+          "path": "crucis_causal/validation/direct_claim_oracle.py",
+          "sha256": "b391fcb6790a19f5289f55170bf9ef742d04052e672d79af45ddfff58e90b309"
+        },
+        {
+          "path": "crucis_causal/validation/direct_claim_route.py",
+          "sha256": "c33ee3640f4a33253dabc9eaf979e6f3ade4d699d2b9be4d7064c677ca20edb0"
+        },
+        {
+          "path": "crucis_causal/validation/direct_claim_comparison.py",
+          "sha256": "c95e3165baf5146aaa38dece0404bb2c64bc04955feeed2c86df6e134f964d3e"
+        },
+        {
+          "path": "crucis_causal/q1_pilot/multi_input_claim_paths.py",
+          "sha256": "f3e0bf0e04322373fc0c70150c65296cf86d50111e88fc02847da20d257fe441"
+        },
+        {
+          "path": "tests/fixtures/multi-input-v2/claim_expectations.json",
+          "sha256": "0ade0932c81097fa37eb1ce6d438738e86574e2438d69f8bb36b8891b1c880f2"
+        }
+      ],
+      "scoped_tests": [
+        {
+          "path": "tests/test_audit_multi_input_claim_paths.py",
+          "sha256": "3d768d5695b9f5fd0bdec1ecbb0b599042cb706b45efbde978eb0f5af517786e"
+        }
+      ],
+      "receipt": "mi-current-isolated-qualification-2026-11-17",
+      "claim_scope": "Controlled implementation and adverse/recovery behavior only",
+      "limitation": "Literal independent oracle applies only to the fixed three-source claim slice; CP labels are not independent tests/cases and unresolved S7 coverage is retained."
+    },
+    {
+      "bundle": "MI10",
+      "rule": "Joined six-account/free-three/paid-one packages and original-evidence recovery",
+      "design_status": "accepted_implementation_authorized",
+      "design_reference": "crucis_causal/docs/q1-multi-input-build-contract-2026-11-16.md",
+      "implementation": [
+        {
+          "path": "tests/test_audit_multi_input_integration.py",
+          "sha256": "3e8cf54708c99fea2cf5ea5817b53d1f66f99b71088f4ccae272ab8b028c35ef"
+        },
+        {
+          "path": "crucis_causal/docs/q1-multi-input-qualification-2026-11-16.md",
+          "sha256": "73a977af1b3b4c5290b2a9253225a839010292b090776b9607bd102b7bcdcf5d"
+        },
+        {
+          "path": "tests/fixtures/multi-input-v2/joined_expected_states.json",
+          "sha256": "e3326f741731c9c9b899e31b2dd366ff4d1a946dc3f080cca1bb37faf622e489"
+        }
+      ],
+      "scoped_tests": [
+        {
+          "path": "tests/test_audit_multi_input_integration.py",
+          "sha256": "3e8cf54708c99fea2cf5ea5817b53d1f66f99b71088f4ccae272ab8b028c35ef"
+        }
+      ],
+      "receipt": "mi-current-isolated-qualification-2026-11-17",
+      "claim_scope": "Controlled implementation and adverse/recovery behavior only",
+      "limitation": "Actual cold subprocesses are controlled verifier work, not native causal-discovery runs or new study inputs."
+    },
+    {
+      "bundle": "MI11",
+      "rule": "Installed resources/import isolation and exact staged-tree/hook acceptance",
+      "design_status": "accepted_implementation_authorized",
+      "design_reference": "crucis_causal/docs/q1-multi-input-build-contract-2026-11-16.md",
+      "implementation": [
+        {
+          "path": "tests/test_audit_multi_input_distribution.py",
+          "sha256": "ada8ffced0442681e678fda0b62019226cf9dd694c4e3edfcea4d9b6947a3c08"
+        },
+        {
+          "path": "tests/multi_input_isolation.py",
+          "sha256": "60e7ca2b714e108409ed29871043f70792956b075f0a41336b1764946e320a61"
+        }
+      ],
+      "scoped_tests": [
+        {
+          "path": "tests/test_audit_multi_input_distribution.py",
+          "sha256": "ada8ffced0442681e678fda0b62019226cf9dd694c4e3edfcea4d9b6947a3c08"
+        },
+        {
+          "path": "tests/test_audit_multi_input_isolation.py",
+          "sha256": "990ea3969c2368216e73897ba0640eef2e52e961e15a13c65583b4627a9dca58"
+        }
+      ],
+      "receipt": "mi-current-isolated-qualification-2026-11-17",
+      "claim_scope": "Controlled implementation and adverse/recovery behavior only",
+      "limitation": "Offline package checks preserve availability skips and do not recreate historical native/data-backed scientific results; fixture counters retain their per-process scopes."
+    }
+  ],
+  "qualification_account": "crucis_causal/docs/q1-multi-input-qualification-2026-11-16.md",
+  "release_account": "crucis_causal/docs/q1-multi-input-release-review-2026-11-16.md",
+  "legacy_unchanged": [
+    "T00 receipt and timing rules",
+    "singleton admission guards",
+    "S7 K10/K12 executable controls",
+    "scientific scoring and certificate tolerances",
+    "historical research evidence and paper contract"
+  ],
+  "full_staged_and_hook_gates": "Required independently before each local commit; exact receipts and commit hashes retained outside this repository.",
+  "additional_receipts": [
+    {
+      "id": "mi-storage-boundaries-2026-11-17",
+      "scope": "earlier two zero-helper storage controls; overlap the current 70-case receipt and are not added to it",
+      "subset_of": "mi-current-isolated-qualification-2026-11-17",
+      "tests_sha256": "aa5592ee2a6e11dafa239763cd765a854d68d47d7c94aad31b0b05a0404332b1",
+      "ran": 2,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "python": "3.12.13"
+    }
+  ]
+}

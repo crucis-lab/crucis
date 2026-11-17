@@ -1,0 +1,72 @@
+{
+  "version": "0.1.0-design.1",
+  "shapes": {
+    "ProofClock": {
+      "source": "Literal<perf_counter_ns>",
+      "monotonic": "Bool",
+      "adjustable": "Bool",
+      "resolution_ns": "PositiveIntText",
+      "state": "Enum<known|unavailable>",
+      "injected": "Bool"
+    },
+    "ProofLimits": {
+      "input_bytes": "Literal<262144>",
+      "stream_bytes": "Literal<8192>",
+      "receipt_bytes": "Literal<65536>",
+      "events": "Literal<256>"
+    },
+    "ProofEvent": {
+      "ordinal": "NatText",
+      "kind": "Enum<creation_started|creation_finished|input_started|work_finished|cancel_requested|exit_observed|reaped|streams_closed|guard|finished>",
+      "elapsed_ns": [
+        "NatText",
+        "Literal<unknown>"
+      ],
+      "detail": "String"
+    },
+    "ProofCapture": {
+      "state": "Enum<full|prefix>",
+      "data_base64": "String",
+      "digest": "FullDigest",
+      "seen_bytes": "NatText",
+      "eof": "Bool"
+    },
+    "OwnedProofReceipt": {
+      "contract": "Contract",
+      "execution_id": "UUID",
+      "operation_id": "UUID",
+      "stage": "Literal<cold_verification>",
+      "scope": "Enum<test_fixture|development_input>",
+      "program_sha256": "String",
+      "argv_digest": "FullDigest",
+      "descriptor_digest": "FullDigest",
+      "runtime_digest": "FullDigest",
+      "clock": "ProofClock",
+      "anchor_ns": "NatText",
+      "work_end_ns": "NatText",
+      "total_end_ns": "NatText",
+      "limits": "ProofLimits",
+      "events": "ProofEvent[1..256]",
+      "entered": [
+        "Bool",
+        "Literal<unknown>"
+      ],
+      "input_sent_bytes": [
+        "NatText",
+        "Literal<unknown>"
+      ],
+      "work_finished_ns": [
+        "NatText",
+        "Literal<unknown>"
+      ],
+      "stdout": "ProofCapture",
+      "stderr": "ProofCapture",
+      "reason": "Code",
+      "settlement": "Enum<settled|unknown>",
+      "finished_ns": [
+        "NatText",
+        "Literal<unknown>"
+      ]
+    }
+  }
+}
