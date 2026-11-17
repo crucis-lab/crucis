@@ -12,13 +12,14 @@ FREEZE={'name':'crucis.continuous.closed_cohort_freeze','version':'0.1.0-proposa
 HELD={'name':'crucis.continuous.slot_held','version':'0.1.0-proposal.2'}
 
 
-def reported_validator_dispute(basis,read):
+def reported_validator_dispute(basis,read,*,record_codec=records):
     """First qualified dispute family: contradictory reports for one certificate.
 
     This establishes a reported conflict, not which validator is correct.
     Arbitrary pairs of artifacts and unknown-only reports cannot manufacture it.
     Other dispute mechanisms remain representable but unqualified here.
     """
+    records=record_codec
     receipts=[records.artifact(ref,'ValidationReceipt',read) for ref in basis]
     if len({canonical(v['certificate']) for v in receipts})!=1:
         raise ExecutionError('crucis.real_dispute_target_mismatch')
@@ -43,7 +44,8 @@ class SupplyView:
             if self.closed and all(k in ('released','held') for k,_ in self.counts) else None)
 
 
-def inspect(account_ref,read,*,qualify_emission):
+def inspect(account_ref,read,*,qualify_emission,record_codec=records):
+    records=record_codec
     a=records.artifact(account_ref,'InputSupplyAccount',read)
     frame,pid=packages.record(a['intended_frame'],read);p=frame['payload']
     if frame['record_type']!='s2.selection_rule' or p['rule']!=FRAME:
@@ -100,7 +102,7 @@ def inspect(account_ref,read,*,qualify_emission):
             for ref in state['basis']:
                 packages.positive(ref,HELD,subjects,read,frontier=a['frontier'])
             held.append(row['case_slot'])
-        elif kind=='disputed':reported_validator_dispute(state['basis'],read)
+        elif kind=='disputed':reported_validator_dispute(state['basis'],read,record_codec=records)
     closed=False
     if a['ledger_closure']['state']=='known':
         packages.positive(a['ledger_closure']['value'],CLOSURE,closure_subjects,read,frontier=a['frontier'])
@@ -108,7 +110,8 @@ def inspect(account_ref,read,*,qualify_emission):
     return SupplyView(a,tuple(sorted(counts.items())),tuple(released),tuple(held),closed)
 
 
-def verify_cohort(binding_ref,read,*,qualify_emission,benchmark_policy=None,scope=None):
+def verify_cohort(binding_ref,read,*,qualify_emission,benchmark_policy=None,scope=None,record_codec=records):
+    records=record_codec
     b=records.artifact(binding_ref,'CohortBinding',read)
     selected_scope=b['claim_scope'] if scope is None else scope
     if selected_scope not in ('test_fixture',b['claim_scope']):
@@ -119,7 +122,7 @@ def verify_cohort(binding_ref,read,*,qualify_emission,benchmark_policy=None,scop
         if result!=(emission['data']['sha256'],selected_scope):
             raise ExecutionError('crucis.real_cohort_emission_scope')
         return result
-    a=inspect(b['selection_basis'],read,qualify_emission=scoped_qualification)
+    a=inspect(b['selection_basis'],read,qualify_emission=scoped_qualification,record_codec=records)
     if not a.closed or any(kind not in ('released','held') for kind,_ in a.counts):
         raise ExecutionError('crucis.real_supply_freeze_unresolved')
     if b['intended_frame']!=a.account['intended_frame'] or b['frontier']!=a.account['frontier']:

@@ -8,6 +8,7 @@ import json
 from pathlib import Path
 import sqlite3
 from contextlib import closing
+from . import records
 
 from crucis_causal.execution.qualification_control import QualificationHold,canonical,fingerprint,cap_database
 
@@ -24,19 +25,21 @@ def context_identity(*,emission,data_sha256,scope,checker,frontier,audience,depe
 
 class CapturedVerifier:
     """Installed production backend; it calls the unchanged core exactly once."""
-    def __init__(self,emission,cohort,read_factory,commit,accepted_checker,scope):
+    def __init__(self,emission,cohort,read_factory,commit,accepted_checker,scope,*,record_codec=records):
+        self.record_codec=record_codec
         self.emission=emission;self.cohort=cohort;self.read_factory=read_factory
         self.commit=commit;self.accepted_checker=accepted_checker;self.scope=scope
 
     def __call__(self):
         from . import packages,supply
         read=self.read_factory()
+        profile_args={} if self.record_codec is records else {'record_codec':self.record_codec}
         result=packages.verify_emission(self.emission,read,commit=self.commit,
-            accepted_checker=self.accepted_checker,scope=self.scope)
+            accepted_checker=self.accepted_checker,scope=self.scope,**profile_args)
         def qualified(ref):
             if canonical(ref)!=canonical(self.emission):raise QualificationHold('shared_proof.cohort_emission_mismatch')
             return result
-        account=supply.verify_cohort(self.cohort,read,qualify_emission=qualified,scope=self.scope)
+        account=supply.verify_cohort(self.cohort,read,qualify_emission=qualified,scope=self.scope,**profile_args)
         if not account.closed or len(account.released)!=1 or dict(account.counts)!={'released':1}:
             raise QualificationHold('shared_proof.cohort_not_single_closed')
         return result

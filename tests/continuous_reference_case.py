@@ -16,6 +16,7 @@ from test_audit_execution_wire import implementation
 
 def references(f,condition,*,basis=None):
     x=f.x;profile=x.scalar_profile;basis=basis or f.basis
+    records=profile.records
     checker_pin=implementation(Path(reference_policy.__file__).read_bytes());f.add(checker_pin.source_view)
     def capture(shape,value):
         records.validate(shape,value)
@@ -36,7 +37,7 @@ def references(f,condition,*,basis=None):
         coverage=tx.add('coverage_spec',{'domain':known(x.domain['variables']),'predicate':c2('crucis.direct_cause'),
             'parameters':[],'extent':'complete_for_scope','omission':c2('s2.asserted_absence'),
             'scope':scope(x.domain['variables']),'source':s2source(ctx.author)})
-        truth=tx.add('reference_definition',{'reference_kind':reference_policy.TRUTH_SOURCE,
+        truth=tx.add('reference_definition',{'reference_kind':reference_policy.truth_source(records),
             'assertions':known(profile.models['source']),'domain':known(x.domain['variables']),
             'applicability':[],'coverage':coverage,'tier':known('T1'),'parameters':[],'source':s2source(ctx.author)})
         tx.commit()
@@ -53,15 +54,15 @@ def references(f,condition,*,basis=None):
         proofs.append(capture('RealProof',{'id':identity(),'contract':records.selected('RealProof'),'source':x.source,
             'class_definition':profile.class_definition,'question_key':key,'premises':premises,'proof':proof}))
     w={'id':identity(),'contract':base.selected('Warrant'),'source':x.source,'question_scope':f.captured.anchor,
-        'model_class':profile.class_definition,'basis':basis,'reference_policy':reference.POLICY,'checker':checker_pin.reference,
+        'model_class':profile.class_definition,'basis':basis,'reference_policy':reference.policy(records),'checker':checker_pin.reference,
         'rows':[{'key':key,'disposition':value,'proof_or_witnesses':[proof],
             'reason':{'state':'known','value':'fixed_real_reference','basis':[proof]}}
             for key,value,proof in zip(('forward','reverse'),dispositions,proofs)],
         'coverage':'complete_for_scope','checks':[x.handoff]}
     warrant=f.typed('Warrant',w)
-    registry=assessment.ReferenceRegistry();registry.register(reference.POLICY,checker_pin,
-        reference_policy.ControlledRealChecker(profile.class_definition))
-    context=f.context(record_codec=records,references=registry,reference_policy=reference.POLICY)
+    registry=assessment.ReferenceRegistry();registry.register(reference.policy(records),checker_pin,
+        reference_policy.ControlledRealChecker(profile.class_definition,record_codec=records))
+    context=f.context(record_codec=records,references=registry,reference_policy=reference.policy(records))
     scoped=read_scope(f.captured.anchor,context.scopes,expected_domain=x.domain['variables'],
         expected_questions=x.questions,expected_primary=x.questions[:1],expected_audience=context.audience)
     return SimpleNamespace(truth=truth,warrant=warrant,basis=basis,registry=registry,context=context,scoped=scoped,

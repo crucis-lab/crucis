@@ -10,18 +10,29 @@ from crucis_causal.connections.evidence import capture_bytes
 from crucis_causal.execution import codec
 from crucis_causal.execution.model import canonical,qualified,scope,identity,digest
 from crucis_causal.experiments.model import source as s2source
-from crucis_causal.continuous import records,coordinates,delivery
+from crucis_causal.continuous import records,coordinates,delivery,numeric,recipes
 
 
 class Profile:
     records=records
     policy=delivery.POLICY
-    def __init__(self,condition):
+    def __init__(self,condition,*,record_codec=records,family=recipes.CHAIN):
+        self.records=record_codec;self.family=family
+        self.policy=delivery.policy(record_codec)
         self.condition=condition
         self.questions=[('V1','V2'),('V2','V1')] if condition in ('B0','B1') else [('V1','V3'),('V3','V1')]
-        self.data=fixture(0)[2].csv
+        _,t,c=fixture(0)
+        self.data=c.csv if record_codec is records else numeric.produce(t,family=family,profile=record_codec.profile).csv
 
     def prepare(self,source,initial,pre_view,pin,domain,mapping,case,class_req,qualification,target):
+        records=self.records
+        if records is not globals()['records']:
+            from diverse_continuous_case import documents_for,model_for,premise_for
+            docs=documents_for(self.family)
+            model_value=lambda kind:model_for(self.family,kind)
+            premise_value=lambda direct:premise_for(self.family,direct)
+        else:
+            docs=documents();model_value=model;premise_value=premise
         views={v.package_id:v for v in (initial,pre_view,pin.source_view)}
         def capture(shape,value):
             value=deepcopy(value);value['source']=source
@@ -30,10 +41,10 @@ class Profile:
             ref=capture_bytes(b,canonical(value),format_contract=records.selected(shape))
             v=old.frame1(b,[ref],tuple(views.values()));views[v.package_id]=v
             return qualified(ref,v.package_id)
-        docs=documents();o=docs['ObservationPolicy'];o.update(domain=domain,case_scope=case)
+        o=docs['ObservationPolicy'];o.update(domain=domain,case_scope=case)
         observation=capture('ObservationPolicy',o);models={}
         for family in ('source','fork','triangle'):
-            m=model(family);m.update(domain=domain,observation_policy=observation)
+            m=model_value(family);m.update(domain=domain,observation_policy=observation)
             models[family]=capture('RealModel',m)
         writer,ctx=old.s2writer(tuple(views.values()))
         required=[domain,mapping,case,observation,models['source']]
@@ -50,7 +61,7 @@ class Profile:
         c=docs['RealClass'];c.update(domain=domain,case_scope=case,class_requirement=class_req,
             coordinates=coordinate,observation_policy=observation,source_model=models['source'])
         self.class_definition=capture('RealClass',c);self.models=models
-        analytic=premise(self.condition in ('B0','B1'));analytic.update(id=identity(),source=source,domain=domain,
+        analytic=premise_value(self.condition in ('B0','B1'));analytic.update(id=identity(),source=source,domain=domain,
             case_scope=case,causal_class=class_req,coordinate_basis=coordinate,qualification=[qualification])
         self.premise=capture('AnalyticRecord',analytic)
         b=B1('CF05 interpretation bytes kept outside premises')
@@ -62,17 +73,17 @@ class Profile:
             'record':self.premise,'target':target,'text':qualified(text,text_view.package_id),
             'truth_role':'fallible_treatment','reference_class_use':'excluded'}
         claim_ref=capture('InterpretiveClaim',claim)
-        rendered=delivery.render_document(analytic,comment,variables={f'V{i}':f'V{i}' for i in range(1,6)}).encode()
+        rendered=delivery.render_document(analytic,comment,variables={f'V{i}':f'V{i}' for i in range(1,6)},record_codec=records).encode()
         native=B1('Only the permitted record text, without evaluator closure')
         nr=capture_bytes(native,rendered,format_contract=c1('text'));nv=old.frame1(native,[nr])
         document={'disposition':'one_by_policy','condition_document':{'record':self.premise,
-            'interpretation':claim_ref,'rendered_document':qualified(nr,nv.package_id),'rendering':delivery.RENDERING,
+            'interpretation':claim_ref,'rendered_document':qualified(nr,nv.package_id),'rendering':delivery.rendering(records),
             'digest':digest(rendered),'utf8_bytes':str(len(rendered))}}
-        self.profile=delivery.RealProfile(self.class_definition)
+        self.profile=delivery.RealProfile(self.class_definition,record_codec=records)
         return analytic,claim,document,{'variables':domain,'variable_map':mapping,'coordinates':coordinate},views[claim_ref['package_id']],nv,tuple(views.values())
 
 
-def build(condition='B1'):
-    profile=Profile(condition)
+def build(condition='B1',*,record_codec=records,family=recipes.CHAIN):
+    profile=Profile(condition,record_codec=record_codec,family=family)
     x=old.bind_stage(old.build(condition,profile=profile),comparison_condition=condition)
     return x

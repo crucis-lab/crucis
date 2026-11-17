@@ -12,7 +12,7 @@ from crucis_causal.continuous import records,delivery
 
 class ReleasedProfile(Profile):
     def __init__(self,released,condition):
-        super().__init__(condition)
+        super().__init__(condition,record_codec=released.records,family=released.family)
         self.released=released
         self.provided_domain=deepcopy(released.f.domain)
         self.provided_case=released.cases[0]
@@ -24,6 +24,7 @@ class ReleasedProfile(Profile):
         self.provided_views=tuple(selected.values())
 
     def prepare(self,source,initial,pre_view,pin,domain,mapping,case,class_req,qualification,target):
+        records=self.records
         r=self.released;f=r.f
         self.class_definition=f.class_definition;self.models=f.models
         analytic=records.artifact(f.premises['B' if self.condition in ('B0','B1') else 'H'],'AnalyticRecord',f.read())
@@ -45,12 +46,12 @@ class ReleasedProfile(Profile):
         claim={'id':identity(),'contract':base.selected('InterpretiveClaim'),'source':source,'record':self.premise,
             'target':target,'text':qualified(text,tv.package_id),'truth_role':'fallible_treatment','reference_class_use':'excluded'}
         cr=capture('InterpretiveClaim',claim)
-        raw=delivery.render_document(analytic,comment,variables={f'V{i}':f'V{i}' for i in range(1,6)}).encode()
+        raw=delivery.render_document(analytic,comment,variables={f'V{i}':f'V{i}' for i in range(1,6)},record_codec=records).encode()
         b=Builder('Only permitted native-facing document bytes')
         doc=capture_bytes(b,raw,format_contract=c1('text'));dv=old.frame1(b,[doc])
         document={'disposition':'one_by_policy','condition_document':{'record':self.premise,'interpretation':cr,
-            'rendered_document':qualified(doc,dv.package_id),'rendering':delivery.RENDERING,'digest':digest(raw),'utf8_bytes':str(len(raw))}}
-        self.profile=delivery.RealProfile(self.class_definition)
+            'rendered_document':qualified(doc,dv.package_id),'rendering':delivery.rendering(records),'digest':digest(raw),'utf8_bytes':str(len(raw))}}
+        self.profile=delivery.RealProfile(self.class_definition,record_codec=records)
         return analytic,claim,document,self.provided_domain,views[cr['package_id']],dv,tuple(views.values())
 
 

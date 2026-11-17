@@ -11,7 +11,8 @@ from crucis_causal.continuous import records,supply,packages
 
 
 def population(r):
-    f=r.f;docs=documents();heads=[]
+    f=r.f;records=f.records;docs=deepcopy(f.docs);heads=[]
+    released_count=len(r.emissions)
     for intent,certificate in zip(r.intents,r.certificates):
         p=records.artifact(certificate,'ProducerCertificate',f.read())
         obs=deepcopy(docs['GenerationObservation']);obs.update(id=identity(),intent=intent,
@@ -22,13 +23,13 @@ def population(r):
             basis=[r.receipt])
         heads.append(f.capture('GenerationObservation',obs))
     f.frontier=frontier(f,[*r.emissions,*heads,*r.intents])
-    hold_checks=[assessment(f,supply.HELD,[slot],at=f.frontier) for slot in f.slots[8:]]
+    hold_checks=[assessment(f,supply.HELD,[slot],at=f.frontier) for slot in f.slots[released_count:]]
     rows=[{'case_slot':slot,'intent':{'state':'known','value':intent,'basis':[head]},
         'observation_heads':[head],'resolution':{'kind':'released','emission':emission}}
         for slot,intent,head,emission in zip(f.slots,r.intents,heads,r.emissions)]
     rows.extend({'case_slot':slot,'intent':{'state':'unknown','reason':'fixture_not_assigned','basis':[]},
         'observation_heads':[],'resolution':{'kind':'held','reason':'fixture_not_realized','basis':[check]}}
-        for slot,check in zip(f.slots[8:],hold_checks))
+        for slot,check in zip(f.slots[released_count:],hold_checks))
     closure=assessment(f,supply.CLOSURE,[f.frame,f.frontier,f.audience,*f.slots,*r.intents,*heads,*r.emissions],at=f.frontier)
     a=deepcopy(docs['InputSupplyAccount']);a.update(id=identity(),intended_frame=f.frame,frontier=f.frontier,
         audience=f.audience,rows=rows,ledger_closure={'state':'known','value':closure,'basis':[closure]})

@@ -32,7 +32,8 @@ def positive(ref,question,subjects,read,*,frontier=None):
     return r
 
 
-def assess_captured(certificate_ref,read):
+def assess_captured(certificate_ref,read,*,record_codec=records):
+    records=record_codec
     p=records.artifact(certificate_ref,'ProducerCertificate',read)
     i=records.artifact(p['intent'],'RealizationIntent',read)
     g=records.artifact(i['generation_spec'],'GenerationSpec',read)
@@ -46,7 +47,7 @@ def assess_captured(certificate_ref,read):
             or c['domain']!=m['domain'] or co['variables']!=m['domain']):
         raise ExecutionError('crucis.real_generation_source_class_binding')
     coordinates.qualify({'variables':m['domain'],'variable_map':co['variable_map'],'coordinates':g['coordinates']},
-        g['source_model'],g['case_scope'],read)
+        g['source_model'],g['case_scope'],read,record_codec=records)
     h=records.artifact(p['cell_table']['artifact'],'CellTable',read)
     raw=base.artifact(p['cell_table']['artifact'],read)
     data=base.artifact(p['data']['artifact'],read)
@@ -73,7 +74,7 @@ def assess_captured(certificate_ref,read):
         'intent':p['intent'],'seed_binding':i['seed_binding'],'source_model':g['source_model'],
         'observation_policy':g['observation_policy']}
     result=validation.assess(p,h,g,i,b,m,o,references=refs,data=data,tape=tape,cell_bytes=raw,
-        seed=seed,pcg_pin=pin,implementation_bytes=implementation,environment_bytes=environment)
+        seed=seed,pcg_pin=pin,implementation_bytes=implementation,environment_bytes=environment,record_codec=records)
     return result,p,i,b
 
 
@@ -127,13 +128,14 @@ def commit_observation(issued,read,readback):
         records=issued.records),readback)
 
 
-def material_role_packages(refs,read):
+def material_role_packages(refs,read,*,record_codec=records):
     """Close explicit v3 semantic references as well as native carrier refs.
 
     An independently readable metadata artifact does not publish its referenced
     seed or proof. Full material publication must include those exact packages;
     partial facet checking can deliberately have less access.
     """
+    records=record_codec
     resolver=base.resolver_for(read);pending=list(refs);seen=set();required=set()
     formats={canonical(records.selected(s)):s for s in records.catalog()['records']}
     formats[canonical(records.selected('AnalyticRecord'))]='AnalyticRecord'
@@ -160,7 +162,8 @@ def material_role_packages(refs,read):
     return required
 
 
-def verify_emission(ref,read,*,commit,accepted_checker,scope):
+def verify_emission(ref,read,*,commit,accepted_checker,scope,record_codec=records):
+    records=record_codec
     from crucis_causal.execution.registry import _verify_implementation
     _verify_implementation(accepted_checker)
     e=records.artifact(ref,'InputEmission',read)
@@ -180,7 +183,7 @@ def verify_emission(ref,read,*,commit,accepted_checker,scope):
     if not v['checker_qualification']:raise ExecutionError('crucis.real_checker_qualification_missing')
     for q in v['checker_qualification']:
         positive(q,CHECKER_QUALIFICATION,[v['checker'],v['checker_implementation']],read)
-    result,p,i,b=assess_captured(e['certificate'],read)
+    result,p,i,b=assess_captured(e['certificate'],read,record_codec=records)
     if not result.all_verified:raise ExecutionError('crucis.real_cold_validation_held')
     if e['intent']!=p['intent'] or e['data']!=p['data']:
         raise ExecutionError('crucis.real_emission_material_mismatch')
@@ -218,7 +221,7 @@ def verify_emission(ref,read,*,commit,accepted_checker,scope):
             for v in lookup.records.dependencies):raise ExecutionError('crucis.real_lookup_receipt_missing')
     for q in e['publication_checks']:
         positive(q,PUBLICATION_CHECK,[e['certificate'],e['validation'],e['case_revision'],e['publication_receipt']],read,frontier=e['frontier'])
-    required=material_role_packages((e['certificate'],e['validation'],e['case_revision'],e['data']['artifact']),read)
+    required=material_role_packages((e['certificate'],e['validation'],e['case_revision'],e['data']['artifact']),read,record_codec=records)
     if not required<={v.package_id for v in resolver.closure(view.package_id)}:
         raise ExecutionError('crucis.real_material_role_not_in_package')
     return e['data']['sha256'],scope

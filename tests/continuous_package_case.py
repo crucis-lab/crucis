@@ -12,12 +12,22 @@ from crucis_causal.execution.model import Builder,canonical,contract,index,known
 from crucis_causal.execution.registry import SuppliedRegistryContext,ExactDriverRegistry,ExactDecisionRegistry,PayloadRegistry
 from crucis_causal.execution.coordinator import typed_document
 from crucis_causal.experiments.model import contract as c2,source as s2source
-from crucis_causal.continuous import records,coordinates
+from crucis_causal.continuous import records,coordinates,recipes
 
 
 class Fixture:
-    def __init__(self):
-        d,co,o,m,_,res=parts();self.views=dict(res._views);self.domain=d
+    def __init__(self,*,record_codec=records,family=recipes.CHAIN,total_slots=10):
+        self.records=records=record_codec;self.family=family
+        self.docs=documents()
+        self.model_value=model;self.premise_value=premise
+        if record_codec is not globals()['records']:
+            from diverse_continuous_case import documents_for,model_for,premise_for
+            self.docs=documents_for(family)
+            self.model_value=lambda kind:model_for(self.family,kind)
+            self.premise_value=lambda direct:premise_for(self.family,direct)
+        d,co,o,m,_,res=parts();
+        co['contract']=records.selected('CoordinateBasis');o['contract']=records.selected('ObservationPolicy')
+        self.views=dict(res._views);self.domain=d
         self.registry=SuppliedRegistryContext(ExactDriverRegistry(),ExactDecisionRegistry(),PayloadRegistry())
         base.install(self.registry.payloads);records.install(self.registry.payloads)
         qb=B1('CF05 direct question identities, not inferred graph endpoints')
@@ -39,7 +49,7 @@ class Fixture:
                 'bindings':[],'source':s2source(ctx.author)})
             slots=[tx.add('case_slot',{'requirement':reqs[0],'sources':[],'domain_requirements':[],
                 'resolution_rule':c2('crucis.fixture_explicit'),'parameters':[],'scope':scope(d['variables']),
-                'source':s2source(ctx.author)}) for _ in range(10)]
+                'source':s2source(ctx.author)}) for _ in range(total_slots)]
             frame=tx.add('selection_rule',{'rule':c2('crucis.continuous.fixed_input_frame'),
                 'population':population,'inputs':slots,'parameters':[],'randomization':not_applicable(),
                 'stopping':not_applicable(),'source':s2source(ctx.author)})
@@ -49,11 +59,11 @@ class Fixture:
         self.add(v);self.case_scope,self.class_requirement=[qualified(r,v.package_id) for r in reqs]
         self.slots=[qualified(r,v.package_id) for r in slots];self.frame=qualified(frame,v.package_id)
         self.population=qualified(population,v.package_id)
-        docs=documents();o.update(domain=d['variables'],case_scope=self.case_scope)
+        docs=deepcopy(self.docs);o.update(domain=d['variables'],case_scope=self.case_scope)
         self.observation=self.capture('ObservationPolicy',o)
         self.models={}
         for family in ('source','fork','triangle'):
-            mm=model(family);mm.update(domain=d['variables'],observation_policy=self.observation)
+            mm=self.model_value(family);mm.update(domain=d['variables'],observation_policy=self.observation)
             self.models[family]=self.capture('RealModel',mm)
         writer,ctx=old.s2writer(tuple(self.views.values()))
         required=[d['variables'],d['variable_map'],self.case_scope,self.observation,self.models['source']]
@@ -72,7 +82,7 @@ class Fixture:
         self.class_definition=self.capture('RealClass',c)
         self.premises={}
         for direct in (False,True):
-            p=premise(direct);p.update(domain=d['variables'],case_scope=self.case_scope,causal_class=self.class_requirement,
+            p=self.premise_value(direct);p.update(domain=d['variables'],case_scope=self.case_scope,causal_class=self.class_requirement,
                 coordinate_basis=self.coordinate,qualification=[self.qualification])
             self.premises['B' if direct else 'H']=self.capture('AnalyticRecord',p)
         b=Builder('CF05 explicit audience and cutoff; no live authority')
@@ -89,6 +99,7 @@ class Fixture:
     def read(self):return api.PinnedReadContext(tuple(self.views.values()),api.supplied_read(self.views),self.registry,old.L)
 
     def capture(self,shape,value):
+        records=self.records
         value=deepcopy(value)
         domain_view=self.views[self.domain['variables']['package_id']]
         domain_record=next(r for r in domain_view.records if r['id']==self.domain['variables']['target'])
@@ -107,6 +118,7 @@ class Fixture:
             'projection_contract':contract('crucis.fixture'),'members':index(members),'claims':index(),'limits':index()})
 
     def typed(self,shape,value):
+        records=self.records
         records.validate(shape,value)
         b=Builder('CF05 typed '+shape);ref,storage=typed_document(b,records.selected(shape),value);self.add(storage)
         v=self.add(old.frame3(b,self.projection(b,[ref]),tuple(self.views.values())))

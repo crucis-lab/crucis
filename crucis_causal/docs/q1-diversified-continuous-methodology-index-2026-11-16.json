@@ -1,0 +1,405 @@
+{
+  "schema": "crucis-diversified-continuous-methodology-support/v1",
+  "date": "2026-11-16",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "phase": "Controlled offline qualification;exact staged-tree/enabled-hook local-release receipts are separate",
+  "base_commit": "1b565a471cff8454614c0b67adacf5b96994097d",
+  "authority": "User adopted exact chain/branch/collider roster and bounded R00-R05 implementation with controlled fixtures only. No study input,native application,provider or remote authority from this build.",
+  "accepted_design_sources": [
+    {
+      "path": "crucis_causal/docs/q1-diversified-continuous-build-contract-2026-11-16.md",
+      "bytes": 5583,
+      "sha256": "56db85cd6497ec388b298212f876c9d38329c2142136a621975a42ba0030deb2"
+    },
+    {
+      "path": "crucis_causal/docs/q1-diversified-continuous-reference-proof-2026-11-16.md",
+      "bytes": 5924,
+      "sha256": "88314e0bb78153ac82ddc754f7286241aee317e799b8585dfdd1229e6965a883"
+    }
+  ],
+  "current_runtime_pins": [
+    {
+      "path": "crucis_causal/continuous/recipes.py",
+      "bytes": 2455,
+      "sha256": "98611e68dbe4cce6178451851022f7066dfb01f522c558add283d5658381d479"
+    },
+    {
+      "path": "crucis_causal/continuous/catalog_v4.json",
+      "bytes": 20572,
+      "sha256": "d8ae215c57ca896324cdbb779fc49747e2fb2c50eefcd3c79c6cb1b5b5aaef9f"
+    },
+    {
+      "path": "crucis_causal/continuous/records.py",
+      "bytes": 13906,
+      "sha256": "460661cc77081a8f17ca7f475f02c8cc57ec2d05bad17d770cff96eca557da89"
+    },
+    {
+      "path": "crucis_causal/continuous/numeric.py",
+      "bytes": 4374,
+      "sha256": "0bd1961be277d1e75caaa079888848149e7bc8aa6641cd286f267f0bf95d7d71"
+    },
+    {
+      "path": "crucis_causal/continuous/checker.py",
+      "bytes": 4910,
+      "sha256": "45d9a078b059c197f640f3ea3478ada22305f19a1e6b334f6abf20bce072f8ef"
+    },
+    {
+      "path": "crucis_causal/continuous/validation.py",
+      "bytes": 4659,
+      "sha256": "68777192e1f13d44a81cd89f65f721c7135fc140afddad2e2adab4be5db33f9e"
+    },
+    {
+      "path": "crucis_causal/continuous/reference.py",
+      "bytes": 10676,
+      "sha256": "e1933b6f2c0c4b8795ed6d5d6eff5c890a79f246c69b4e1a11c6b55ff35b3406"
+    },
+    {
+      "path": "crucis_causal/continuous/reference_policy.py",
+      "bytes": 6788,
+      "sha256": "d435e7fc90510021ef89668612f9d9771254184e7348f0d233003fcef83a9b8e"
+    },
+    {
+      "path": "crucis_causal/continuous/coordinates.py",
+      "bytes": 6685,
+      "sha256": "a1da3941f34301a6328eb5140df080984ad239182fc18edc1fe6bd3ad50f59df"
+    },
+    {
+      "path": "crucis_causal/continuous/delivery.py",
+      "bytes": 6064,
+      "sha256": "6b6e67fd7ca7f3bec2d8ea1d15452f81daf6cbb7e047cccab9b2f746aaf5e000"
+    },
+    {
+      "path": "crucis_causal/continuous/input.py",
+      "bytes": 5206,
+      "sha256": "8f48931664b379b42e65f36f765b7da59aa1f83ec8333da0670a9e5cac895f88"
+    },
+    {
+      "path": "crucis_causal/continuous/packages.py",
+      "bytes": 14008,
+      "sha256": "bb137c151b650b31c74324222ed57b79fa00164d3f25502663343a764ff606e0"
+    },
+    {
+      "path": "crucis_causal/continuous/supply.py",
+      "bytes": 9329,
+      "sha256": "8f7ed85b3573960b6ab68005a09e120a476e365ad2cd755fb7d274b86085cfa1"
+    },
+    {
+      "path": "crucis_causal/continuous/admission.py",
+      "bytes": 7276,
+      "sha256": "9591e2cd4dcf6f34d9f09d2ce120a264eb6fc55dae9b81605f5a93b843118830"
+    },
+    {
+      "path": "crucis_causal/continuous/recovery.py",
+      "bytes": 1734,
+      "sha256": "802917b5c9e2413dbb081609138c0e92a63f4ac7dbf614fd7cd98ff15eb1337a"
+    }
+  ],
+  "test_and_fixture_pins": [
+    {
+      "path": "tests/test_audit_continuous_diverse_numeric.py",
+      "bytes": 10434,
+      "sha256": "a8763afff93fa0dda4e877b85e1926be12863e61c0ad3f149cd7b51dee3dba1f"
+    },
+    {
+      "path": "tests/test_audit_continuous_diverse_reference.py",
+      "bytes": 8526,
+      "sha256": "a25fe14943353bb054889af7b2c38110a769cffe3949b3b7d800027ca9ad2aed"
+    },
+    {
+      "path": "tests/test_audit_continuous_diverse_integration.py",
+      "bytes": 18244,
+      "sha256": "22d71dd1c398b5956ee54f2ee87ae15e4e8dd07fac93c6ba81bdf24bf31fd10a"
+    },
+    {
+      "path": "tests/continuous_absence_case.py",
+      "bytes": 2593,
+      "sha256": "ad4d36756abdbe5bc8c0662f408a4d94b5eb7da2f202a7e3e4c109c5000ea10f"
+    },
+    {
+      "path": "tests/diverse_continuous_case.py",
+      "bytes": 853,
+      "sha256": "55980d89aec31cef2745dae269a66982e86f36e254d86872ea8248283e48682a"
+    },
+    {
+      "path": "tests/continuous_stage_case.py",
+      "bytes": 5821,
+      "sha256": "ce2127f0000ec4429c662a9313b3dce062d420b78bc1e7c20c93b3b925ff3c07"
+    },
+    {
+      "path": "tests/continuous_package_case.py",
+      "bytes": 8726,
+      "sha256": "d22f8a566bea5bf914647464b909fb0b35281a41eabbba9136be692545a986c4"
+    },
+    {
+      "path": "tests/continuous_release_case.py",
+      "bytes": 13107,
+      "sha256": "33b48b7f56290ba89c6c82a867399526dade9f2d28acecafb31baca2c147f76e"
+    },
+    {
+      "path": "tests/continuous_population_case.py",
+      "bytes": 4946,
+      "sha256": "97ba4d0df912d7a4c38bc77afaca2192a099003d2a9bdaf5188b953937b33837"
+    },
+    {
+      "path": "tests/continuous_reference_case.py",
+      "bytes": 4945,
+      "sha256": "152e12cd3e1f7d4959a6dd2855d55dd1c7457b6849f95b487a4b8ed1e1707839"
+    },
+    {
+      "path": "tests/continuous_released_stage_case.py",
+      "bytes": 4975,
+      "sha256": "9209b659354cd48b43a4e8e0817ccaf781d9e96585b1b3ee0164396b5fe02296"
+    },
+    {
+      "path": "tests/continuous_matched_case.py",
+      "bytes": 7957,
+      "sha256": "5d007ee482c711925fd21009e33dcf927b81c12e9f6fd62a54d34e2b8ec3d494"
+    }
+  ],
+  "methodology": [
+    {
+      "accepted_rule": "R00/R01 exact version/family/role boundary; preserve legacy defaults",
+      "implementation": [
+        {
+          "path": "crucis_causal/continuous/recipes.py",
+          "bytes": 2455,
+          "sha256": "98611e68dbe4cce6178451851022f7066dfb01f522c558add283d5658381d479"
+        },
+        {
+          "path": "crucis_causal/continuous/records.py",
+          "bytes": 13906,
+          "sha256": "460661cc77081a8f17ca7f475f02c8cc57ec2d05bad17d770cff96eca557da89"
+        },
+        {
+          "path": "crucis_causal/continuous/catalog_v4.json",
+          "bytes": 20572,
+          "sha256": "d8ae215c57ca896324cdbb779fc49747e2fb2c50eefcd3c79c6cb1b5b5aaef9f"
+        }
+      ],
+      "controls": [
+        "DiverseNumeric.test_fifteen_forms_strict_legacy_and_explicit_install",
+        "DiverseNumeric.test_actual_captured_artifact_uses_selected_profile",
+        "DiverseNumeric.test_unknown_family_version_role_and_legacy_range_reject"
+      ],
+      "supported_claim": "Explicit .3 syntax and captured-format selection for fifteen scalars/three sidecars and nine named model families;only three source recipes generate.",
+      "limitation": "Syntax or source identity is not causal qualification, authority or a native integration;old records are not automatically promoted."
+    },
+    {
+      "accepted_rule": "R02 shared prefix production and separately derived numerical verification",
+      "implementation": [
+        {
+          "path": "crucis_causal/continuous/numeric.py",
+          "bytes": 4374,
+          "sha256": "0bd1961be277d1e75caaa079888848149e7bc8aa6641cd286f267f0bf95d7d71"
+        },
+        {
+          "path": "crucis_causal/continuous/checker.py",
+          "bytes": 4910,
+          "sha256": "45d9a078b059c197f640f3ea3478ada22305f19a1e6b334f6abf20bce072f8ef"
+        },
+        {
+          "path": "crucis_causal/continuous/validation.py",
+          "bytes": 4659,
+          "sha256": "68777192e1f13d44a81cd89f65f721c7135fc140afddad2e2adab4be5db33f9e"
+        }
+      ],
+      "controls": [
+        "DiverseNumeric.test_c0_fixed_vector_cell_and_csv_parity",
+        "DiverseIntegration.test_original_numeric_snapshot_bytes",
+        "DiverseNumeric.test_checker_does_not_call_producer_or_use_parent_registry_program",
+        "DiverseNumeric.test_three_sources_signed_corners_and_large_values",
+        "DiverseNumeric.test_wrong_noise_role_tape_and_source_cannot_certify",
+        "DiverseIntegration.test_late_role_refinement_checks_every_role_within_caps"
+      ],
+      "supported_claim": "Controlled C0 cell/CSV parity;branch/collider interval and serialization agreement;source-specific >4-unit acceptance;planted numerical faults reject. Maximum fixed-program counted paths<=138000producer/150000checker operations.",
+      "limitation": "Does not prove ideal iid PRNG sampling, a new data draw, native preprocessing or an arbitrary numerical model."
+    },
+    {
+      "accepted_rule": "R02/R04 preserve interruptions, restricted replay and original effect identity",
+      "implementation": [
+        {
+          "path": "crucis_causal/continuous/validation.py",
+          "bytes": 4659,
+          "sha256": "68777192e1f13d44a81cd89f65f721c7135fc140afddad2e2adab4be5db33f9e"
+        },
+        {
+          "path": "crucis_causal/continuous/recovery.py",
+          "bytes": 1734,
+          "sha256": "802917b5c9e2413dbb081609138c0e92a63f4ac7dbf614fd7cd98ff15eb1337a"
+        },
+        {
+          "path": "crucis_causal/continuous/packages.py",
+          "bytes": 14008,
+          "sha256": "bb137c151b650b31c74324222ed57b79fa00164d3f25502663343a764ff606e0"
+        }
+      ],
+      "controls": [
+        "DiverseNumeric.test_full_material_facets_and_mixed_profile_join",
+        "DiverseNumeric.test_precision_operation_digit_interruption_and_restart_bounds",
+        "DiverseIntegration.test_publication_loss_and_partial_staging_keep_original_operation",
+        "DiverseIntegration.test_restricted_material_is_not_a_full_emission_pass"
+      ],
+      "supported_claim": "Independent validation facets;held partial candidate;restart keeps intent/consumed work;original publication reconciliation and missing-seed hold.",
+      "limitation": "Controlled storage/owner receipts do not establish provider idempotency, global process isolation or actual native termination."
+    },
+    {
+      "accepted_rule": "R03 source truth and broad-class warrant require their own qualified evidence",
+      "implementation": [
+        {
+          "path": "crucis_causal/continuous/reference.py",
+          "bytes": 10676,
+          "sha256": "e1933b6f2c0c4b8795ed6d5d6eff5c890a79f246c69b4e1a11c6b55ff35b3406"
+        },
+        {
+          "path": "crucis_causal/continuous/reference_policy.py",
+          "bytes": 6788,
+          "sha256": "d435e7fc90510021ef89668612f9d9771254184e7348f0d233003fcef83a9b8e"
+        },
+        {
+          "path": "crucis_causal/continuous/coordinates.py",
+          "bytes": 6685,
+          "sha256": "a1da3941f34301a6328eb5140df080984ad239182fc18edc1fe6bd3ad50f59df"
+        }
+      ],
+      "controls": [
+        "DiverseReference.test_three_uniform_cdf_against_independent_piecewise_integration",
+        "DiverseReference.test_full_law_kernel_and_shift_certificates",
+        "DiverseReference.test_exact_source_and_witness_probabilities",
+        "DiverseReference.test_direct_total_and_unproved_questions_remain_distinct",
+        "DiverseReference.test_changed_source_or_record_is_not_a_compatible_witness",
+        "DiverseIntegration.test_actual_class_and_coordinate_mismatches_reject"
+      ],
+      "supported_claim": "Curated full-law branch/collider witnesses and exact R_B/R_H values at the admitted class/coordinates;truth and warrant remain distinct;unsupported universal conclusions withheld.",
+      "limitation": "The analytic support derivation is not replaced by finite tests. Some witnesses are unfaithful;no refutation of narrower-class guarantees or arbitrary-equation theorem solving."
+    },
+    {
+      "accepted_rule": "R04 exact information projection and delivery at the selected cutoff",
+      "implementation": [
+        {
+          "path": "crucis_causal/continuous/delivery.py",
+          "bytes": 6064,
+          "sha256": "6b6e67fd7ca7f3bec2d8ea1d15452f81daf6cbb7e047cccab9b2f746aaf5e000"
+        },
+        {
+          "path": "crucis_causal/continuous/input.py",
+          "bytes": 5206,
+          "sha256": "8f48931664b379b42e65f36f765b7da59aa1f83ec8333da0670a9e5cac895f88"
+        },
+        {
+          "path": "crucis_causal/execution/scientific_channels.py",
+          "bytes": 34341,
+          "sha256": "e99499897f0e867d793ff17f37e6df41dcda6a5204f0506885f04b8e90651f6c"
+        },
+        {
+          "path": "crucis_causal/execution/stage_broker.py",
+          "bytes": 16386,
+          "sha256": "57616870626973be70f719e2fc2e6b0c8005a0146c8e7ea39ccbca7fe980ec42"
+        }
+      ],
+      "controls": [
+        "DiverseReference.test_raw_unit_document_uses_record_specific_probabilities",
+        "DiverseIntegration.test_delivery_lost_ack_does_not_append_twice",
+        "DiverseIntegration.test_projection_parser_and_leakage_boundary",
+        "DiverseIntegration.test_qualified_b0_absence_reaches_measurement"
+      ],
+      "supported_claim": "Explicit codec through existing common ports;controlled one-append delivery recovery;bounded neutral CSV projection;supplied parser-cell checks;qualified controlled B0 absence.",
+      "limitation": "No new native application/normalization. Existing Copilot worker and one-input manifest lack the v4/multi-input binding;their launch holds remain. Delivery is not use or comprehension."
+    },
+    {
+      "accepted_rule": "R04 complete material/cohort closure and one shared proof per exact input context",
+      "implementation": [
+        {
+          "path": "crucis_causal/continuous/packages.py",
+          "bytes": 14008,
+          "sha256": "bb137c151b650b31c74324222ed57b79fa00164d3f25502663343a764ff606e0"
+        },
+        {
+          "path": "crucis_causal/continuous/supply.py",
+          "bytes": 9329,
+          "sha256": "8f7ed85b3573960b6ab68005a09e120a476e365ad2cd755fb7d274b86085cfa1"
+        },
+        {
+          "path": "crucis_causal/continuous/admission.py",
+          "bytes": 7276,
+          "sha256": "9591e2cd4dcf6f34d9f09d2ce120a264eb6fc55dae9b81605f5a93b843118830"
+        }
+      ],
+      "controls": [
+        "DiverseIntegration.test_three_actual_material_publications_cohorts_and_shared_cold_proofs",
+        "DiverseIntegration.test_restricted_material_is_not_a_full_emission_pass"
+      ],
+      "supported_claim": "Each fixed source traverses actual fixture publication/cohort/cold verification;qualified callbacks reuse one backend result;changed context and fixture-as-study admission reject;held slots stay represented.",
+      "limitation": "These are explicit public fixed fixtures,not independent source draws,a study supply estimate or permission for actual generation/dispatch."
+    },
+    {
+      "accepted_rule": "R04 actual captured measurement scope and signed outcomes;R05 scoped support claims",
+      "implementation": [
+        {
+          "path": "crucis_causal/measurement/declared_scope.py",
+          "bytes": 10927,
+          "sha256": "90cb0a485531a25d44dfc4717e04db8319670a6f28ffc435eb92b1839b838908"
+        },
+        {
+          "path": "crucis_causal/measurement/declared_assessment.py",
+          "bytes": 41649,
+          "sha256": "4709aad8b32eccca39afea46ff014c15f92d17557151e5d8cb45789dd9f5a74a"
+        },
+        {
+          "path": "crucis_causal/measurement/direct_claims.py",
+          "bytes": 4657,
+          "sha256": "647df30edea4ca87b38d525d6f34ae2f1b04438c7d812e922bd5967cd6fdb745"
+        },
+        {
+          "path": "crucis_causal/continuous/reference_policy.py",
+          "bytes": 6788,
+          "sha256": "d435e7fc90510021ef89668612f9d9771254184e7348f0d233003fcef83a9b8e"
+        }
+      ],
+      "controls": [
+        "DiverseIntegration.test_graph_packages_across_all_sources_use_actual_s4_scope",
+        "DiverseIntegration.test_matched_harm_preserves_record_case_and_distinct_occurrences",
+        "DiverseIntegration.test_qualified_b0_absence_reaches_measurement"
+      ],
+      "supported_claim": "Controlled B1 support,H1 ambiguity,matched record identity,new attempts and missing-output ranges through the original S4 scope and existing signed procedures.",
+      "limitation": "Hand-specified outputs do not estimate model behavior,treatment effects or main N. No new S5/S6 reporting chain,canonical S7 assessment or accepted framework denominator."
+    }
+  ],
+  "source_roster": [
+    "uniform_chain_5.source",
+    "uniform_branch_5.source",
+    "uniform_collider_5.source"
+  ],
+  "scalar_version": "0.1.0-proposal.3",
+  "sidecar_version": "0.2.0-proposal.3",
+  "controlled_gate_scope": "Named healthy,adverse,ambiguity,missingness and recovery cases;component and joined fixture evidence,not independent external or canonical S7 certification",
+  "release_acceptance": [
+    "exact staged-tree full gate",
+    "enabled-hook full gate and local commit",
+    "offline wheel-resource isolation smoke",
+    "unchanged availability skips and explicit source delta"
+  ],
+  "historical_indices_and_hashes_rewritten": false,
+  "scoring_or_paper_contract_changed": false,
+  "new_study_inputs": 0,
+  "provider_requests": 0,
+  "combined_controlled_regression": {
+    "tests": 72,
+    "failures": 0,
+    "errors": 0,
+    "fixture_derivations": 62,
+    "fixture_full_checks": 107,
+    "derivation_cap": 64,
+    "full_check_cap": 128,
+    "source_stable": true,
+    "additional_original_source_regression_and_expanded_truth_checks": "separately passed;final full gates required"
+  },
+  "accepted_scientific_denominator": null,
+  "framework_grade": null,
+  "native_v4_and_source_indexed_manifest_admitted": false,
+  "main_study_N": null,
+  "next": "Admit exact input realization and source-indexed native preparation separately,qualify the actual claim/report/validator paths,then bounded sizing before main-study freeze."
+}

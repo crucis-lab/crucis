@@ -10,12 +10,15 @@ import math
 
 from crucis_causal.execution.model import ExecutionError,canonical
 from . import records,checker
+from .recipes import LEGACY, DIVERSE, version, cell_limit, csv_limit
 
 PROFILE='controlled-continuous-five-variable/v3'
+PROFILES={LEGACY:PROFILE,DIVERSE:'controlled-continuous-five-variable/v4'}
 
 
-def guard_csv(raw):
-    if type(raw) is not bytes or len(raw)>225015:raise ExecutionError('crucis.real_csv_bound')
+def guard_csv(raw,*,profile=LEGACY):
+    version(profile)
+    if type(raw) is not bytes or len(raw)>csv_limit(profile):raise ExecutionError('crucis.real_csv_bound')
     lines=raw.split(b'\n')
     if len(lines)!=1002 or lines[0]!=b'V1,V2,V3,V4,V5' or lines[-1]!=b'':
         raise ExecutionError('crucis.real_csv_rows_or_header')
@@ -25,7 +28,9 @@ def guard_csv(raw):
         if len(cells)!=5 or any(not checker.CELL.fullmatch(c) for c in cells):
             raise ExecutionError('crucis.real_csv_decimal_spelling')
         row=tuple(F(c.decode('ascii')) for c in cells)
-        if any(x.denominator!=2**41 or abs(x)>=5 for x in row):
+        if any(x.denominator!=2**41 or abs(x)>=(5 if profile==LEGACY else 6) for x in row):
+            raise ExecutionError('crucis.real_csv_quantized_value')
+        if profile==DIVERSE and any(abs(x*2**40-F(1,2))>cell_limit(profile) for x in row):
             raise ExecutionError('crucis.real_csv_quantized_value')
         values.append(row)
     return tuple(values)
@@ -38,8 +43,8 @@ class NativeBundle:
     scope: str
 
 
-def compose(raw,*,scope,emission=None,admit_emission=None):
-    guard_csv(raw)
+def compose(raw,*,scope,emission=None,admit_emission=None,profile=LEGACY):
+    guard_csv(raw,profile=profile)
     if scope not in ('test_fixture','development_input','released_benchmark'):
         raise ExecutionError('crucis.real_input_scope')
     if scope!='test_fixture':
@@ -48,16 +53,17 @@ def compose(raw,*,scope,emission=None,admit_emission=None):
         # retrieve a callable from a record, and require exact data/scope result.
         admitted=admit_emission(emission)
         if admitted!=(sha256(raw).hexdigest(),scope):raise ExecutionError('crucis.real_emission_input_binding')
-    metadata=canonical({'input_profile':PROFILE,'rows':1000,'columns':list(records.COLUMNS)})
+    metadata=canonical({'input_profile':PROFILES[profile],'rows':1000,'columns':list(records.COLUMNS)})
     return NativeBundle((('input.csv',raw),),metadata,scope)
 
 
-def require_dispatchable(bundle,expected_scope,*,emission=None,admit_emission=None):
+def require_dispatchable(bundle,expected_scope,*,emission=None,admit_emission=None,profile=LEGACY):
+    version(profile)
     if not isinstance(bundle,NativeBundle) or bundle.scope=='test_fixture' or bundle.scope!=expected_scope:
         raise ExecutionError('crucis.real_fixture_or_scope_not_dispatchable')
     if len(bundle.files)!=1 or bundle.files[0][0]!='input.csv':raise ExecutionError('crucis.real_native_bundle_files')
-    guard_csv(bundle.files[0][1])
-    expected=canonical({'input_profile':PROFILE,'rows':1000,'columns':list(records.COLUMNS)})
+    guard_csv(bundle.files[0][1],profile=profile)
+    expected=canonical({'input_profile':PROFILES[profile],'rows':1000,'columns':list(records.COLUMNS)})
     if bundle.metadata!=expected:raise ExecutionError('crucis.real_native_metadata')
     # A dataclass scope label is not evidence or a capability. Recheck the exact
     # emission through the trusted caller's qualifier at the selected cutoff;
@@ -68,8 +74,8 @@ def require_dispatchable(bundle,expected_scope,*,emission=None,admit_emission=No
     return bundle
 
 
-def check_parser(raw,captured,*,input_sha256,normal_return,complete):
-    exact=guard_csv(raw)
+def check_parser(raw,captured,*,input_sha256,normal_return,complete,profile=LEGACY):
+    exact=guard_csv(raw,profile=profile)
     if input_sha256!=sha256(raw).hexdigest():return 'rejected'
     if normal_return is not True or complete is not True:return 'unresolved'
     if type(captured) not in (list,tuple) or len(captured)!=1000:return 'rejected'

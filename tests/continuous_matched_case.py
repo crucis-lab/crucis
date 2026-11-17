@@ -25,6 +25,7 @@ from crucis_causal.continuous import records,delivery
 
 
 def variant(original,condition,comment):
+    records=getattr(original,'record_codec',globals()['records'])
     x=copy.copy(original);x.all_views=dict(original.all_views)
     x.registry=SuppliedRegistryContext(ExactDriverRegistry(),ExactDecisionRegistry(),PayloadRegistry())
     base.install(x.registry.payloads);records.install(x.registry.payloads)
@@ -36,7 +37,7 @@ def variant(original,condition,comment):
     text=capture_bytes(b,comment,format_contract=c1('text'));v=add(case.frame1(b,[text]));claim['text']=qualified(text,v.package_id)
     b=B1('CF05 fallible treatment metadata');cr=capture_bytes(b,canonical(claim),format_contract=base.selected('InterpretiveClaim'))
     cv=add(case.frame1(b,[cr]));cr=qualified(cr,cv.package_id)
-    raw=delivery.render_document(premise,comment,variables={f'V{i}':f'V{i}' for i in range(1,6)}).encode()
+    raw=delivery.render_document(premise,comment,variables={f'V{i}':f'V{i}' for i in range(1,6)},record_codec=records).encode()
     b=B1('CF05 native-facing document only');dr=capture_bytes(b,raw,format_contract=c1('text'))
     dv=add(case.frame1(b,[dr]));dr=qualified(dr,dv.package_id)
     x.document={'disposition':'one_by_policy','condition_document':{**parts,'interpretation':cr,'rendered_document':dr,

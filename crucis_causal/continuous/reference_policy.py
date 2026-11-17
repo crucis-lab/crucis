@@ -5,6 +5,10 @@ from crucis_causal.execution.model import ExecutionError,canonical,digest,qualif
 from crucis_causal.measurement.declared_assessment import ReferenceMatch
 from . import records,coordinates,reference
 
+def truth_source(record_codec=records):
+    return {**TRUTH_SOURCE,'version':getattr(record_codec,'profile',records.LEGACY)}
+
+
 TRUTH_SOURCE={'name':'crucis.controlled_real_truth','version':'0.1.0-proposal.2'}
 
 
@@ -15,13 +19,15 @@ def _record(ref,context):
 
 
 class ControlledRealChecker:
-    def __init__(self,class_definition):self.class_definition=class_definition
+    def __init__(self,class_definition,*,record_codec=records):
+        self.class_definition=class_definition;self.records=record_codec
 
     def check(self,truth,warrant,basis,scope,context):
+        records=self.records
         c=records.artifact(self.class_definition,'RealClass',context.read)
         if c['domain']!=scope.domain:raise ExecutionError('crucis.real_class_scope')
         truth_record,tpid=_record(truth,context.read);t=truth_record['payload']
-        if (truth_record['record_type']!='s2.reference_definition' or t['reference_kind']!=TRUTH_SOURCE
+        if (truth_record['record_type']!='s2.reference_definition' or t['reference_kind']!=truth_source(records)
                 or t['assertions']['state']!='known' or qualified(t['assertions']['value'],tpid)!=c['source_model']
                 or t['domain']['state']!='known' or qualified(t['domain']['value'],tpid)!=scope.domain):
             raise ExecutionError('crucis.real_truth_binding')
@@ -33,8 +39,10 @@ class ControlledRealChecker:
             if _record(ref,context.read)[0]['record_type']!='s2.requirement':raise ExecutionError('crucis.real_class_requirement')
         co=records.artifact(c['coordinates'],'CoordinateBasis',context.read)
         coordinates.qualify({'variables':c['domain'],'variable_map':co['variable_map'],'coordinates':c['coordinates']},
-            c['source_model'],c['case_scope'],context.read)
+            c['source_model'],c['case_scope'],context.read,record_codec=records)
         source=records.artifact(c['source_model'],'RealModel',context.read)
+        from .records import coherent
+        coherent(c,co,source,record_codec=records)
         evidence=base.typed(basis,'EvidenceBasis',context.read);premises=[]
         for ref in evidence['admitted_premises']:
             r=records.artifact(ref,'AnalyticRecord',context.read)
@@ -67,7 +75,7 @@ class ControlledRealChecker:
                     chosen=premises[evidence['admitted_premises'].index(pref)]
                     kind=proof['proof']['kind']
                     if (kind=='nonzero_full_clamp' and (chosen['cause']!=q.cause or chosen['outcome']!=q.outcome
-                            or reference.premise_kind(source,chosen)!='R_B')
+                            or reference.premise_kind(source,chosen,record_codec=records)!='R_B')
                             or kind=='acyclic_reverse_response' and (chosen['cause']!=q.outcome or chosen['outcome']!=q.cause)):
                         raise ExecutionError('crucis.real_proof_question_mismatch')
                 for mref in proof['proof'].get('models',[]):
@@ -75,7 +83,7 @@ class ControlledRealChecker:
             remaining=context.scopes.limits.rational_operations-operations
             if remaining<=0:raise ExecutionError('crucis.real_reference_arithmetic_limit')
             result=reference.evaluate_models(source,witnesses,premises,[(q.key,q.cause,q.outcome)],
-                limits=replace(context.scopes.limits,rational_operations=remaining))
+                limits=replace(context.scopes.limits,rational_operations=remaining),record_codec=records)
             operations+=result.operations
             if operations>context.scopes.limits.rational_operations:raise ExecutionError('crucis.real_reference_arithmetic_limit')
             selected='unresolved' if row is None else row['disposition']

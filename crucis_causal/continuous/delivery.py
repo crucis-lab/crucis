@@ -9,7 +9,16 @@ POLICY={'name':'crucis.declared_real_document.fixed_channel','version':'0.2.0-pr
 RENDERING={'name':'crucis.declared_real_document_rendering','version':'0.2.0-proposal.2'}
 
 
-def render_document(record,comment_bytes,*,variables):
+def policy(record_codec=records):
+    return {**POLICY,'version':record_codec.selected('Plan')['version']}
+
+
+def rendering(record_codec=records):
+    return {**RENDERING,'version':record_codec.selected('Plan')['version']}
+
+
+def render_document(record,comment_bytes,*,variables,record_codec=records):
+    records=record_codec
     record=records.validate('AnalyticRecord',record)
     if type(comment_bytes) is not bytes:raise ExecutionError('crucis.comment_bytes_required')
     try:comment=comment_bytes.decode('utf-8')
@@ -41,20 +50,34 @@ def render_document(record,comment_bytes,*,variables):
 @dataclass(frozen=True)
 class RealProfile:
     class_definition: dict
+    record_codec: object = records
 
     @property
-    def records(self):return records
+    def records(self):return self.record_codec
 
     @property
-    def policy(self):return POLICY
+    def policy(self):return policy(self.records)
+
+    @property
+    def rendering(self):return rendering(self.records)
 
     def domain(self,plan,context):
+        records=self.records
+        from .records import coherent
         c=records.artifact(self.class_definition,'RealClass',context)
+        # This leaf also accepts a domain-only projection. Full channel entry
+        # validates Plan/Schedule before calling it; do not manufacture a plan
+        # from that smaller coordinate request.
+        if 'contract' in plan:
+            records.validate('Plan' if plan['contract']==records.selected('Plan') else 'LaunchSchedule',plan)
+            coherent(plan,c,record_codec=records)
+        else:coherent(c,record_codec=records)
         if (plan['domain']['variables']!=c['domain'] or plan['domain']['coordinates']!=c['coordinates']):
             raise ExecutionError('crucis.real_delivery_class_domain')
-        return coordinates.qualify(plan['domain'],c['source_model'],c['case_scope'],context)
+        return coordinates.qualify(plan['domain'],c['source_model'],c['case_scope'],context,record_codec=records)
 
     def document(self,plan,context):
+        records=self.records
         translation=self.domain(plan,context)
         if plan['document']['disposition']!='one_by_policy':raise ExecutionError('crucis.supplement_forbidden')
         parts=plan['document']['condition_document']
@@ -74,9 +97,9 @@ class RealProfile:
                 raise ExecutionError('crucis.real_analytic_qualification_unestablished')
         from .reference import probabilities
         model=records.artifact(c['source_model'],'RealModel',context)
-        if probabilities(model,premise)!=tuple(base.exact(p) for p in premise['event_probabilities']):
+        if probabilities(model,premise,record_codec=records)!=tuple(base.exact(p) for p in premise['event_probabilities']):
             raise ExecutionError('crucis.real_record_not_true_in_source')
-        if parts['rendering']!=RENDERING or raw!=render_document(premise,base.artifact(claim['text'],context),
-                variables=translation.variables).encode('utf-8'):
+        if parts['rendering']!=self.rendering or raw!=render_document(premise,base.artifact(claim['text'],context),
+                variables=translation.variables,record_codec=records).encode('utf-8'):
             raise ExecutionError('crucis.declared_rendering_mismatch')
         return parts,raw,premise,claim

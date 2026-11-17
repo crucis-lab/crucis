@@ -30,12 +30,15 @@ class Coordinates:
     def variables(self):return dict(self.target_to_native)
 
 
-def domain_parts(domain_spec,coordinate,observation,model,case_scope,resolver):
+def domain_parts(domain_spec,coordinate,observation,model,case_scope,resolver,*,record_codec=records):
     """Check actual supplied S1 domains and mappings, not assessment pass flags.
 
     This primitive does not qualify the coordinate artifact's provenance/checks;
     qualify() below additionally resolves their full captured dependencies.
     """
+    records=record_codec
+    from .records import coherent
+    coherent(coordinate,observation,model,record_codec=records)
     records.validate('CoordinateBasis',coordinate)
     records.validate('ObservationPolicy',observation)
     records.validate('RealModel',model)
@@ -88,12 +91,13 @@ def domain_parts(domain_spec,coordinate,observation,model,case_scope,resolver):
         tuple((r,role_map[r]) for r in records.ROLES),tuple(keys))
 
 
-def qualify(domain_spec,model_ref,case_scope,context):
+def qualify(domain_spec,model_ref,case_scope,context,*,record_codec=records):
+    records=record_codec
     resolver=base.resolver_for(context)
     coordinate=records.artifact(domain_spec['coordinates'],'CoordinateBasis',context)
     model=records.artifact(model_ref,'RealModel',context)
     observation=records.artifact(coordinate['observation_policy'],'ObservationPolicy',context)
-    result=domain_parts(domain_spec,coordinate,observation,model,case_scope,resolver)
+    result=domain_parts(domain_spec,coordinate,observation,model,case_scope,resolver,record_codec=records)
     required={canonical(r) for r in (domain_spec['variables'],domain_spec['variable_map'],
         case_scope,coordinate['observation_policy'],model_ref)}
     accepted=False

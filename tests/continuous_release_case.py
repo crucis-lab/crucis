@@ -17,7 +17,7 @@ from crucis_causal.connections.evidence import capture_bytes
 from crucis_causal.execution import api,codec,stage_records as base
 from crucis_causal.execution.model import Builder,canonical,contract,digest,identity,index,known,unknown,not_applicable,qualified,reference,scope,walk
 from crucis_causal.experiments.model import source as source2,contract as c2
-from crucis_causal.continuous import records,numeric,bit_source,validation,packages,supply
+from crucis_causal.continuous import records,numeric,bit_source,validation,packages,supply,recipes
 from test_audit_execution_wire import implementation
 
 
@@ -34,6 +34,7 @@ def dependencies(f,value):
 
 
 def metadata_capture(f,shape,value):
+    records=f.records
     value=deepcopy(value)
     value['source']=records.artifact(f.observation,'ObservationPolicy',f.read())['source']
     records.validate(shape,value)
@@ -63,13 +64,17 @@ def assessment(f,question,subjects,*,at=None):
 
 
 class Released:
-    def __init__(self,root,*,loss=None):
-        self.f=f=Fixture();self.env=env=publication_case.Environment(root)
+    def __init__(self,root,*,loss=None,record_codec=records,family=recipes.CHAIN,count=8,total_slots=10):
+        self.records=record_codec;self.family=family
+        self.f=f=Fixture(record_codec=record_codec,family=family,total_slots=total_slots);self.env=env=publication_case.Environment(root)
         f.capture=lambda shape,value:metadata_capture(f,shape,value)
         permitted,public_audience=env.target();f.add(permitted)
         for v in env.context.read.views:f.add(v)
         f.audience=public_audience
-        docs=documents();pin,t,c=fixture(0)
+        records=self.records
+        docs=deepcopy(f.docs);pin,t,c=fixture(0)
+        if records is not globals()['records']:c=numeric.produce(t,family=family,profile=records.profile)
+        self.candidate=c
         self.data=raw_capture(f,c.csv,c1('csv'));self.tape=raw_capture(f,t,c1('octets'))
         _,impl,environment=bit_source.evidence()
         impl_ref=raw_capture(f,impl,c1('octets'));environment_ref=raw_capture(f,environment,c1('json'))
@@ -104,7 +109,7 @@ class Released:
         f.frontier=frontier(f,[component,self.checker.reference,f.qualification])
         checker_qualification=assessment(f,packages.CHECKER_QUALIFICATION,[component,self.checker.reference])
         self.intents=[];self.certificates=[];self.validations=[]
-        for j in range(8):
+        for j in range(count):
             i=deepcopy(docs['RealizationIntent']);i.update(id=identity(),intended_frame=f.frame,case_slot=f.slots[j],
                 generation_spec=self.spec,seed_binding=seed_binding)
             ir=f.capture('RealizationIntent',i);self.intents.append(ir)
@@ -114,7 +119,7 @@ class Released:
                 data={'artifact':self.data,**numeric.pin(c.csv)},tape={'artifact':self.tape,**numeric.pin(t)},
                 cell_table={'artifact':hr,**numeric.pin(hbytes)},evidence=[checker_qualification])
             pr=f.capture('ProducerCertificate',p);self.certificates.append(pr)
-            result,_,_,_=packages.assess_captured(pr,f.read())
+            result,_,_,_=packages.assess_captured(pr,f.read(),record_codec=records)
             if not result.all_verified:raise AssertionError(result)
             verification_frontier=frontier(f,[pr,hr,self.data,self.tape,self.spec,ir,seed_binding,
                 f.models['source'],f.coordinate,f.observation,checker_qualification,component,self.checker.reference])
@@ -132,7 +137,7 @@ class Released:
             cases=[tx.add('case_revision',{'case_key':{'namespace':'test_fixture','key':'CF02-slot-'+str(j)},
                 'prior':not_applicable(),'origin_time':unknown(),'aliases':[],'scope':scope(f.domain['variables']),
                 'domains':index([f.domain['variables']]),'evidence':index([self.data]),'definitions':[src],
-                'relations':[],'exposure':index([],'not_examined'),'limitations':[],'source':source2(ctx.author)}) for j in range(8)]
+                'relations':[],'exposure':index([],'not_examined'),'limitations':[],'source':source2(ctx.author)}) for j in range(count)]
             tx.commit()
         cv=f.add(codec.parse_snapshot(writer.view().source_bytes,old.L))
         for v in writer.base._views.values():f.add(codec.parse_snapshot(v.source_bytes,old.L))
@@ -159,6 +164,7 @@ class Released:
         if self.out.state=='completed':self.finish()
 
     def finish(self):
+        records=self.records
         f,env=self.f,self.env
         found=env.run(env.lookup_request(self.plan.value.command,self.draft,self.publication_id))
         if found.state!='completed':raise AssertionError(found)
@@ -176,13 +182,13 @@ class Released:
         check=assessment(f,packages.PUBLICATION_CHECK,[*self.certificates,*self.validations,*self.cases,self.receipt])
         self.commit=packages.commit_observation(found,f.read(),env.store.artifacts.read(self.material.digest))
         self.lookup=self.commit.lookup
-        docs=documents()
+        docs=deepcopy(f.docs)
         for ir,pr,vr,case in zip(self.intents,self.certificates,self.validations,self.cases):
             e=deepcopy(docs['InputEmission']);e.update(id=identity(),intent=ir,case_revision=case,certificate=pr,validation=vr,
-                data={'artifact':self.data,**numeric.pin(fixture(0)[2].csv)},
+                data={'artifact':self.data,**numeric.pin(self.candidate.csv)},
                 material_package={'package_id':self.material.package_id,'format':self.material.format,**numeric.pin(self.material.source_bytes)},
                 publication_receipt=self.receipt,publication_checks=[check],frontier=f.frontier,audience=f.audience)
             self.emissions.append(f.capture('InputEmission',e))
 
     def qualify(self,ref):
-        return packages.verify_emission(ref,self.f.read(),commit=self.commit,accepted_checker=self.checker,scope='test_fixture')
+        return packages.verify_emission(ref,self.f.read(),commit=self.commit,accepted_checker=self.checker,scope='test_fixture',record_codec=self.records)
