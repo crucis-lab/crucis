@@ -1,4 +1,4 @@
-"""Opt-in multi-input v2 records; science and live authority are separate gates."""
+"""Closed multi-input records with explicit free-three timing variants."""
 from copy import deepcopy
 from functools import lru_cache
 import json
@@ -6,17 +6,63 @@ from pathlib import Path
 
 from crucis_causal.execution import proof_records as core
 from crucis_causal.execution import stage_records as stage
+from crucis_causal.execution import proof_control as timing
 from crucis_causal.execution.model import ExecutionError, canonical, digest
 from . import records, recipes
 
 VERSION=core.VERSION
 FIXTURE={'name':'crucis.multi_input.controlled_fixture','version':VERSION}
 DEVELOPMENT={'name':'crucis.q1.multi_input_development','version':VERSION}
+TIMING_VERSION='0.1.0-design.3'
+FREE_THREE_TIMING=deepcopy(timing.FREE_THREE_TIMING)
+TIMED_RECORDS=frozenset(('ProofSetSpec','WindowManifest','VerificationIntent',
+    'MaterialAssessment','VerificationObservation','ReadinessAssessment'))
+_ALIASES={name:'V3'+name for name in TIMED_RECORDS}
+_SEMANTIC={alias:name for name,alias in _ALIASES.items()}
 MATERIAL_FACETS=('binding','tape_derivation','cell_agreement','serialization','profile_conformance',
     'publication','dependency_closure','checker_binding','scope_eligibility')
 
 
 def catalog(): return json.loads(Path(__file__).with_name('multi_input_catalog.json').read_bytes())
+
+
+def check_profile(profile):
+    if profile is not None and profile!=FREE_THREE_TIMING:
+        raise ExecutionError('proof.unregistered_timing_profile')
+
+
+def _variant(shape,format_contract):
+    if shape in TIMED_RECORDS and format_contract=={**core.selected(shape),'version':TIMING_VERSION}:
+        return _ALIASES[shape]
+    return shape
+
+
+class _VariantCodec(core.PayloadCodec):
+    def validate(self,shape,value):
+        # Only exact installed tags route to a variant. All malformed/unknown
+        # old values retain the original schema and error path.
+        if isinstance(value,dict):shape=_variant(shape,value.get('contract'))
+        return super().validate(shape,value)
+
+
+class _VariantResolver(core.BoundResolver):
+    def _charge(self,key,raw,table):
+        if key not in table:
+            if self.bytes+len(raw)>int(self.read.limits.max_external_bytes):
+                raise ExecutionError('proof.read_byte_limit')
+            if table is self.packages and len(table)>=int(self.read.limits.max_external_packages):
+                raise ExecutionError('proof.package_limit')
+        return super()._charge(key,raw,table)
+
+    def artifact(self,pin,shape):
+        # Same reader/charging state for nested legacy and new references.
+        actual=_variant(shape,pin.get('payload_format'))
+        value=super().artifact(pin,actual)
+        # Raw loads may dispatch by a body's supported contract. A bound read
+        # must ALSO agree with its S1 format and its parent's declared role.
+        if actual in self.codec.record_shapes and value['contract']!=pin['payload_format']:
+            raise ExecutionError('proof.semantic_format_mismatch')
+        return value
 
 
 @lru_cache(maxsize=1)
@@ -30,17 +76,39 @@ def codec():
             'InputSupplyAccount','CohortBinding','AnalyticRecord'):
         formats[name]=foreign.selected(name)
     formats['InterpretiveClaim']=stage.selected('InterpretiveClaim')
+    timed=json.loads(Path(__file__).with_name('multi_input_timing_v3.catalog.json').read_bytes())
+    if (timed['version']!=TIMING_VERSION or timed['profile']!=FREE_THREE_TIMING
+            or set(timed['record_overrides'])!=TIMED_RECORDS):
+        raise ExecutionError('proof.installed_timing_catalog_mismatch')
+    shapes.update(timed['shapes'])
+    for name,overrides in timed['record_overrides'].items():
+        alias=_ALIASES[name]
+        bodies[alias]={**bodies[name],**overrides}
+        formats[alias]={**core.selected(name),'version':TIMING_VERSION}
     for name,body in bodies.items():
         header={'id':'UUID','contract':'Contract','source':'Source',
             'predecessors':'BoundArtifact<'+name+'>[0..64]','change_basis':'Ref[0..64]'}
         if name.endswith('Assessment'):header['conflicts_with']='BoundArtifact<'+name+'>[0..64]'
         shapes[name]={**header,**body}
-    return core.PayloadCodec(shapes,formats,record_shapes=bodies)
+    return _VariantCodec(shapes,formats,record_shapes=bodies)
 
 
-def selected(shape):
-    if shape not in codec().record_shapes:raise ExecutionError('proof.unknown_record_shape')
-    return deepcopy(codec().formats[shape])
+def selected(shape,*,profile=None):
+    check_profile(profile)
+    if shape not in codec().record_shapes or shape in _SEMANTIC:raise ExecutionError('proof.unknown_record_shape')
+    return deepcopy(codec().formats[_ALIASES.get(shape,shape) if profile is not None else shape])
+
+
+def profile_for(shape,format_contract):
+    if shape in TIMED_RECORDS and format_contract==selected(shape,profile=FREE_THREE_TIMING):
+        return deepcopy(FREE_THREE_TIMING)
+    if format_contract==selected(shape):return None
+    raise ExecutionError('proof.semantic_format_mismatch')
+
+
+def phase_bounds(profile=None):
+    check_profile(profile)
+    return tuple(str(n) for n in timing.timing_bounds(profile))
 
 
 def unique(values, code):
@@ -49,11 +117,14 @@ def unique(values, code):
 
 def context_digest(value):
     body={k:v for k,v in value.items() if k!='context_digest'}
-    return digest(canonical({'kind':'crucis.multi_input.proof_set_context','version':VERSION,'spec':body}))
+    version=TIMING_VERSION if _variant('ProofSetSpec',value.get('contract'))!= 'ProofSetSpec' else VERSION
+    return digest(canonical({'kind':'crucis.multi_input.proof_set_context','version':version,'spec':body}))
 
 
 def validate(shape,value):
     v=codec().validate(shape,value)
+    shape=_SEMANTIC.get(shape,shape)
+    timed=shape in TIMED_RECORDS and _variant(shape,v['contract'])!=shape
     for key in ('predecessors','change_basis','conflicts_with'):
         if key in v:unique(v[key],'proof.duplicate_history')
     if shape=='TrancheSpec':
@@ -73,7 +144,7 @@ def validate(shape,value):
         if v['anchor']['domain']!=v['outer_window']['anchor']['domain'] or v['anchor']['epoch']!=v['outer_window']['anchor']['epoch']:
             raise ExecutionError('proof.clock_epoch_mismatch')
         if v['purpose']['kind']=='window_cold_phase':
-            if (v['work_ns'],v['total_ns'])!=('110000000000','120000000000'):raise ExecutionError('proof.phase_bounds_changed')
+            if (v['work_ns'],v['total_ns'])!=phase_bounds(FREE_THREE_TIMING if timed else None):raise ExecutionError('proof.phase_bounds_changed')
             unique([c['check_key'] for c in v['purpose']['checks']],'proof.duplicate_check')
             unique([c['input_key'] for c in v['purpose']['checks']],'proof.duplicate_occurrence')
     if shape=='VerificationObservation':
@@ -92,6 +163,8 @@ def validate(shape,value):
         expected=1 if v['purpose']=='paid_development_sizing' else 3
         if v['purpose']!='controlled_fixture' and len(v['selected'])!=expected:raise ExecutionError('proof.selected_count')
     if shape=='WindowManifest':
+        if timed and (v['limits']['purpose']!='free_native_qualification' or v['limits']['provider']!='zero_provider'):
+            raise ExecutionError('proof.timing_profile_purpose')
         keys=[s['slot_key'] for s in v['workflow_slots']];unique(keys,'proof.duplicate_workflow')
         unique([(d['input_key'],d['product'],d['condition']) for d in v['documents']],'proof.duplicate_document')
         if v['dispatch_order']['state']=='known':
@@ -104,4 +177,4 @@ def validate(shape,value):
 
 def loads(shape,raw): return validate(shape,codec().loads(shape,raw))
 def dumps(shape,value): return codec().dumps(shape,validate(shape,value))
-def resolver(read): return core.BoundResolver(read,codec())
+def resolver(read): return _VariantResolver(read,codec())

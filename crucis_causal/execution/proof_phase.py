@@ -173,9 +173,10 @@ class PhaseCoordinator:
                 'work_finished':str(work_finished),'durable_result':str(durable)})
             waiting=None
             return ProtocolReply(canonical({'saved':check['check_key']}))
+        timing={'timing_profile':m['proof_timing_profile']} if m.get('proof_timing_profile') is not None else {}
         result=self.process.run(program,descriptor,operation_id=operation,anchor_ns=anchor,
             work_end_ns=snapshot['work_end'],total_end_ns=snapshot['total_end'],live_gate=gate,
-            on_line=on_line,clock=c.clock)
+            on_line=on_line,clock=c.clock,**timing)
         storage.write('process-receipt.json',result.receipt_bytes,65536)
         receipt=result.receipt
         closed=c.close_phase(operation,settled=receipt['settlement']=='settled',receipt=digest(result.receipt_bytes))

@@ -92,12 +92,14 @@ class OwnedProofProcess:
     def __init__(self):self._owned={};self._attempts=set()
 
     def run(self,program,descriptor,*,operation_id,anchor_ns,work_end_ns,total_end_ns,
-            live_gate,on_line=None,clock=time.perf_counter_ns):
+            live_gate,on_line=None,clock=time.perf_counter_ns,timing_profile=None):
         if program not in _PROGRAMS or type(descriptor) is not bytes:
             raise QualificationHold('proof.installed_program_required')
         if program.scope!='test_fixture' and clock is not time.perf_counter_ns:
             raise QualificationHold('proof.injected_clock_fixture_only')
-        if type(anchor_ns) is not int or not anchor_ns<work_end_ns<=anchor_ns+WORK_NS or not work_end_ns<total_end_ns<=anchor_ns+TOTAL_NS:
+        from .proof_control import timing_bounds
+        work_ns,total_ns=timing_bounds(timing_profile)
+        if type(anchor_ns) is not int or not anchor_ns<work_end_ns<=anchor_ns+work_ns or not work_end_ns<total_end_ns<=anchor_ns+total_ns:
             raise QualificationHold('proof.original_process_deadlines')
         if len(descriptor)+(1 if on_line else 0)>INPUT_CAP:raise QualificationHold('proof.descriptor_limit')
         if hashlib.sha256(program.source_path.read_bytes()).hexdigest()!=program.source_sha256:

@@ -1,0 +1,18 @@
+{
+  "version": "0.1.0-design.3",
+  "profile": {"name": "crucis.multi_input.free_three_timing", "version": "1.0.0"},
+  "shapes": {
+    "V3PhasePolicy": {"workers": "Literal<1>", "work_ns": "Literal<240000000000>", "total_ns": "Literal<270000000000>"},
+    "V3ColdContext": {"kind": "Literal<window_cold_phase>", "manifest": "BoundArtifact<V3WindowManifest>", "proof_set": "BoundArtifact<V3ProofSetSpec>", "window_id": "UUID", "control_store_id": "UUID", "owner": "Ref<s3.component>", "owner_epoch": "NatText", "checks": "ColdCheck[3..3]"},
+    "V3CheckObservation": {"check_key": "UUID", "input_key": "UUID", "state": "Enum<not_started|started_unknown|result_recorded|disputed>", "result": "O<BoundArtifact<V3MaterialAssessment>>", "work_finished": "O<ClockStamp>", "durable_result": "O<ClockStamp>", "commit_evidence": "Ref<s3.effect_observation|s3.publication_receipt>[0..64]", "basis": "Ref[1..64]"},
+    "V3ColdResult": {"input_key": "UUID", "result": "BoundArtifact<V3MaterialAssessment>"}
+  },
+  "record_overrides": {
+    "ProofSetSpec": {"purpose": "Literal<free_native_qualification>", "selected": "SelectedInput[3..3]", "phase": "V3PhasePolicy"},
+    "WindowManifest": {"proof_set": "BoundArtifact<V3ProofSetSpec>"},
+    "VerificationIntent": {"purpose": "V3ColdContext", "work_ns": "Literal<240000000000>", "total_ns": "Literal<270000000000>"},
+    "MaterialAssessment": {"verification_intent": "BoundArtifact<V3VerificationIntent>"},
+    "VerificationObservation": {"intent": "BoundArtifact<V3VerificationIntent>", "checks": "V3CheckObservation[3..3]"},
+    "ReadinessAssessment": {"manifest": "BoundArtifact<V3WindowManifest>", "phase_observation": "BoundArtifact<V3VerificationObservation>", "cold_results": "V3ColdResult[0..3]"}
+  }
+}

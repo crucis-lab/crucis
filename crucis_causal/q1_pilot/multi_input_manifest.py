@@ -7,7 +7,10 @@ from .multi_input_population import ARMS
 from . import native_manifest as old
 
 
-def limits(purpose,n):
+def limits(purpose,n,*,profile=None):
+    wire.check_profile(profile)
+    if profile is not None and (purpose!='free_native_qualification' or n!=3):
+        raise ExecutionError('proof.timing_profile_purpose')
     if purpose not in ('controlled_fixture','free_native_qualification','paid_development_sizing') or not 1<=n<=3:
         raise ExecutionError('proof.envelope_purpose')
     result=old.controller_caps()
@@ -31,6 +34,8 @@ def limits(purpose,n):
         result['physical_attempts']=160;result['window_microUSD']=5_000_000
         for key in list(result):
             if key.endswith('.canned') or key=='canned_total':del result[key]
+    if profile is not None:
+        result.update(cold_work_ns=240000000000,cold_total_ns=270000000000)
     return result
 
 
@@ -45,13 +50,17 @@ def condition_key(ref,read):return _record(ref,'s2.condition',read)[0]['conditio
 
 def validate(manifest,read):
     m=wire.validate('WindowManifest',manifest);r=wire.resolver(read)
+    profile=wire.profile_for('WindowManifest',m['contract'])
     u=wire.validate('ProofSetSpec',r.artifact(m['proof_set'],'ProofSetSpec'))
+    if u['contract']!=wire.selected('ProofSetSpec',profile=profile):raise ExecutionError('proof.timing_profile_mismatch')
     c=wire.validate('PopulationAssessment',r.artifact(u['population'],'PopulationAssessment'))
     t=wire.validate('TrancheSpec',r.artifact(c['tranche'],'TrancheSpec'))
     keys=[s['input_key'] for s in u['selected']];purpose=u['purpose']
     if m['limits']['purpose']!=purpose:raise ExecutionError('proof.envelope_purpose_mismatch')
-    expected=limits(purpose,len(keys));actual={x['key']:int(x['maximum']) for x in m['limits']['counters']}
+    expected=limits(purpose,len(keys),profile=profile);actual={x['key']:int(x['maximum']) for x in m['limits']['counters']}
     if actual!=expected:raise ExecutionError('proof.expanded_counter_mismatch')
+    work,total=wire.phase_bounds(profile)
+    if u['phase']!={'workers':'1','work_ns':work,'total_ns':total}:raise ExecutionError('proof.phase_policy_mismatch')
     paid=purpose=='paid_development_sizing'
     if paid!=(type(m['limits']['provider']) is dict):raise ExecutionError('proof.provider_envelope_mismatch')
     if not paid and m['limits']['provider']!='zero_provider':raise ExecutionError('proof.free_provider_forbidden')

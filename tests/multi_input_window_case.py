@@ -16,7 +16,7 @@ from crucis_causal.continuous import multi_input_records as wire,proof_set_admis
 from crucis_causal.q1_pilot import multi_input_manifest as manifests
 
 
-def window(x=None,*,paid=False):
+def window(x=None,*,paid=False,profile=None):
     original=x or fixture();x=copy(original);f=copy(original.f);f.views=dict(original.f.views)
     f.material_sources=dict(getattr(original.f,'material_sources',{}));r=copy(original.r);r.f=f;x.f=f;x.r=r
     x.document_premises={}
@@ -49,13 +49,13 @@ def window(x=None,*,paid=False):
             'receipt_qualifier':[Path(proof_process.__file__).read_bytes()]}
         for role,values in sources.items():
             for n,raw in enumerate(values):dep('input'+str(j)+'_'+role+'_'+str(n),role,blob(raw),s['input_key'])
-    u=sample('ProofSetSpec');u['source']=x.specs[0]['source'];u.update(id=identity(),population=cp,purpose='paid_development_sizing' if paid else 'controlled_fixture',selected=selected)
+    u=sample('ProofSetSpec',profile=profile);u['source']=x.specs[0]['source'];u.update(id=identity(),population=cp,purpose='paid_development_sizing' if paid else 'free_native_qualification' if profile else 'controlled_fixture',selected=selected)
     clock_evidence=blob(b'controlled fixture clock policy; not live UTC qualification')
     clock_q=assessment(f,{'name':'fixture.clock','version':'1'},[clock_evidence['artifact']])
     clock_policy={'procedure':{'name':'fixture.clock','version':'1'},'evidence':clock_evidence,'qualification':[clock_q]}
     u['context'].update(verification_policy=x.specs[0]['verification_policy'],dependencies=dependencies,
         clock_policy=clock_policy,frontier=x.population.payload['frontier'],audience=f.audience)
-    u['context_digest']=wire.context_digest(u);up=capture(f,'ProofSetSpec',u)
+    u['context_digest']=wire.context_digest(u);up=capture(f,'ProofSetSpec',u,profile=profile)
     # One explicitly constructed S2 fixture plan, never native execution.
     writer,ctx=old.s2writer(r.scientific_views);rows=[];info_refs=[]
     roster=[]
@@ -99,13 +99,13 @@ def window(x=None,*,paid=False):
     for v in writer.base._views.values():f.add(codec.parse_snapshot(v.source_bytes,old.L))
     rows=[tuple(qualified(ref,view.package_id) for ref in row) for row in rows]
     info_refs=[qualified(ref,view.package_id) for ref in info_refs]
-    m=sample('WindowManifest');m['source']=x.specs[0]['source'];m.update(id=identity(),window_id=identity(),proof_set=up,workflow_slots=[],documents=[],
+    m=sample('WindowManifest',profile=profile);m['source']=x.specs[0]['source'];m.update(id=identity(),window_id=identity(),proof_set=up,workflow_slots=[],documents=[],
         frontier=x.population.payload['frontier'],audience=f.audience)
     guard=blob(b'fixture native environment identity; not isolation proof')
     m['environment'].update(clock_policy=clock_policy)
     for key in ('native_source','image','worker','wire_guard','observer','normalization_policy','execution_boundary'):m['environment'][key]=guard
     m['environment']['helpers']=[guard];m['environment']['qualifications']=[clock_q]
-    qualifier=assessment(f,admission.MANIFEST_CHECK,[up['artifact'],guard['artifact']])
+    qualifier=assessment(f,admission.manifest_check(profile=profile),[up['artifact'],guard['artifact']])
     m['prerequisites']['mechanical']=[qualifier];m['prerequisites']['route_support']=[]
     # The minimum route-support list requires an explicit scoped fixture check.
     m['prerequisites']['route_support']=[{'route':'fixture','scope':guard,'checks':[qualifier]}]
@@ -140,7 +140,7 @@ def window(x=None,*,paid=False):
         m['workflow_slots'].append({'slot_key':sid,'input_key':key,'run':run,'task':task,'condition':cref,'channel':channel,
             'product':product,'route':rp,'native_plan':blob(canonical(plan_value))})
     purpose=u['purpose'];m['limits']={'purpose':purpose,'provider':'zero_provider','counters':[
-        {'key':k,'maximum':str(v)} for k,v in manifests.limits(purpose,len(keys)).items()]}
+        {'key':k,'maximum':str(v)} for k,v in manifests.limits(purpose,len(keys),profile=profile).items()]}
     if paid:
         account_check=assessment(f,{'name':'crucis.multi_input.account_selection','version':wire.VERSION},[guard['artifact']])
         pricing_check=assessment(f,{'name':'crucis.multi_input.pricing_qualification','version':wire.VERSION},[guard['artifact']])
@@ -153,5 +153,5 @@ def window(x=None,*,paid=False):
         order=next(member for member in x.population.payload['members'] if member['input_key']==keys[0])['workflow_order']['value']['arm_order']['value']
         ordered=[arm_to_slot[arm] for arm in order]
     m['dispatch_order']={'state':'known','value':{'kind':'assigned_development' if paid else 'fixed_qualification','slots':ordered,'basis':[qualifier]},'basis':[qualifier]}
-    mp=capture(f,'WindowManifest',m)
+    mp=capture(f,'WindowManifest',m,profile=profile)
     return SimpleNamespace(x=x,manifest=m,manifest_pin=mp,proof_set=u,proof_set_pin=up,population_pin=cp,selected=selected)

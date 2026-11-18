@@ -52,6 +52,7 @@ is_readiness=core.is_readiness
 def assess(manifest_pin,*,population,phase,observation_pin,header,procedure,read,manifest_validator=None):
     if not pop.is_population(population) or not is_phase(phase):raise ExecutionError('proof.actual_join_inputs_required')
     r=wire.resolver(read);m=wire.validate('WindowManifest',r.artifact(manifest_pin,'WindowManifest'))
+    profile=wire.profile_for('WindowManifest',m['contract'])
     from pathlib import Path
     if r.blob(procedure)!=Path(__file__).read_bytes() or header['source']['implementation']!=procedure['artifact']:
         raise ExecutionError('proof.readiness_procedure_mismatch')
@@ -83,10 +84,29 @@ def assess(manifest_pin,*,population,phase,observation_pin,header,procedure,read
         and hc[x['input_key']]['result'].get('value')==x['result'] for x in cold)
     result('cold_coverage',complete)
     receipt=b['receipt'];purpose=i['purpose']
+    # Reconcile the original durable phase and store policy. A timely finish
+    # cannot make a longer actual allowance match a shorter declared policy.
+    from contextlib import closing
+    import sqlite3
+    from crucis_causal.q1_pilot.multi_input_manifest import limits
+    path=Path(b['control']).resolve()
+    with closing(sqlite3.connect(path.as_uri()+'?mode=ro',uri=True)) as db:
+        meta={k:json.loads(v) for k,v in db.execute('SELECT key,value FROM meta')}
+    original=lookup(path,b['operation_id'])
+    work_ns,total_ns=map(int,wire.phase_bounds(profile))
+    outer=i['outer_window'];start=int(outer['anchor']['tick_ns']);anchor=int(i['anchor']['tick_ns'])
+    timing=(meta.get('proof_timing_profile')==profile and
+        (i['work_ns'],i['total_ns'])==wire.phase_bounds(profile) and
+        u['phase']=={'workers':'1','work_ns':str(work_ns),'total_ns':str(total_ns)} and
+        start==meta['start'] and int(outer['active_ns'])==meta['active_ns'] and int(outer['total_ns'])==meta['total_ns'] and
+        anchor==original['anchor'] and
+        int(receipt['work_end_ns'])==original['work_end']==min(anchor+work_ns,start+meta['active_ns']) and
+        int(receipt['total_end_ns'])==original['total_end']==min(anchor+total_ns,start+meta['total_ns']))
     phase_identity=(purpose['kind']=='window_cold_phase' and purpose['manifest']==manifest_pin
         and purpose['proof_set']==m['proof_set'] and purpose['window_id']==m['window_id']
         and i['operation_id']==b['operation_id'] and receipt['operation_id']==b['operation_id']
         and int(i['anchor']['tick_ns'])==int(receipt['anchor_ns'])
+        and i['anchor']['epoch']==b['store_id']
         and purpose['control_store_id']==b['store_id'] and purpose['owner_epoch']==str(b['epoch'])
         and canonical(purpose['owner']).decode()==b['owner']
         and manifest_pin['content_digest']['value']==b['manifest']
@@ -99,7 +119,7 @@ def assess(manifest_pin,*,population,phase,observation_pin,header,procedure,read
                 if stamp['state']!='known':phase_identity=False;continue
                 stamp=stamp['value']
                 if (stamp['domain'],stamp['epoch'])!=(anchor['domain'],anchor['epoch']) or not int(anchor['tick_ns'])<=int(stamp['tick_ns'])<work_end:phase_identity=False
-    result('timeliness',phase_identity and receipt['clock']['state']=='known'
+    result('timeliness',timing and phase_identity and receipt['clock']['state']=='known'
         and int(receipt['work_finished_ns'])<int(receipt['work_end_ns']) and int(receipt['finished_ns'])<int(receipt['total_end_ns']))
     result('settlement',h['collection']=='closed' and h['worker_settlement']['state']=='known'
         and h['worker_settlement']['value']['state']=='settled' and receipt['settlement']=='settled')
@@ -132,10 +152,15 @@ def assess(manifest_pin,*,population,phase,observation_pin,header,procedure,read
     for d in m['documents']:
         if d['entry']['kind']=='present':
             r.blob(d['entry']['rendered']);r.artifact(d['entry']['record'],'AnalyticRecord');r.artifact(d['entry']['interpretation'],'InterpretiveClaim')
-    result('versions',m['limits']['purpose']==u['purpose'] and b['scope']==population.scope)
+    versions=all(v['contract']==wire.selected(name,profile=profile) for name,v in (
+        ('ProofSetSpec',u),('VerificationIntent',i),('VerificationObservation',h)))
+    versions=versions and all(r.artifact(x['result'],'MaterialAssessment')['contract']==
+        wire.selected('MaterialAssessment',profile=profile) for x in cold)
+    versions=versions and {x['key']:int(x['maximum']) for x in m['limits']['counters']}==limits(u['purpose'],len(keys),profile=profile)
+    result('versions',versions and m['limits']['purpose']==u['purpose'] and b['scope']==population.scope)
     prerequisite=True
     for q in m['prerequisites']['mechanical']:
-        try:packages.positive(q,MANIFEST_CHECK,[m['proof_set']['artifact'],m['environment']['worker']['artifact']],read)
+        try:packages.positive(q,manifest_check(profile=profile),[m['proof_set']['artifact'],m['environment']['worker']['artifact']],read)
         except ExecutionError:prerequisite=False
     result('prerequisite_context',prerequisite)
     payload=wire.validate('ReadinessAssessment',{**deepcopy(header),'manifest':manifest_pin,'population':u['population'],
@@ -185,6 +210,11 @@ def observation(phase,intent_pin,*,header,receipt_pin,effect_evidence,read):
 
 
 MANIFEST_CHECK={'name':'crucis.multi_input.manifest_qualification','version':wire.VERSION}
+
+
+def manifest_check(*,profile=None):
+    wire.check_profile(profile)
+    return {**MANIFEST_CHECK,'version':wire.TIMING_VERSION if profile is not None else wire.VERSION}
 
 
 def exact_emission(readiness,control,emission,*,native=False):

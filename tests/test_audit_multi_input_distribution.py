@@ -25,7 +25,8 @@ class Distribution(unittest.TestCase):
             self.assertEqual(built.returncode,0,built.stdout+built.stderr)
             wheels=list((root/'wheels').glob('*.whl'));self.assertEqual(len(wheels),1)
             required=('crucis_causal/execution/proof_records.catalog.json','crucis_causal/execution/proof_process.catalog.json',
-                'crucis_causal/continuous/multi_input_catalog.json','crucis_causal/_support/continuous_wire.py')
+                'crucis_causal/continuous/multi_input_catalog.json',
+                'crucis_causal/continuous/multi_input_timing_v3.catalog.json','crucis_causal/_support/continuous_wire.py')
             with zipfile.ZipFile(wheels[0]) as archive:
                 for name in required:self.assertEqual(archive.read(name),(repo/name).read_bytes())
             installed=root/'installed'
@@ -46,26 +47,58 @@ class NoProfiles(importlib.abc.MetaPathFinder):
  def find_spec(self,fullname,path=None,target=None):
   if fullname.startswith(('crucis_causal.continuous','crucis_causal.q1_pilot')):raise ImportError('generic execution imported a profile')
 no_profiles=NoProfiles();sys.meta_path.insert(0,no_profiles)
-from crucis_causal.execution.proof_control import ProofSetControl
+from crucis_causal.execution.proof_control import ProofSetControl,FREE_THREE_TIMING,timing_bounds
 from crucis_causal.execution.qualification_control import QualificationHold
 try:object.__new__(ProofSetControl).install_readiness({'ready':True})
 except QualificationHold:pass
 else:raise AssertionError('record minted readiness')
+from crucis_causal.execution.proof_process import OwnedProofProcess,install_program
+from crucis_causal.execution.proof_history import lookup
+from uuid import uuid4
+helper=target.parent/'never-enter.py';helper.write_text('pass',encoding='utf8')
+program=install_program(helper,scope='test_fixture')
+for ordinal,profile in enumerate((None,FREE_THREE_TIMING)):
+ n=1 if profile is None else 3
+ selection=[{'input_key':str(uuid4())} for _ in range(n)]
+ caps={'cold_phase':1,'cold_check':n,'proof_worker':1}
+ work,total=timing_bounds(profile)
+ if profile is not None:caps.update(cold_work_ns=work,cold_total_ns=total,provider_actual_attempts=0,provider_microUSD=0)
+ control=ProofSetControl.create(target.parent/('generic-'+str(ordinal)+'.sqlite'),'a'*64,['slot'],caps,
+  selection=selection,scope='test_fixture',clock=lambda:1,live_gate=lambda:True,owner='controlled',
+  clock_identity='controlled',timing_profile=profile)
+ operation=str(uuid4());checks=[{**s,'check_key':str(uuid4())} for s in selection]
+ control.reserve_phase(operation,checks);original=lookup(control.path,operation)
+ assert (original['work_end']-original['anchor'],original['total_end']-original['anchor'])==(work,total)
+ try:
+  OwnedProofProcess().run(program,b'{}',operation_id=operation,anchor_ns=1,work_end_ns=1+work,
+   total_end_ns=1+total,live_gate=lambda:False,clock=lambda:1,timing_profile=profile)
+ except QualificationHold as exc:assert str(exc)=='proof.permission_unestablished'
+ else:raise AssertionError('denied fixture launched')
+ control.close_phase(operation,settled=True,receipt={'kind':'controlled_no_launch'})
+ control.close_collection()
 sys.meta_path.remove(no_profiles)
 from crucis_causal.continuous import multi_input_records as wire,proof_verifier,proof_set_admission
 from crucis_causal.execution import proof_process,proof_control,proof_phase
 from crucis_causal._support import continuous_wire
-assert len(wire.codec().record_shapes)==9
+canonical=set(wire.catalog()['records'])|set(__import__('crucis_causal.execution.proof_records',fromlist=['catalog']).catalog()['records'])
+assert len(canonical)==9 and canonical<=wire.codec().record_shapes
+assert len(wire.codec().record_shapes)==15
+assert len(wire.codec().record_shapes-canonical)==6
+for name in wire.TIMED_RECORDS:
+ assert wire.selected(name)['version']=='0.1.0-design.2'
+ assert wire.selected(name,profile=wire.FREE_THREE_TIMING)['version']=='0.1.0-design.3'
 assert proof_process.receipt_codec().shapes['OwnedProofReceipt']
 assert continuous_wire.PROFILE=='controlled-continuous-five-variable/v4'
 for name,module in list(sys.modules.items()):
  if name.startswith('crucis_causal') and getattr(module,'__file__',None):assert pathlib.Path(module.__file__).resolve().is_relative_to(target),(name,module.__file__)
 assert proof_phase.runtime_manifest()
-print(json.dumps({'installed_shapes':9,'native_entries':0,'provider_entries':0,'checkout_imports':False}))
+print(json.dumps({'installed_shapes':15,'canonical_shapes':9,'timing_variants':6,'native_entries':0,'provider_entries':0,'checkout_imports':False,'generic_calls_without_profile_imports':True}))
 ''',encoding='utf8')
             result=subprocess.run([sys.executable,'-I','-B',str(probe),str(installed)],cwd=root,capture_output=True,text=True,timeout=30)
             self.assertEqual(result.returncode,0,result.stdout+result.stderr)
-            self.assertEqual(json.loads(result.stdout)['installed_shapes'],9)
+            result=json.loads(result.stdout)
+            self.assertEqual((result['installed_shapes'],result['canonical_shapes'],result['timing_variants']),(15,9,6))
+            self.assertTrue(result['generic_calls_without_profile_imports'])
 
 
 if __name__=='__main__':unittest.main()

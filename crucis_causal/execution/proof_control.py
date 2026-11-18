@@ -12,6 +12,14 @@ from .qualification_control import WindowControl,QualificationHold,canonical,fin
 PROFILE='crucis.proof_set_window/v2'
 WORK_NS=110_000_000_000
 TOTAL_NS=120_000_000_000
+FREE_THREE_TIMING={'name':'crucis.multi_input.free_three_timing','version':'1.0.0'}
+
+
+def timing_bounds(profile=None):
+    """Closed installed execution policy; no scientific profile import."""
+    if profile is None:return WORK_NS,TOTAL_NS
+    if profile!=FREE_THREE_TIMING:raise QualificationHold('proof.unregistered_timing_profile')
+    return 240_000_000_000,270_000_000_000
 
 
 class ProofSetControl(WindowControl):
@@ -21,7 +29,13 @@ class ProofSetControl(WindowControl):
             if self._meta(db).get('proof_profile')!=PROFILE:raise QualificationHold('proof.control_profile_unestablished')
 
     @classmethod
-    def create(cls,path,manifest,slots,caps,*,selection,scope,clock,live_gate,owner,clock_identity):
+    def create(cls,path,manifest,slots,caps,*,selection,scope,clock,live_gate,owner,clock_identity,timing_profile=None):
+        timing_bounds(timing_profile)
+        if timing_profile is not None:
+            if (len(selection)!=3 or caps.get('cold_work_ns')!=240_000_000_000
+                    or caps.get('cold_total_ns')!=270_000_000_000
+                    or caps.get('provider_actual_attempts')!=0 or caps.get('provider_microUSD')!=0):
+                raise QualificationHold('proof.explicit_free_three_timing_required')
         if scope not in ('test_fixture','development_input') or not 1<=len(selection)<=3:
             raise QualificationHold('proof.explicit_selection_required')
         if len({x['input_key'] for x in selection})!=len(selection):raise QualificationHold('proof.duplicate_member')
@@ -35,6 +49,7 @@ class ProofSetControl(WindowControl):
         def initialize(db,m,now):
             for key,value in (('proof_profile',PROFILE),('proof_selection',selection),('proof_scope',scope),('proof_store_id',str(uuid4()))):
                 self_set(db,key,value)
+            if timing_profile is not None:self_set(db,'proof_timing_profile',timing_profile)
             db.execute('CREATE TABLE proof_phases (id TEXT PRIMARY KEY,body TEXT NOT NULL,state TEXT NOT NULL,anchor INTEGER NOT NULL,work_end INTEGER NOT NULL,total_end INTEGER NOT NULL,closing TEXT)')
             db.execute('CREATE TABLE proof_checks (phase TEXT NOT NULL,id TEXT NOT NULL,ordinal INTEGER NOT NULL,input_key TEXT NOT NULL,state TEXT NOT NULL,result TEXT,saved INTEGER,PRIMARY KEY(phase,id))')
             db.execute('CREATE TABLE proof_facts (ordinal INTEGER PRIMARY KEY AUTOINCREMENT,phase TEXT NOT NULL,kind TEXT NOT NULL,body TEXT NOT NULL,stamp INTEGER NOT NULL)')
@@ -54,7 +69,8 @@ class ProofSetControl(WindowControl):
             if not checks or len(checks)!=len(m['proof_selection']):raise QualificationHold('proof.check_set_mismatch')
             if [c['input_key'] for c in checks]!=[s['input_key'] for s in m['proof_selection']]:raise QualificationHold('proof.member_order_mismatch')
             if len({c['check_key'] for c in checks})!=len(checks):raise QualificationHold('proof.duplicate_check')
-            if now+TOTAL_NS>m['start']+m['active_ns']:raise QualificationHold('proof.full_phase_allowance_missing')
+            work_ns,total_ns=timing_bounds(m.get('proof_timing_profile'))
+            if now+total_ns>m['start']+m['active_ns']:raise QualificationHold('proof.full_phase_allowance_missing')
             reservations=[('cold_phase',operation,1),('proof_worker',operation+'/worker',1)]
             reservations += [('cold_check',operation+'/'+c['check_key'],1) for c in checks]
             for category,key,quantity in reservations:
@@ -62,8 +78,8 @@ class ProofSetControl(WindowControl):
                 used=db.execute('SELECT COALESCE(SUM(quantity),0) FROM reservations WHERE category=?',(category,)).fetchone()[0]
                 if maximum is None or used+quantity>maximum[0]:raise QualificationHold('proof.reservation_cap')
                 db.execute('INSERT INTO reservations VALUES (?,?,?,?)',(key,category,quantity,body))
-            work_end=min(now+WORK_NS,m['start']+m['active_ns'])
-            total_end=min(now+TOTAL_NS,m['start']+m['total_ns'])
+            work_end=min(now+work_ns,m['start']+m['active_ns'])
+            total_end=min(now+total_ns,m['start']+m['total_ns'])
             db.execute('INSERT INTO proof_phases VALUES (?,?,?,?,?,?,NULL)',(operation,body,'reserved',now,work_end,total_end))
             for i,c in enumerate(checks):
                 db.execute('INSERT INTO proof_checks VALUES (?,?,?,?,?,NULL,NULL)',(operation,c['check_key'],i,c['input_key'],'not_started'))

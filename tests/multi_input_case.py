@@ -27,7 +27,7 @@ def policy():
         'required_facets':list(m.MATERIAL_FACETS),'replay':'one_budgeted_check'}
 
 
-def sample(shape,label='sample'):
+def sample(shape,label='sample',*,profile=None):
     """Convenient schema population only; assertions use independently stated rules."""
     counter=0
     def value(expr):
@@ -63,20 +63,27 @@ def sample(shape,label='sample'):
             return {'record':art(k),'interpretation':art(k+'i'),'rendered_document':art(k+'d'),
                 'rendering':{'name':'fixture.render','version':'1'},'digest':digest(b'note'),'utf8_bytes':'4'}
         raise AssertionError(expr)
-    result=value(m.codec().shapes[shape]);result['contract']=m.selected(shape)
+    selected=m.selected(shape,profile=profile)
+    actual=next(k for k,v in m.codec().formats.items() if v==selected)
+    result=value(m.codec().shapes[actual]);result['contract']=selected
     if shape=='TrancheSpec':result['scope']='test_fixture';result['study_policy'].update(profile=m.FIXTURE,exposure='controlled_fixture')
     if shape=='MaterialSpec':result['scope']='test_fixture'
     if shape=='VerificationIntent':
-        result.update(work_ns='110000000000',total_ns='120000000000')
+        work,total=m.phase_bounds(profile)
+        result.update(work_ns=work,total_ns=total)
         result['outer_window'].update(active_ns='5100000000000',total_ns='6300000000000')
     if shape=='ProofSetSpec':result['context_digest']=m.context_digest(result)
+    if shape=='WindowManifest' and profile is not None:
+        result['limits'].update(purpose='free_native_qualification',provider='zero_provider')
     return result
 
 
-def capture(f,shape,value):
+def capture(f,shape,value,*,profile=None):
     from continuous_release_case import raw_capture
-    r=raw_capture(f,m.dumps(shape,value),m.selected(shape))
-    return p.bound_artifact(r,shape,f.read(),m.codec().formats)
+    selected=m.selected(shape,profile=profile)
+    if value['contract']!=selected:raise ValueError('fixture capture contract mismatch')
+    r=raw_capture(f,m.dumps(shape,value),selected)
+    return p.bound_artifact(r,shape,f.read(),{**m.codec().formats,shape:selected})
 
 
 def verification_source(f,spec):
