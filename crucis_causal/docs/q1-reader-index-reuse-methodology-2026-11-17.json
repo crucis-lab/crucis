@@ -1,0 +1,12 @@
+{
+  "tickets": ["DLV-08", "DLV-09", "DLV-10"],
+  "kind": "implementation_correction",
+  "rule": "Immutable byte indexes may be reused; authority, mutable namespaces, exact limits, identities and scientific results remain distinct.",
+  "implementation": "crucis_causal/execution/codec.py",
+  "focused_controls": "tests/test_audit_execution_resolver_reuse.py",
+  "existing_controls": "tests/test_audit_execution_wire.py",
+  "review": "crucis_causal/docs/q1-reader-index-reuse-2026-11-17.md",
+  "supported_claim": "The indexed reader retains exact supplied-byte, current-access, pin, limit and namespace semantics under its scoped controls.",
+  "withheld": ["mathematical verification", "actual native-system integration", "proof deadline qualification", "universal integration", "exact process-memory bound"],
+  "receipt_policy": "Report actual focused, staged-tree, enabled-hook and operational receipts separately; no cached index or test result mints readiness."
+}

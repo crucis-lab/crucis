@@ -263,6 +263,90 @@ def _snapshot_index(data):
                 _INDEXES[data] = indexed; _INDEX_BYTES += len(data)
     return indexed
 
+
+# Reuse only immutable merged byte indexes. Limits must have succeeded for this
+# exact ordered byte set; capabilities, payload registries and results are never
+# retained. Each caller receives fresh mutable outer maps and current read caps.
+_MERGED_INDEXES = OrderedDict()
+_MERGED_LOCK = threading.RLock()
+_MERGED_BYTES = 0
+_MERGED_MAX_BYTES = 67108864
+_MERGED_MAX_ENTRIES = 4
+_MERGED_LIMIT_VARIANTS = 8
+_MERGED_MAPS = ('_packages', '_by_package', '_descriptors', '_references',
+                '_records', '_record_bytes')
+
+
+def _merged_key(views):
+    # Preserve lazy/large iterable handling and the ordinary validation path.
+    if type(views) is not tuple or not 1 <= len(views) <= 512:
+        return None
+    if any(not isinstance(v, PinnedView) or not isinstance(v.source_bytes, bytes) for v in views):
+        return None
+    return tuple(v.source_bytes for v in views)
+
+
+def _reuse_merged(resolver, views, key):
+    with _MERGED_LOCK:
+        saved = _MERGED_INDEXES.get(key)
+        if saved is None or resolver.limits not in saved['limits']:
+            return False
+        _MERGED_INDEXES.move_to_end(key)
+    for view, (pid, format_contract, content_digest) in zip(views, saved['metadata']):
+        cap = view.read_scope
+        if not isinstance(cap, ReadCapability) or not cap.permits(pid):
+            raise ExecutionError('s3.read_denied')
+        if (view.package_id, view.format, view.digest) != (pid, format_contract, content_digest):
+            raise ExecutionError('s3.pinned_view_mismatch')
+        resolver._views[pid] = PinnedView(pid, copy.deepcopy(format_contract),
+                                        copy.deepcopy(content_digest), view.source_bytes, cap)
+    for name, index in saved['indexes'].items():
+        setattr(resolver, name, dict(index))
+    return True
+
+
+def _retain_merged(resolver, views, key):
+    global _MERGED_BYTES
+    with _MERGED_LOCK:
+        saved = _MERGED_INDEXES.get(key)
+        if saved is not None:
+            while len(saved['limits']) >= _MERGED_LIMIT_VARIANTS:
+                saved['limits'].popitem(last=False)
+            saved['limits'][resolver.limits] = None
+            _MERGED_INDEXES.move_to_end(key)
+            return
+    weight = sum(map(len, key)) + sum(map(len, resolver._record_bytes.values()))
+    if weight > _MERGED_MAX_BYTES:
+        return
+    indexes = {}
+    for name in _MERGED_MAPS:
+        values = getattr(resolver, name)
+        if name in ('_by_package', '_descriptors'):
+            values = {pid: _ImmutableDict(items) for pid, items in values.items()}
+        indexes[name] = _ImmutableDict(values)
+    metadata = []
+    for raw in key:
+        package = _snapshot_index(raw)[0]
+        actual = resolver._views[package['package_id']]
+        metadata.append((actual.package_id, _immutable_tree(actual.format), _immutable_tree(actual.digest)))
+    saved = {'metadata': tuple(metadata),
+             'indexes': indexes, 'limits': OrderedDict(((resolver.limits, None),)), 'weight': weight}
+    with _MERGED_LOCK:
+        # A simultaneous successful construction may already have installed it.
+        existing = _MERGED_INDEXES.get(key)
+        if existing is not None:
+            while len(existing['limits']) >= _MERGED_LIMIT_VARIANTS:
+                existing['limits'].popitem(last=False)
+            existing['limits'][resolver.limits] = None
+            return
+        while _MERGED_INDEXES and (_MERGED_BYTES + weight > _MERGED_MAX_BYTES
+                                  or len(_MERGED_INDEXES) >= _MERGED_MAX_ENTRIES):
+            _, removed = _MERGED_INDEXES.popitem(last=False)
+            _MERGED_BYTES -= removed['weight']
+        _MERGED_INDEXES[key] = saved
+        _MERGED_BYTES += weight
+
+
 class Resolver:
     """Finite caller-supplied byte closure. No locator handlers or ambient imports."""
     def __init__(self, views=(), *, limits):
@@ -271,8 +355,13 @@ class Resolver:
         # Private indexes of validated immutable snapshots. Public access still
         # checks capabilities/pins and returns copies, never these dictionaries.
         self._packages, self._by_package, self._descriptors, self._references = {}, {}, {}, {}
+        key = _merged_key(views) if type(self) is Resolver else None
+        if key is not None and _reuse_merged(self, views, key):
+            return
         for view in views:
             self.add(view)
+        if key is not None:
+            _retain_merged(self, views, key)
 
     def add(self, view):
         if isinstance(view, bytes): view = parse_snapshot(view, self.limits)
