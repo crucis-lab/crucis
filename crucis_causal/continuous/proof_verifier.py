@@ -15,7 +15,7 @@ from pathlib import Path
 from crucis_causal.execution import api,codec,stage_records as base
 from crucis_causal.execution.model import ExecutionError,canonical,contract,digest,qualified
 from crucis_causal.execution.registry import SuppliedRegistryContext,ExactDriverRegistry,ExactDecisionRegistry,PayloadRegistry
-from . import packages,material_admission as material,multi_input_records as wire,records,recipes
+from . import packages,material_admission as material,multi_input_records as wire,records,recipes,checker
 
 
 def _fixture_seed(spec,read):
@@ -27,9 +27,40 @@ def _fixture_seed(spec,read):
         if raw not in (bytes(32),(0xdeadbeaf).to_bytes(32,'big')):raise ExecutionError('proof.fixture_material_not_admitted')
 
 
-def export_sources(read,lookup_issue,readback,*,specs,headers,intent_pin,procedure,frontier,audience):
+SOURCE_V2='crucis.continuous.proof_source_envelope/v2'
+
+
+def _publication_matches(spec,commit,read):
+    """Bind recorded storage to this emission before any numerical replay."""
+    scalar=records.for_profile(recipes.DIVERSE)
+    emission=scalar.loads('InputEmission',wire.resolver(read).artifact(spec['emission'],'InputEmission'))
+    material=emission['material_package'];lookup=commit.lookup
+    if (lookup.state!='completed' or lookup.issues or lookup.value.state!='committed'
+            or lookup.value.package_id!=material['package_id']
+            or lookup.value.digest!=digest(commit.bytes)
+            or not checker.blob_matches(commit.bytes,material)):
+        raise ExecutionError('proof.material_publication_mismatch')
+    view=codec.parse_snapshot(commit.bytes,read.limits)
+    if view.package_id!=material['package_id'] or view.format!=material['format']:
+        raise ExecutionError('proof.material_publication_mismatch')
+    receipt,pid=packages.record(emission['publication_receipt'],read)
+    if (receipt['record_type']!='s3.publication_receipt'
+            or receipt['payload']['subject_package']!=material['package_id']
+            or not any(v.package_id==pid and receipt in v.records for v in lookup.records.dependencies)):
+        raise ExecutionError('proof.material_publication_receipt_mismatch')
+
+
+def _recorded_publication(lookup_issue,readback):
+    issued=lookup_issue.value
+    return {'lookup':{'command':issued.token.command,'binding':issued.result.binding,
+        'receipts':issued.result.receipts['members'],
+        'dependencies':[v.package_id for v in lookup_issue.records.dependencies]},
+        'readback':base64.b64encode(readback).decode()}
+
+
+def export_sources(read,lookup_issue=None,readback=None,*,specs,headers,intent_pin,procedure,frontier,audience,
+        publication_contexts=None):
     """Trusted host captures an actual lookup, never a supplied 'committed' flag."""
-    packages.commit_observation(lookup_issue,read,readback)
     intent=wire.validate('VerificationIntent',wire.resolver(read).artifact(intent_pin,'VerificationIntent'))
     if intent['purpose']['kind']!='window_cold_phase':raise ExecutionError('proof.cold_intent_required')
     intended={c['check_key']:c for c in intent['purpose']['checks']}
@@ -39,15 +70,24 @@ def export_sources(read,lookup_issue,readback,*,specs,headers,intent_pin,procedu
         captured=wire.resolver(read).artifact(check['material_spec'],'MaterialSpec')
         if canonical(spec)!=canonical(captured) or spec['input_key']!=check['input_key']:raise ExecutionError('proof.source_spec_binding_mismatch')
     for spec in specs.values():_fixture_seed(wire.validate('MaterialSpec',spec),read)
-    issued=lookup_issue.value
+    if publication_contexts is not None:
+        if lookup_issue is not None or readback is not None or set(publication_contexts)!=set(specs):
+            raise ExecutionError('proof.exact_publication_context_set')
+        publications={}
+        for key,(issue,raw) in publication_contexts.items():
+            commit=packages.commit_observation(issue,read,raw)
+            _publication_matches(specs[key],commit,read)
+            publications[key]=_recorded_publication(issue,raw)
+    else:
+        commit=packages.commit_observation(lookup_issue,read,readback)
+        for spec in specs.values():_publication_matches(spec,commit,read)
     if len(read.views)>512 or sum(len(v.source_bytes) for v in read.views)>64*1048576:
         raise ExecutionError('proof.source_budget')
     value={'views':[base64.b64encode(v.source_bytes).decode() for v in read.views],
-        'lookup':{'command':issued.token.command,'binding':issued.result.binding,
-            'receipts':issued.result.receipts['members'],
-            'dependencies':[v.package_id for v in lookup_issue.records.dependencies]},
-        'readback':base64.b64encode(readback).decode(),'specs':specs,'headers':headers,
+        'specs':specs,'headers':headers,
         'intent_pin':intent_pin,'procedure':procedure,'frontier':frontier,'audience':audience}
+    if publication_contexts is None:value.update(_recorded_publication(lookup_issue,readback))
+    else:value.update(schema=SOURCE_V2,publications=publications)
     raw=canonical(value)
     if len(raw)>64*1048576:raise ExecutionError('proof.source_budget')
     return raw
@@ -83,7 +123,9 @@ def install(raw,scope):
     # new 1-MiB proof payload. Each decoded imported snapshot retains its own
     # original limits below. The aggregate and per-retained-file caps remain.
     value=codec.loads(raw,api.Limits(max_manifest_bytes=str(64*1048576),max_scalar_utf8_bytes='22369624'))
-    expected={'views','lookup','readback','specs','headers','intent_pin','procedure','frontier','audience'}
+    common={'views','specs','headers','intent_pin','procedure','frontier','audience'}
+    plural=value.get('schema')==SOURCE_V2
+    expected=common|({'schema','publications'} if plural else {'lookup','readback'})
     if set(value)!=expected or len(value['views'])>512:raise ExecutionError('proof.source_shape')
     views=[];size=0
     for encoded in value['views']:
@@ -94,7 +136,22 @@ def install(raw,scope):
     registry=SuppliedRegistryContext(ExactDriverRegistry(),ExactDecisionRegistry(),PayloadRegistry())
     base.install(registry.payloads);records.for_profile(recipes.DIVERSE).install(registry.payloads)
     read=api.PinnedReadContext(tuple(views),api.supplied_read([v.package_id for v in views]),registry,api.Limits())
-    commit=recorded_commit(value,read)
+    intent=wire.validate('VerificationIntent',wire.resolver(read).artifact(value['intent_pin'],'VerificationIntent'))
+    if intent['purpose']['kind']!='window_cold_phase':raise ExecutionError('proof.cold_intent_required')
+    intended={c['check_key']:c for c in intent['purpose']['checks']}
+    if set(value['specs'])!=set(intended) or set(value['headers'])!=set(intended):
+        raise ExecutionError('proof.exact_source_check_set')
+    if plural:
+        if set(value['publications'])!=set(intended):raise ExecutionError('proof.exact_publication_context_set')
+        for publication in value['publications'].values():
+            if set(publication)!= {'lookup','readback'}:raise ExecutionError('proof.publication_context_shape')
+        commits={key:recorded_commit(p,read) for key,p in value['publications'].items()}
+    else:
+        commit=recorded_commit(value,read);commits={key:commit for key in intended}
+    for key,spec in value['specs'].items():
+        if canonical(spec)!=canonical(wire.resolver(read).artifact(intended[key]['material_spec'],'MaterialSpec')):
+            raise ExecutionError('proof.source_spec_binding_mismatch')
+        _publication_matches(spec,commits[key],read)
     if wire.resolver(read).blob(value['procedure'])!=Path(material.__file__).read_bytes():
         raise ExecutionError('proof.installed_procedure_mismatch')
     def evaluate(check):
@@ -107,7 +164,8 @@ def install(raw,scope):
         if actual!=Path(packages.__file__).with_name('checker.py').read_bytes():raise ExecutionError('proof.current_checker_mismatch')
         view=next(v for v in views if v.package_id==pin['artifact']['package_id'])
         accepted=api.PinnedArtifactIdentity(pin['artifact'],pin['content_digest'],{'state':'not_applicable'},view)
-        w=material.InstalledMaterialVerifier(lambda:read,commit,accepted).verify(spec)
+        if check!=intended.get(key):raise ExecutionError('proof.source_check_binding_mismatch')
+        w=material.InstalledMaterialVerifier(lambda:read,commits[key],accepted).verify(spec)
         return material.assessment(w,value['headers'][key],spec_pin=check['material_spec'],
             intent_pin=value['intent_pin'],check_key=key,procedure=spec['verification_policy']['implementation'],frontier=value['frontier'],audience=value['audience'])
     return evaluate
