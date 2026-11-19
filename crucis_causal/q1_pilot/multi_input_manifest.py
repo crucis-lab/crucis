@@ -11,7 +11,7 @@ def limits(purpose,n,*,profile=None):
     wire.check_profile(profile)
     if profile==wire.FREE_THREE_TIMING and (purpose!='free_native_qualification' or n!=3):
         raise ExecutionError('proof.timing_profile_purpose')
-    if profile==wire.PAID_PROVIDER and (purpose!='paid_development_sizing' or n!=1):
+    if profile in (wire.PAID_PROVIDER,wire.PAID_BUDGET) and (purpose!='paid_development_sizing' or n!=1):
         raise ExecutionError('proof.paid_profile_purpose')
     if purpose not in ('controlled_fixture','free_native_qualification','paid_development_sizing') or not 1<=n<=3:
         raise ExecutionError('proof.envelope_purpose')

@@ -17,11 +17,14 @@ TIMING_VERSION='0.1.0-design.3'
 FREE_THREE_TIMING=deepcopy(timing.FREE_THREE_TIMING)
 PAID_VERSION='0.1.0-design.4'
 PAID_PROVIDER={'name':'crucis.multi_input.paid_provider','version':'1.0.0'}
+PAID_BUDGET_VERSION='0.1.0-design.5'
+PAID_BUDGET={'name':'crucis.multi_input.paid_budget','version':'1.0.0'}
 TIMED_RECORDS=frozenset(('ProofSetSpec','WindowManifest','VerificationIntent',
     'MaterialAssessment','VerificationObservation','ReadinessAssessment'))
 _ALIASES={name:'V3'+name for name in TIMED_RECORDS}
 _PAID_ALIASES={name:'V4'+name for name in TIMED_RECORDS}
-_SEMANTIC={alias:name for aliases in (_ALIASES,_PAID_ALIASES) for name,alias in aliases.items()}
+_BUDGET_ALIASES={name:'V5'+name for name in TIMED_RECORDS}
+_SEMANTIC={alias:name for aliases in (_ALIASES,_PAID_ALIASES,_BUDGET_ALIASES) for name,alias in aliases.items()}
 MATERIAL_FACETS=('binding','tape_derivation','cell_agreement','serialization','profile_conformance',
     'publication','dependency_closure','checker_binding','scope_eligibility')
 
@@ -30,7 +33,7 @@ def catalog(): return json.loads(Path(__file__).with_name('multi_input_catalog.j
 
 
 def check_profile(profile):
-    if profile is not None and profile not in (FREE_THREE_TIMING,PAID_PROVIDER):
+    if profile is not None and profile not in (FREE_THREE_TIMING,PAID_PROVIDER,PAID_BUDGET):
         raise ExecutionError('proof.unregistered_timing_profile')
 
 
@@ -42,7 +45,8 @@ def physical_timing_profile(profile=None):
 
 def profile_version(profile=None):
     check_profile(profile)
-    return PAID_VERSION if profile==PAID_PROVIDER else TIMING_VERSION if profile==FREE_THREE_TIMING else VERSION
+    return (PAID_BUDGET_VERSION if profile==PAID_BUDGET else PAID_VERSION if profile==PAID_PROVIDER
+        else TIMING_VERSION if profile==FREE_THREE_TIMING else VERSION)
 
 
 def _variant(shape,format_contract):
@@ -50,6 +54,8 @@ def _variant(shape,format_contract):
         return _ALIASES[shape]
     if shape in TIMED_RECORDS and format_contract=={**core.selected(shape),'version':PAID_VERSION}:
         return _PAID_ALIASES[shape]
+    if shape in TIMED_RECORDS and format_contract=={**core.selected(shape),'version':PAID_BUDGET_VERSION}:
+        return _BUDGET_ALIASES[shape]
     return shape
 
 
@@ -110,6 +116,15 @@ def codec():
         alias=_PAID_ALIASES[name]
         bodies[alias]={**bodies[name],**overrides}
         formats[alias]={**core.selected(name),'version':PAID_VERSION}
+    budget=json.loads(Path(__file__).with_name('multi_input_paid_budget_v5.catalog.json').read_bytes())
+    if (budget['version']!=PAID_BUDGET_VERSION or budget['profile']!=PAID_BUDGET
+            or set(budget['record_overrides'])!=TIMED_RECORDS):
+        raise ExecutionError('proof.installed_paid_budget_catalog_mismatch')
+    shapes.update(budget['shapes'])
+    for name,overrides in budget['record_overrides'].items():
+        alias=_BUDGET_ALIASES[name]
+        bodies[alias]={**bodies[name],**overrides}
+        formats[alias]={**core.selected(name),'version':PAID_BUDGET_VERSION}
     for name,body in bodies.items():
         header={'id':'UUID','contract':'Contract','source':'Source',
             'predecessors':'BoundArtifact<'+name+'>[0..64]','change_basis':'Ref[0..64]'}
@@ -121,11 +136,14 @@ def codec():
 def selected(shape,*,profile=None):
     check_profile(profile)
     if shape not in codec().record_shapes or shape in _SEMANTIC:raise ExecutionError('proof.unknown_record_shape')
-    aliases=_PAID_ALIASES if profile==PAID_PROVIDER else _ALIASES if profile==FREE_THREE_TIMING else {}
+    aliases=(_BUDGET_ALIASES if profile==PAID_BUDGET else _PAID_ALIASES if profile==PAID_PROVIDER
+        else _ALIASES if profile==FREE_THREE_TIMING else {})
     return deepcopy(codec().formats[aliases.get(shape,shape)])
 
 
 def profile_for(shape,format_contract):
+    if shape in TIMED_RECORDS and format_contract==selected(shape,profile=PAID_BUDGET):
+        return deepcopy(PAID_BUDGET)
     if shape in TIMED_RECORDS and format_contract==selected(shape,profile=PAID_PROVIDER):
         return deepcopy(PAID_PROVIDER)
     if shape in TIMED_RECORDS and format_contract==selected(shape,profile=FREE_THREE_TIMING):
@@ -192,10 +210,12 @@ def validate(shape,value):
         expected=1 if v['purpose']=='paid_development_sizing' else 3
         if v['purpose']!='controlled_fixture' and len(v['selected'])!=expected:raise ExecutionError('proof.selected_count')
     if shape=='WindowManifest':
-        if profile==PAID_PROVIDER:
+        if profile in (PAID_PROVIDER,PAID_BUDGET):
             provider=v['limits']['provider']
             if int(provider['physical_attempt_reservation_microUSD'])>625000:
                 raise ExecutionError('proof.provider_reservation_bound')
+            if profile==PAID_BUDGET and int(provider['output_tokens'])>1000000:
+                raise ExecutionError('proof.provider_output_budget_bound')
         if timed and (v['limits']['purpose']!='free_native_qualification' or v['limits']['provider']!='zero_provider'):
             raise ExecutionError('proof.timing_profile_purpose')
         keys=[s['slot_key'] for s in v['workflow_slots']];unique(keys,'proof.duplicate_workflow')

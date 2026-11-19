@@ -10,9 +10,9 @@ from crucis_causal.execution.model import ExecutionError,canonical
 
 class MultiInputRecords(unittest.TestCase):
     def test_nine_closed_families_and_explicit_missingness(self):
-        canonical={s for s in m.codec().record_shapes if not s.startswith(('V3','V4'))}
+        canonical={s for s in m.codec().record_shapes if not s.startswith(('V3','V4','V5'))}
         self.assertEqual(len(canonical),9)
-        self.assertEqual(len(m.codec().record_shapes),21)
+        self.assertEqual(len(m.codec().record_shapes),27)
         for shape in sorted(canonical):
             with self.subTest(shape=shape):
                 v=sample(shape);self.assertEqual(m.loads(shape,m.dumps(shape,v)),v)
