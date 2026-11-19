@@ -24,7 +24,7 @@ def complete(root,w=None,*,profile=None):
     checks=[{'input_key':s['input_key'],'material_spec':s['material_spec'],'release_proof':s['release_proof'],'check_key':str(uuid4())} for s in w.selected]
     c=ProofSetControl.create(root/'control.sqlite',w.manifest_pin['content_digest']['value'],[s['slot_key'] for s in w.manifest['workflow_slots']],
         manifests.limits(w.proof_set['purpose'],len(checks),profile=profile),selection=[{'input_key':s['input_key']} for s in w.selected],
-        scope='test_fixture',clock=time.perf_counter_ns,live_gate=lambda:True,owner=canonical(owner).decode(),clock_identity='perf_counter',timing_profile=profile)
+        scope='test_fixture',clock=time.perf_counter_ns,live_gate=lambda:True,owner=canonical(owner).decode(),clock_identity='perf_counter',timing_profile=wire.physical_timing_profile(profile))
     coordinator=PhaseCoordinator(c);intent_pin=[]
     def prepare():
         snap=coordinator.lookup(operation)

@@ -1,4 +1,4 @@
-"""Closed multi-input records with explicit free-three timing variants."""
+"""Closed multi-input records with separate operational and timing profiles."""
 from copy import deepcopy
 from functools import lru_cache
 import json
@@ -15,10 +15,13 @@ FIXTURE={'name':'crucis.multi_input.controlled_fixture','version':VERSION}
 DEVELOPMENT={'name':'crucis.q1.multi_input_development','version':VERSION}
 TIMING_VERSION='0.1.0-design.3'
 FREE_THREE_TIMING=deepcopy(timing.FREE_THREE_TIMING)
+PAID_VERSION='0.1.0-design.4'
+PAID_PROVIDER={'name':'crucis.multi_input.paid_provider','version':'1.0.0'}
 TIMED_RECORDS=frozenset(('ProofSetSpec','WindowManifest','VerificationIntent',
     'MaterialAssessment','VerificationObservation','ReadinessAssessment'))
 _ALIASES={name:'V3'+name for name in TIMED_RECORDS}
-_SEMANTIC={alias:name for name,alias in _ALIASES.items()}
+_PAID_ALIASES={name:'V4'+name for name in TIMED_RECORDS}
+_SEMANTIC={alias:name for aliases in (_ALIASES,_PAID_ALIASES) for name,alias in aliases.items()}
 MATERIAL_FACETS=('binding','tape_derivation','cell_agreement','serialization','profile_conformance',
     'publication','dependency_closure','checker_binding','scope_eligibility')
 
@@ -27,13 +30,26 @@ def catalog(): return json.loads(Path(__file__).with_name('multi_input_catalog.j
 
 
 def check_profile(profile):
-    if profile is not None and profile!=FREE_THREE_TIMING:
+    if profile is not None and profile not in (FREE_THREE_TIMING,PAID_PROVIDER):
         raise ExecutionError('proof.unregistered_timing_profile')
+
+
+def physical_timing_profile(profile=None):
+    """A provider record version does not expand the physical clock registry."""
+    check_profile(profile)
+    return deepcopy(FREE_THREE_TIMING) if profile==FREE_THREE_TIMING else None
+
+
+def profile_version(profile=None):
+    check_profile(profile)
+    return PAID_VERSION if profile==PAID_PROVIDER else TIMING_VERSION if profile==FREE_THREE_TIMING else VERSION
 
 
 def _variant(shape,format_contract):
     if shape in TIMED_RECORDS and format_contract=={**core.selected(shape),'version':TIMING_VERSION}:
         return _ALIASES[shape]
+    if shape in TIMED_RECORDS and format_contract=={**core.selected(shape),'version':PAID_VERSION}:
+        return _PAID_ALIASES[shape]
     return shape
 
 
@@ -85,6 +101,15 @@ def codec():
         alias=_ALIASES[name]
         bodies[alias]={**bodies[name],**overrides}
         formats[alias]={**core.selected(name),'version':TIMING_VERSION}
+    paid=json.loads(Path(__file__).with_name('multi_input_paid_provider_v4.catalog.json').read_bytes())
+    if (paid['version']!=PAID_VERSION or paid['profile']!=PAID_PROVIDER
+            or set(paid['record_overrides'])!=TIMED_RECORDS):
+        raise ExecutionError('proof.installed_paid_catalog_mismatch')
+    shapes.update(paid['shapes'])
+    for name,overrides in paid['record_overrides'].items():
+        alias=_PAID_ALIASES[name]
+        bodies[alias]={**bodies[name],**overrides}
+        formats[alias]={**core.selected(name),'version':PAID_VERSION}
     for name,body in bodies.items():
         header={'id':'UUID','contract':'Contract','source':'Source',
             'predecessors':'BoundArtifact<'+name+'>[0..64]','change_basis':'Ref[0..64]'}
@@ -96,10 +121,13 @@ def codec():
 def selected(shape,*,profile=None):
     check_profile(profile)
     if shape not in codec().record_shapes or shape in _SEMANTIC:raise ExecutionError('proof.unknown_record_shape')
-    return deepcopy(codec().formats[_ALIASES.get(shape,shape) if profile is not None else shape])
+    aliases=_PAID_ALIASES if profile==PAID_PROVIDER else _ALIASES if profile==FREE_THREE_TIMING else {}
+    return deepcopy(codec().formats[aliases.get(shape,shape)])
 
 
 def profile_for(shape,format_contract):
+    if shape in TIMED_RECORDS and format_contract==selected(shape,profile=PAID_PROVIDER):
+        return deepcopy(PAID_PROVIDER)
     if shape in TIMED_RECORDS and format_contract==selected(shape,profile=FREE_THREE_TIMING):
         return deepcopy(FREE_THREE_TIMING)
     if format_contract==selected(shape):return None
@@ -108,7 +136,7 @@ def profile_for(shape,format_contract):
 
 def phase_bounds(profile=None):
     check_profile(profile)
-    return tuple(str(n) for n in timing.timing_bounds(profile))
+    return tuple(str(n) for n in timing.timing_bounds(physical_timing_profile(profile)))
 
 
 def unique(values, code):
@@ -117,14 +145,15 @@ def unique(values, code):
 
 def context_digest(value):
     body={k:v for k,v in value.items() if k!='context_digest'}
-    version=TIMING_VERSION if _variant('ProofSetSpec',value.get('contract'))!= 'ProofSetSpec' else VERSION
+    version=profile_version(profile_for('ProofSetSpec',value.get('contract')))
     return digest(canonical({'kind':'crucis.multi_input.proof_set_context','version':version,'spec':body}))
 
 
 def validate(shape,value):
     v=codec().validate(shape,value)
     shape=_SEMANTIC.get(shape,shape)
-    timed=shape in TIMED_RECORDS and _variant(shape,v['contract'])!=shape
+    profile=profile_for(shape,v['contract']) if shape in TIMED_RECORDS else None
+    timed=profile==FREE_THREE_TIMING
     for key in ('predecessors','change_basis','conflicts_with'):
         if key in v:unique(v[key],'proof.duplicate_history')
     if shape=='TrancheSpec':
@@ -144,7 +173,7 @@ def validate(shape,value):
         if v['anchor']['domain']!=v['outer_window']['anchor']['domain'] or v['anchor']['epoch']!=v['outer_window']['anchor']['epoch']:
             raise ExecutionError('proof.clock_epoch_mismatch')
         if v['purpose']['kind']=='window_cold_phase':
-            if (v['work_ns'],v['total_ns'])!=phase_bounds(FREE_THREE_TIMING if timed else None):raise ExecutionError('proof.phase_bounds_changed')
+            if (v['work_ns'],v['total_ns'])!=phase_bounds(profile):raise ExecutionError('proof.phase_bounds_changed')
             unique([c['check_key'] for c in v['purpose']['checks']],'proof.duplicate_check')
             unique([c['input_key'] for c in v['purpose']['checks']],'proof.duplicate_occurrence')
     if shape=='VerificationObservation':
@@ -163,6 +192,10 @@ def validate(shape,value):
         expected=1 if v['purpose']=='paid_development_sizing' else 3
         if v['purpose']!='controlled_fixture' and len(v['selected'])!=expected:raise ExecutionError('proof.selected_count')
     if shape=='WindowManifest':
+        if profile==PAID_PROVIDER:
+            provider=v['limits']['provider']
+            if int(provider['physical_attempt_reservation_microUSD'])>625000:
+                raise ExecutionError('proof.provider_reservation_bound')
         if timed and (v['limits']['purpose']!='free_native_qualification' or v['limits']['provider']!='zero_provider'):
             raise ExecutionError('proof.timing_profile_purpose')
         keys=[s['slot_key'] for s in v['workflow_slots']];unique(keys,'proof.duplicate_workflow')

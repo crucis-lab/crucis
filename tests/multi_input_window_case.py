@@ -147,6 +147,10 @@ def window(x=None,*,paid=False,profile=None):
         m['limits']['provider']={'kind':'paid','account_selection':account_check,'model':'gpt-4o-mini-2024-07-18',
             'transport':guard,'pricing':guard,'pricing_checks':[pricing_check],'output_tokens':'4096','IO_ns':'60000000000',
             'physical_attempt_reservation_microUSD':'29031'}
+        if profile==wire.PAID_PROVIDER:
+            m['limits']['provider'].update(model='gpt-5-mini',physical_attempt_reservation_microUSD='108192',
+                integration_profile={'name':'fixture.azure.compatibility','version':'1'},integration_evidence=guard,
+                output_budget_kind='total_completion_including_reasoning')
     ordered=[s['slot_key'] for s in m['workflow_slots']]
     if paid:
         arm_to_slot={('stock' if s['product']=='stock_graph' else 'delivery')+'_'+roster[j][2]:s['slot_key'] for j,s in enumerate(m['workflow_slots'])}

@@ -82,22 +82,24 @@ from crucis_causal.execution import proof_process,proof_control,proof_phase
 from crucis_causal._support import continuous_wire
 canonical=set(wire.catalog()['records'])|set(__import__('crucis_causal.execution.proof_records',fromlist=['catalog']).catalog()['records'])
 assert len(canonical)==9 and canonical<=wire.codec().record_shapes
-assert len(wire.codec().record_shapes)==15
-assert len(wire.codec().record_shapes-canonical)==6
+assert len(wire.codec().record_shapes)==21
+assert len(wire.codec().record_shapes-canonical)==12
 for name in wire.TIMED_RECORDS:
  assert wire.selected(name)['version']=='0.1.0-design.2'
  assert wire.selected(name,profile=wire.FREE_THREE_TIMING)['version']=='0.1.0-design.3'
+ assert wire.selected(name,profile=wire.PAID_PROVIDER)['version']=='0.1.0-design.4'
+assert wire.physical_timing_profile(wire.PAID_PROVIDER) is None
 assert proof_process.receipt_codec().shapes['OwnedProofReceipt']
 assert continuous_wire.PROFILE=='controlled-continuous-five-variable/v4'
 for name,module in list(sys.modules.items()):
  if name.startswith('crucis_causal') and getattr(module,'__file__',None):assert pathlib.Path(module.__file__).resolve().is_relative_to(target),(name,module.__file__)
 assert proof_phase.runtime_manifest()
-print(json.dumps({'installed_shapes':15,'canonical_shapes':9,'timing_variants':6,'native_entries':0,'provider_entries':0,'checkout_imports':False,'generic_calls_without_profile_imports':True}))
+print(json.dumps({'installed_shapes':21,'canonical_shapes':9,'timing_variants':6,'provider_variants':6,'native_entries':0,'provider_entries':0,'checkout_imports':False,'generic_calls_without_profile_imports':True}))
 ''',encoding='utf8')
             result=subprocess.run([sys.executable,'-I','-B',str(probe),str(installed)],cwd=root,capture_output=True,text=True,timeout=30)
             self.assertEqual(result.returncode,0,result.stdout+result.stderr)
             result=json.loads(result.stdout)
-            self.assertEqual((result['installed_shapes'],result['canonical_shapes'],result['timing_variants']),(15,9,6))
+            self.assertEqual((result['installed_shapes'],result['canonical_shapes'],result['timing_variants'],result['provider_variants']),(21,9,6,6))
             self.assertTrue(result['generic_calls_without_profile_imports'])
 
 

@@ -1,0 +1,20 @@
+{
+  "version": "0.1.0-design.4",
+  "profile": {"name": "crucis.multi_input.paid_provider", "version": "1.0.0"},
+  "shapes": {
+    "V4PaidProvider": {"kind": "Literal<paid>", "account_selection": "Ref<s3.assessment>", "model": "ScopedKey", "transport": "BoundBlob", "pricing": "BoundBlob", "pricing_checks": "Ref<s3.assessment>[1..64]", "output_tokens": "Literal<4096>", "IO_ns": "Literal<60000000000>", "physical_attempt_reservation_microUSD": "PositiveIntText", "integration_profile": "Contract", "integration_evidence": "BoundBlob", "output_budget_kind": "Enum<visible_completion|total_completion_including_reasoning>"},
+    "V4NativeEnvelope": {"purpose": "Literal<paid_development_sizing>", "provider": "V4PaidProvider", "counters": "Counter[1..4096]"},
+    "V4PhasePolicy": {"workers": "Literal<1>", "work_ns": "Literal<110000000000>", "total_ns": "Literal<120000000000>"},
+    "V4ColdContext": {"kind": "Literal<window_cold_phase>", "manifest": "BoundArtifact<V4WindowManifest>", "proof_set": "BoundArtifact<V4ProofSetSpec>", "window_id": "UUID", "control_store_id": "UUID", "owner": "Ref<s3.component>", "owner_epoch": "NatText", "checks": "ColdCheck[1..1]"},
+    "V4CheckObservation": {"check_key": "UUID", "input_key": "UUID", "state": "Enum<not_started|started_unknown|result_recorded|disputed>", "result": "O<BoundArtifact<V4MaterialAssessment>>", "work_finished": "O<ClockStamp>", "durable_result": "O<ClockStamp>", "commit_evidence": "Ref<s3.effect_observation|s3.publication_receipt>[0..64]", "basis": "Ref[1..64]"},
+    "V4ColdResult": {"input_key": "UUID", "result": "BoundArtifact<V4MaterialAssessment>"}
+  },
+  "record_overrides": {
+    "ProofSetSpec": {"purpose": "Literal<paid_development_sizing>", "selected": "SelectedInput[1..1]", "phase": "V4PhasePolicy"},
+    "WindowManifest": {"proof_set": "BoundArtifact<V4ProofSetSpec>", "limits": "V4NativeEnvelope"},
+    "VerificationIntent": {"purpose": "V4ColdContext", "work_ns": "Literal<110000000000>", "total_ns": "Literal<120000000000>"},
+    "MaterialAssessment": {"verification_intent": "BoundArtifact<V4VerificationIntent>"},
+    "VerificationObservation": {"intent": "BoundArtifact<V4VerificationIntent>", "checks": "V4CheckObservation[1..1]"},
+    "ReadinessAssessment": {"manifest": "BoundArtifact<V4WindowManifest>", "phase_observation": "BoundArtifact<V4VerificationObservation>", "cold_results": "V4ColdResult[0..1]"}
+  }
+}

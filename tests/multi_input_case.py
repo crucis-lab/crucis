@@ -73,7 +73,7 @@ def sample(shape,label='sample',*,profile=None):
         result.update(work_ns=work,total_ns=total)
         result['outer_window'].update(active_ns='5100000000000',total_ns='6300000000000')
     if shape=='ProofSetSpec':result['context_digest']=m.context_digest(result)
-    if shape=='WindowManifest' and profile is not None:
+    if shape=='WindowManifest' and profile==m.FREE_THREE_TIMING:
         result['limits'].update(purpose='free_native_qualification',provider='zero_provider')
     return result
 

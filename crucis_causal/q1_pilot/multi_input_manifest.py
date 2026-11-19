@@ -9,8 +9,10 @@ from . import native_manifest as old
 
 def limits(purpose,n,*,profile=None):
     wire.check_profile(profile)
-    if profile is not None and (purpose!='free_native_qualification' or n!=3):
+    if profile==wire.FREE_THREE_TIMING and (purpose!='free_native_qualification' or n!=3):
         raise ExecutionError('proof.timing_profile_purpose')
+    if profile==wire.PAID_PROVIDER and (purpose!='paid_development_sizing' or n!=1):
+        raise ExecutionError('proof.paid_profile_purpose')
     if purpose not in ('controlled_fixture','free_native_qualification','paid_development_sizing') or not 1<=n<=3:
         raise ExecutionError('proof.envelope_purpose')
     result=old.controller_caps()
@@ -34,7 +36,7 @@ def limits(purpose,n,*,profile=None):
         result['physical_attempts']=160;result['window_microUSD']=5_000_000
         for key in list(result):
             if key.endswith('.canned') or key=='canned_total':del result[key]
-    if profile is not None:
+    if wire.physical_timing_profile(profile)==wire.FREE_THREE_TIMING:
         result.update(cold_work_ns=240000000000,cold_total_ns=270000000000)
     return result
 

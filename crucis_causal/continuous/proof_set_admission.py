@@ -95,7 +95,7 @@ def assess(manifest_pin,*,population,phase,observation_pin,header,procedure,read
     original=lookup(path,b['operation_id'])
     work_ns,total_ns=map(int,wire.phase_bounds(profile))
     outer=i['outer_window'];start=int(outer['anchor']['tick_ns']);anchor=int(i['anchor']['tick_ns'])
-    timing=(meta.get('proof_timing_profile')==profile and
+    timing=(meta.get('proof_timing_profile')==wire.physical_timing_profile(profile) and
         (i['work_ns'],i['total_ns'])==wire.phase_bounds(profile) and
         u['phase']=={'workers':'1','work_ns':str(work_ns),'total_ns':str(total_ns)} and
         start==meta['start'] and int(outer['active_ns'])==meta['active_ns'] and int(outer['total_ns'])==meta['total_ns'] and
@@ -214,7 +214,7 @@ MANIFEST_CHECK={'name':'crucis.multi_input.manifest_qualification','version':wir
 
 def manifest_check(*,profile=None):
     wire.check_profile(profile)
-    return {**MANIFEST_CHECK,'version':wire.TIMING_VERSION if profile is not None else wire.VERSION}
+    return {**MANIFEST_CHECK,'version':wire.profile_version(profile)}
 
 
 def exact_emission(readiness,control,emission,*,native=False):
