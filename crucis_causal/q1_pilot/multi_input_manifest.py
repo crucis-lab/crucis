@@ -69,6 +69,7 @@ def validate(manifest,read):
     if purpose=='free_native_qualification' and keys!=[s['input_key'] for s in t['slots'][:3]]:
         raise ExecutionError('proof.free_first_draw_selection')
     rows=[];docs={(d['input_key'],d['product'],canonical(d['condition'])):d for d in m['documents']}
+    query_bases=set()
     for slot in m['workflow_slots']:
         key=slot['input_key']
         if key not in keys:raise ExecutionError('proof.slot_input_not_selected')
@@ -115,7 +116,15 @@ def validate(manifest,read):
                 or plan['case'].get('bytes')!=int(spec['data']['content_digest']['byte_length'])):
             raise ExecutionError('proof.plan_input_or_slot_mismatch')
         document=None if doc['entry']['kind']=='absent' else r.blob(doc['entry']['rendered'])
-        expected_query=old.QUERY+('' if document is None else '\n'+document.decode('utf8'))
+        from . import query_policy
+        route=slot['route'];binding=None
+        if route['kind']=='native_automatic':
+            binding=query_policy.resolve(route['policy'],native_source=m['environment']['native_source'],
+                condition=condition,information=doc['entry']['information_policy'],plan_query=plan.get('native_query'),
+                document=document,resolver=r,profile=profile)
+        base=old.QUERY if binding is None else binding['base_query']
+        query_bases.add(base)
+        expected_query=base+('' if document is None else '\n'+document.decode('utf8'))
         if plan.get('native_query')!=expected_query:raise ExecutionError('proof.native_query_document_mismatch')
         route=slot['route']
         if paid and route['kind']!='native_automatic':raise ExecutionError('proof.paid_choice_forced')
@@ -123,6 +132,7 @@ def validate(manifest,read):
         if route['kind']=='scripted_diagnostic':r.blob(route['response_script'])
         else:r.blob(route['policy'])
         rows.append((key,slot['product'],condition,route.get('route'),slot['slot_key'],plan))
+    if len(query_bases)!=1:raise ExecutionError('proof.query_policy_mixed_bases')
     if len(set((x[0],x[1],x[2]) for x in rows))!=8:raise ExecutionError('proof.duplicate_workflow_arm')
     treatments={}
     harm_records={}
