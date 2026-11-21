@@ -59,3 +59,12 @@ results remain in https://github.com/uzairgheewala/cc-research.
 Original framework code and accompanying technical documentation are licensed
 under Apache-2.0; see LICENSE, NOTICE and CITATION.cff. Third-party notices and
 the original source hashes above remain distinct from that original-work credit.
+
+## Selected AVICI simulation code
+
+`crucis_causal/q1_study/_avici.py` contains selected simulation bodies from
+AVICI commit `40fb30de976b4264627b3c32996e4d059130aa4e`, consolidated into an
+isolated simulator module. AVICI is by Lars Lorch and contributors, MIT licensed;
+the upstream notice is retained in `LICENSES/AVICI.txt`. This is a simulator-only
+adaptation, not the AVICI inference model, weights, or an upstream Python support
+claim. NumPy and python-igraph are separately installed optional dependencies.
