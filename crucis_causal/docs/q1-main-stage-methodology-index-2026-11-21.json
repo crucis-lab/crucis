@@ -1,0 +1,42 @@
+{
+  "tickets": ["DLV-08", "DLV-09", "DLV-10"],
+  "scope": "Additive main-stage carrier and opaque preparation joins; no main inputs or Native scientific acceptance",
+  "accepted": "User adopted the versioned main-stage carrier correction on 2026-11-21",
+  "entries": [
+    {
+      "rule": "Main stage records must not claim unscored development",
+      "implementation": "crucis_causal/q1_study/stage.py:definitions",
+      "test": "tests/test_audit_q1_main_stage.py:MainStage.test_closed_additive_schemas_and_legacy_phase_preserved",
+      "supports": "Distinct main phase and contract, with old development rejection retained",
+      "limitation": "Serialization does not establish actual main material or scientific applicability"
+    },
+    {
+      "rule": "Typed Plan references must preserve the new namespace through delivery and recovery",
+      "implementation": "crucis_causal/q1_study/stage.py:Records",
+      "test": "tests/test_audit_q1_main_stage.py:MainStage.test_four_companions_keep_separate_exact_namespaces",
+      "supports": "Four additive contracts; source/numerical and analytic identities unchanged",
+      "limitation": "Actual receiver observations require separate Native and owner evidence"
+    },
+    {
+      "rule": "Equal bytes do not establish the original artifact identity",
+      "implementation": "crucis_causal/q1_study/coordinator.py:PreparedCase; crucis_causal/q1_study/stage.py:join",
+      "test": "tests/test_audit_q1_main_stage.py:MainStage.test_equal_freeze_bytes_do_not_replace_the_original_artifact_identity",
+      "supports": "Original freeze pin is retained and checked independently of its bytes",
+      "limitation": "The test is synthetic and does not authenticate a real main freeze approval"
+    },
+    {
+      "rule": "Wire metadata cannot replace issued preparation and material witnesses",
+      "implementation": "crucis_causal/q1_study/stage.py:join; CoreProfile",
+      "test": "tests/test_audit_q1_main_stage.py:MainStage.test_syntax_does_not_mint_prepared_case_or_material",
+      "supports": "Missing opaque witnesses hold the main-core join; no permission is minted by decoding",
+      "limitation": "Positive actual-case qualification remains deferred until separately authorized material exists"
+    }
+  ],
+  "connected_mechanics": {
+    "implementation": ["crucis_causal/execution/scientific_channels.py:ScientificChannelRegistry.delivery", "crucis_causal/execution/stage_broker.py:StageBroker"],
+    "test": "tests/test_audit_q1_main_stage.py:MainStage.test_new_companions_reuse_owner_receiver_one_append_recovery",
+    "supports": "Explicit installed-codec selection through the existing S3 owner, journal, broker and receiver; one append/send after lost-reply retransmission",
+    "limitation": "Distinct fixture-only policy, synthetic artifacts and no main material; not scientific main admission or Native/provider execution"
+  },
+  "readiness": "Affected validation and local commit receipts accompany the milestone; actual execution remains separately gated"
+}

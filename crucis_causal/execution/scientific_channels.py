@@ -263,7 +263,7 @@ class DeclaredStageDocumentRule:
             if not isinstance(request, ScientificDeliveryRequest): raise ExecutionError('crucis.scientific_request_required')
             resolver = records.resolver_for(context)
             selected_records = records if self.profile is None else self.profile.records
-            plan, stage = selected_records.validate('Plan', request.plan), records.validate('StageBinding', request.stage)
+            plan, stage = selected_records.validate('Plan', request.plan), selected_records.validate('StageBinding', request.stage)
             match = match_run(request.run, plan['native']['request'], plan['native']['attempt'], request.handoff, resolver)
             trial, tpid, condition, cpid, information, ipid = _channels(match, resolver)
             s = plan['scientific']
@@ -393,9 +393,10 @@ class ScientificChannelRegistry:
         parameters = {p['key']: p['value'] for p in binding.record['payload']['parameters']}
         validity_ref = parameters['validity']['value']
         validity = resolver.payload(validity_ref, pid, context.registry.payloads)
-        records.validate('StageActionValidity', validity)
-        plan = self._plan_records(validity['scientific_plan'], context).typed(validity['scientific_plan'], 'Plan', context)
-        stage = records.typed(validity['stage_binding'], 'StageBinding', context)
+        selected_records = self._plan_records(validity['scientific_plan'], context)
+        selected_records.validate('StageActionValidity', validity)
+        plan = selected_records.typed(validity['scientific_plan'], 'Plan', context)
+        stage = selected_records.typed(validity['stage_binding'], 'StageBinding', context)
         if stage['plan'] != validity['scientific_plan']: raise ExecutionError('crucis.stage_plan_mismatch')
         if plan['policies']['critical_extension'] != CRITICAL:
             raise ExecutionError('crucis.scientific_critical_contract_mismatch')

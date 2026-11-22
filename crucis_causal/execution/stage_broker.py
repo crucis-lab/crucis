@@ -72,8 +72,9 @@ class StageBroker:
         return validity['scientific_plan'], validity['stage_binding']
 
     def _preflight_capture(self, plan_ref, stage_ref, context):
-        plan = self.scientific_channels._plan_records(plan_ref, context).typed(plan_ref, 'Plan', context)
-        stage = records.typed(stage_ref, 'StageBinding', context)
+        selected_records = self.scientific_channels._plan_records(plan_ref, context)
+        plan = selected_records.typed(plan_ref, 'Plan', context)
+        stage = selected_records.typed(stage_ref, 'StageBinding', context)
         before = decode_before(records.artifact(stage['before_state'], context))
         parts = plan['document'].get('condition_document')
         if parts is None: raise ExecutionError('crucis.stage_broker_document_forbidden')
@@ -119,8 +120,9 @@ class StageBroker:
     def execute(self, call):
         arguments = call.invocation
         if set(arguments) != {'plan', 'stage', 'original_command'}: raise ExecutionError('crucis.stage_broker_arguments')
-        plan = self.scientific_channels._plan_records(arguments['plan'], call.context.read).typed(arguments['plan'], 'Plan', call.context.read)
-        stage = records.typed(arguments['stage'], 'StageBinding', call.context.read)
+        selected_records = self.scientific_channels._plan_records(arguments['plan'], call.context.read)
+        plan = selected_records.typed(arguments['plan'], 'Plan', call.context.read)
+        stage = selected_records.typed(arguments['stage'], 'StageBinding', call.context.read)
         before = decode_before(records.artifact(stage['before_state'], call.context.read))
         parts = plan['document'].get('condition_document')
         if parts is None or plan['document']['disposition'] != 'one_by_policy': raise ExecutionError('crucis.stage_broker_document_forbidden')
@@ -171,9 +173,10 @@ class StageBroker:
         source = {'producer': qualified(b.producer, b.package_id), 'implementation': self.implementation.reference,
             'basis': [artifact, arguments['stage'], command], 'basis_kind': 'observed'}
         observations = []
+        selected_records = self.scientific_channels._plan_records(arguments['plan'], read)
         for facet, result in (('mutation', 'one_append_observed' if positive else 'unconfirmed'),
                 ('receiver_commit', 'committed' if positive else 'unconfirmed')):
-            body = {'id': identity(), 'contract': records.selected('DeliveryObservation'), 'source': source,
+            body = {'id': identity(), 'contract': selected_records.selected('DeliveryObservation'), 'source': source,
                 'plan': arguments['plan'], 'stage_binding': arguments['stage'],
                 'command': {'state': 'known', 'value': command, 'basis': [artifact]}, 'facet': facet,
                 'result': {'state': 'known', 'value': result, 'basis': [artifact]},
@@ -182,8 +185,8 @@ class StageBroker:
                 'receiver_receipt': {'state': 'known', 'value': artifact, 'basis': [artifact]},
                 'observed_frontier': qualified(frontier, b.package_id), 'observed_at': reading.value['value'],
                 'occurrence_time': {'state': 'unknown', 'reason': 'native_time_not_qualified', 'basis': [artifact]}, 'revises': []}
-            records.validate('DeliveryObservation', body)
-            ref, store = typed_document(b, records.selected('DeliveryObservation'), body)
+            selected_records.validate('DeliveryObservation', body)
+            ref, store = typed_document(b, selected_records.selected('DeliveryObservation'), body)
             read = read_with(read, store); observations.append(ref)
         exposure = []
         if positive and arguments['original_command'] is None:

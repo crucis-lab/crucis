@@ -50,10 +50,11 @@ class PreparedCase:
     case_bytes: bytes
     case_pin_bytes: bytes
     freeze_bytes: bytes
+    freeze_pin_bytes: bytes
     product: object
-    def __init__(self,key,case_bytes,case_pin_bytes,freeze_bytes,product):
-        if key is not _KEY:raise ExecutionError('study.installed_preparation_required')
-        for name,value in [('case_bytes',case_bytes),('case_pin_bytes',case_pin_bytes),('freeze_bytes',freeze_bytes),('product',product)]:
+    def __init__(self,key,case_bytes,case_pin_bytes,freeze_bytes,product,*,freeze_pin_bytes=None):
+        if key is not _KEY or freeze_pin_bytes is None:raise ExecutionError('study.installed_preparation_required')
+        for name,value in [('case_bytes',case_bytes),('case_pin_bytes',case_pin_bytes),('freeze_bytes',freeze_bytes),('product',product),('freeze_pin_bytes',freeze_pin_bytes)]:
             object.__setattr__(self,name,value)
         _ISSUED.add(self)
 
@@ -104,7 +105,7 @@ def prepare_case(case_pin,freeze_pin,*,read,products,driver_registry,adopted_ass
         for check in checks:
             r=positive(check,question,subjects,read)
             assessment_scope(r,question,subjects,adopted_assessor,check['package_id'])
-    return PreparedCase(_KEY,canonical(case),canonical(case_pin),freeze,product)
+    return PreparedCase(_KEY,canonical(case),canonical(case_pin),freeze,product,freeze_pin_bytes=canonical(freeze_pin))
 
 
 class Coordinator:
