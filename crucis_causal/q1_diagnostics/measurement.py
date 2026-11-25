@@ -34,3 +34,20 @@ def menu_range(values, *, declared_menu):
             'scope': 'evaluator_only_per_instance_fixed_menu',
             'deployable_router': False, 'global_optimum': False,
             'unresolved_menu_entries': sum(values[k] is None for k in declared_menu)}
+
+
+def component_judgments(universe, native, truth, warrant):
+    """Reuse Q01 separately; supplied labels are not automatically qualified."""
+    from crucis_causal.measurement.judgment import judgment
+    return {'truth':judgment(universe,native,truth), 'warrant':judgment(universe,native,warrant),
+            'scope':'supplied_component_dispositions', 'final_graph_effect_established':False}
+
+
+def record_calculation(coordinator, goal, invocation_id, view):
+    """Use the real S4 coordinator/journal, retaining held/unknown dispositions."""
+    from crucis_causal.measurement.work import Coordinator
+    require(isinstance(coordinator,Coordinator), 'actual_s4_coordinator_required')
+    work = coordinator.execute(goal,invocation_id,view)
+    # Admission, hold and recording semantics are owned by S4, not duplicated.
+    disposition = coordinator.record(work)
+    return work, disposition

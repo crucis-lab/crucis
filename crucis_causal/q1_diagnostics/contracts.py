@@ -1,6 +1,8 @@
 """QDA-00/01: bounded exact-content links over existing captured S1 artifacts."""
 from copy import deepcopy
 import re
+import json
+import math
 from uuid import UUID
 
 from crucis_causal.execution import api, codec, stage_records
@@ -98,9 +100,37 @@ def check_prefix_bytes(value, read):
             'prefix_digest': digest(canonical(value))}
 
 
+def loads_json(raw, *, maximum=MAX_BYTES):
+    """Bounded artifact JSON, distinct from S3's tagged-number wire grammar."""
+    require(type(raw) is bytes and len(raw) <= maximum, 'byte_limit')
+    def pairs(items):
+        result = {}
+        for k,v in items:
+            require(k not in result, 'duplicate_field'); result[k] = v
+        return result
+    def integer(text):
+        require(len(text.lstrip('-')) <= 32, 'integer_limit'); return int(text)
+    def floating(text):
+        require(len(text) <= 64, 'number_limit'); value = float(text)
+        require(math.isfinite(value), 'nonfinite_json'); return value
+    def constant(text): require(False, 'nonfinite_json')
+    try:
+        value = json.loads(raw.decode('utf8'), object_pairs_hook=pairs, parse_int=integer,
+                           parse_float=floating, parse_constant=constant)
+        todo = [(value,0)]; count = 0
+        while todo:
+            item,depth = todo.pop(); count += 1
+            require(depth <= 32 and count <= 65536, 'decode_limit')
+            if type(item) is dict: todo.extend((v,depth+1) for v in item.values())
+            elif type(item) is list: todo.extend((v,depth+1) for v in item)
+        require(len(canonical(value)) <= maximum, 'byte_limit')
+        return value
+    except (ValueError,UnicodeError,RecursionError):
+        require(False, 'json_decode')
+
+
 def loads(raw):
-    require(type(raw) is bytes and len(raw) <= MAX_BYTES, 'byte_limit')
-    value = codec.loads(raw, api.Limits())
+    value = loads_json(raw)
     require(type(value) is dict, 'object_required')
     require(type(value.get('format')) is dict, 'format_version')
     if value.get('format', {}).get('name') == 'crucis.qda.prefix':
