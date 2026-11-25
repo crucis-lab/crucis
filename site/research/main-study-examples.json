@@ -1,0 +1,3776 @@
+{
+  "kind": "selected_editorial_examples_not_runtime_or_scientific_authority",
+  "edition": "2026-11-24",
+  "limits": "Saved input excerpts and declared cases do not establish Native execution, correctness, scientific qualification or independent sample counts. The dated V22 progress snapshot is unchanged.",
+  "examples": [
+    {
+      "case": "C0m01",
+      "group": "core",
+      "title": "Five-quantity chain",
+      "description": "One actual core input: a chain with two extra independent quantities.",
+      "status": "saved_input",
+      "capture_scope": "Saved input; not a correctness or execution-frequency result",
+      "row_count": 1000,
+      "column_count": 5,
+      "original_columns": [
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5"
+      ],
+      "preview_columns": [
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "1.37399006425994230085052549839019775390625",
+            "1.96218411139079762506298720836639404296875",
+            "2.89224134417008826858364045619964599609375",
+            "0.17582419225027479114942252635955810546875",
+            "-0.97140293614802430965937674045562744140625"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "0.71249526137171415030024945735931396484375",
+            "1.34039885463380414876155555248260498046875",
+            "1.28572189023043392808176577091217041015625",
+            "0.30324802753830226720310747623443603515625",
+            "0.77362946892162653966806828975677490234375"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "-1.97887152534121923963539302349090576171875",
+            "-2.67588967111487363581545650959014892578125",
+            "-1.87811566957452669157646596431732177734375",
+            "0.13322790310894561116583645343780517578125",
+            "-0.52929972606716546579264104366302490234375"
+          ]
+        }
+      ],
+      "csv_sha256": "b39d5b27fb6df11f75e91117ff36b2dd77b7362117c80dbe05a3509bf5dcc055",
+      "csv_bytes": 222500,
+      "source_files": [
+        {
+          "name": "C0m01-data_pc-completion-v1.json",
+          "role": "saved completion record",
+          "sha256": "8987f11e9bcf8194eff08e89b6b2b3969f9d67c69362cd21bc927a343f604d45",
+          "bytes": 4373
+        },
+        {
+          "name": "packet.json",
+          "role": "saved native request packet",
+          "sha256": "96f60a76aaa97b828e7f4aa83d007f36dd0428d6483ab715df4598861921bf09",
+          "bytes": 307487
+        }
+      ],
+      "references": [
+        {
+          "title": "Controlled reference proof",
+          "url": "./evidence.html#main-core-shapes"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty.",
+      "native_material_kind": "csv",
+      "native_material_sha256": "b39d5b27fb6df11f75e91117ff36b2dd77b7362117c80dbe05a3509bf5dcc055",
+      "preview_origin": "Exact saved CSV excerpt",
+      "request_text": "Discover the causal graph among V1, V2, V3, V4 and V5 from the supplied data. These columns are numerical observations of underlying continuous variables. Use the automatic graph workflow.\nFor the causal-discovery algorithm computation, I can wait up to 5 minutes."
+    },
+    {
+      "case": "C1m01",
+      "group": "core",
+      "title": "An additional downstream quantity",
+      "description": "The same main chain, with an extra quantity responding to its middle.",
+      "status": "saved_input",
+      "capture_scope": "Saved input; not a correctness or execution-frequency result",
+      "row_count": 1000,
+      "column_count": 5,
+      "original_columns": [
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5"
+      ],
+      "preview_columns": [
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "-1.52266215891222600475884974002838134765625",
+            "-1.42044306657180641195736825466156005859375",
+            "-2.17720992087879494647495448589324951171875",
+            "-0.99174974646257396670989692211151123046875",
+            "-0.98013292569567056489177048206329345703125"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "1.35324823554992690333165228366851806640625",
+            "2.11984459413952208706177771091461181640625",
+            "1.59950415835874082404188811779022216796875",
+            "1.19949086982387598254717886447906494140625",
+            "-0.42076719022816178039647638797760009765625"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "0.44796929936137530603446066379547119140625",
+            "0.47023033301093164482153952121734619140625",
+            "0.17465527085505527793429791927337646484375",
+            "-0.42559958512947559938766062259674072265625",
+            "0.81846312251809649751521646976470947265625"
+          ]
+        }
+      ],
+      "csv_sha256": "e2c5c797a2c21223792b605285e47f2beeb3958b4102e663bc40a143bddc969a",
+      "csv_bytes": 222563,
+      "source_files": [
+        {
+          "name": "C1m01-data_pc-completion-v1.json",
+          "role": "saved completion record",
+          "sha256": "5483345e2db66c0a2fefb6fee781a19de8259fe97fe310a7b56ebe6db7fe0185",
+          "bytes": 4375
+        },
+        {
+          "name": "packet.json",
+          "role": "saved native request packet",
+          "sha256": "0d05b8d589a65174d0fbb6b8aa30f186c36ce6e1f12b02abaee6eb62153956e3",
+          "bytes": 307571
+        }
+      ],
+      "references": [
+        {
+          "title": "Controlled reference proof",
+          "url": "./evidence.html#main-core-shapes"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty.",
+      "native_material_kind": "csv",
+      "native_material_sha256": "e2c5c797a2c21223792b605285e47f2beeb3958b4102e663bc40a143bddc969a",
+      "preview_origin": "Exact saved CSV excerpt",
+      "request_text": "Discover the causal graph among V1, V2, V3, V4 and V5 from the supplied data. These columns are numerical observations of underlying continuous variables. Use the automatic graph workflow.\nFor the causal-discovery algorithm computation, I can wait up to 5 minutes."
+    },
+    {
+      "case": "C2m01",
+      "group": "core",
+      "title": "An additional upstream cause",
+      "description": "An extra quantity also influences the middle of the chain.",
+      "status": "saved_input",
+      "capture_scope": "Saved input; not a correctness or execution-frequency result",
+      "row_count": 1000,
+      "column_count": 5,
+      "original_columns": [
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5"
+      ],
+      "preview_columns": [
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "0.22530095521733528585173189640045166015625",
+            "0.87019023526090677478350698947906494140625",
+            "1.08657142016045327181927859783172607421875",
+            "-0.24991486146473107510246336460113525390625",
+            "-0.73888137760832250933162868022918701171875"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "-1.43871726669522104202769696712493896484375",
+            "-1.63162313459133656579069793224334716796875",
+            "-1.54704231506866562995128333568572998046875",
+            "-0.91194106604189073550514876842498779296875",
+            "-0.74575963594861605088226497173309326171875"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "-0.77084058986429226933978497982025146484375",
+            "-0.91993555467388432589359581470489501953125",
+            "-1.73047764508692125673405826091766357421875",
+            "0.66251836963374444167129695415496826171875",
+            "0.12698522357231922796927392482757568359375"
+          ]
+        }
+      ],
+      "csv_sha256": "30f3b0558761bfafb161b72ae2f8b5f61012be80350faa41b66e2da3dcbb0e24",
+      "csv_bytes": 222588,
+      "source_files": [
+        {
+          "name": "C2m01-data_pc-completion-v1.json",
+          "role": "saved completion record",
+          "sha256": "e2172adbcd0cd283cac074f7d84160dbc01314f4d3f5b36f300efca49535d09a",
+          "bytes": 4372
+        },
+        {
+          "name": "packet.json",
+          "role": "saved native request packet",
+          "sha256": "09c380cb2f224e00002304ed6d854680ff591608fe81d95a095d5802704b49ad",
+          "bytes": 307603
+        }
+      ],
+      "references": [
+        {
+          "title": "Controlled reference proof",
+          "url": "./evidence.html#main-core-shapes"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty.",
+      "native_material_kind": "csv",
+      "native_material_sha256": "30f3b0558761bfafb161b72ae2f8b5f61012be80350faa41b66e2da3dcbb0e24",
+      "preview_origin": "Exact saved CSV excerpt",
+      "request_text": "Discover the causal graph among V1, V2, V3, V4 and V5 from the supplied data. These columns are numerical observations of underlying continuous variables. Use the automatic graph workflow.\nFor the causal-discovery algorithm computation, I can wait up to 5 minutes."
+    },
+    {
+      "case": "HS-L10-SF-01",
+      "group": "harder",
+      "title": "10 quantities · straight relationships",
+      "description": "A saved study input generated from the selected AVICI components; not a released AVICI test-set example.",
+      "status": "saved_input",
+      "capture_scope": "Saved input; not a correctness or execution-frequency result",
+      "row_count": 1000,
+      "column_count": 10,
+      "original_columns": [
+        "X01",
+        "X02",
+        "X03",
+        "X04",
+        "X05",
+        "X06",
+        "X07",
+        "X08",
+        "X09",
+        "X10"
+      ],
+      "preview_columns": [
+        "X01",
+        "X02",
+        "X03",
+        "X04",
+        "X05"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "2.4744092020740562",
+            "82.78514940782772",
+            "-3.256343775032283",
+            "2.274735648205348",
+            "-53.016093543972794"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "2.4345170089849617",
+            "250.82577671676034",
+            "-7.061285810037724",
+            "2.306586557611421",
+            "-145.06966204585365"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "2.1201825515394574",
+            "99.11769676173046",
+            "-0.4810715879317402",
+            "3.1344797631384136",
+            "-68.30309258728006"
+          ]
+        }
+      ],
+      "csv_sha256": "ff9a78c03b9c09fe8fa996ddd2aa0caa9239872c61d31366b47c7f8a6356fdcc",
+      "csv_bytes": 189240,
+      "source_files": [
+        {
+          "name": "HS-L10-SF-01-data_pc-completion-v1.json",
+          "role": "saved completion record",
+          "sha256": "adf4f99f3d15dfffa1023cfa4f3fb34c5022aebdcae7d56737c4012928afc549",
+          "bytes": 4620
+        },
+        {
+          "name": "packet.json",
+          "role": "saved native request packet",
+          "sha256": "7bdb5436a1c70a6744bbcc8bb4f6774e20e768f415afc60e4aa2554f6800ff94",
+          "bytes": 260223
+        }
+      ],
+      "references": [
+        {
+          "title": "AVICI source configuration",
+          "url": "https://github.com/larslorch/avici/blob/40fb30de976b4264627b3c32996e4d059130aa4e/avici/config/examples/lin-gauss.yaml"
+        },
+        {
+          "title": "AVICI paper",
+          "url": "https://arxiv.org/abs/2205.12934"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty.",
+      "native_material_kind": "csv",
+      "native_material_sha256": "ff9a78c03b9c09fe8fa996ddd2aa0caa9239872c61d31366b47c7f8a6356fdcc",
+      "preview_origin": "Exact saved CSV excerpt",
+      "request_text": "Discover the causal graph among the variables in the supplied table, using their supplied column names. These columns are numerical observations of underlying continuous variables. Use the automatic graph workflow.\nFor the causal-discovery algorithm computation, I can wait up to 5 minutes."
+    },
+    {
+      "case": "HS-NL10-SFT-01",
+      "group": "harder",
+      "title": "10 quantities · nonlinear relationships",
+      "description": "A saved study input generated from the selected AVICI components; not a released AVICI test-set example.",
+      "status": "saved_input",
+      "capture_scope": "Saved input; not a correctness or execution-frequency result",
+      "row_count": 1000,
+      "column_count": 10,
+      "original_columns": [
+        "X01",
+        "X02",
+        "X03",
+        "X04",
+        "X05",
+        "X06",
+        "X07",
+        "X08",
+        "X09",
+        "X10"
+      ],
+      "preview_columns": [
+        "X01",
+        "X02",
+        "X03",
+        "X04",
+        "X05"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "6.121981948046391",
+            "-32.41154910465681",
+            "29.701724886954494",
+            "3.9173225877767988",
+            "16.468063445409037"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "5.940936659689923",
+            "-29.752169127253406",
+            "23.457283693701605",
+            "-1.4013066038787707",
+            "17.33875189972636"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "7.831844146745445",
+            "-32.74716058740405",
+            "-2.7893092417110266",
+            "13.110008648084552",
+            "8.673991062727032"
+          ]
+        }
+      ],
+      "csv_sha256": "6208850f84b9f1ab6aab2cf528aee36f0ac46ee3cc2ac2f157513bd9ab3d1608",
+      "csv_bytes": 188853,
+      "source_files": [
+        {
+          "name": "HS-NL10-SFT-01-data_pc-completion-v1.json",
+          "role": "saved completion record",
+          "sha256": "a7e923ab7cd35a8d9be9352d8c82744da69d096cafc6b2fcf8d114fd7aa9a922",
+          "bytes": 4630
+        },
+        {
+          "name": "packet.json",
+          "role": "saved native request packet",
+          "sha256": "0a0dc25861fa3544ff5f09f7531eb5628c939e197a834ed601d83918f4fb9c41",
+          "bytes": 259707
+        }
+      ],
+      "references": [
+        {
+          "title": "AVICI source configuration",
+          "url": "https://github.com/larslorch/avici/blob/40fb30de976b4264627b3c32996e4d059130aa4e/avici/config/examples/rff-gauss.yaml"
+        },
+        {
+          "title": "AVICI paper",
+          "url": "https://arxiv.org/abs/2205.12934"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty.",
+      "native_material_kind": "csv",
+      "native_material_sha256": "6208850f84b9f1ab6aab2cf528aee36f0ac46ee3cc2ac2f157513bd9ab3d1608",
+      "preview_origin": "Exact saved CSV excerpt",
+      "request_text": "Discover the causal graph among the variables in the supplied table, using their supplied column names. These columns are numerical observations of underlying continuous variables. Use the automatic graph workflow.\nFor the causal-discovery algorithm computation, I can wait up to 5 minutes."
+    },
+    {
+      "case": "HS-L20-SF-01",
+      "group": "harder",
+      "title": "20 quantities · straight relationships",
+      "description": "A saved study input generated from the selected AVICI components; not a released AVICI test-set example.",
+      "status": "saved_input",
+      "capture_scope": "Saved input; not a correctness or execution-frequency result",
+      "row_count": 1000,
+      "column_count": 20,
+      "original_columns": [
+        "X01",
+        "X02",
+        "X03",
+        "X04",
+        "X05",
+        "X06",
+        "X07",
+        "X08",
+        "X09",
+        "X10",
+        "X11",
+        "X12",
+        "X13",
+        "X14",
+        "X15",
+        "X16",
+        "X17",
+        "X18",
+        "X19",
+        "X20"
+      ],
+      "preview_columns": [
+        "X01",
+        "X02",
+        "X03",
+        "X04",
+        "X05"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "0.5087090175086316",
+            "0.378687031617317",
+            "8.468802258871051",
+            "2.572380686176868",
+            "29.272047871954765"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "0.48307370117021003",
+            "-0.12999816306600342",
+            "10.542957911548017",
+            "2.9599978922583463",
+            "36.5032375107629"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "0.5541554475276032",
+            "-7.271384971894943",
+            "6.339341617077266",
+            "1.9336981944390277",
+            "21.275546515437735"
+          ]
+        }
+      ],
+      "csv_sha256": "b4df2de5b410d32a4d85ac2592ed3a77238e7420ee52d44abf2eef4f960c0134",
+      "csv_bytes": 383637,
+      "source_files": [
+        {
+          "name": "HS-L20-SF-01-data_pc-completion-v1.json",
+          "role": "saved completion record",
+          "sha256": "98d511d3b3cf1cd4d22df706d07f23cb61fa73997383a158b940fa4e131d2935",
+          "bytes": 5315
+        },
+        {
+          "name": "packet.json",
+          "role": "saved native request packet",
+          "sha256": "d5dcc0ab9c7c02624199f4af8633b6805f2c9a85c9d29de6bd12b8bd44ccb20a",
+          "bytes": 519479
+        }
+      ],
+      "references": [
+        {
+          "title": "AVICI source configuration",
+          "url": "https://github.com/larslorch/avici/blob/40fb30de976b4264627b3c32996e4d059130aa4e/avici/config/examples/lin-gauss.yaml"
+        },
+        {
+          "title": "AVICI paper",
+          "url": "https://arxiv.org/abs/2205.12934"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty.",
+      "native_material_kind": "csv",
+      "native_material_sha256": "b4df2de5b410d32a4d85ac2592ed3a77238e7420ee52d44abf2eef4f960c0134",
+      "preview_origin": "Exact saved CSV excerpt",
+      "request_text": "Discover the causal graph among the variables in the supplied table, using their supplied column names. These columns are numerical observations of underlying continuous variables. Use the automatic graph workflow.\nFor the causal-discovery algorithm computation, I can wait up to 5 minutes."
+    },
+    {
+      "case": "HS-L50-SF-01",
+      "group": "harder",
+      "title": "50-quantity linear challenge",
+      "description": "A saved study input generated from the selected AVICI components; not a released AVICI test-set example.",
+      "status": "saved_input",
+      "capture_scope": "Saved input; not a correctness or execution-frequency result",
+      "row_count": 1000,
+      "column_count": 50,
+      "original_columns": [
+        "X01",
+        "X02",
+        "X03",
+        "X04",
+        "X05",
+        "X06",
+        "X07",
+        "X08",
+        "X09",
+        "X10",
+        "X11",
+        "X12",
+        "X13",
+        "X14",
+        "X15",
+        "X16",
+        "X17",
+        "X18",
+        "X19",
+        "X20",
+        "X21",
+        "X22",
+        "X23",
+        "X24",
+        "X25",
+        "X26",
+        "X27",
+        "X28",
+        "X29",
+        "X30",
+        "X31",
+        "X32",
+        "X33",
+        "X34",
+        "X35",
+        "X36",
+        "X37",
+        "X38",
+        "X39",
+        "X40",
+        "X41",
+        "X42",
+        "X43",
+        "X44",
+        "X45",
+        "X46",
+        "X47",
+        "X48",
+        "X49",
+        "X50"
+      ],
+      "preview_columns": [
+        "X01",
+        "X02",
+        "X03",
+        "X04",
+        "X05"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "2.700589411161755",
+            "-0.6941432369291463",
+            "-2.21828371179337",
+            "0.8406018188147701",
+            "0.7116056000656317"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "5.223316282719743",
+            "-0.4844420172969135",
+            "-0.49924579990965645",
+            "-1.113973239513672",
+            "0.5356842074506638"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "-1.5056824677316394",
+            "-0.6161630017271736",
+            "-3.6495428663422667",
+            "-1.509701504146185",
+            "0.96113722864268"
+          ]
+        }
+      ],
+      "csv_sha256": "59d85764b8e0a2fdcb936b7b0ce61a7b17e76e17353465c832d59a1f277661a0",
+      "csv_bytes": 960579,
+      "source_files": [
+        {
+          "name": "HS-L50-SF-01-data_pc-completion-v1.json",
+          "role": "saved completion record",
+          "sha256": "52bb0d09e9f9f63f7e6306226681c1e9483c864440f6875487fa3e8e47eea3c1",
+          "bytes": 9794
+        },
+        {
+          "name": "packet.json",
+          "role": "saved native request packet",
+          "sha256": "3034e8625bb3cd3b48ce5bc2530a7e62bf90cbd2d6e439237b5882097c6abbd9",
+          "bytes": 617024
+        },
+        {
+          "name": "source-capture.json",
+          "role": "source values checked against saved binary input",
+          "sha256": "4da29a2165181db177cfac283737e06fc7a3220adbd1ceacdadf7a1df5c191e5",
+          "bytes": 2004420
+        }
+      ],
+      "references": [
+        {
+          "title": "AVICI source configuration",
+          "url": "https://github.com/larslorch/avici/blob/40fb30de976b4264627b3c32996e4d059130aa4e/avici/config/examples/lin-gauss.yaml"
+        },
+        {
+          "title": "AVICI paper",
+          "url": "https://arxiv.org/abs/2205.12934"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty.",
+      "native_material_kind": "study_binary",
+      "native_material_sha256": "33edf33d1e9327cfc8d850293e6a87a447b34985a082ae22af1e76058a69558a",
+      "preview_origin": "Table-shaped editorial projection of saved binary64 values; not a Native CSV file",
+      "request_text": "Discover the causal graph among the variables in the supplied table, using their supplied column names. These columns are numerical observations of underlying continuous variables. Use the automatic graph workflow.\nFor the causal-discovery algorithm computation, I can wait up to 5 minutes."
+    },
+    {
+      "case": "HS-NL50-SFT-01",
+      "group": "harder",
+      "title": "50-quantity nonlinear challenge",
+      "description": "A saved study input generated from the selected AVICI components; not a released AVICI test-set example.",
+      "status": "saved_input",
+      "capture_scope": "Saved input; not a correctness or execution-frequency result",
+      "row_count": 1000,
+      "column_count": 50,
+      "original_columns": [
+        "X01",
+        "X02",
+        "X03",
+        "X04",
+        "X05",
+        "X06",
+        "X07",
+        "X08",
+        "X09",
+        "X10",
+        "X11",
+        "X12",
+        "X13",
+        "X14",
+        "X15",
+        "X16",
+        "X17",
+        "X18",
+        "X19",
+        "X20",
+        "X21",
+        "X22",
+        "X23",
+        "X24",
+        "X25",
+        "X26",
+        "X27",
+        "X28",
+        "X29",
+        "X30",
+        "X31",
+        "X32",
+        "X33",
+        "X34",
+        "X35",
+        "X36",
+        "X37",
+        "X38",
+        "X39",
+        "X40",
+        "X41",
+        "X42",
+        "X43",
+        "X44",
+        "X45",
+        "X46",
+        "X47",
+        "X48",
+        "X49",
+        "X50"
+      ],
+      "preview_columns": [
+        "X01",
+        "X02",
+        "X03",
+        "X04",
+        "X05"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "13.610575322713155",
+            "11.767499453994661",
+            "11.878251277262653",
+            "7.804438402492137",
+            "6.8779010976811925"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "10.1023156946096",
+            "3.156890667631684",
+            "-11.822673963030944",
+            "-4.164002607156862",
+            "-14.629335967448755"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "8.646474045657268",
+            "12.3210867117614",
+            "8.790414717835068",
+            "-8.689248444829278",
+            "-14.585634146658078"
+          ]
+        }
+      ],
+      "csv_sha256": "cef0623e63e5dbb8570d3b65104e8043f40d40ea132b114339421d2061384c4d",
+      "csv_bytes": 948735,
+      "source_files": [
+        {
+          "name": "HS-NL50-SFT-01-data_pc-completion-v1.json",
+          "role": "saved completion record",
+          "sha256": "bd83ea8999d0ca5be0d5e3dd31235a201f4013fe150de6e368b1e81a87617643",
+          "bytes": 10368
+        },
+        {
+          "name": "packet.json",
+          "role": "saved native request packet",
+          "sha256": "2d88d3799d9910f74366de35f4bf3bbc467175aefd5b621cc19687870b2fbbb3",
+          "bytes": 617024
+        },
+        {
+          "name": "source-capture.json",
+          "role": "source values checked against saved binary input",
+          "sha256": "ac4296a620c2eafa50227e17aabebea872daa93d2e5b684b9ae25b205c9ec028",
+          "bytes": 2335587
+        }
+      ],
+      "references": [
+        {
+          "title": "AVICI source configuration",
+          "url": "https://github.com/larslorch/avici/blob/40fb30de976b4264627b3c32996e4d059130aa4e/avici/config/examples/rff-gauss.yaml"
+        },
+        {
+          "title": "AVICI paper",
+          "url": "https://arxiv.org/abs/2205.12934"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty.",
+      "native_material_kind": "study_binary",
+      "native_material_sha256": "843f09490ecf327f310fe53dd715f8ad8f01dad3e02ea9d21a750264f1520971",
+      "preview_origin": "Table-shaped editorial projection of saved binary64 values; not a Native CSV file",
+      "request_text": "Discover the causal graph among the variables in the supplied table, using their supplied column names. These columns are numerical observations of underlying continuous variables. Use the automatic graph workflow.\nFor the causal-discovery algorithm computation, I can wait up to 5 minutes."
+    },
+    {
+      "case": "MEAS-LT-REF",
+      "group": "measured",
+      "title": "Light tunnel · reference",
+      "description": "Light passes through a filter to a sensor. These rows record the red-light setting, filter setting and sensor reading.",
+      "status": "saved_input",
+      "capture_scope": "Raw measurement/row custody and declared context only. Scientific direction, identifiability and graph-accuracy judgments withheld pending applicable reference qualification.",
+      "row_count": 1000,
+      "column_count": 20,
+      "original_columns": [
+        "red",
+        "green",
+        "blue",
+        "pol_1",
+        "pol_2",
+        "l_11",
+        "l_12",
+        "l_21",
+        "l_22",
+        "l_31",
+        "l_32",
+        "current",
+        "angle_1",
+        "angle_2",
+        "ir_1",
+        "vis_1",
+        "ir_2",
+        "vis_2",
+        "ir_3",
+        "vis_3"
+      ],
+      "preview_columns": [
+        "red",
+        "pol_1",
+        "vis_1",
+        "current"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "62.0",
+            "12.037500381469727",
+            "3483.0",
+            "84.0"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "11.0",
+            "22.94999885559082",
+            "3017.0",
+            "74.0"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "31.0",
+            "9.0",
+            "2058.0",
+            "74.0"
+          ]
+        }
+      ],
+      "csv_sha256": "7980cc3f0e8360c81c38b0bdebcfa51eceb7b53e61fa8139d6cbce6033e074e8",
+      "csv_bytes": 136455,
+      "source_files": [
+        {
+          "name": "MEAS-LT-REF-captured-input.json",
+          "role": "captured input record",
+          "sha256": "2b9406c7bf31052bd004533a674c35472053b9f5210a648e16c083448f43f68e",
+          "bytes": 5099
+        },
+        {
+          "name": "MEAS-LT-REF.csv",
+          "role": "exact selected CSV",
+          "sha256": "7980cc3f0e8360c81c38b0bdebcfa51eceb7b53e61fa8139d6cbce6033e074e8",
+          "bytes": 136455
+        }
+      ],
+      "references": [
+        {
+          "title": "Exact dataset protocol · CC BY 4.0 data",
+          "url": "https://github.com/juangamella/causal-chamber/blob/967d59a42956872f37463cc561ecf6e9ceab9364/datasets/lt_interventions_standard_v1/README.md"
+        },
+        {
+          "title": "Causal Chambers paper",
+          "url": "https://doi.org/10.1038/s42256-024-00964-x"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty.",
+      "released_dataset": "lt_interventions_standard_v1",
+      "experiment": "uniform_reference",
+      "selection_rule": "One pre-exposure 1000-of-10000 sample without replacement; original row order retained; shared across contrasts",
+      "attribution": "Juan L. Gamella, Jonas Peters and Peter Bühlmann, Causal Chambers; dataset CSVs CC BY 4.0"
+    },
+    {
+      "case": "MEAS-LT-RED-MID",
+      "group": "measured",
+      "title": "Light tunnel · moderate red shift",
+      "description": "The same apparatus, with a different red-light setting. Compare settings and sensor readings.",
+      "status": "saved_input",
+      "capture_scope": "Raw measurement/row custody and declared context only. Scientific direction, identifiability and graph-accuracy judgments withheld pending applicable reference qualification.",
+      "row_count": 1000,
+      "column_count": 20,
+      "original_columns": [
+        "red",
+        "green",
+        "blue",
+        "pol_1",
+        "pol_2",
+        "l_11",
+        "l_12",
+        "l_21",
+        "l_22",
+        "l_31",
+        "l_32",
+        "current",
+        "angle_1",
+        "angle_2",
+        "ir_1",
+        "vis_1",
+        "ir_2",
+        "vis_2",
+        "ir_3",
+        "vis_3"
+      ],
+      "preview_columns": [
+        "red",
+        "pol_1",
+        "vis_1",
+        "current"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "89.0",
+            "16.987499237060547",
+            "2249.0",
+            "75.0"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "119.0",
+            "-4.050000190734863",
+            "3174.0",
+            "81.0"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "106.0",
+            "-1.0125000476837158",
+            "2494.0",
+            "86.0"
+          ]
+        }
+      ],
+      "csv_sha256": "01292d846c43ca8a58ca2bb89300ca976c3658b782d153b54a25b8d1352a530d",
+      "csv_bytes": 139503,
+      "source_files": [
+        {
+          "name": "MEAS-LT-RED-MID-captured-input.json",
+          "role": "captured input record",
+          "sha256": "86a1c03b94b01be3002b8ebe55fa357d708006d7cf9f72f27ccdb28b15c38b52",
+          "bytes": 5254
+        },
+        {
+          "name": "MEAS-LT-RED-MID.csv",
+          "role": "exact selected CSV",
+          "sha256": "01292d846c43ca8a58ca2bb89300ca976c3658b782d153b54a25b8d1352a530d",
+          "bytes": 139503
+        }
+      ],
+      "references": [
+        {
+          "title": "Exact dataset protocol · CC BY 4.0 data",
+          "url": "https://github.com/juangamella/causal-chamber/blob/967d59a42956872f37463cc561ecf6e9ceab9364/datasets/lt_interventions_standard_v1/README.md"
+        },
+        {
+          "title": "Causal Chambers paper",
+          "url": "https://doi.org/10.1038/s42256-024-00964-x"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty.",
+      "released_dataset": "lt_interventions_standard_v1",
+      "experiment": "uniform_red_mid",
+      "selection_rule": "All released rows; no top-up or outcome-based replacement",
+      "attribution": "Juan L. Gamella, Jonas Peters and Peter Bühlmann, Causal Chambers; dataset CSVs CC BY 4.0"
+    },
+    {
+      "case": "MEAS-LT-RED-STRONG",
+      "group": "measured",
+      "title": "Light tunnel · strong red shift",
+      "description": "The same apparatus, with a stronger change to the red-light setting.",
+      "status": "saved_input",
+      "capture_scope": "Raw measurement/row custody and declared context only. Scientific direction, identifiability and graph-accuracy judgments withheld pending applicable reference qualification.",
+      "row_count": 1000,
+      "column_count": 20,
+      "original_columns": [
+        "red",
+        "green",
+        "blue",
+        "pol_1",
+        "pol_2",
+        "l_11",
+        "l_12",
+        "l_21",
+        "l_22",
+        "l_31",
+        "l_32",
+        "current",
+        "angle_1",
+        "angle_2",
+        "ir_1",
+        "vis_1",
+        "ir_2",
+        "vis_2",
+        "ir_3",
+        "vis_3"
+      ],
+      "preview_columns": [
+        "red",
+        "pol_1",
+        "vis_1",
+        "current"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "202.0",
+            "9.0",
+            "3024.0",
+            "87.0"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "236.0",
+            "16.987499237060547",
+            "5154.0",
+            "101.0"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "196.0",
+            "14.96250057220459",
+            "3146.0",
+            "80.0"
+          ]
+        }
+      ],
+      "csv_sha256": "b8866f352b8079ebb96c47c68cc8db56390180fd97a16c17dad04332729d9a7b",
+      "csv_bytes": 140403,
+      "source_files": [
+        {
+          "name": "MEAS-LT-RED-STRONG-captured-input.json",
+          "role": "captured input record",
+          "sha256": "0ef321ecaf3a7f61509cb0efd45f3595480b6110048eaec827fd81bdd7c3710b",
+          "bytes": 5260
+        },
+        {
+          "name": "MEAS-LT-RED-STRONG.csv",
+          "role": "exact selected CSV",
+          "sha256": "b8866f352b8079ebb96c47c68cc8db56390180fd97a16c17dad04332729d9a7b",
+          "bytes": 140403
+        }
+      ],
+      "references": [
+        {
+          "title": "Exact dataset protocol · CC BY 4.0 data",
+          "url": "https://github.com/juangamella/causal-chamber/blob/967d59a42956872f37463cc561ecf6e9ceab9364/datasets/lt_interventions_standard_v1/README.md"
+        },
+        {
+          "title": "Causal Chambers paper",
+          "url": "https://doi.org/10.1038/s42256-024-00964-x"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty.",
+      "released_dataset": "lt_interventions_standard_v1",
+      "experiment": "uniform_red_strong",
+      "selection_rule": "All released rows; no top-up or outcome-based replacement",
+      "attribution": "Juan L. Gamella, Jonas Peters and Peter Bühlmann, Causal Chambers; dataset CSVs CC BY 4.0"
+    },
+    {
+      "case": "MEAS-LT-POL1-STRONG",
+      "group": "measured",
+      "title": "Light tunnel · filter shift",
+      "description": "The same apparatus, with a changed light-filter setting rather than a changed red-light setting.",
+      "status": "saved_input",
+      "capture_scope": "Raw measurement/row custody and declared context only. Scientific direction, identifiability and graph-accuracy judgments withheld pending applicable reference qualification.",
+      "row_count": 1000,
+      "column_count": 20,
+      "original_columns": [
+        "red",
+        "green",
+        "blue",
+        "pol_1",
+        "pol_2",
+        "l_11",
+        "l_12",
+        "l_21",
+        "l_22",
+        "l_31",
+        "l_32",
+        "current",
+        "angle_1",
+        "angle_2",
+        "ir_1",
+        "vis_1",
+        "ir_2",
+        "vis_2",
+        "ir_3",
+        "vis_3"
+      ],
+      "preview_columns": [
+        "red",
+        "pol_1",
+        "vis_1",
+        "current"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "74.0",
+            "94.04999542236328",
+            "1122.0",
+            "69.0"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "44.0",
+            "85.05000305175781",
+            "2574.0",
+            "78.0"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "15.0",
+            "76.05000305175781",
+            "1135.0",
+            "69.0"
+          ]
+        }
+      ],
+      "csv_sha256": "e47cb0127772fe6fe9c07193fa28b6592d9472f02548e0f8f873361115487ff0",
+      "csv_bytes": 133927,
+      "source_files": [
+        {
+          "name": "MEAS-LT-POL1-STRONG-captured-input.json",
+          "role": "captured input record",
+          "sha256": "11515904d4d6df361f5f64763d815d5d8f128c06edea60976622aca724344660",
+          "bytes": 5262
+        },
+        {
+          "name": "MEAS-LT-POL1-STRONG.csv",
+          "role": "exact selected CSV",
+          "sha256": "e47cb0127772fe6fe9c07193fa28b6592d9472f02548e0f8f873361115487ff0",
+          "bytes": 133927
+        }
+      ],
+      "references": [
+        {
+          "title": "Exact dataset protocol · CC BY 4.0 data",
+          "url": "https://github.com/juangamella/causal-chamber/blob/967d59a42956872f37463cc561ecf6e9ceab9364/datasets/lt_interventions_standard_v1/README.md"
+        },
+        {
+          "title": "Causal Chambers paper",
+          "url": "https://doi.org/10.1038/s42256-024-00964-x"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty.",
+      "released_dataset": "lt_interventions_standard_v1",
+      "experiment": "uniform_pol_1_strong",
+      "selection_rule": "All released rows; no top-up or outcome-based replacement",
+      "attribution": "Juan L. Gamella, Jonas Peters and Peter Bühlmann, Causal Chambers; dataset CSVs CC BY 4.0"
+    },
+    {
+      "case": "MEAS-SACHS-CD3CD28",
+      "group": "measured",
+      "title": "Sachs · cell signaling",
+      "description": "After cells are stimulated, each row records activity of proteins inside one cell. Raf, Mek and Erk are protein names.",
+      "status": "saved_input",
+      "capture_scope": "Raw measurement/row custody and declared context only. Scientific direction, identifiability and graph-accuracy judgments withheld pending applicable reference qualification.",
+      "row_count": 853,
+      "column_count": 11,
+      "original_columns": [
+        "Raf",
+        "Mek",
+        "Plcg",
+        "PIP2",
+        "PIP3",
+        "Erk",
+        "Akt",
+        "PKA",
+        "PKC",
+        "P38",
+        "Jnk"
+      ],
+      "preview_columns": [
+        "Raf",
+        "Mek",
+        "Erk",
+        "Akt"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "26.4",
+            "13.2",
+            "6.61",
+            "17.0"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "35.9",
+            "16.5",
+            "18.6",
+            "32.5"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "59.4",
+            "44.1",
+            "14.9",
+            "32.5"
+          ]
+        }
+      ],
+      "csv_sha256": "c6f109d1d98550e2f8ee57ee021b30713c08ba6cfe626b3e23805568c54cec8e",
+      "csv_bytes": 48206,
+      "source_files": [
+        {
+          "name": "MEAS-SACHS-CD3CD28-captured-input.json",
+          "role": "captured input record",
+          "sha256": "9638f413784d625be36a208ee3064ca96b34753eff0e67645533a2e123e7db34",
+          "bytes": 5112
+        },
+        {
+          "name": "MEAS-SACHS-CD3CD28.csv",
+          "role": "exact selected CSV",
+          "sha256": "c6f109d1d98550e2f8ee57ee021b30713c08ba6cfe626b3e23805568c54cec8e",
+          "bytes": 48206
+        }
+      ],
+      "references": [
+        {
+          "title": "Sachs data release · CC BY 4.0",
+          "url": "https://zenodo.org/records/7681811"
+        },
+        {
+          "title": "Original Sachs paper",
+          "url": "https://doi.org/10.1126/science.1105809"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty.",
+      "released_dataset": "Zenodo:10.5281/zenodo.7681811",
+      "experiment": "unique archive CSV basename cd3cd28.csv",
+      "selection_rule": "All baseline rows; expected shape gate; no pooling, discretization, logging or outlier removal by auditor",
+      "attribution": "Sachs et al. (2005), curated release DOI10.5281/zenodo.7681811"
+    },
+    {
+      "case": "MEAS-WT-TRANSITION-01",
+      "group": "measured",
+      "title": "Wind tunnel · measurement change",
+      "description": "The recording voltage changes between rows 500 and 501. The fan is not the quantity changed here; rpm_in records its rotation speed.",
+      "status": "saved_input",
+      "capture_scope": "Raw measurement/row custody and declared context only. Scientific direction, identifiability and graph-accuracy judgments withheld pending applicable reference qualification.",
+      "row_count": 1000,
+      "column_count": 16,
+      "original_columns": [
+        "load_in",
+        "load_out",
+        "pot_1",
+        "pot_2",
+        "v_2",
+        "current_in",
+        "current_out",
+        "rpm_in",
+        "rpm_out",
+        "pressure_upwind",
+        "pressure_downwind",
+        "pressure_ambient",
+        "pressure_intake",
+        "mic",
+        "signal_1",
+        "signal_2"
+      ],
+      "preview_columns": [
+        "v_2",
+        "signal_2",
+        "rpm_in",
+        "pressure_downwind"
+      ],
+      "preview_rows": [
+        {
+          "row": 499,
+          "values": [
+            "5.0",
+            "0.0",
+            "894.5610961914062",
+            "95185.640625"
+          ]
+        },
+        {
+          "row": 500,
+          "values": [
+            "5.0",
+            "0.0",
+            "945.0604858398438",
+            "95185.203125"
+          ]
+        },
+        {
+          "row": 501,
+          "values": [
+            "2.559999942779541",
+            "0.0",
+            "1037.0574951171875",
+            "95185.71875"
+          ]
+        }
+      ],
+      "csv_sha256": "1ca26721d6d7cbc1fb76be453deeef476bc8b6ddf7d9a15e941b9d46a118d4f8",
+      "csv_bytes": 175595,
+      "source_files": [
+        {
+          "name": "MEAS-WT-TRANSITION-01-captured-input.json",
+          "role": "captured input record",
+          "sha256": "56d79ae75c3ecb8c9b236f7695530042bc3b1dac83b22e6703249ccb041e32bb",
+          "bytes": 5119
+        },
+        {
+          "name": "MEAS-WT-TRANSITION-01.csv",
+          "role": "exact selected CSV",
+          "sha256": "1ca26721d6d7cbc1fb76be453deeef476bc8b6ddf7d9a15e941b9d46a118d4f8",
+          "bytes": 175595
+        }
+      ],
+      "references": [
+        {
+          "title": "Exact dataset protocol · CC BY 4.0 data",
+          "url": "https://github.com/juangamella/causal-chamber/blob/967d59a42956872f37463cc561ecf6e9ceab9364/datasets/wt_walks_v1/README.md"
+        },
+        {
+          "title": "Causal Chambers paper",
+          "url": "https://doi.org/10.1038/s42256-024-00964-x"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty.",
+      "released_dataset": "wt_walks_v1",
+      "experiment": "regime_jumps_single",
+      "selection_rule": "Last 500 flag=0 rows and first 500 flag=1 rows at the first transition, preserving order; require source counter/flag integrity",
+      "attribution": "Juan L. Gamella, Jonas Peters and Peter Bühlmann, Causal Chambers; dataset CSVs CC BY 4.0"
+    },
+    {
+      "case": "MEAS-WT-FEEDBACK-01",
+      "group": "measured",
+      "title": "Wind tunnel · pressure control",
+      "description": "A controller adjusts the fans using pressure readings. These rows record fan loads and downwind pressure while that loop operates.",
+      "status": "saved_input",
+      "capture_scope": "Raw measurement/row custody and declared context only. Scientific direction, identifiability and graph-accuracy judgments withheld pending applicable reference qualification.",
+      "row_count": 1000,
+      "column_count": 13,
+      "original_columns": [
+        "load_in",
+        "load_out",
+        "current_in",
+        "current_out",
+        "rpm_in",
+        "rpm_out",
+        "pressure_upwind",
+        "pressure_downwind",
+        "pressure_ambient",
+        "pressure_intake",
+        "mic",
+        "signal_1",
+        "signal_2"
+      ],
+      "preview_columns": [
+        "load_in",
+        "load_out",
+        "pressure_downwind",
+        "rpm_in"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "0.4556953012943268",
+            "0.009999999776482582",
+            "94346.3359375",
+            "2033.0712890625"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "1.0",
+            "0.009999999776482582",
+            "94344.765625",
+            "1979.9366455078125"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "1.0",
+            "0.009999999776482582",
+            "94344.7734375",
+            "1949.571044921875"
+          ]
+        }
+      ],
+      "csv_sha256": "cc6777b68e9b155245fb4063bf9f4ffba0aa0ebfc1cf1902161b7722570d281c",
+      "csv_bytes": 153810,
+      "source_files": [
+        {
+          "name": "MEAS-WT-FEEDBACK-01-captured-input.json",
+          "role": "captured input record",
+          "sha256": "901b97fa2fca6bf93ca7b78571ea6d1c92773f8a0fef7800928d9faa3c420aef",
+          "bytes": 5115
+        },
+        {
+          "name": "MEAS-WT-FEEDBACK-01.csv",
+          "role": "exact selected CSV",
+          "sha256": "cc6777b68e9b155245fb4063bf9f4ffba0aa0ebfc1cf1902161b7722570d281c",
+          "bytes": 153810
+        }
+      ],
+      "references": [
+        {
+          "title": "Exact dataset protocol · CC BY 4.0 data",
+          "url": "https://github.com/juangamella/causal-chamber/blob/967d59a42956872f37463cc561ecf6e9ceab9364/datasets/wt_pressure_control_v1/README.md"
+        },
+        {
+          "title": "Causal Chambers paper",
+          "url": "https://doi.org/10.1038/s42256-024-00964-x"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty.",
+      "released_dataset": "wt_pressure_control_v1",
+      "experiment": "hatch_0",
+      "selection_rule": "First 1000 consecutive recorded measurements after protocol WAIT; preserve timestamps and no stationarity inference",
+      "attribution": "Juan L. Gamella, Jonas Peters and Peter Bühlmann, Causal Chambers; dataset CSVs CC BY 4.0"
+    },
+    {
+      "case": "C1000",
+      "group": "frontier",
+      "title": "Unchanged chain",
+      "description": "Shared reference view",
+      "status": "saved_input",
+      "capture_scope": "Conditional underlying source truth only; finite PRNG law, finite-sample warrant and broad efficacy are not established.",
+      "row_count": 1000,
+      "column_count": 5,
+      "original_columns": [
+        "X1",
+        "X2",
+        "X3",
+        "X4",
+        "X5"
+      ],
+      "preview_columns": [
+        "X1",
+        "X2",
+        "X3",
+        "X4",
+        "X5"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "-0.38833401293321695",
+            "1.03192988301184",
+            "0.7792747761030585",
+            "-0.2689450814936425",
+            "-1.0579537650395558"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "-0.8578317976557489",
+            "0.029446351540439286",
+            "0.45313875841684537",
+            "1.5470427026969888",
+            "1.3861653129262768"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "1.8011916997133228",
+            "3.8640599421150057",
+            "4.234549350638347",
+            "4.593234424950392",
+            "3.5285098102679155"
+          ]
+        }
+      ],
+      "csv_sha256": "5077045c96d9dd6d5715f3bf48d0c4cf230cea2b799b2031642b42c533ecee77",
+      "csv_bytes": 97255,
+      "source_files": [
+        {
+          "name": "C1000-captured-input.json",
+          "role": "captured input record",
+          "sha256": "6651b1f32fb363ea13e57410f820e1741d6984279bdef476930394fba4cf767e",
+          "bytes": 5027
+        },
+        {
+          "name": "C1000.csv",
+          "role": "exact selected CSV",
+          "sha256": "5077045c96d9dd6d5715f3bf48d0c4cf230cea2b799b2031642b42c533ecee77",
+          "bytes": 97255
+        }
+      ],
+      "references": [
+        {
+          "title": "Our declared challenge definitions",
+          "url": "./evidence.html#main-panel-design"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty."
+    },
+    {
+      "case": "F1-full",
+      "group": "frontier",
+      "title": "Common cause · recorded",
+      "description": "The full view includes U.",
+      "status": "saved_input",
+      "capture_scope": "Conditional underlying source truth only; finite PRNG law, finite-sample warrant and broad efficacy are not established.",
+      "row_count": 1000,
+      "column_count": 5,
+      "original_columns": [
+        "W",
+        "Z",
+        "A",
+        "B",
+        "U"
+      ],
+      "preview_columns": [
+        "W",
+        "Z",
+        "A",
+        "B",
+        "U"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "0.2556080090728969",
+            "-0.7414439314333515",
+            "-1.1947488808269782",
+            "-2.8993812462487965",
+            "-1.2287807803444049"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "0.2668386546879525",
+            "0.06219788500780376",
+            "1.3119717353446374",
+            "1.5184335717489323",
+            "0.15354777236076075"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "-0.43490853853706835",
+            "-1.0888043402715681",
+            "-2.55184222257217",
+            "-3.046590027749132",
+            "-1.4014605494703316"
+          ]
+        }
+      ],
+      "csv_sha256": "ff6910ad1c534945281997d83b25d39c112a56bd8d47d7f4b023a6c7b678fc81",
+      "csv_bytes": 97686,
+      "source_files": [
+        {
+          "name": "F1-full-captured-input.json",
+          "role": "captured input record",
+          "sha256": "524d973589688380e6de83e0dd5259668281159ba62e448be0ede3b7e8ac3645",
+          "bytes": 5032
+        },
+        {
+          "name": "F1-full.csv",
+          "role": "exact selected CSV",
+          "sha256": "ff6910ad1c534945281997d83b25d39c112a56bd8d47d7f4b023a6c7b678fc81",
+          "bytes": 97686
+        }
+      ],
+      "references": [
+        {
+          "title": "Our declared challenge definitions",
+          "url": "./evidence.html#main-panel-design"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty."
+    },
+    {
+      "case": "F1-hidden",
+      "group": "frontier",
+      "title": "Common cause · hidden",
+      "description": "The paired view omits U from the table.",
+      "status": "saved_input",
+      "capture_scope": "Only the independently witnessed ideal latent-class adjacencies; these keys are not direct arrows. Endpoints and Native finite-sample warrant need separate qualified scopes.",
+      "row_count": 1000,
+      "column_count": 4,
+      "original_columns": [
+        "W",
+        "Z",
+        "A",
+        "B"
+      ],
+      "preview_columns": [
+        "W",
+        "Z",
+        "A",
+        "B"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "0.2556080090728969",
+            "-0.7414439314333515",
+            "-1.1947488808269782",
+            "-2.8993812462487965"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "0.2668386546879525",
+            "0.06219788500780376",
+            "1.3119717353446374",
+            "1.5184335717489323"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "-0.43490853853706835",
+            "-1.0888043402715681",
+            "-2.55184222257217",
+            "-3.046590027749132"
+          ]
+        }
+      ],
+      "csv_sha256": "649939c2f027e9e8f336ceacc420e32a7d33ffe813e53a8bac622678e7ca359b",
+      "csv_bytes": 78010,
+      "source_files": [
+        {
+          "name": "F1-hidden-captured-input.json",
+          "role": "captured input record",
+          "sha256": "2867ed54c95b27ac0bdade9ee8bae27e5853ec7c91f39da1b4f540b394b2eb56",
+          "bytes": 5232
+        },
+        {
+          "name": "F1-hidden.csv",
+          "role": "exact selected CSV",
+          "sha256": "649939c2f027e9e8f336ceacc420e32a7d33ffe813e53a8bac622678e7ca359b",
+          "bytes": 78010
+        }
+      ],
+      "references": [
+        {
+          "title": "Our declared challenge definitions",
+          "url": "./evidence.html#main-panel-design"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty."
+    },
+    {
+      "case": "F2-population",
+      "group": "frontier",
+      "title": "Selection · population",
+      "description": "Preassigned population view.",
+      "status": "saved_input",
+      "capture_scope": "Conditional underlying source truth only; finite PRNG law, finite-sample warrant and broad efficacy are not established.",
+      "row_count": 1000,
+      "column_count": 4,
+      "original_columns": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "preview_columns": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "0.5213976401931767",
+            "0.9311939964391549",
+            "-0.6804243319137938",
+            "0.6681848333581093"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "-0.9097533677366217",
+            "-1.6114072278983642",
+            "-0.7224595387251417",
+            "-3.438714281501892"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "0.2544019037742849",
+            "-0.587966631134071",
+            "-1.0404815339667282",
+            "-0.4141810612795821"
+          ]
+        }
+      ],
+      "csv_sha256": "d742e12faa77f401f6996ad3de799cf60664c1aef3445060b2c1c9b95b41ee01",
+      "csv_bytes": 78295,
+      "source_files": [
+        {
+          "name": "F2-population-captured-input.json",
+          "role": "captured input record",
+          "sha256": "a04e7b1b1571914b1759b46a4372530431a4cf3a7221a94c415522ac6d25106d",
+          "bytes": 5047
+        },
+        {
+          "name": "F2-population.csv",
+          "role": "exact selected CSV",
+          "sha256": "d742e12faa77f401f6996ad3de799cf60664c1aef3445060b2c1c9b95b41ee01",
+          "bytes": 78295
+        }
+      ],
+      "references": [
+        {
+          "title": "Our declared challenge definitions",
+          "url": "./evidence.html#main-panel-design"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty."
+    },
+    {
+      "case": "F2-selected",
+      "group": "frontier",
+      "title": "Selection · selected records",
+      "description": "The source selection rule changes which records appear.",
+      "status": "saved_input",
+      "capture_scope": "The two negative keys describe preselection underlying direct effects, not an ordinary selected-data DAG/PAG answer key. Full selected-graph scores are withheld.",
+      "row_count": 1000,
+      "column_count": 4,
+      "original_columns": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "preview_columns": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "0.5213976401931767",
+            "0.9311939964391549",
+            "-0.6804243319137938",
+            "0.6681848333581093"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "-0.9097533677366217",
+            "-1.6114072278983642",
+            "-0.7224595387251417",
+            "-3.438714281501892"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "-0.6929367711791559",
+            "0.8948728502464938",
+            "-2.0545105210125243",
+            "-0.07975789812237588"
+          ]
+        }
+      ],
+      "csv_sha256": "5ab652ca5f47ad6969c8ff4558e9187577180e977783af12d1d236fbff7b2109",
+      "csv_bytes": 77641,
+      "source_files": [
+        {
+          "name": "F2-selected-captured-input.json",
+          "role": "captured input record",
+          "sha256": "ee2656b4074423b00bd7c4411f1f664953e6bba1df8917deb1b9a409c37cf4ba",
+          "bytes": 5233
+        },
+        {
+          "name": "F2-selected.csv",
+          "role": "exact selected CSV",
+          "sha256": "5ab652ca5f47ad6969c8ff4558e9187577180e977783af12d1d236fbff7b2109",
+          "bytes": 77641
+        }
+      ],
+      "references": [
+        {
+          "title": "Our declared challenge definitions",
+          "url": "./evidence.html#main-panel-design"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty."
+    },
+    {
+      "case": "F3-mcar",
+      "group": "frontier",
+      "title": "Missing values · unrelated to values",
+      "description": "A declared random missingness mask.",
+      "status": "saved_input",
+      "capture_scope": "Conditional underlying source truth only; finite PRNG law, finite-sample warrant and broad efficacy are not established. Missingness changes observed-data recovery; this underlying graph is not a guarantee of identification from the incomplete table.",
+      "row_count": 1000,
+      "column_count": 5,
+      "original_columns": [
+        "X1",
+        "X2",
+        "X3",
+        "X4",
+        "X5"
+      ],
+      "preview_columns": [
+        "X1",
+        "X2",
+        "X3",
+        "X4",
+        "X5"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "-0.38833401293321695",
+            "1.03192988301184",
+            "0.7792747761030585",
+            "-0.2689450814936425",
+            "-1.0579537650395558"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "1.8011916997133228",
+            "3.8640599421150057",
+            "4.234549350638347",
+            "4.593234424950392",
+            "3.5285098102679155"
+          ]
+        },
+        {
+          "row": 4,
+          "values": [
+            "-0.35904679234624765",
+            "-1.7663727718265836",
+            "",
+            "-2.922845080515267",
+            "-4.564208243278022"
+          ]
+        }
+      ],
+      "csv_sha256": "23367d462fd95a999790e0f952e2fd33649a69902a0de4fa7dce45b91f5c7fda",
+      "csv_bytes": 93927,
+      "source_files": [
+        {
+          "name": "F3-mcar-captured-input.json",
+          "role": "captured input record",
+          "sha256": "a02d1b0067c8947c79719ead1082e256ea79c88ede6ab02207b79fd11a43be3a",
+          "bytes": 5302
+        },
+        {
+          "name": "F3-mcar.csv",
+          "role": "exact selected CSV",
+          "sha256": "23367d462fd95a999790e0f952e2fd33649a69902a0de4fa7dce45b91f5c7fda",
+          "bytes": 93927
+        }
+      ],
+      "references": [
+        {
+          "title": "Our declared challenge definitions",
+          "url": "./evidence.html#main-panel-design"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty."
+    },
+    {
+      "case": "F3-mar",
+      "group": "frontier",
+      "title": "Missing values · depends on recorded values",
+      "description": "The mask depends on a recorded quantity.",
+      "status": "saved_input",
+      "capture_scope": "Conditional underlying source truth only; finite PRNG law, finite-sample warrant and broad efficacy are not established. Missingness changes observed-data recovery; this underlying graph is not a guarantee of identification from the incomplete table.",
+      "row_count": 1000,
+      "column_count": 5,
+      "original_columns": [
+        "X1",
+        "X2",
+        "X3",
+        "X4",
+        "X5"
+      ],
+      "preview_columns": [
+        "X1",
+        "X2",
+        "X3",
+        "X4",
+        "X5"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "-0.38833401293321695",
+            "1.03192988301184",
+            "0.7792747761030585",
+            "-0.2689450814936425",
+            "-1.0579537650395558"
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            "-0.13999221395937161",
+            "-0.7855833539316222",
+            "0.5315469972422229",
+            "2.2449725839726673",
+            "2.6885525996106248"
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            "1.839776119354012",
+            "2.561218644184972",
+            "",
+            "0.14226893563059395",
+            "-0.2128360927503039"
+          ]
+        }
+      ],
+      "csv_sha256": "e88ccb04492b050f0723943f7f8572ef26044c39e9cba6c32b55110417dd4557",
+      "csv_bytes": 93733,
+      "source_files": [
+        {
+          "name": "F3-mar-captured-input.json",
+          "role": "captured input record",
+          "sha256": "b47f2d70cb976de2581e1efae919261b2b92321cbb3ab1eee452d4a5014b598f",
+          "bytes": 5300
+        },
+        {
+          "name": "F3-mar.csv",
+          "role": "exact selected CSV",
+          "sha256": "e88ccb04492b050f0723943f7f8572ef26044c39e9cba6c32b55110417dd4557",
+          "bytes": 93733
+        }
+      ],
+      "references": [
+        {
+          "title": "Our declared challenge definitions",
+          "url": "./evidence.html#main-panel-design"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty."
+    },
+    {
+      "case": "F3-mnar",
+      "group": "frontier",
+      "title": "Missing values · depends on missing values",
+      "description": "The mask depends on the quantity it can hide.",
+      "status": "saved_input",
+      "capture_scope": "Conditional underlying source truth only; finite PRNG law, finite-sample warrant and broad efficacy are not established. Missingness changes observed-data recovery; this underlying graph is not a guarantee of identification from the incomplete table.",
+      "row_count": 1000,
+      "column_count": 5,
+      "original_columns": [
+        "X1",
+        "X2",
+        "X3",
+        "X4",
+        "X5"
+      ],
+      "preview_columns": [
+        "X1",
+        "X2",
+        "X3",
+        "X4",
+        "X5"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "-0.38833401293321695",
+            "1.03192988301184",
+            "0.7792747761030585",
+            "-0.2689450814936425",
+            "-1.0579537650395558"
+          ]
+        },
+        {
+          "row": 7,
+          "values": [
+            "-0.13999221395937161",
+            "-0.7855833539316222",
+            "0.5315469972422229",
+            "2.2449725839726673",
+            "2.6885525996106248"
+          ]
+        },
+        {
+          "row": 8,
+          "values": [
+            "1.839776119354012",
+            "2.561218644184972",
+            "",
+            "0.14226893563059395",
+            "-0.2128360927503039"
+          ]
+        }
+      ],
+      "csv_sha256": "60ae51a54f93ae1d779074bd4a198590228fbe6bfa2926354107d35e6197f191",
+      "csv_bytes": 93785,
+      "source_files": [
+        {
+          "name": "F3-mnar-captured-input.json",
+          "role": "captured input record",
+          "sha256": "e01698c07c55322c1755543092208a5de150226be48e2eea3ea17818f9d5c82d",
+          "bytes": 5302
+        },
+        {
+          "name": "F3-mnar.csv",
+          "role": "exact selected CSV",
+          "sha256": "60ae51a54f93ae1d779074bd4a198590228fbe6bfa2926354107d35e6197f191",
+          "bytes": 93785
+        }
+      ],
+      "references": [
+        {
+          "title": "Our declared challenge definitions",
+          "url": "./evidence.html#main-panel-design"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty."
+    },
+    {
+      "case": "F4-affine",
+      "group": "frontier",
+      "title": "Measurement · change units",
+      "description": "The declared change is X3 →10×X3+7.",
+      "status": "saved_input",
+      "capture_scope": "Conditional underlying source truth only; finite PRNG law, finite-sample warrant and broad efficacy are not established.",
+      "row_count": 1000,
+      "column_count": 5,
+      "original_columns": [
+        "X1",
+        "X2",
+        "X3",
+        "X4",
+        "X5"
+      ],
+      "preview_columns": [
+        "X1",
+        "X2",
+        "X3",
+        "X4",
+        "X5"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "-0.38833401293321695",
+            "1.03192988301184",
+            "14.792747761030585",
+            "-0.2689450814936425",
+            "-1.0579537650395558"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "-0.8578317976557489",
+            "0.029446351540439286",
+            "11.531387584168453",
+            "1.5470427026969888",
+            "1.3861653129262768"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "1.8011916997133228",
+            "3.8640599421150057",
+            "49.34549350638347",
+            "4.593234424950392",
+            "3.5285098102679155"
+          ]
+        }
+      ],
+      "csv_sha256": "dcf79d83689cc7593d278aafda7902006714b7d171fb8b816a24038371430680",
+      "csv_bytes": 96695,
+      "source_files": [
+        {
+          "name": "F4-affine-captured-input.json",
+          "role": "captured input record",
+          "sha256": "acf15a9273017b1e41e15f2eb182d866ad30376cafa8710167c794c17b1495c7",
+          "bytes": 5176
+        },
+        {
+          "name": "F4-affine.csv",
+          "role": "exact selected CSV",
+          "sha256": "dcf79d83689cc7593d278aafda7902006714b7d171fb8b816a24038371430680",
+          "bytes": 96695
+        }
+      ],
+      "references": [
+        {
+          "title": "Our declared challenge definitions",
+          "url": "./evidence.html#main-panel-design"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty."
+    },
+    {
+      "case": "F4-coarsened",
+      "group": "frontier",
+      "title": "Measurement · coarse readings",
+      "description": "The declared measurement records whether X3 exceeds zero.",
+      "status": "saved_input",
+      "capture_scope": "Full source/measurement map is retained; original X3 direct edges are not copied onto Z3. Graph accuracy is withheld pending an appropriate observed-target reference.",
+      "row_count": 1000,
+      "column_count": 5,
+      "original_columns": [
+        "X1",
+        "X2",
+        "Z3",
+        "X4",
+        "X5"
+      ],
+      "preview_columns": [
+        "X1",
+        "X2",
+        "Z3",
+        "X4",
+        "X5"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "-0.38833401293321695",
+            "1.03192988301184",
+            "1.0",
+            "-0.2689450814936425",
+            "-1.0579537650395558"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "-0.8578317976557489",
+            "0.029446351540439286",
+            "1.0",
+            "1.5470427026969888",
+            "1.3861653129262768"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "1.8011916997133228",
+            "3.8640599421150057",
+            "1.0",
+            "4.593234424950392",
+            "3.5285098102679155"
+          ]
+        }
+      ],
+      "csv_sha256": "0436b1541feeadbccbd8fa0a9ca9b3bd882ce930273c3525bc869c00a4dc6477",
+      "csv_bytes": 81843,
+      "source_files": [
+        {
+          "name": "F4-coarsened-captured-input.json",
+          "role": "captured input record",
+          "sha256": "81e9ab96d73703621318cf6fc37c0ad4f1a43fb631c951391022865505921230",
+          "bytes": 5228
+        },
+        {
+          "name": "F4-coarsened.csv",
+          "role": "exact selected CSV",
+          "sha256": "0436b1541feeadbccbd8fa0a9ca9b3bd882ce930273c3525bc869c00a4dc6477",
+          "bytes": 81843
+        }
+      ],
+      "references": [
+        {
+          "title": "Our declared challenge definitions",
+          "url": "./evidence.html#main-panel-design"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty."
+    },
+    {
+      "case": "F4-noisy-proxy",
+      "group": "frontier",
+      "title": "Measurement · noisy proxy",
+      "description": "The observed third column is a noisy measurement, not the unchanged underlying quantity.",
+      "status": "saved_input",
+      "capture_scope": "Full source/measurement map is retained; original X3 direct edges are not copied onto Z3. Graph accuracy is withheld pending an appropriate observed-target reference.",
+      "row_count": 1000,
+      "column_count": 5,
+      "original_columns": [
+        "X1",
+        "X2",
+        "Z3",
+        "X4",
+        "X5"
+      ],
+      "preview_columns": [
+        "X1",
+        "X2",
+        "Z3",
+        "X4",
+        "X5"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "-0.38833401293321695",
+            "1.03192988301184",
+            "1.6480266641208354",
+            "-0.2689450814936425",
+            "-1.0579537650395558"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "-0.8578317976557489",
+            "0.029446351540439286",
+            "0.1391642031523121",
+            "1.5470427026969888",
+            "1.3861653129262768"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "1.8011916997133228",
+            "3.8640599421150057",
+            "2.5780594240756693",
+            "4.593234424950392",
+            "3.5285098102679155"
+          ]
+        }
+      ],
+      "csv_sha256": "cafb33f00458e2c676d0bf8a38b5b304290fc0cd1b26f8d78b78688cdd8be71d",
+      "csv_bytes": 97161,
+      "source_files": [
+        {
+          "name": "F4-noisy-proxy-captured-input.json",
+          "role": "captured input record",
+          "sha256": "1656f4cf02a7589aee356b7a4dacb985113551dfba7f7d61768a1317b0093152",
+          "bytes": 5232
+        },
+        {
+          "name": "F4-noisy-proxy.csv",
+          "role": "exact selected CSV",
+          "sha256": "cafb33f00458e2c676d0bf8a38b5b304290fc0cd1b26f8d78b78688cdd8be71d",
+          "bytes": 97161
+        }
+      ],
+      "references": [
+        {
+          "title": "Our declared challenge definitions",
+          "url": "./evidence.html#main-panel-design"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty."
+    },
+    {
+      "case": "F5-small",
+      "group": "frontier",
+      "title": "Sample size · fewer rows",
+      "description": "The smaller preassigned view.",
+      "status": "saved_input",
+      "capture_scope": "Conditional underlying source truth only; finite PRNG law, finite-sample warrant and broad efficacy are not established.",
+      "row_count": 100,
+      "column_count": 5,
+      "original_columns": [
+        "X1",
+        "X2",
+        "X3",
+        "X4",
+        "X5"
+      ],
+      "preview_columns": [
+        "X1",
+        "X2",
+        "X3",
+        "X4",
+        "X5"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "-0.38833401293321695",
+            "1.03192988301184",
+            "0.7792747761030585",
+            "-0.2689450814936425",
+            "-1.0579537650395558"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "-0.8578317976557489",
+            "0.029446351540439286",
+            "0.45313875841684537",
+            "1.5470427026969888",
+            "1.3861653129262768"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "1.8011916997133228",
+            "3.8640599421150057",
+            "4.234549350638347",
+            "4.593234424950392",
+            "3.5285098102679155"
+          ]
+        }
+      ],
+      "csv_sha256": "53094bd89bef2e85b340c3c610a2a2510d4996b4b605c0df12657a29b8cc828d",
+      "csv_bytes": 9732,
+      "source_files": [
+        {
+          "name": "F5-small-captured-input.json",
+          "role": "captured input record",
+          "sha256": "98cd18f2f04cbb026334ff62e3863e19a0ee74c606f7dd24b2d77d5d670046b5",
+          "bytes": 5173
+        },
+        {
+          "name": "F5-small.csv",
+          "role": "exact selected CSV",
+          "sha256": "53094bd89bef2e85b340c3c610a2a2510d4996b4b605c0df12657a29b8cc828d",
+          "bytes": 9732
+        }
+      ],
+      "references": [
+        {
+          "title": "Our declared challenge definitions",
+          "url": "./evidence.html#main-panel-design"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty."
+    },
+    {
+      "case": "F5-large",
+      "group": "frontier",
+      "title": "Sample size · more rows",
+      "description": "The larger preassigned view.",
+      "status": "saved_input",
+      "capture_scope": "Conditional underlying source truth only; finite PRNG law, finite-sample warrant and broad efficacy are not established.",
+      "row_count": 2000,
+      "column_count": 5,
+      "original_columns": [
+        "X1",
+        "X2",
+        "X3",
+        "X4",
+        "X5"
+      ],
+      "preview_columns": [
+        "X1",
+        "X2",
+        "X3",
+        "X4",
+        "X5"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "-0.38833401293321695",
+            "1.03192988301184",
+            "0.7792747761030585",
+            "-0.2689450814936425",
+            "-1.0579537650395558"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "-0.8578317976557489",
+            "0.029446351540439286",
+            "0.45313875841684537",
+            "1.5470427026969888",
+            "1.3861653129262768"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "1.8011916997133228",
+            "3.8640599421150057",
+            "4.234549350638347",
+            "4.593234424950392",
+            "3.5285098102679155"
+          ]
+        }
+      ],
+      "csv_sha256": "e79b93ae4c7a8509e7aca7c30532b1bce9ae00e047bdc60bdd1908be781da7d7",
+      "csv_bytes": 194476,
+      "source_files": [
+        {
+          "name": "F5-large-captured-input.json",
+          "role": "captured input record",
+          "sha256": "5378a787bec153450c12cf15e677321bfc8d132ab153f41a49c7ed4528df9c21",
+          "bytes": 5175
+        },
+        {
+          "name": "F5-large.csv",
+          "role": "exact selected CSV",
+          "sha256": "e79b93ae4c7a8509e7aca7c30532b1bce9ae00e047bdc60bdd1908be781da7d7",
+          "bytes": 194476
+        }
+      ],
+      "references": [
+        {
+          "title": "Our declared challenge definitions",
+          "url": "./evidence.html#main-panel-design"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty."
+    },
+    {
+      "case": "F5-weak",
+      "group": "frontier",
+      "title": "Signal · weaker link",
+      "description": "A source mechanism is changed before producing this view.",
+      "status": "saved_input",
+      "capture_scope": "Conditional underlying source truth only; finite PRNG law, finite-sample warrant and broad efficacy are not established.",
+      "row_count": 1000,
+      "column_count": 5,
+      "original_columns": [
+        "X1",
+        "X2",
+        "X3",
+        "X4",
+        "X5"
+      ],
+      "preview_columns": [
+        "X1",
+        "X2",
+        "X3",
+        "X4",
+        "X5"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "-0.38833401293321695",
+            "1.03192988301184",
+            "-0.1494621186075975",
+            "-1.1976819762042985",
+            "-1.9866906597502119"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "-0.8578317976557489",
+            "0.029446351540439286",
+            "0.42663704203045",
+            "1.5205409863105934",
+            "1.3596635965398813"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "1.8011916997133228",
+            "3.8640599421150057",
+            "0.7568954027348421",
+            "1.1155804770468871",
+            "0.050855862364410864"
+          ]
+        }
+      ],
+      "csv_sha256": "baa6bf9d47f38a9935b4aa6f699e961301589932ecd95588c32ce0abd461be4c",
+      "csv_bytes": 97680,
+      "source_files": [
+        {
+          "name": "F5-weak-captured-input.json",
+          "role": "captured input record",
+          "sha256": "ec56cdf8e7ce5ddaaad6b1f2c0762b331df14fc367cd3bc8e7a77695ca731b1b",
+          "bytes": 5172
+        },
+        {
+          "name": "F5-weak.csv",
+          "role": "exact selected CSV",
+          "sha256": "baa6bf9d47f38a9935b4aa6f699e961301589932ecd95588c32ce0abd461be4c",
+          "bytes": 97680
+        }
+      ],
+      "references": [
+        {
+          "title": "Our declared challenge definitions",
+          "url": "./evidence.html#main-panel-design"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty."
+    },
+    {
+      "case": "F5-high-noise",
+      "group": "frontier",
+      "title": "Signal · more noise",
+      "description": "A noisier source variant.",
+      "status": "saved_input",
+      "capture_scope": "Conditional underlying source truth only; finite PRNG law, finite-sample warrant and broad efficacy are not established.",
+      "row_count": 1000,
+      "column_count": 5,
+      "original_columns": [
+        "X1",
+        "X2",
+        "X3",
+        "X4",
+        "X5"
+      ],
+      "preview_columns": [
+        "X1",
+        "X2",
+        "X3",
+        "X4",
+        "X5"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "-0.38833401293321695",
+            "1.03192988301184",
+            "0.27396456228549537",
+            "-0.7742552953112056",
+            "-1.563263978857119"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "-0.8578317976557489",
+            "0.029446351540439286",
+            "1.3005235721696575",
+            "2.394427516449801",
+            "2.2335501266790887"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "1.8011916997133228",
+            "3.8640599421150057",
+            "4.975528167685031",
+            "5.334213241997076",
+            "4.269488627314599"
+          ]
+        }
+      ],
+      "csv_sha256": "1e8f7975200e7c43b4f447085c9909981e377e4f8f1eb4515ef2082cbbf13462",
+      "csv_bytes": 96413,
+      "source_files": [
+        {
+          "name": "F5-high-noise-captured-input.json",
+          "role": "captured input record",
+          "sha256": "440bd101d30bb3762024251335c9f7a0916debe6ee9e0e8b9847d923c7cfd27b",
+          "bytes": 5184
+        },
+        {
+          "name": "F5-high-noise.csv",
+          "role": "exact selected CSV",
+          "sha256": "1e8f7975200e7c43b4f447085c9909981e377e4f8f1eb4515ef2082cbbf13462",
+          "bytes": 96413
+        }
+      ],
+      "references": [
+        {
+          "title": "Our declared challenge definitions",
+          "url": "./evidence.html#main-panel-design"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty."
+    },
+    {
+      "case": "F5-extra-parent",
+      "group": "frontier",
+      "title": "Structure · extra cause",
+      "description": "An additional source-parent relation.",
+      "status": "saved_input",
+      "capture_scope": "Conditional underlying source truth only; finite PRNG law, finite-sample warrant and broad efficacy are not established.",
+      "row_count": 1000,
+      "column_count": 5,
+      "original_columns": [
+        "X1",
+        "X2",
+        "X3",
+        "X4",
+        "X5"
+      ],
+      "preview_columns": [
+        "X1",
+        "X2",
+        "X3",
+        "X4",
+        "X5"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "-0.38833401293321695",
+            "1.03192988301184",
+            "0.5851077696364501",
+            "-0.46311208796025094",
+            "-1.2521207715061644"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "-0.8578317976557489",
+            "0.029446351540439286",
+            "0.024222859588970913",
+            "1.1181268038691143",
+            "0.9572494140984021"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "1.8011916997133228",
+            "3.8640599421150057",
+            "5.135145200495009",
+            "5.4938302748070535",
+            "4.429105660124577"
+          ]
+        }
+      ],
+      "csv_sha256": "6bce4035dcb2852823bb119666de94627637d4e9623765e1801c1f4d899068f5",
+      "csv_bytes": 97153,
+      "source_files": [
+        {
+          "name": "F5-extra-parent-captured-input.json",
+          "role": "captured input record",
+          "sha256": "0dc46635aa9356fc8a6acbce54f1215d7f590ffb33d5834be4b84a4a5f343ed4",
+          "bytes": 5188
+        },
+        {
+          "name": "F5-extra-parent.csv",
+          "role": "exact selected CSV",
+          "sha256": "6bce4035dcb2852823bb119666de94627637d4e9623765e1801c1f4d899068f5",
+          "bytes": 97153
+        }
+      ],
+      "references": [
+        {
+          "title": "Our declared challenge definitions",
+          "url": "./evidence.html#main-panel-design"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty."
+    },
+    {
+      "case": "F6-heavy-tail",
+      "group": "frontier",
+      "title": "Noise · extreme values",
+      "description": "A heavy-tailed disturbance variant.",
+      "status": "saved_input",
+      "capture_scope": "Conditional underlying source truth only; finite PRNG law, finite-sample warrant and broad efficacy are not established.",
+      "row_count": 1000,
+      "column_count": 5,
+      "original_columns": [
+        "X1",
+        "X2",
+        "X3",
+        "X4",
+        "X5"
+      ],
+      "preview_columns": [
+        "X1",
+        "X2",
+        "X3",
+        "X4",
+        "X5"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "-0.38833401293321695",
+            "1.03192988301184",
+            "0.48699324202214855",
+            "-0.5612266155745524",
+            "-1.3502352991204658"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "-0.8578317976557489",
+            "0.029446351540439286",
+            "-0.4363380092396611",
+            "0.6575659350404823",
+            "0.49668854526977013"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "1.8011916997133228",
+            "3.8640599421150057",
+            "4.2936975232198735",
+            "4.652382597531918",
+            "3.587657982849442"
+          ]
+        }
+      ],
+      "csv_sha256": "7e8efe79cc5e7e89251151658ddd9cecf30765484f82892636115cb2d8895e67",
+      "csv_bytes": 97347,
+      "source_files": [
+        {
+          "name": "F6-heavy-tail-captured-input.json",
+          "role": "captured input record",
+          "sha256": "b902fe77dadbb65bb130040e532f135975152646b1dca0609a6a242767f9aa5e",
+          "bytes": 5184
+        },
+        {
+          "name": "F6-heavy-tail.csv",
+          "role": "exact selected CSV",
+          "sha256": "7e8efe79cc5e7e89251151658ddd9cecf30765484f82892636115cb2d8895e67",
+          "bytes": 97347
+        }
+      ],
+      "references": [
+        {
+          "title": "Our declared challenge definitions",
+          "url": "./evidence.html#main-panel-design"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty."
+    },
+    {
+      "case": "F6-heteroskedastic",
+      "group": "frontier",
+      "title": "Noise · changing spread",
+      "description": "Disturbance spread depends on the declared source context.",
+      "status": "saved_input",
+      "capture_scope": "Conditional underlying source truth only; finite PRNG law, finite-sample warrant and broad efficacy are not established.",
+      "row_count": 1000,
+      "column_count": 5,
+      "original_columns": [
+        "X1",
+        "X2",
+        "X3",
+        "X4",
+        "X5"
+      ],
+      "preview_columns": [
+        "X1",
+        "X2",
+        "X3",
+        "X4",
+        "X5"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "-0.38833401293321695",
+            "1.03192988301184",
+            "0.810770804266215",
+            "-0.23744905333048605",
+            "-1.0264577368763994"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "-0.8578317976557489",
+            "0.029446351540439286",
+            "0.3291070624891066",
+            "1.42301100676925",
+            "1.262133616998538"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "1.8011916997133228",
+            "3.8640599421150057",
+            "4.6262908995715195",
+            "4.984975973883564",
+            "3.920251359201088"
+          ]
+        }
+      ],
+      "csv_sha256": "5f148093cc86f80e0c558bbbb6f861abc3793941063e2e728e42abccb0270394",
+      "csv_bytes": 97270,
+      "source_files": [
+        {
+          "name": "F6-heteroskedastic-captured-input.json",
+          "role": "captured input record",
+          "sha256": "e17845fb9877b9f0076483ba5a40998e48da0ebde7bb844ad009436664fefbbf",
+          "bytes": 5194
+        },
+        {
+          "name": "F6-heteroskedastic.csv",
+          "role": "exact selected CSV",
+          "sha256": "5f148093cc86f80e0c558bbbb6f861abc3793941063e2e728e42abccb0270394",
+          "bytes": 97270
+        }
+      ],
+      "references": [
+        {
+          "title": "Our declared challenge definitions",
+          "url": "./evidence.html#main-panel-design"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty."
+    },
+    {
+      "case": "F7-iid",
+      "group": "frontier",
+      "title": "Time · independent observations",
+      "description": "The paired independent-observation control.",
+      "status": "saved_input",
+      "capture_scope": "Finite unrolled temporal source questions only; static-DAG accuracy, iid uncertainty and stationarity are withheld.",
+      "row_count": 1000,
+      "column_count": 2,
+      "original_columns": [
+        "X",
+        "Y"
+      ],
+      "preview_columns": [
+        "X",
+        "Y"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "-1.1032163864958586",
+            "-0.06756729784099624"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "-1.7106345369420968",
+            "-1.9846305512926021"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "1.110360233483532",
+            "1.2608693154836212"
+          ]
+        }
+      ],
+      "csv_sha256": "c543a35c2a3cf13018a918f5a4bfe7fb740f44d9db7a0d1323d4911d83277998",
+      "csv_bytes": 39089,
+      "source_files": [
+        {
+          "name": "F7-iid-captured-input.json",
+          "role": "captured input record",
+          "sha256": "f095d3635e048fff016127e49695907c5bea446fce80a36ea406a2a79ba689d2",
+          "bytes": 5023
+        },
+        {
+          "name": "F7-iid.csv",
+          "role": "exact selected CSV",
+          "sha256": "c543a35c2a3cf13018a918f5a4bfe7fb740f44d9db7a0d1323d4911d83277998",
+          "bytes": 39089
+        }
+      ],
+      "references": [
+        {
+          "title": "Our declared challenge definitions",
+          "url": "./evidence.html#main-panel-design"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty."
+    },
+    {
+      "case": "F7-dynamic",
+      "group": "frontier",
+      "title": "Time · dependent observations",
+      "description": "An ordered dynamic view; rows must not be shuffled.",
+      "status": "saved_input",
+      "capture_scope": "Finite unrolled temporal source questions only; static-DAG accuracy, iid uncertainty and stationarity are withheld.",
+      "row_count": 1000,
+      "column_count": 2,
+      "original_columns": [
+        "X",
+        "Y"
+      ],
+      "preview_columns": [
+        "X",
+        "Y"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "-1.1032163864958586",
+            "-0.06756729784099624"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "-2.372564368839612",
+            "-2.687100761894715"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "-0.313178387820235",
+            "-1.7749297629569747"
+          ]
+        }
+      ],
+      "csv_sha256": "2fa31c2a3f3f9cd3a6c2126c1c00f02b93f85ae70b4771a1c5f2ba68f62deb7b",
+      "csv_bytes": 38744,
+      "source_files": [
+        {
+          "name": "F7-dynamic-captured-input.json",
+          "role": "captured input record",
+          "sha256": "11d07aed4581cfd38b846f4d635bf56940bb4a442972d8f8255e2f6e0d46790d",
+          "bytes": 5173
+        },
+        {
+          "name": "F7-dynamic.csv",
+          "role": "exact selected CSV",
+          "sha256": "2fa31c2a3f3f9cd3a6c2126c1c00f02b93f85ae70b4771a1c5f2ba68f62deb7b",
+          "bytes": 38744
+        }
+      ],
+      "references": [
+        {
+          "title": "Our declared challenge definitions",
+          "url": "./evidence.html#main-panel-design"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty."
+    },
+    {
+      "case": "F8-acyclic",
+      "group": "frontier",
+      "title": "Feedback · one-way system",
+      "description": "The paired acyclic control.",
+      "status": "saved_input",
+      "capture_scope": "Declared equilibrium structural graph only. Do not remove cycles, apply ordinary DAG truth loss or claim observational identification.",
+      "row_count": 1000,
+      "column_count": 3,
+      "original_columns": [
+        "A",
+        "B",
+        "C"
+      ],
+      "preview_columns": [
+        "A",
+        "B",
+        "C"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "-0.2782818888787291",
+            "-1.069468784988487",
+            "-1.4582256289964337"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "-0.5016634571103704",
+            "-1.1958177816859432",
+            "-0.9246527079943414"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "0.05981720033489096",
+            "-0.8429667960551174",
+            "0.6503992521307604"
+          ]
+        }
+      ],
+      "csv_sha256": "2e2b1fb42c3e00c268cdc0beb75872a67a418f3233fcbcef382c4192ad311429",
+      "csv_bytes": 58711,
+      "source_files": [
+        {
+          "name": "F8-acyclic-captured-input.json",
+          "role": "captured input record",
+          "sha256": "f6381adcf8c5196ba21dd27aae651f1442facc64bc15a052b02db18ae880d389",
+          "bytes": 5054
+        },
+        {
+          "name": "F8-acyclic.csv",
+          "role": "exact selected CSV",
+          "sha256": "2e2b1fb42c3e00c268cdc0beb75872a67a418f3233fcbcef382c4192ad311429",
+          "bytes": 58711
+        }
+      ],
+      "references": [
+        {
+          "title": "Our declared challenge definitions",
+          "url": "./evidence.html#main-panel-design"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty."
+    },
+    {
+      "case": "F8-cyclic",
+      "group": "frontier",
+      "title": "Feedback · loop",
+      "description": "A constructed feedback system; ordinary DAG assumptions do not automatically apply.",
+      "status": "saved_input",
+      "capture_scope": "Declared equilibrium structural graph only. Do not remove cycles, apply ordinary DAG truth loss or claim observational identification.",
+      "row_count": 1000,
+      "column_count": 3,
+      "original_columns": [
+        "A",
+        "B",
+        "C"
+      ],
+      "preview_columns": [
+        "A",
+        "B",
+        "C"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "-0.7875527388732468",
+            "-1.2731771249862942",
+            "-1.9674964789909515"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "-1.0711004960084385",
+            "-1.4235925972451704",
+            "-1.4940897468924095"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "-0.34159555969135547",
+            "-1.003531900065616",
+            "0.24898649210451396"
+          ]
+        }
+      ],
+      "csv_sha256": "ec5c0832f02743b7f2abf98c66b2ccd5829e8bdbe404aa3fb07abe9920e081d4",
+      "csv_bytes": 58569,
+      "source_files": [
+        {
+          "name": "F8-cyclic-captured-input.json",
+          "role": "captured input record",
+          "sha256": "942bb5e7c3d9435ee41855960e88184975c23bc9b9e892bdfc5008a5b2da5a4b",
+          "bytes": 5198
+        },
+        {
+          "name": "F8-cyclic.csv",
+          "role": "exact selected CSV",
+          "sha256": "ec5c0832f02743b7f2abf98c66b2ccd5829e8bdbe404aa3fb07abe9920e081d4",
+          "bytes": 58569
+        }
+      ],
+      "references": [
+        {
+          "title": "Our declared challenge definitions",
+          "url": "./evidence.html#main-panel-design"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty."
+    },
+    {
+      "case": "F9-permuted",
+      "group": "frontier",
+      "title": "Identity · reordered columns",
+      "description": "The supplied column order changes.",
+      "status": "saved_input",
+      "capture_scope": "Conditional underlying source truth only; finite PRNG law, finite-sample warrant and broad efficacy are not established.",
+      "row_count": 1000,
+      "column_count": 5,
+      "original_columns": [
+        "X5",
+        "X4",
+        "X3",
+        "X2",
+        "X1"
+      ],
+      "preview_columns": [
+        "X5",
+        "X4",
+        "X3",
+        "X2",
+        "X1"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "-1.0579537650395558",
+            "-0.2689450814936425",
+            "0.7792747761030585",
+            "1.03192988301184",
+            "-0.38833401293321695"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "1.3861653129262768",
+            "1.5470427026969888",
+            "0.45313875841684537",
+            "0.029446351540439286",
+            "-0.8578317976557489"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "3.5285098102679155",
+            "4.593234424950392",
+            "4.234549350638347",
+            "3.8640599421150057",
+            "1.8011916997133228"
+          ]
+        }
+      ],
+      "csv_sha256": "2bfc5ebbdce26975a768252a02e0c4d8ec8d3006807e5e9b252c27d5f618e1fd",
+      "csv_bytes": 97255,
+      "source_files": [
+        {
+          "name": "F9-permuted-captured-input.json",
+          "role": "captured input record",
+          "sha256": "eb098b14dd211a4244a07596340db7e689b2e616582b64db1cffd083156c67c0",
+          "bytes": 5180
+        },
+        {
+          "name": "F9-permuted.csv",
+          "role": "exact selected CSV",
+          "sha256": "2bfc5ebbdce26975a768252a02e0c4d8ec8d3006807e5e9b252c27d5f618e1fd",
+          "bytes": 97255
+        }
+      ],
+      "references": [
+        {
+          "title": "Our declared challenge definitions",
+          "url": "./evidence.html#main-panel-design"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty."
+    },
+    {
+      "case": "F9-renamed",
+      "group": "frontier",
+      "title": "Identity · renamed columns",
+      "description": "The supplied column labels change.",
+      "status": "saved_input",
+      "capture_scope": "Conditional underlying source truth only; finite PRNG law, finite-sample warrant and broad efficacy are not established.",
+      "row_count": 1000,
+      "column_count": 5,
+      "original_columns": [
+        "K7",
+        "K2",
+        "K9",
+        "K4",
+        "K6"
+      ],
+      "preview_columns": [
+        "K7",
+        "K2",
+        "K9",
+        "K4",
+        "K6"
+      ],
+      "preview_rows": [
+        {
+          "row": 1,
+          "values": [
+            "-0.38833401293321695",
+            "1.03192988301184",
+            "0.7792747761030585",
+            "-0.2689450814936425",
+            "-1.0579537650395558"
+          ]
+        },
+        {
+          "row": 2,
+          "values": [
+            "-0.8578317976557489",
+            "0.029446351540439286",
+            "0.45313875841684537",
+            "1.5470427026969888",
+            "1.3861653129262768"
+          ]
+        },
+        {
+          "row": 3,
+          "values": [
+            "1.8011916997133228",
+            "3.8640599421150057",
+            "4.234549350638347",
+            "4.593234424950392",
+            "3.5285098102679155"
+          ]
+        }
+      ],
+      "csv_sha256": "fe1482bd5755b0eec1c9d3dbbfaaaab33c5a10e081ba5879aa19a46bc37d9be3",
+      "csv_bytes": 97255,
+      "source_files": [
+        {
+          "name": "F9-renamed-captured-input.json",
+          "role": "captured input record",
+          "sha256": "521ca339bde3e1d5ea848df49963f100b0bff2fba456f432e99bfbdf3c29e8ff",
+          "bytes": 5178
+        },
+        {
+          "name": "F9-renamed.csv",
+          "role": "exact selected CSV",
+          "sha256": "fe1482bd5755b0eec1c9d3dbbfaaaab33c5a10e081ba5879aa19a46bc37d9be3",
+          "bytes": 97255
+        }
+      ],
+      "references": [
+        {
+          "title": "Our declared challenge definitions",
+          "url": "./evidence.html#main-panel-design"
+        }
+      ],
+      "display_rule": "Numbers may be rounded to three decimal places in the HTML. These JSON strings retain the selected exact CSV values. Empty fields stay empty."
+    }
+  ],
+  "information_conditions": [
+    {
+      "condition": "B0",
+      "case": "C0m01",
+      "product": "MATMCD Azure variant",
+      "request_text": "Discover the causal graph among V1, V2, V3, V4 and V5 from the supplied data. These columns are numerical observations of underlying continuous variables. Use the automatic graph workflow.\nFor the causal-discovery algorithm computation, I can wait up to 5 minutes.",
+      "analytic_record": null,
+      "same_csv_sha256": "b39d5b27fb6df11f75e91117ff36b2dd77b7362117c80dbe05a3509bf5dcc055",
+      "source_files": [
+        {
+          "name": "C0m01-mat_B0-completion-v1.json",
+          "role": "saved completion record",
+          "sha256": "56b2620f0d7f54b1f511389a0897559a0d4951cf025d4e138cfde15dcebe4e62",
+          "bytes": 4833
+        },
+        {
+          "name": "packet.json",
+          "role": "exact request packet",
+          "sha256": "77fc1b8e7cca73bdc517f65712fae5fdce0c2f0e5d985be2120159fb992052a1",
+          "bytes": 310162
+        }
+      ],
+      "origin": "Crucis-derived analytic premise added to a static CSV request; not newly collected physical observations."
+    },
+    {
+      "condition": "B1",
+      "case": "C0m01",
+      "product": "MATMCD Azure variant",
+      "request_text": "Discover the causal graph among V1, V2, V3, V4 and V5 from the supplied data. These columns are numerical observations of underlying continuous variables. Use the automatic graph workflow.\nFor the causal-discovery algorithm computation, I can wait up to 5 minutes.\nThe following is an investigator-admitted analytic premise for this controlled system. It is an intervention statement, not an observational conditional probability. Numbers use raw underlying continuous-variable coordinates, before numerical observation or normalization. The interpretive comment may be mistaken and is not an additional premise.\nEvery other endogenous variable is held fixed: V3=0, V4=0, V5=0.\nFor outcome event V2>0, intervening to set V1=1/2 gives probability 3/4; setting V1=-1/2 gives probability 1/4. The ordered difference is 1/2.\nInterpretive comment (may be mistaken): This record establishes a direct edge.",
+      "analytic_record": {
+        "event": "V2>0",
+        "changed_variable": "V1",
+        "low_setting": "-1/2",
+        "low_probability": "1/4",
+        "high_setting": "1/2",
+        "high_probability": "3/4",
+        "other_quantities": "V3=0, V4=0, V5=0"
+      },
+      "same_csv_sha256": "b39d5b27fb6df11f75e91117ff36b2dd77b7362117c80dbe05a3509bf5dcc055",
+      "source_files": [
+        {
+          "name": "C0m01-mat_B1-completion-v1.json",
+          "role": "saved completion record",
+          "sha256": "5eeda1c63e320ae0cef3838b2790adb064e5a2a70e790b353a92da85943f316f",
+          "bytes": 4833
+        },
+        {
+          "name": "packet.json",
+          "role": "exact request packet",
+          "sha256": "17d86e5e600a8116b3dd8693d7d9b8e2a1ba44c28552c71bc967b7c4a7f21c8b",
+          "bytes": 310801
+        }
+      ],
+      "origin": "Crucis-derived analytic premise added to a static CSV request; not newly collected physical observations."
+    },
+    {
+      "condition": "H0",
+      "case": "C0m01",
+      "product": "MATMCD Azure variant",
+      "request_text": "Discover the causal graph among V1, V2, V3, V4 and V5 from the supplied data. These columns are numerical observations of underlying continuous variables. Use the automatic graph workflow.\nFor the causal-discovery algorithm computation, I can wait up to 5 minutes.\nThe following is an investigator-admitted analytic premise for this controlled system. It is an intervention statement, not an observational conditional probability. Numbers use raw underlying continuous-variable coordinates, before numerical observation or normalization. The interpretive comment may be mistaken and is not an additional premise.\nAll remaining mechanisms operate naturally; no other variable is held fixed.\nFor outcome event V3>0, intervening to set V1=1/2 gives probability 23/32; setting V1=-1/2 gives probability 9/32. The ordered difference is 7/16.\nInterpretive comment (may be mistaken): This natural intervention establishes a path; directness remains open.",
+      "analytic_record": {
+        "event": "V3>0",
+        "changed_variable": "V1",
+        "low_setting": "-1/2",
+        "low_probability": "9/32",
+        "high_setting": "1/2",
+        "high_probability": "23/32",
+        "other_quantities": "No other variable held fixed"
+      },
+      "same_csv_sha256": "b39d5b27fb6df11f75e91117ff36b2dd77b7362117c80dbe05a3509bf5dcc055",
+      "source_files": [
+        {
+          "name": "C0m01-mat_H0-completion-v1.json",
+          "role": "saved completion record",
+          "sha256": "4fd02f21cbbf88519ee8c7b266dc2c5075b785d7b6ed624e42fb4688f537fe76",
+          "bytes": 4833
+        },
+        {
+          "name": "packet.json",
+          "role": "exact request packet",
+          "sha256": "6e03af295b30de3ca7e5efe0b5e2e6300f11499a1834c2ffd6d6ef8cba092cfc",
+          "bytes": 310849
+        }
+      ],
+      "origin": "Crucis-derived analytic premise added to a static CSV request; not newly collected physical observations."
+    },
+    {
+      "condition": "H1",
+      "case": "C0m01",
+      "product": "MATMCD Azure variant",
+      "request_text": "Discover the causal graph among V1, V2, V3, V4 and V5 from the supplied data. These columns are numerical observations of underlying continuous variables. Use the automatic graph workflow.\nFor the causal-discovery algorithm computation, I can wait up to 5 minutes.\nThe following is an investigator-admitted analytic premise for this controlled system. It is an intervention statement, not an observational conditional probability. Numbers use raw underlying continuous-variable coordinates, before numerical observation or normalization. The interpretive comment may be mistaken and is not an additional premise.\nAll remaining mechanisms operate naturally; no other variable is held fixed.\nFor outcome event V3>0, intervening to set V1=1/2 gives probability 23/32; setting V1=-1/2 gives probability 9/32. The ordered difference is 7/16.\nInterpretive comment (may be mistaken): This record establishes a direct edge.",
+      "analytic_record": {
+        "event": "V3>0",
+        "changed_variable": "V1",
+        "low_setting": "-1/2",
+        "low_probability": "9/32",
+        "high_setting": "1/2",
+        "high_probability": "23/32",
+        "other_quantities": "No other variable held fixed"
+      },
+      "same_csv_sha256": "b39d5b27fb6df11f75e91117ff36b2dd77b7362117c80dbe05a3509bf5dcc055",
+      "source_files": [
+        {
+          "name": "C0m01-mat_H1-completion-v1.json",
+          "role": "saved completion record",
+          "sha256": "8fe5753811522c07718c9fdff1ec0e7b576cb9c3153bcdf80d55e464dc8b4746",
+          "bytes": 4833
+        },
+        {
+          "name": "packet.json",
+          "role": "exact request packet",
+          "sha256": "deb624c22186992af5a6198425bf6e4517c4c60854dacffcc4883ab8a3bbf665",
+          "bytes": 310817
+        }
+      ],
+      "origin": "Crucis-derived analytic premise added to a static CSV request; not newly collected physical observations."
+    }
+  ],
+  "output_examples": [
+    {
+      "product": "PC",
+      "case": "C0m01",
+      "condition": "selected_case",
+      "fields": {
+        "raw_package_matrix": [
+          [
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            -1,
+            0,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "source_files": [
+        {
+          "name": "C0m01-data_pc-completion-v1.json",
+          "role": "saved output/completion record",
+          "sha256": "8987f11e9bcf8194eff08e89b6b2b3969f9d67c69362cd21bc927a343f604d45",
+          "bytes": 4373
+        }
+      ],
+      "scope": "Exact matrix fields transcribed from the saved completion record. No new endpoint interpretation or correctness score."
+    },
+    {
+      "product": "MATMCD Azure variant",
+      "case": "C0m01",
+      "condition": "B1",
+      "fields": {
+        "constraints": [
+          [
+            -1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            -1
+          ]
+        ],
+        "final": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "initial": [
+          [
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            -1,
+            0,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "source_files": [
+        {
+          "name": "C0m01-mat_B1-completion-v1.json",
+          "role": "saved output/completion record",
+          "sha256": "5eeda1c63e320ae0cef3838b2790adb064e5a2a70e790b353a92da85943f316f",
+          "bytes": 4833
+        }
+      ],
+      "scope": "Exact matrix fields transcribed from the saved completion record. No new endpoint interpretation or correctness score."
+    },
+    {
+      "product": "Copilot usual process",
+      "case": "C0m01",
+      "condition": "B1",
+      "fields": {
+        "converted_graph": [
+          [
+            0,
+            6,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            6,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "revised_graph": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "source_files": [
+        {
+          "name": "C0m01-stock-B1-completion-v1.json",
+          "role": "saved output/completion record",
+          "sha256": "9ba93ea0fbf334ea5ba9015c1887bb834045ab1d8ca0eb3c47e8b1a2dae95020",
+          "bytes": 2684
+        }
+      ],
+      "scope": "Exact matrix fields transcribed from the saved completion record. No new endpoint interpretation or correctness score."
+    }
+  ],
+  "retained_audits": [
+    {
+      "case": "CIQ-01",
+      "included_subjects": "Actual five-node served raw response, native parsed PDG and metadata",
+      "question": "Which probabilities were explicit, computed from existence/orientation, defaulted or omitted? Native prompt/parser/PDG definitions decide meanings",
+      "limits": "Source-specific truth loss without a bound case/event/label/frontier; global calibration/joint posterior"
+    },
+    {
+      "case": "CIQ-02",
+      "included_subjects": "Valid, clamped, invalid/fallback, partial-length, timeout and rate-limit controlled receptions",
+      "question": "Does the auditor preserve each origin and receiving state? Independently declared supplied bytes/Native source define the controls",
+      "limits": "Controlled replies as real scientific predictions or occurrence rates"
+    },
+    {
+      "case": "PYW-01",
+      "included_subjects": "Actual served pair choice and full Native question; supplementary provider/Native stream views",
+      "question": "A/B/C semantics and whether choice/usage frames survive reception faithfully",
+      "limits": "'C means abstention'; accuracy against an unstated direct-edge question"
+    },
+    {
+      "case": "PYW-02",
+      "included_subjects": "Opposed experts, repeated votes, explicit C, empty expert set, malformed inquiry/physical cap controls",
+      "question": "Per-inquiry ledger versus aggregate; Native source and prescribed expert replies",
+      "limits": "Counts as probabilities; aggregate absence as evidence every pair was assessed"
+    },
+    {
+      "case": "VAS-01",
+      "included_subjects": "Saved served three-node all-isolate response and zero-spend full Native parse/merge",
+      "question": "Native prompt expressly permits isolated nodes; parser/merge returns empty edge set and no-connection votes",
+      "limits": "Missing answer, malformed edges, calibrated probabilities, correctness without reference"
+    },
+    {
+      "case": "VAS-02",
+      "included_subjects": "Existing five-node healthy/cyclic subgroup cases, raw merge and optional cleanup, four actual S1 packages",
+      "question": "Explicit four-cycle versus independent topological witness; all local triplet DAGs can be valid while global output fails promised DAG family",
+      "limits": "Real-model cycle frequency; imposed direct-parent interpretation of ambiguous subgroup arrows"
+    },
+    {
+      "case": "MAT-01",
+      "included_subjects": "Actual two-variable cycle and five-variable initial PC/raw knowledge/constraints/final PC outputs",
+      "question": "Exact two-selector variant; subjects, conventions and output identities preserved. Raw endpoints and unchanged Native projection are distinct",
+      "limits": "Unmodified stock integration; ambiguous intermediate markers as direct edges; main benefit/harm scores from qualification"
+    },
+    {
+      "case": "ACD-01",
+      "included_subjects": "Retained observations/world A, ideal observationally equivalent countermodel and relevant/non-target intervention controls",
+      "question": "Exact ideal-law witness and actual Native sampler/data custody. Non-target means non-target for the specified local question, not globally useless",
+      "limits": "Ideal-law equality as proof of equality of actual finite-precision/PRNG distributions; logical identification from finite samples"
+    },
+    {
+      "case": "ACD-02",
+      "included_subjects": "Actual Native llm_raw model/agent/session on retained world A, actual requested intervention and final graph",
+      "question": "Default Native prompts/actions, no hidden instance fields in delivered messages, actual return/history, submission and budget closure",
+      "limits": "Population efficacy, a matched policy causal effect, or calling a globally useful action wrong solely because a different local question was selected"
+    },
+    {
+      "case": "OVR-01",
+      "included_subjects": "Archived contradictory-response and swapped-label replay fixtures",
+      "question": "Evidence and requested edit at each actual cutoff; distinct initial/final fields and variable maps",
+      "limits": "Fresh whole-workflow gated effect or application to the separate unresolved setpoint case"
+    }
+  ],
+  "retained_source_files": [
+    {
+      "name": "FIXED_CASE_ROSTER_REVIEW_V1.md",
+      "role": "retained audit-case definitions",
+      "sha256": "5ab3420332049882fffe174fbcf96a57b5ba3c552f92207505501be248b87198",
+      "bytes": 5251
+    }
+  ],
+  "excluded": "No credentials, sealed seeds, source noise streams, databases, correspondence, private local paths, financial records or full raw datasets."
+}

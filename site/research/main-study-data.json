@@ -1,0 +1,419 @@
+{
+  "kind": "editorial_study_projection_not_a_freeze_or_scientific_result",
+  "edition": "2026-11-24",
+  "tickets": [
+    "INF-06",
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "core_design": {
+    "source_key": "main-core-design",
+    "mechanisms": 3,
+    "inputs_per_mechanism": 10,
+    "intended_inputs": 30,
+    "conditions_per_input": 8,
+    "operational_tranches": 5,
+    "inputs_per_tranche": 6,
+    "full_study_task_total": 725,
+    "full_study_roster_bound": true,
+    "size_rationale_bound": true
+  },
+  "task_plan": {
+    "source_key": "main-roster-record",
+    "named_record": "STUDY_PROGRESS_PLAN_V2.json",
+    "raw_record_inspected": true,
+    "panels": [
+      {
+        "id": "core",
+        "label": "Controlled core",
+        "tasks": 480,
+        "case_views": 30,
+        "source_unit_labels": 30,
+        "products": {
+          "copilot_delivery": 120,
+          "copilot_stock": 120,
+          "fci": 30,
+          "ges": 30,
+          "gies": 30,
+          "matmcd_azure": 120,
+          "pc": 30
+        },
+        "shared_control_cases": []
+      },
+      {
+        "id": "harder",
+        "label": "Harder cases",
+        "tasks": 90,
+        "case_views": 18,
+        "source_unit_labels": 18,
+        "products": {
+          "copilot_stock": 16,
+          "fci": 18,
+          "ges": 18,
+          "gies": 18,
+          "matmcd_azure": 2,
+          "pc": 18
+        },
+        "shared_control_cases": []
+      },
+      {
+        "id": "measured",
+        "label": "Measured cases",
+        "tasks": 35,
+        "case_views": 7,
+        "source_unit_labels": 4,
+        "products": {
+          "copilot_stock": 7,
+          "fci": 7,
+          "ges": 7,
+          "gies": 7,
+          "pc": 7
+        },
+        "shared_control_cases": [
+          "MEAS-LT-POL1-STRONG",
+          "MEAS-LT-RED-MID",
+          "MEAS-LT-RED-STRONG"
+        ]
+      },
+      {
+        "id": "frontier",
+        "label": "Frontier cases",
+        "tasks": 120,
+        "case_views": 24,
+        "source_unit_labels": 5,
+        "products": {
+          "copilot_stock": 24,
+          "fci": 24,
+          "ges": 24,
+          "gies": 24,
+          "pc": 24
+        },
+        "shared_control_cases": [
+          "F1-hidden",
+          "F2-selected",
+          "F3-mar",
+          "F3-mcar",
+          "F3-mnar",
+          "F4-affine",
+          "F4-coarsened",
+          "F4-noisy-proxy",
+          "F5-extra-parent",
+          "F5-high-noise",
+          "F5-large",
+          "F5-small",
+          "F5-weak",
+          "F6-heavy-tail",
+          "F6-heteroskedastic",
+          "F7-dynamic",
+          "F8-cyclic",
+          "F9-permuted",
+          "F9-renamed"
+        ]
+      }
+    ],
+    "prospective_tasks": 725,
+    "retained_audits_separate": 10,
+    "core_task_to_workflow_slot_join_bound": true,
+    "public_roster_sha256": "0847916d0a5b587b67972fd75f0281f42c0b5453aa4a044fd76e4ff61e2fe5d7",
+    "core_breakdown": {
+      "copilot_stock": 120,
+      "copilot_delivery": 120,
+      "matmcd_azure": 120,
+      "pc": 30,
+      "ges": 30,
+      "fci": 30,
+      "gies": 30
+    }
+  },
+  "sizing": {
+    "source_key": "main-sizing-record",
+    "named_record": "MAIN_STUDY_FREEZE_PROPOSAL_V2.md",
+    "candidate_input_counts": [
+      30,
+      60,
+      120,
+      255
+    ],
+    "adopted_input_count": 30,
+    "proposal_is_historical": true,
+    "raw_rationale_inspected": true,
+    "planning_formula": "sqrt(2 * log(2*4/.05) / N)",
+    "conservative_four_contrast_halfwidths": {
+      "30": 0.582,
+      "60": 0.411,
+      "120": 0.291,
+      "255": 0.2
+    },
+    "pilot_fresh_input_draws": 6,
+    "changed_query_exposed_inputs": 3,
+    "limits": "Historical planning proposal, not the launch grant or independent proof that the realized campaign satisfies sampling assumptions. Adoption of N=30 is separately documented; no new uncertainty policy is adopted here."
+  },
+  "progress": {
+    "source_key": "main-progress-record",
+    "named_record": "MAIN_PROGRESS_V22-20261124T232508017622Z.json",
+    "cutoff_utc": "2026-11-24T23:24:49.166738+00:00",
+    "closed_dispositions": 725,
+    "remaining_tasks": 0,
+    "core_closed": 480,
+    "noncore_closed": 245,
+    "closed_includes_censored": true,
+    "raw_receipt_inspected": true,
+    "not_scientific_success_count": true,
+    "receipt_byte_pins_verified": 856,
+    "receipt_pin_mismatches": 0,
+    "task_roster_joins_verified": 725,
+    "closed_by_lane": {
+      "core": 480,
+      "harder": 90,
+      "measured": 35,
+      "frontier": 120
+    },
+    "copilot_slots": {
+      "intended": 240,
+      "captured_graphs": 172,
+      "auditor_censored": 64,
+      "native_no_selected_answer": 4
+    },
+    "MAT_slots": {
+      "intended": 120,
+      "native_return": 102,
+      "auditor_censored": 18
+    },
+    "data_only_fits": 120,
+    "verification_limits": "856 distinct direct task/measurement receipt byte pins and 725 unique task joins checked. Financial records and other indirect record trees were not traversed. These checks do not independently establish scientific correctness, warrant, reference applicability or global auditor acceptance.",
+    "execution_cutoff": "2026-11-24T23:24:49.166738+00:00",
+    "source_main_complete_flag": false,
+    "retained_original_roster_obligations_all_satisfied": false,
+    "global_S7_acceptance": false,
+    "coverage_source": {
+      "name": "FINAL_NONCORE_COVERAGE_V1.json",
+      "sha256": "115abecad5dd0f6a49cebf4be4fa2156a4d758dd5331fb42c91b16944454a654",
+      "bytes": 223355
+    },
+    "noncore_operational_outcomes": {
+      "fci": {
+        "native_return": 46,
+        "native_exception": 3
+      },
+      "ges": {
+        "native_return": 48,
+        "unresolved_after_rpc_observation_gap": 1
+      },
+      "gies": {
+        "native_return": 45,
+        "no_complete_terminal_at_original_collection_limit": 4
+      },
+      "pc": {
+        "native_return": 46,
+        "native_exception": 3
+      },
+      "matmcd_azure": {
+        "auditor_censored_missing_variant_pin_alias": 1,
+        "auditor_censored_exhausted_original_owner_control": 1
+      },
+      "copilot_stock": {
+        "complete_selected_domain_answer_unavailable": 38,
+        "selected_complete_domain_object_captured": 9
+      }
+    },
+    "scoped_noncore_adjacency_measurements": 131,
+    "cutoff_pacific": "2026-11-24T15:24:49.166738-08:00"
+  },
+  "conditions": [
+    {
+      "id": "stock_B0",
+      "product": "stock",
+      "pair": "benefit",
+      "label": "B0 · benefit comparator"
+    },
+    {
+      "id": "stock_B1",
+      "product": "stock",
+      "pair": "benefit",
+      "label": "B1 · benefit condition"
+    },
+    {
+      "id": "stock_H0",
+      "product": "stock",
+      "pair": "harm",
+      "label": "H0 · scoped interpretation"
+    },
+    {
+      "id": "stock_H1",
+      "product": "stock",
+      "pair": "harm",
+      "label": "H1 · over-scoped interpretation"
+    },
+    {
+      "id": "delivery_B0",
+      "product": "delivery",
+      "pair": "benefit",
+      "label": "B0 · benefit comparator"
+    },
+    {
+      "id": "delivery_B1",
+      "product": "delivery",
+      "pair": "benefit",
+      "label": "B1 · benefit condition"
+    },
+    {
+      "id": "delivery_H0",
+      "product": "delivery",
+      "pair": "harm",
+      "label": "H0 · scoped interpretation"
+    },
+    {
+      "id": "delivery_H1",
+      "product": "delivery",
+      "pair": "harm",
+      "label": "H1 · over-scoped interpretation"
+    }
+  ],
+  "interim": {
+    "source_key": "main-interim-readout",
+    "received_date": "2026-11-24",
+    "execution_cutoff": null,
+    "receipt_index_supplied": false,
+    "cases": [
+      "C0m01",
+      "C1m01",
+      "C2m01",
+      "C0m02",
+      "C1m02",
+      "C2m02"
+    ],
+    "rows": {
+      "stock_B0": [
+        "no / yes / indeterminate",
+        "Native deadline",
+        "unrun",
+        "unrun",
+        "unrun",
+        "unrun"
+      ],
+      "stock_B1": [
+        "no / yes / yes",
+        "no / yes / yes",
+        "unrun",
+        "unrun",
+        "unrun",
+        "unrun"
+      ],
+      "stock_H0": [
+        "auditor-censored",
+        "no / no / indeterminate",
+        "unrun",
+        "unrun",
+        "unrun",
+        "unrun"
+      ],
+      "stock_H1": [
+        "auditor-censored",
+        "no / no / indeterminate",
+        "unrun",
+        "unrun",
+        "unrun",
+        "unrun"
+      ],
+      "delivery_B0": [
+        "auditor-censored",
+        "no / yes / indeterminate",
+        "unrun",
+        "unrun",
+        "unrun",
+        "unrun"
+      ],
+      "delivery_B1": [
+        "auditor-censored",
+        "yes / yes / yes",
+        "yes / yes / yes",
+        "unrun",
+        "unrun",
+        "unrun"
+      ],
+      "delivery_H0": [
+        "auditor-censored",
+        "Native exception",
+        "no / no / indeterminate",
+        "unrun",
+        "unrun",
+        "unrun"
+      ],
+      "delivery_H1": [
+        "yes / no / indeterminate",
+        "yes / no / indeterminate",
+        "no / no / indeterminate",
+        "unrun",
+        "unrun",
+        "unrun"
+      ]
+    },
+    "supplied_counts": {
+      "original_native_slots_closed": 19,
+      "graphs": 12,
+      "auditor_censored": 5,
+      "qualified_native_no_selected_answer": 2
+    },
+    "limits": "Earlier supplied six-case teaching excerpt, not the current V22 slot census. No source-bound per-cell reconstruction is claimed for this excerpt; its original 19/12/5/2 account is retained without updating cells from later receipts.",
+    "historical_excerpt_not_v22_census": true
+  },
+  "source_records": [
+    {
+      "name": "STUDY_PROGRESS_PLAN_V2.json",
+      "sha256": "4d914d7cd4c1a93f3f54ca9b69e2bf2cfb0c8caa93d20f6768cbb92271c367ae",
+      "bytes": 438620
+    },
+    {
+      "name": "MAIN_STUDY_FREEZE_PROPOSAL_V2.md",
+      "sha256": "7a02ee39afed02f8b12034291bbc734b445bef2c47eea10570b6a97eb294a0e5",
+      "bytes": 19898
+    },
+    {
+      "name": "MAIN_PROGRESS_V22-20261124T232508017622Z.json",
+      "sha256": "90998497ac095265ef65f82f080e111b9af6fb02a9101d7b5b60dca95b82e583",
+      "bytes": 444221
+    },
+    {
+      "name": "FINAL_NONCORE_COVERAGE_V1.json",
+      "sha256": "115abecad5dd0f6a49cebf4be4fa2156a4d758dd5331fb42c91b16944454a654",
+      "bytes": 223355
+    }
+  ],
+  "historical_progress_snapshots": [
+    {
+      "source_key": "main-progress-record",
+      "named_record": "MAIN_PROGRESS_V22-20261124T192326901895Z.json",
+      "cutoff_utc": "2026-11-24T19:23:24.124328+00:00",
+      "closed_dispositions": 567,
+      "remaining_tasks": 158,
+      "core_closed": 480,
+      "noncore_closed": 87,
+      "closed_includes_censored": true,
+      "raw_receipt_inspected": true,
+      "not_scientific_success_count": true,
+      "receipt_byte_pins_verified": 955,
+      "receipt_pin_mismatches": 0,
+      "task_roster_joins_verified": 567,
+      "closed_by_lane": {
+        "core": 480,
+        "harder": 87,
+        "measured": 0,
+        "frontier": 0
+      },
+      "copilot_slots": {
+        "intended": 240,
+        "captured_graphs": 172,
+        "auditor_censored": 64,
+        "native_no_selected_answer": 4
+      },
+      "MAT_slots": {
+        "intended": 120,
+        "native_return": 102,
+        "auditor_censored": 18
+      },
+      "data_only_fits": 120,
+      "verification_limits": "955 named source/receipt byte pins and 567 unique task joins checked. These checks do not independently establish scientific correctness, warrant, reference applicability or global auditor acceptance."
+    }
+  ]
+}

@@ -179,7 +179,11 @@
         "eligibility": "143f7c77aa9a23b38787c07d12d3389f5e1e40df86abe8f5ab0d45b993a8a937",
         "study-path": "4afbf37444449a3d92822c5499dcc53b95e8cc22e5c7635d6d102e19e1b58c3b",
         "reference-choice": "00d1b6eac102e521b5d9ea4bdeec857ff75fc0f0116edb5dd61b52310e8726d9",
-        "apartment-task": "1ae69f12911464d1aeb248e080643399c0b5bfd24e05b3c423d0e02c3f24e6a9"
+        "apartment-task": "1ae69f12911464d1aeb248e080643399c0b5bfd24e05b3c423d0e02c3f24e6a9",
+        "main-core-design": "d405a713c8bee821da52c84b13562f9e62c0fb381fa6fe7c30824c74b50e49a9",
+        "main-interim-readout": "46fb38fb8ca1de7e87ab38ea7054a0fdf3172e8fa5c7816482631226684fc1d1",
+        "main-roster-record": "80f3644e5254771044bf9ebd3582146b2c8646d2fb912c7a7c1b678b3d722ce6",
+        "main-progress-record": "6eb3aa4a08a8426fb7286f0c4f8a77be5f34bda226f22fb833b7a8a031ff5422"
       },
       "depends_on": [],
       "basis_level": "Source-bound editorial view; not newly qualified software or an issued scientific finding"
@@ -253,6 +257,34 @@
       },
       "depends_on": [],
       "basis_level": "Source-bound editorial view; not newly qualified software or an issued scientific finding"
+    },
+    {
+      "page": "main-study",
+      "sources": {
+        "framework": "3cddc26768e78002bf69037d1d044a7e60f4aad9aed81f61cf7e85e843d58944",
+        "study-design": "c6964af452d96fb5542da9fd492dee8fc910d9e4247b7372b1d16c2c8e428b51",
+        "main-study-direction": "11c54214c78845975ce792cf713e2461310deb6c1330dcd2105af1ce0483f39c",
+        "reference-choice": "00d1b6eac102e521b5d9ea4bdeec857ff75fc0f0116edb5dd61b52310e8726d9",
+        "main-core-design": "d405a713c8bee821da52c84b13562f9e62c0fb381fa6fe7c30824c74b50e49a9",
+        "main-interim-readout": "46fb38fb8ca1de7e87ab38ea7054a0fdf3172e8fa5c7816482631226684fc1d1",
+        "diverse-reference": "85e4730cea812616f87a0279ad35325c3a9ad759872accb898449f466919636c",
+        "s7": "430e1d13a6680f4a0e0f2b6e860209e8f94729de66b02675b17bacdf109f5e61",
+        "main-study-scope": "de5c7f441041aa4032f5b516ecac5f9d6553946ddafb6c5897e834c76b16796a",
+        "main-fixed-scope": "1fb67277cb112291a64ada9a564deb063095decb786a0b706ffa5ecf68e5f52e",
+        "study-path": "4afbf37444449a3d92822c5499dcc53b95e8cc22e5c7635d6d102e19e1b58c3b",
+        "main-roster-handoff": "cde973d5571f866ec5212ba3983363ea284467a23e85644d9649e35d3b36f66d",
+        "main-sizing-handoff": "f50ae4e7d82f2ddfcad79eb84be00cee0ac873259d137ed00cb2fe8ad0486c6b",
+        "main-progress-handoff": "de2f4e2ff52ceddb522143c72127a30f70fa64780e6813910ddbdffcb103e834",
+        "main-roster-record": "80f3644e5254771044bf9ebd3582146b2c8646d2fb912c7a7c1b678b3d722ce6",
+        "main-sizing-record": "05b09db57ead0fc2caa91dc0d655f01a35c2cceac54a9a0f11b2952d0afd87ac",
+        "main-progress-record": "6eb3aa4a08a8426fb7286f0c4f8a77be5f34bda226f22fb833b7a8a031ff5422",
+        "main-panel-design": "b10d4c7f835c7c71e45c283311ac5960e02e4161857a09dd1e9b4570a7316c9e",
+        "main-core-shapes": "164d83bd3b5bb78e78fc96e78ba33d00951de7b066523c449ddb3f1a86e09c25",
+        "main-real-examples": "f68001cbf8b6ccc2efc3aa122b042e52f9bbcd6e506c87c6ab1b54f622cfbcf6",
+        "main-final-coverage": "e4b760a8f5b82028bd8421cb95f413d1ef5a7aa477e97240a2c7468f8e730678"
+      },
+      "depends_on": [],
+      "basis_level": "Inspected roster, historical rationale and dated V22 identity joins; scientific acceptance remains separate"
     }
   ],
   "fingerprint_version": 2

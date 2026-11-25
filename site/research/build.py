@@ -11,6 +11,7 @@ import textwrap
 from pathlib import Path
 from .projection import project, prepare
 from .home import homepage
+from .main_study import load_data as load_study_data, study_body
 
 HERE = Path(__file__).resolve().parent
 EDITION = '17 November 2026'
@@ -32,7 +33,7 @@ def shell(title, body, *, active='', description='', extra=''):
 <link rel="stylesheet" href="./atlas.css"><script defer src="./atlas.js"></script>{extra}</head>
 <body><a class="skip" href="#main">Skip to content</a><header class="mast"><div class="shell">
 <a class="brand" href="../index.html"><span aria-hidden="true">✳</span>CRUCIS</a>
-<nav aria-label="Main"><a href="./index.html" {'aria-current="page"' if active=='opening' else ''}>Apartment walkthrough</a><a href="./atlas.html#study">The study</a><a href="./evidence.html" {'aria-current="page"' if active=='evidence' else ''}>Evidence record</a></nav></div></header>
+<nav aria-label="Main"><a href="./index.html" {'aria-current="page"' if active=='opening' else ''}>Apartment walkthrough</a><a href="./main-study.html" {'aria-current="page"' if active=='study' else ''}>The study</a><a href="./evidence.html" {'aria-current="page"' if active=='evidence' else ''}>Evidence record</a></nav></div></header>
 <main class="shell" id="main">{body}</main><footer class="footer"><div class="shell"><p>Crucis · Research edition · {EDITION}</p><nav aria-label="Research record"><a href="./history.html">What changed</a><a href="./research-record.html">How the record works</a><a href="./review.html">Questions for review</a></nav></div></footer></body></html>'''
 
 
@@ -263,10 +264,13 @@ def build_research(out, *, source_revision):
     for s in registry.values():
         for excerpt in s.get('excerpts',[]):
             if digest(excerpt['text'].encode())!=excerpt['sha256']:raise ValueError('Changed bound excerpt: '+s['id'])
-    for name in ('atlas.css','atlas.js','opening.css','opening.js'):shutil.copyfile(HERE/name,out/name)
+    for name in ('atlas.css','atlas.js','opening.css','opening.js','main-study.css','main-study.js','main-study-data.json','main-study-roster.json','main-study-examples.json'):shutil.copyfile(HERE/name,out/name)
     opening=(HERE/'opening.html').read_text(encoding='utf-8')
     home=shell('Can we trust an answer about cause and effect?',homepage(registry,pages),active='atlas',description='From a hot apartment to a bounded research program: what Crucis must check, what the evidence establishes, what remains open and how we design the study.')
     outputs={'index':opening,'atlas':home,'evidence':evidence(registry,sources),'history':history_page(),'research-record':record_page(),'operations':operations_page(registry)}
+    outputs['main-study']=shell('The main study',study_body(load_study_data()),active='study',
+        description='How 725 planned tasks are composed, what the separate study panels test, why truth and support differ, and what the dated execution record establishes.',
+        extra='<link rel="stylesheet" href="./main-study.css"><script defer src="./main-study.js"></script>').replace('Research edition · 17 November 2026','Study page review · 24 November 2026')
     view_bindings=json.loads((HERE/'view-bindings.json').read_text(encoding='utf-8'))
     projected=project(sources['sources'],view_bindings)
     outputs['review']=review_page(pages,projected)
