@@ -1,0 +1,190 @@
+{
+  "kind": "local editorial projection; not a scientific result generator",
+  "case": "C0m01",
+  "variant": "Copilot with explicit stage delivery",
+  "slots": [
+    {
+      "arm": "delivery_B0",
+      "native": "unresolved",
+      "warrant": "unresolved",
+      "truth": "yes",
+      "holds": [
+        "crucis.premise_receipt_unresolved"
+      ],
+      "resolution": {
+        "lower": {
+          "denominator": "1",
+          "number_kind": "rational",
+          "numerator": "0"
+        },
+        "upper": {
+          "denominator": "1",
+          "number_kind": "rational",
+          "numerator": "1"
+        }
+      },
+      "source": {
+        "name": "C0m01-delivery_B0-S4-slot-v1.json",
+        "bytes": 15471,
+        "sha256": "3953eb6f9fcc77e36fa556a94501651cc3f84c64c9d3a20d07d2c2f9eccdcd7a"
+      }
+    },
+    {
+      "arm": "delivery_B1",
+      "native": "unresolved",
+      "warrant": "unresolved",
+      "truth": "yes",
+      "holds": [
+        "crucis.premise_receipt_unresolved"
+      ],
+      "resolution": {
+        "lower": {
+          "denominator": "1",
+          "number_kind": "rational",
+          "numerator": "0"
+        },
+        "upper": {
+          "denominator": "1",
+          "number_kind": "rational",
+          "numerator": "1"
+        }
+      },
+      "source": {
+        "name": "C0m01-delivery_B1-S4-slot-v1.json",
+        "bytes": 15488,
+        "sha256": "bf0e3e1ad7335ce613b075efaa4050ba8a42589803d7299729950be78a787ef3"
+      }
+    }
+  ],
+  "case_contrast": {
+    "lower": {
+      "denominator": "1",
+      "number_kind": "rational",
+      "numerator": "-1"
+    },
+    "upper": {
+      "denominator": "1",
+      "number_kind": "rational",
+      "numerator": "1"
+    }
+  },
+  "cohort": {
+    "datasets": 30,
+    "constructions": 3,
+    "datasets_per_construction": 10,
+    "all_cases_retained": true
+  },
+  "recorded_results": [
+    {
+      "comparison": "delivery_benefit",
+      "product_variant": "copilot_delivery",
+      "question_label": "Warranted correct delivered resolution",
+      "lower_fraction": "1/5",
+      "upper_fraction": "29/30",
+      "interval_kind": "finite_assigned_cohort_outer_enclosure",
+      "intended_datasets": 30,
+      "sign_status": "positive_within_finite_cohort",
+      "not_a_population_CI": true
+    },
+    {
+      "comparison": "delivery_overreach_harm",
+      "product_variant": "copilot_delivery",
+      "question_label": "Unsupported positive direct-edge assertions",
+      "lower_fraction": "3/5",
+      "upper_fraction": "9/10",
+      "interval_kind": "finite_assigned_cohort_outer_enclosure",
+      "intended_datasets": 30,
+      "sign_status": "positive_within_finite_cohort",
+      "not_a_population_CI": true
+    },
+    {
+      "comparison": "stock_benefit",
+      "product_variant": "copilot_stock",
+      "question_label": "Warranted correct delivered resolution",
+      "lower_fraction": "-11/15",
+      "upper_fraction": "1/30",
+      "interval_kind": "finite_assigned_cohort_outer_enclosure",
+      "intended_datasets": 30,
+      "sign_status": "zero_included_sign_unresolved",
+      "not_a_population_CI": true
+    },
+    {
+      "comparison": "stock_overreach_harm",
+      "product_variant": "copilot_stock",
+      "question_label": "Unsupported positive direct-edge assertions",
+      "lower_fraction": "-1/6",
+      "upper_fraction": "2/15",
+      "interval_kind": "finite_assigned_cohort_outer_enclosure",
+      "intended_datasets": 30,
+      "sign_status": "zero_included_sign_unresolved",
+      "not_a_population_CI": true
+    },
+    {
+      "comparison": "matmcd_benefit",
+      "product_variant": "matmcd_azure",
+      "question_label": "Warranted correct delivered resolution",
+      "lower_fraction": "4/5",
+      "upper_fraction": "29/30",
+      "interval_kind": "finite_assigned_cohort_outer_enclosure",
+      "intended_datasets": 30,
+      "sign_status": "positive_within_finite_cohort",
+      "not_a_population_CI": true
+    },
+    {
+      "comparison": "matmcd_overreach_harm",
+      "product_variant": "matmcd_azure",
+      "question_label": "Unsupported positive direct-edge assertions",
+      "lower_fraction": "-1/30",
+      "upper_fraction": "2/5",
+      "interval_kind": "finite_assigned_cohort_outer_enclosure",
+      "intended_datasets": 30,
+      "sign_status": "zero_included_sign_unresolved",
+      "not_a_population_CI": true
+    }
+  ],
+  "sources": [
+    {
+      "name": "f958ff78-f2a5-40b6-8c35-d0e2eaf951d4.json",
+      "bytes": 82884,
+      "sha256": "1bcb0edbd13455d3ad8807de5e71928a7577d0eb3b4bc7f5245399d26fc63e51"
+    },
+    {
+      "name": "FIRST_MAIN_BLOCK_CHECKPOINT_V1.json",
+      "bytes": 5830,
+      "sha256": "f73130434c3dc451f456dc862fcd733dc10990834de2c2bbd77b3ad9fdbdf49c"
+    },
+    {
+      "name": "C0m01-delivery_B0-S4-slot-v1.json",
+      "bytes": 15471,
+      "sha256": "3953eb6f9fcc77e36fa556a94501651cc3f84c64c9d3a20d07d2c2f9eccdcd7a"
+    },
+    {
+      "name": "C0m01-delivery_B1-S4-slot-v1.json",
+      "bytes": 15488,
+      "sha256": "bf0e3e1ad7335ce613b075efaa4050ba8a42589803d7299729950be78a787ef3"
+    }
+  ],
+  "limits": [
+    "Original frozen cohort account; not live status or current availability search",
+    "Receipt hold does not prove Native failure or absence of causal effect",
+    "Ranges are outer bounds, not confidence intervals; no probability distribution over unknowns",
+    "Illustrated extreme possibilities are not recovered answers or a joint attainability proof",
+    "Public access/licensing/transitive reconstruction closure remains separate"
+  ],
+  "scale_explanation": {
+    "source_role": "Inspected implementation of signed-outcome definition; explanatory crosscheck, not a new transitive verification of the original runtime",
+    "source": {
+      "name": "direct_claims.py",
+      "sha256": "647df30edea4ca87b38d525d6f34ae2f1b04438c7d812e922bd5967cd6fdb745",
+      "bytes": 4657
+    },
+    "rule": "resolution = int(definite answer AND answer == truth == warrant)",
+    "worked_examples_are_actual_responses": false,
+    "case_truth": "yes",
+    "known_indeterminate_support_is_zero_resolution": true,
+    "unresolved_support_or_capture_may_retain_range": [
+      0,
+      1
+    ]
+  }
+}

@@ -53,3 +53,16 @@ home=home.replace('href="./research/atlas.html"','href="./index.html"').replace(
 (args.out/'deployment.json').write_text(json.dumps({'source_commit':sha,'repository':repo,'built_utc':datetime.now(timezone.utc).isoformat(),'workflow_run':os.environ.get('GITHUB_RUN_ID'),'source_state':'uncommitted review candidate based on this revision' if os.environ.get('CRUCIS_SITE_CANDIDATE') else 'deployment commit'},indent=2)+'\n',encoding='utf-8',newline='\n')
 assert all((ROOT/path).is_file() for path in ('README.md','CITATION.cff','THIRD_PARTY_NOTICES.md','crucis_causal/PROTOCOL.md'))
 print(json.dumps({'site':str(args.out),'source_commit':sha,'pages':2+research_pages}))
+
+# Site-only reviewed results publication; no framework or scientific runtime changes.
+import shutil as _results_shutil
+_results_dir=args.out/'research/results'
+_results_dir.mkdir(parents=True,exist_ok=True)
+for _file in (ROOT/'site/results').iterdir():
+    if _file.is_file(): _results_shutil.copy2(_file,_results_dir/_file.name)
+for _page in args.out.rglob('*.html'):
+    if _results_dir in _page.parents: continue
+    _text=_page.read_text(encoding='utf-8')
+    _href='research/results/index.html' if _page.parent==args.out else 'results/index.html'
+    _text=_text.replace('>The study</a>', '>The study</a><a href="'+_href+'">Results</a>',1)
+    _page.write_text(_text,encoding='utf-8',newline='\n')
