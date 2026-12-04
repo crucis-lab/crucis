@@ -36,6 +36,9 @@ class Preparations(unittest.TestCase):
         with self.assertRaises(NumericObservationError):decoded(bad)
 
     def observer_fixture(self,root,body):
+        # Compile the exact canonical filename qualified by the observer.
+        # Windows temporary paths may arrive through short-name/case aliases.
+        root=Path(root).resolve()
         text='def parser(data):\n '+body+'\ndef query(data):\n return data\ndef imputation(df):\n return df\ndef statistics(global_state):\n return global_state\n'
         path=root/'controlled.py';path.write_text(text,encoding='utf-8')
         spec=importlib.util.spec_from_file_location('m2_controlled',path);module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
@@ -45,6 +48,21 @@ class Preparations(unittest.TestCase):
         def reader(role,local,result,after):return result if after else local.get('data',local.get('df',local.get('global_state')))
         obs=NumericObserver(root,targets,'b'*64,reader,lambda *args:{'captured':True},lambda k,v:seen.append((k,v)))
         return module,obs,seen
+
+    @unittest.skipUnless(sys.platform=='win32','Windows case-insensitive path alias control')
+    def test_controlled_fixture_compiles_the_qualified_windows_path(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp).resolve();alias=Path(str(root).swapcase())
+            if not alias.exists():self.skipTest('temporary filesystem is case-sensitive')
+            self.assertTrue(alias.samefile(root))
+            mod,obs,seen=self.observer_fixture(alias,'return data')
+            self.assertEqual(mod.parser.__code__.co_filename,str((root/'controlled.py').resolve()))
+            old=sys.gettrace();sys.settrace(obs.trace)
+            try:result=mod.parser('fixed alias fixture')
+            finally:sys.settrace(old)
+            self.assertEqual(result,'fixed alias fixture')
+            self.assertEqual(len(seen),1)
+            self.assertTrue(seen[0][1]['normal_return'])
 
     def test_real_trace_distinguishes_normal_none_and_exception_unwind(self):
         for body,normal in (('return data',True),('return None',True),('raise ValueError("controlled")',False)):

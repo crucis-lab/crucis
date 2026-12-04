@@ -92,13 +92,16 @@ the attempted command and partial output; they cannot appear as successful work.
 ```sh
 python -m crucis_causal --help
 python -m crucis_causal systems
+python -m pip install build "setuptools>=77" wheel
 python -B tests/run_tests.py --out ../framework-tests.json
 ```
 
 The last command runs software tests, including owned synthetic process/transport
 fixtures, and records failures and missing optional/data-dependent checks. It is
 not a new scientific campaign. Full CI also builds the sdist and wheel and checks
-the installed package away from the source checkout. A registered system or a
+the installed package away from the source checkout. The additional build tools
+are needed by those source tests, rather than by the short Q1 verification route.
+A registered system or a
 passing schema is not proof of complete native-system support.
 
 ## Final report and submission state

@@ -110,10 +110,13 @@ The four historical B5 modules remain in the research repository.
 ## Development
 
 ```sh
+python -m pip install build "setuptools>=77" wheel
 python -B tools/setup_repo.py
 python -B tests/run_tests.py --out ../crucis-test-report.json
 ```
 
+The full source suite builds an isolated wheel with `--no-isolation`, so its
+declared build backend must also be installed in the test interpreter.
 Data-dependent tests require the declared research evidence; a skip is not a
 completed reproduction. The extraction verification receipt distinguishes
 offline package tests, data-backed compatibility, and installed-wheel checks.
@@ -159,8 +162,9 @@ seeds and credentials are not bundled. Excluded-data tests report explicit skips
 CI is configured to test Python 3.10/3.12 on Linux and 3.12 on Windows, build both
 distribution formats, and inspect the installed wheel from an isolated working
 directory. It preserves test/skip receipts. Each release needs its own exact-commit CI results; older checks do not
-qualify a newer source tree. CI does not run
-paid model experiments, deploy a site or publish to a package index.
+qualify a newer source tree. After the main-branch checks pass, CI publishes the
+documentation site. It does not run paid model experiments or publish packages
+to an index.
 
 ## Auditor validation
 

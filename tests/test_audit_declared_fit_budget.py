@@ -66,7 +66,9 @@ class FitBudgetTests(unittest.TestCase):
 
     def test_bootstrap_wrapper_calls_original_and_restores_observer(self):
         with tempfile.TemporaryDirectory() as tmp:
-            root=Path(tmp); path=root/'synthetic_bootstrap.py'
+            # Match the canonical source identity required by the observer,
+            # including Windows temporary-directory short-name aliases.
+            root=Path(tmp).resolve(); path=root/'synthetic_bootstrap.py'
             raw=b'def fit(x):\n return x+1\ndef bootstrap_iteration(x):\n return fit(x)\n'
             path.write_bytes(raw); sys.path.insert(0,str(root))
             aliases={name:sys.modules.get(name) for name in ('postprocess.judge_functions','fit_budget')}
