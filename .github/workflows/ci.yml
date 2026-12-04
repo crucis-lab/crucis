@@ -9,7 +9,7 @@ jobs:
   checks:
     name: package (${{ matrix.os }}, Python ${{ matrix.python }})
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 90
+    timeout-minutes: 150
     strategy:
       fail-fast: false
       matrix:
@@ -58,9 +58,55 @@ jobs:
           path: ${{ runner.temp }}/crucis-checks/
           if-no-files-found: warn
           retention-days: 7
+  q1-reproduction:
+    name: Q1 pinned offline reproduction
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: crucis
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - name: Read exact public source pins
+        id: pins
+        run: |
+          python - <<'PY'
+          import json, os
+          d=json.load(open('crucis/provenance/q1-code-release.json'))
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              f.write('research='+d['sources']['research']['commit']+'\n')
+              f.write('companion='+d['sources']['companion']['commit']+'\n')
+          PY
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: uzairgheewala/cc-research
+          ref: ${{ steps.pins.outputs.research }}
+          path: cc-research
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: uzairgheewala/causal-copilot-q1
+          ref: ${{ steps.pins.outputs.companion }}
+          path: causal-copilot-q1
+          persist-credentials: false
+      - run: python -m pip install ./crucis
+      - name: Package exact source snapshots before any derived outputs
+        run: python -B crucis/tools/package_q1.py --out '${{ runner.temp }}/q1-code/Crucis-Q1-Final-Code.zip'
+      - name: Recompute public calculations and companion comparison
+        run: python -B crucis/tools/verify_q1.py --out '${{ runner.temp }}/q1-code/verification.json'
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: always()
+        with:
+          name: q1-code-and-verification
+          path: ${{ runner.temp }}/q1-code/
+          if-no-files-found: error
+          retention-days: 30
   pages:
     name: Publish documentation
-    needs: checks
+    needs: [checks, q1-reproduction]
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     permissions:

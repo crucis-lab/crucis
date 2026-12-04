@@ -15,8 +15,20 @@ import tempfile
 import zipfile
 
 
+def git_environment():
+    """Keep nested checks bound to their explicit repositories, not hook state."""
+    env = os.environ.copy()
+    exact = {"GIT_DIR", "GIT_WORK_TREE", "GIT_INDEX_FILE", "GIT_COMMON_DIR",
+             "GIT_OBJECT_DIRECTORY", "GIT_ALTERNATE_OBJECT_DIRECTORIES", "GIT_PREFIX",
+             "GIT_CEILING_DIRECTORIES", "GIT_CONFIG_PARAMETERS", "GIT_CONFIG_COUNT"}
+    for name in list(env):
+        if name in exact or name.startswith(("GIT_CONFIG_KEY_", "GIT_CONFIG_VALUE_")):
+            env.pop(name, None)
+    return env
+
+
 def git(repo, *args):
-    return subprocess.check_output(["git", "-C", str(repo), *args])
+    return subprocess.check_output(["git", "-C", str(repo), *args], env=git_environment())
 
 
 def extract_index(repo, destination):
@@ -36,7 +48,7 @@ def extract_index(repo, destination):
 def validate(repo, *, full=True):
     repo = Path(repo).resolve()
     start_head = subprocess.run(["git", "-C", str(repo), "rev-parse", "--verify", "HEAD"],
-                                capture_output=True).stdout
+                                capture_output=True, env=git_environment()).stdout
     with tempfile.TemporaryDirectory(prefix="milestone-gate-", dir=os.environ.get("MILESTONE_TEMP_DIR")) as scratch:
         # Existing evidence digests require this exact checkout basename.
         checkout = Path(scratch) / repo.name
@@ -46,7 +58,7 @@ def validate(repo, *, full=True):
         if config.get("version") != 1:
             raise ValueError("Unsupported commit policy version")
         commands = config["checks"] + (config.get("full_checks", []) if full else [])
-        env = os.environ.copy()
+        env = git_environment()
         env.update(PYTHONDONTWRITEBYTECODE="1", PYTHONUTF8="1", VERIFY_NO_CACHE="1")
         # Do not accidentally import the live research checkout during validation.
         env.pop("PYTHONPATH", None)
@@ -63,7 +75,7 @@ def validate(repo, *, full=True):
         if tree != git(repo, "write-tree").decode().strip():
             raise RuntimeError("Index changed during validation; validate the new staged tree")
         end_head = subprocess.run(["git", "-C", str(repo), "rev-parse", "--verify", "HEAD"],
-                                  capture_output=True).stdout
+                                  capture_output=True, env=git_environment()).stdout
         if start_head != end_head:
             raise RuntimeError("HEAD changed during validation; inspect the concurrent commit")
         print(json.dumps({"staged_tree": tree, "checks": len(commands), "passed": True}), flush=True)

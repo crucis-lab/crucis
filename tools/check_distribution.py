@@ -103,9 +103,36 @@ def run(dist_dir, installed_root=None):
         for required in ('tests/audit_fixtures/sc1/h1.json','tests/audit_fixtures/sc2/manifest.json',
                          'tests/fixtures/s4-wire/graph.json','tests/fixtures/s5-wire/held.json',
                          'tests/fixtures/s6-wire/private-a2.json',
-                         'LICENSES/NOTEARS-Apache-2.0.txt','THIRD_PARTY_NOTICES.md'):
+                         'LICENSES/NOTEARS-Apache-2.0.txt','THIRD_PARTY_NOTICES.md',
+                         'tests/data/continuous/pcg64-testset-1.csv',
+                         'tests/data/continuous/pcg64-testset-2.csv',
+                         'tests/data/continuous/NOTICE.md','tests/data/continuous/LICENSE.txt',
+                         'AI_USE.md','docs/Q1_SUBMISSION.md','docs/Q1_REPRODUCIBILITY.md',
+                         'provenance/q1-code-release.json'):
             if required not in source_names:
                 raise ValueError('Source distribution lacks '+required)
+        for name,expected_pin in {
+            'tests/data/continuous/pcg64-testset-1.csv':'c41d340e99271944d30b10ebf4be9a368f47b3eb1fcc431b5124b8b75d534df1',
+            'tests/data/continuous/pcg64-testset-2.csv':'3537734cabc6d94eff5b253f228414b4ccd4de412f0c7dfd0a09d1e95ce14e4c'}.items():
+            member=next(m for m in archive.getmembers() if m.name.endswith('/'+name))
+            if hashlib.sha256(archive.extractfile(member).read()).hexdigest()!=expected_pin:
+                raise ValueError('Changed public test-vector bytes: '+name)
+    with tempfile.TemporaryDirectory(prefix='crucis-sdist-numeric-') as scratch:
+        unpacked = Path(scratch) / 'source'
+        unpacked.mkdir()
+        with tarfile.open(sdists[0], 'r:gz') as source_archive:
+            for member in source_archive.getmembers():
+                if not member.isfile():
+                    continue
+                rel = PurePosixPath(member.name).relative_to(PurePosixPath(member.name).parts[0])
+                target = unpacked / str(rel)
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_bytes(source_archive.extractfile(member).read())
+        vector_receipt = Path(scratch) / 'numeric-tests.json'
+        subprocess.run([sys.executable, '-B', 'tests/run_tests.py', '--pattern',
+                        'test_audit_continuous_numeric.py', '--out', str(vector_receipt)],
+                       cwd=unpacked, check=True, stdout=subprocess.DEVNULL)
+        numeric_tests = json.loads(vector_receipt.read_text(encoding='utf-8'))
     installed_root = str(installed_root.resolve()) if installed_root else ''
     with tempfile.TemporaryDirectory(prefix='crucis-wheel-probe-') as scratch:
         expected_file = Path(scratch) / 'wheel-hashes.json'
@@ -124,7 +151,7 @@ def run(dist_dir, installed_root=None):
     return {'tickets':['DLV-09','DLV-10'],'utc':datetime.now(timezone.utc).isoformat(),
             'wheel':{'file':wheels[0].name,'sha256':hashlib.sha256(wheels[0].read_bytes()).hexdigest(),'files':len(wheel_names)},
             'sdist':{'file':sdists[0].name,'sha256':hashlib.sha256(sdists[0].read_bytes()).hexdigest(),'files':len(source_names)},
-            'installed':installed,'isolated_cli':'pass','api_spend':False,'pass':True}
+            'sdist_numeric_tests':numeric_tests,'installed':installed,'isolated_cli':'pass','api_spend':False,'pass':True}
 
 
 if __name__ == '__main__':

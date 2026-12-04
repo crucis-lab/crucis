@@ -9,6 +9,26 @@ inspired by the *instantia crucis*: evidence that discriminates between competin
 explanations. This repository is the extracted development version. Protocol,
 implemented support and empirical coverage are versioned separately.
 
+**Human and AI contributions.** Uzair Gheewala directed the research and design,
+approved subsystem boundaries and implementation bundles, and retained scientific
+and release decisions. AI assisted architecture, code, tests, debugging,
+documentation and review. See [AI_USE.md](AI_USE.md) for important prompt
+summaries, excerpts, testing and historical coverage limits.
+
+## Q1 final code submission: start here
+
+This is the single entry point for the Q1 code submission. The
+[Q1 guide](docs/Q1_SUBMISSION.md) maps the framework, research calculations and
+companion reproduction to their exact source versions and commands. The
+[reproduction matrix](docs/Q1_REPRODUCIBILITY.md) separates offline calculations,
+retained-evidence replay and new native execution. The final revised report PDF
+and its source binding are pending; older checkpoint/report artifacts remain
+historical.
+
+The source now includes S1–S7 and scoped Q1 study infrastructure. Conformance
+checks, recorded-system compatibility and scientific evidence have separate
+qualifications. No default command below launches a paid experiment.
+
 ## Install and inspect
 
 ```sh
@@ -138,8 +158,8 @@ seeds and credentials are not bundled. Excluded-data tests report explicit skips
 
 CI is configured to test Python 3.10/3.12 on Linux and 3.12 on Windows, build both
 distribution formats, and inspect the installed wheel from an isolated working
-directory. It preserves test/skip receipts. Prior publication checks do not
-qualify new local S3 changes; those need their own remote CI results. CI does not run
+directory. It preserves test/skip receipts. Each release needs its own exact-commit CI results; older checks do not
+qualify a newer source tree. CI does not run
 paid model experiments, deploy a site or publish to a package index.
 
 ## Auditor validation

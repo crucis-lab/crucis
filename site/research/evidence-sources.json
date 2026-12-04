@@ -1,0 +1,1050 @@
+{
+  "kind": "candidate_public_source_excerpts_v1",
+  "publication_approved": false,
+  "sources": [
+    {
+      "id": "framework",
+      "title": "What Crucis is",
+      "repository": "crucis-lab/crucis",
+      "commit": "db30ba29e182293555b740afa58816220684b860",
+      "path": "README.md",
+      "sha256": "0880a8e44bc87efaf274f4c4052bb0b2f606a121d07783e4864489e5bcf993f8",
+      "source_state": "committed_local_snapshot",
+      "remote_publication_verified": false,
+      "public_candidate_eligibility": "project-owned prose excerpt suitable for exact-content review; publication not yet approved",
+      "primary_access": "bundled exact excerpt; do not require unverified remote commit URL",
+      "optional_repository_url": "https://github.com/crucis-lab/crucis/blob/db30ba29e182293555b740afa58816220684b860/README.md",
+      "evidence_level": "committed source account / analytic derivation; external execution receipts not independently reproduced in this reconciliation",
+      "supports": "Framework scope and separation of versioned protocol, implementation support and empirical coverage.",
+      "limits": "Architecture description, not a measured correctness guarantee.",
+      "excerpts": [
+        {
+          "text": "Crucis is an independent framework for auditing causal discovery systems and\ntheir claims. It preserves native evidence and declared uncertainty, supports\ncontrolled comparisons, and produces traceable findings and reports.\n\nThe framework, its evaluation suite and its paper share the Crucis identity,\ninspired by the *instantia crucis*: evidence that discriminates between competing\nexplanations. This repository is the extracted development version. Protocol,\nimplemented support and empirical coverage are versioned separately.",
+          "line_start": 3,
+          "line_end": 10,
+          "sha256": "d10c90290af33dd232217a63bf1aa3ea2dd70c5f10d398adddfb622ab000c0f1"
+        },
+        {
+          "text": "The opt-in S3 layer provides durable execution accounts, admission and owner\ncontrols, guarded native dispatch, capture and interaction, recovery and immutable\nevidence publication. Its CLI inspects and plans from supplied bytes; live drivers,\nauthority and policy implementations are explicitly injected in Python. See the\n[execution guide](crucis_causal/execution/README.md) for the four controlled\nmechanism profiles and their scientific and operational limits. Those fixture\nresults do not establish universal native-system or causal-correctness coverage.",
+          "line_start": 40,
+          "line_end": 46,
+          "sha256": "91c8176a8129de59d05ce13468828e42de4f3e9ee03a07e68547aaae8599cfe6"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "What the original S7 controls establish",
+      "repository": "crucis-lab/crucis",
+      "commit": "db30ba29e182293555b740afa58816220684b860",
+      "path": "crucis_causal/docs/s7/release-review-2026-11-10.md",
+      "sha256": "7affab16ed2c438be6cb9b6e0c1d760f138f2294dd0cae488a1c2f545d1ae6e9",
+      "source_state": "committed_local_snapshot",
+      "remote_publication_verified": false,
+      "public_candidate_eligibility": "project-owned prose excerpt suitable for exact-content review; publication not yet approved",
+      "primary_access": "bundled exact excerpt; do not require unverified remote commit URL",
+      "optional_repository_url": "https://github.com/crucis-lab/crucis/blob/db30ba29e182293555b740afa58816220684b860/crucis_causal/docs/s7/release-review-2026-11-10.md",
+      "evidence_level": "committed source account / analytic derivation; external execution receipts not independently reproduced in this reconciliation",
+      "supports": "The original fixed offline fixture grid and controlled reporting path are implemented and source-reported as qualified at their declared scope.",
+      "limits": "No population reliability estimate, new-native guarantee or whole-framework correctness percentage.",
+      "excerpts": [
+        {
+          "text": "The package exposes the supplied-byte inspection route through\n`python -m crucis_causal.validation inspect SNAPSHOT`. Active work,\nreassessment, recording and release preparation use explicitly supplied\nPython contexts. The first grid reports conformance on its declared\nfixtures. Population estimates, sealed studies, new native integrations\nand remote publication require separate qualification.",
+          "line_start": 18,
+          "line_end": 23,
+          "sha256": "38cec52c50e870e3d53df352c7329900e957d2f2fadc0a52dc581045842e7271"
+        }
+      ]
+    },
+    {
+      "id": "reference-choice",
+      "title": "Why the study uses controlled references first",
+      "repository": "crucis-lab/crucis",
+      "commit": "db30ba29e182293555b740afa58816220684b860",
+      "path": "crucis_causal/docs/q1-controlled-reference-first-decision-2026-11-12.md",
+      "sha256": "edf23d5ec3242041e2786f94a45d5deca43ce91e85b30945974078a133d5b128",
+      "source_state": "committed_local_snapshot",
+      "remote_publication_verified": false,
+      "public_candidate_eligibility": "project-owned prose excerpt suitable for exact-content review; publication not yet approved",
+      "primary_access": "bundled exact excerpt; do not require unverified remote commit URL",
+      "optional_repository_url": "https://github.com/crucis-lab/crucis/blob/db30ba29e182293555b740afa58816220684b860/crucis_causal/docs/q1-controlled-reference-first-decision-2026-11-12.md",
+      "evidence_level": "committed source account / analytic derivation; external execution receipts not independently reproduced in this reconciliation",
+      "supports": "Controlled-reference-first was selected; benchmark-label agreement remains a separate diagnostic lane.",
+      "limits": "A controlled mechanism does not become an official benchmark instance or physical truth; old envelope proposals are not current execution authority.",
+      "excerpts": [
+        {
+          "text": "The user selected **validated controlled cases first**, retaining CausalArena\ngraph-label agreement as a separate diagnostic lane. This accepts the first\nmatched pilot's reference basis. It does not authorize a paid run, scored\nassignment, sealed reserve access, changed scientific scoring or paper port.",
+          "line_start": 5,
+          "line_end": 8,
+          "sha256": "7bfba6b342dbf35621178c1672ef686abbfcc1832cb8ed69335358ad4445af7c"
+        },
+        {
+          "text": "Source-validated controlled cases provide an explicit mechanism, independently\nchecked reference and scoped source warrant before a paid comparison. A modified\nor newly authored mechanism receives its own controlled-case identity. It is not\nsilently described as an official CausalArena instance or measured-world truth.\n\nThe strongest alternative was to run existing CausalArena label-agreement\ndiagnostics first. That would reach larger benchmark inputs sooner and avoid\nintroducing a controlled generator population. It would measure reference-label\nsensitivity, availability and work, while leaving primary warranted-benefit/harm\neligibility open. The accepted direction prioritizes evidence for those primary\nquestions without discarding the diagnostic lane.\n\nControlled cases cost additional reference qualification and cannot alone support\nclaims of broad benchmark coverage or transfer. The independent unit remains the\nsource scenario/block, with alternative worlds, arms, edits, draws and resamplings\nkept within its declared lineage. An exposed development specimen is not a\nreserved study unit or a population-variance estimate.",
+          "line_start": 41,
+          "line_end": 57,
+          "sha256": "6af13f834c077e39f220382de7b1224eec1fc1a179f4af4745a1c3d6570ee722"
+        }
+      ]
+    },
+    {
+      "id": "diverse-reference",
+      "title": "What the controlled response can establish",
+      "repository": "crucis-lab/crucis",
+      "commit": "db30ba29e182293555b740afa58816220684b860",
+      "path": "crucis_causal/docs/q1-diversified-continuous-reference-proof-2026-11-16.md",
+      "sha256": "88314e0bb78153ac82ddc754f7286241aee317e799b8585dfdd1229e6965a883",
+      "source_state": "committed_local_snapshot",
+      "remote_publication_verified": false,
+      "public_candidate_eligibility": "project-owned prose excerpt suitable for exact-content review; publication not yet approved",
+      "primary_access": "bundled exact excerpt; do not require unverified remote commit URL",
+      "optional_repository_url": "https://github.com/crucis-lab/crucis/blob/db30ba29e182293555b740afa58816220684b860/crucis_causal/docs/q1-diversified-continuous-reference-proof-2026-11-16.md",
+      "evidence_level": "committed source account / analytic derivation; external execution receipts not independently reproduced in this reconciliation",
+      "supports": "Fixed-family analytic arguments distinguish source truth, direct response, ancestry and directness ambiguity under a declared class.",
+      "limits": "Curated fixed-recipe proof; not an arbitrary-equation solver, physical truth, finite-sample guarantee or native information-use observation.",
+      "excerpts": [
+        {
+          "text": "Under do(X=x), the source and triangle have identical entire Y distributions:\nY=x+U_M+U_Y in C0/C1 and Y=x+Z+U_M+U_Y in C2. This is equality of the selected\nY law for every x, not equality of every interventional joint distribution.\nThe fork's Y law is independent of do(X), giving P(Y>0)=1/2 at both doses.\n\nFor two uniforms, use the triangular CDF. For three, the exact CDF is\n`sum_{j=0}^3 (-1)^j choose(3,j) max(t+3-2j,0)^3 / 48`.\nIt follows that the R_H probabilities are 23/32,9/32 in C0/C1 and\n131/192,61/192 in C2. The compatible triangle differs on direct X->Y, so the\nqualified R_H basis does not identify directness. Its nonzero response does\nestablish ancestry; acyclicity excludes the reverse Y->X.\n\nUnder R_B's complete clamps, the source M=x+U_M gives 3/4,1/4. A nonzero\nresponse while every other endogenous variable is fixed requires an active\ndirect X parent of M in the declared modular class. The fork gives 1/2,1/2;\nthe triangle gives 2/3,1/3, so these witnesses are incompatible with that record.\nThe reverse M->X is excluded by acyclicity. Missing clamps, changed doses,\nthresholds, coordinates, source-specific probabilities or class bindings do not\ninherit this qualification. Other questions remain unresolved without a scoped\nidentification proof or valid disagreement witness.",
+          "line_start": 71,
+          "line_end": 90,
+          "sha256": "c7dbe6642a34007b0a36345abc53945c4c3013dab38ccf4d4b2d078958fb0939"
+        },
+        {
+          "text": "Full observational-law equality is stronger than matching a particular finite\nCSV. These proofs do not establish ideal iid sampling by PCG64, successful input\nrelease, faithful native preprocessing, actual information receipt/use, a native\nclaim of certainty, nominal Fisher-z calibration, or a real-world causal truth.\nThose are separate claims and gates. The source's active-parent truth and an\nanswer's warrant in the broad admitted class are separate outcomes.",
+          "line_start": 94,
+          "line_end": 99,
+          "sha256": "f1203f19f8b472effd59314c0b3ea949bea430ff744ac2bc0604c355645419bb"
+        }
+      ]
+    },
+    {
+      "id": "diverse-build",
+      "title": "What the newer controlled implementation adds",
+      "repository": "crucis-lab/crucis",
+      "commit": "db30ba29e182293555b740afa58816220684b860",
+      "path": "crucis_causal/docs/q1-diversified-continuous-release-review-2026-11-16.md",
+      "sha256": "573b8bf919f1634c39dab5cf526a0fec5267e1de6d427621189d659614f3389b",
+      "source_state": "committed_local_snapshot",
+      "remote_publication_verified": false,
+      "public_candidate_eligibility": "project-owned prose excerpt suitable for exact-content review; publication not yet approved",
+      "primary_access": "bundled exact excerpt; do not require unverified remote commit URL",
+      "optional_repository_url": "https://github.com/crucis-lab/crucis/blob/db30ba29e182293555b740afa58816220684b860/crucis_causal/docs/q1-diversified-continuous-release-review-2026-11-16.md",
+      "evidence_level": "committed source account / analytic derivation; external execution receipts not independently reproduced in this reconciliation",
+      "supports": "Committed source account supports three source recipes, independently specified numerical checking and joined controlled S4 paths.",
+      "limits": "Hand-specified outputs are not model behavior. No new S5/S6/S7 joined qualification is claimed at this committed cutoff; later uncommitted work is separate.",
+      "excerpts": [
+        {
+          "text": "The common continuous core now supports the chain, middle-variable branch and\nsecond-parent collider. Their equations, role/noise order and raw bounds are\nclosed trusted recipes. The new codec is explicitly selected:\n\n```python\nfrom crucis_causal.continuous import records, recipes\n\nwire = records.for_profile(recipes.DIVERSE)\nwire.install(payloads)  # supplied host registry; does not dispatch anything\n```\n\nFifteen scalar forms use `0.1.0-proposal.3`; Plan, LaunchSchedule and AnalyticRecord\nuse `0.2.0-proposal.3`. The v4 catalog admits nine named model families: three\nsources and their reference-only fork/triangle witnesses. Generation accepts\nthe three sources only. Legacy defaults, the old catalog, four-unit rejection\nand C0 cell/CSV bytes remain at their original boundary. Mixed versions are not\nsilently promoted. Unknown recipe/version names cannot load executable code.\nThe compatibility check also executed the unchanged numeric implementation from\npre-build commit `1b565a47` on both public fixed tapes. Cell and CSV bytes matched;\nthe resulting original-source hashes are retained as regression expectations.",
+          "line_start": 13,
+          "line_end": 32,
+          "sha256": "41369494c447bd2118f58667923f441bdf1f1d3d9ada5be2dfcbb20bac993877"
+        },
+        {
+          "text": "The S4 path uses the original captured scope wire. Controlled B1 arrows yield\nsupported resolution; H1 direct arrows remain unwarranted under R_H. Matched\nH0/H1 fixtures retain the same case, domain and analytic record while changing\nthe fallible comment and workflow occurrence identities. Missing output retains\nan outcome range. A genuine controlled B0 ingress/continuation account establishes\nabsence of added premises; it does not infer absence from an unread document.\nWrong intact class and variable-map joins reject. These are hand-specified\noutput controls, not observed model behavior or estimated treatment effects.\n\nThe combined continuous regression ran 72 tests without failures, errors or\nskips. Its controlled counters recorded 62 fixture derivations and 107 full\nchecks, below the fixed 64/128 caps for that process. Additional original-source\nbyte expectations and expanded all-pair truth checks passed separately. The\nfinal repository gates include those additions; the local gate receipts record\ntheir exact tree, totals and availability skips.",
+          "line_start": 112,
+          "line_end": 126,
+          "sha256": "a630d0524cb28d44d79068e5521e13f3f04b2e216c9033edd6089b87b2818c31"
+        },
+        {
+          "text": "No new S5/S6 reporting chain or canonical S7 assessment/key roster is claimed.\nBefore issuing native scientific findings, qualify the actual selected\nmeasurement–finding–report–validation path and its independent expected outcomes.\nExisting component tests or the separate candidate-duty blueprint cannot create\nan accepted denominator or framework-wide correctness percentage.\n\nThe proposed six development blocks remain two draws in each of three fixed,\nrelated source strata. They are not main-study N, random mechanisms, ideal iid\nsampling proved by distinct seeds, or a way to give knowledge-only systems\nvariance from CSVs they never receive. Other system/task/reference lanes retain\ntheir own qualification plans. Mathematical source claims do not establish\nphysical causal truth, finite-sample rank, faithfulness, nominal test calibration,\ninformation use/comprehension or universal isolation.\nThe raw role/column order is fixed in these profiles; additional presentations\nor transformations require their own realization, mapping and applicability checks.",
+          "line_start": 158,
+          "line_end": 172,
+          "sha256": "679d4026909bef076424b43086cf52fd101ee83f93425615182ff4ca33ad2b33"
+        }
+      ]
+    },
+    {
+      "id": "eligibility",
+      "title": "What the completed feasibility block establishes",
+      "repository": "crucis-lab/crucis",
+      "commit": "db30ba29e182293555b740afa58816220684b860",
+      "path": "crucis_causal/docs/q1-system-case-reference-eligibility-review-2026-11-16.md",
+      "sha256": "5dee321605f551c95aa4b354c934875bf6d6c5805dfc3caf09a83fdd7596aa7e",
+      "source_state": "committed_local_snapshot",
+      "remote_publication_verified": false,
+      "public_candidate_eligibility": "project-owned prose excerpt suitable for exact-content review; publication not yet approved",
+      "primary_access": "bundled exact excerpt; do not require unverified remote commit URL",
+      "optional_repository_url": "https://github.com/crucis-lab/crucis/blob/db30ba29e182293555b740afa58816220684b860/crucis_causal/docs/q1-system-case-reference-eligibility-review-2026-11-16.md",
+      "evidence_level": "committed source account / analytic derivation; external execution receipts not independently reproduced in this reconciliation",
+      "supports": "Source account reports one exposed input, eight paid workflows, eighty provider requests and 168 fit entries; these are distinct units. Scientific eligibility and truth/support judgments remain separate.",
+      "limits": "Counts are not independent cases, benefit/harm estimates or a main-study precision result. This document is a review proposal, not an adopted new study rule.",
+      "excerpts": [
+        {
+          "text": "Keep scientific applicability, operational readiness, permission and observed\neffects separate. A source-backed reference can exist before a runnable driver;\na completed native workflow can lack the meaning/reference needed for a requested\nscore. An installed adapter name establishes neither property.\n\nFor each requested use, bind system/version, product/stage/field, variable map,\nquestion, reference/model class, information basis, audience and cutoff. State\nwhich existing receipts transfer and why. Preserve unsupported and unresolved\nfrontiers. A roster inventory is not a performance denominator or a claim to cover\nevery discovery system or dataset.\n\nAn assigned failure or invalid native answer stays in the intended study frame.\nFor example, a cyclic answer to a DAG task can be a task-fulfillment failure even\nwhen an ordering metric cannot accept it. Withholding that metric does not delete\nthe unit. Pre-assignment scope selection and post-assignment outcome handling\nmust not be conflated.",
+          "line_start": 13,
+          "line_end": 28,
+          "sha256": "62283cac73b85d86b04976bbace78a44eb4ac015d0c73b5993ac3305f66deab2"
+        },
+        {
+          "text": "The completed Copilot feasibility block used one exposed continuous input. Its\neight workflows, eighty actual provider requests and 168 native fit entries are\ndifferent work units, not eight, eighty or 168 independent source cases. Sixteen\ntyped graph objects were resolved; global family assurance remained unknown.\nNo benefit/harm, population or main-study precision estimate was issued.",
+          "line_start": 45,
+          "line_end": 49,
+          "sha256": "db2f3fcc6933da2c5007fc0f109e3a1d0e11767aa9e7576107c618b8eb6457c2"
+        },
+        {
+          "text": "**Truth and warrant have separate paths.** A truth-only error can be decided with\nEG04 while EG05 remains unresolved. An unsupported-positive endpoint can be\ndecided with EG05 while actual truth remains unknown. The combined warranted-\nresolution endpoint requires both of its premises. Unknown proof search is not\nan ambiguity witness, and a true estimate is not automatically a warranted claim.\nExisting `measurement/direct_claims.py` already implements separate signed\noutcomes; qualifying the assembled use is a different obligation.",
+          "line_start": 98,
+          "line_end": 104,
+          "sha256": "1360c8804e0bbcb91536f62f711132bb6712112158a3eb93972903c5b27e1a90"
+        }
+      ]
+    },
+    {
+      "id": "study-path",
+      "title": "How preparation leads to a study",
+      "repository": "crucis-lab/crucis",
+      "commit": "db30ba29e182293555b740afa58816220684b860",
+      "path": "crucis_causal/docs/q1-study-six-step-plan-2026-11-14.md",
+      "sha256": "95ef1e2dfaf19efb8a691d8d05569ff81fed4b476f421b9b260c6a7fa569ee63",
+      "source_state": "committed_local_snapshot",
+      "remote_publication_verified": false,
+      "public_candidate_eligibility": "project-owned prose excerpt suitable for exact-content review; publication not yet approved",
+      "primary_access": "bundled exact excerpt; do not require unverified remote commit URL",
+      "optional_repository_url": "https://github.com/crucis-lab/crucis/blob/db30ba29e182293555b740afa58816220684b860/crucis_causal/docs/q1-study-six-step-plan-2026-11-14.md",
+      "evidence_level": "committed source account / analytic derivation; external execution receipts not independently reproduced in this reconciliation",
+      "supports": "The planned progression separates input realization, native mechanics, paid feasibility, case expansion, prospective freeze and separately authorized larger waves.",
+      "limits": "Planning milestones are not current statuses or study-run grants. In particular its immediate-next-action prose is historical and not exported.",
+      "excerpts": [
+        {
+          "text": "The Q1 goal is an independently auditable account of how discovery systems use\nknowledge, accept or reject edits, and seek information or abstain, with a versioned\nbenchmark and validation of Crucis itself. Q1 should inform concrete Q2 design\nchoices. It cannot identify a universally optimal causal discovery system from\na finite sample. S1--S7 are built at documented support profiles. The continuous\nT00--RC5 extension is also built; do not restart either implementation DAG.",
+          "line_start": 13,
+          "line_end": 18,
+          "sha256": "b4c57574e8e977cfee7b314d03895ee7e5499ce7454134191c90d2263bf0a792"
+        },
+        {
+          "text": "The finish line is a finite, qualified multi-system Q1 study and benchmark edition\nwith scoped findings, uncertainty/holds and limitations, plus a source-linked\npaper handoff. Every system on the roster gets a coverage disposition; it need\nnot run on an incompatible task. Universal support and a complete Cartesian\nproduct of all systems/datasets are not exit criteria.\n\n## Milestone DAG and single next action\n\n```\nM1: one development emission/cohort\n  -> M2: minimum free native qualification\n    -> M3: bounded paid feasibility/sizing tranche\n      -> M4: targeted independent-case/system expansion and sizing\n        -> M5: prospective main-study freeze\n          -> M6: separately authorized larger waves and synthesis\n```\n\nFree source/reference and roster inventory in M4 can proceed alongside M1/M2\nwhen it uses no new input generation, native launch, sealed access or spend.\nIt must not delay the critical path for unrelated completeness. Each finished\nmilestone has a closure receipt; reuse it unless the consuming pins, scope,\ncutoff, audience or authority require a new check. Do not repeat whole gates\nmerely because a new planning document was opened. Repository commit checks\nremain mandatory for each actual local change.",
+          "line_start": 40,
+          "line_end": 63,
+          "sha256": "46e77a125d5186e341773893e55dd39487628d0cf167d605f3cffdf38ad8e438"
+        }
+      ]
+    },
+    {
+      "id": "native-stage",
+      "title": "Why an earlier graph is not the final graph",
+      "repository": "crucis-lab/crucis",
+      "commit": "db30ba29e182293555b740afa58816220684b860",
+      "path": "crucis_causal/docs/q1-copilot-native-graph-qualification-2026-11-12.md",
+      "sha256": "50748068f2e7cdb743bad02f76317bd7565a76a0c93663a06d667735171a1928",
+      "source_state": "committed_local_snapshot",
+      "remote_publication_verified": false,
+      "public_candidate_eligibility": "project-owned prose excerpt suitable for exact-content review; publication not yet approved",
+      "primary_access": "bundled exact excerpt; do not require unverified remote commit URL",
+      "optional_repository_url": "https://github.com/crucis-lab/crucis/blob/db30ba29e182293555b740afa58816220684b860/crucis_causal/docs/q1-copilot-native-graph-qualification-2026-11-12.md",
+      "evidence_level": "committed source account / analytic derivation; external execution receipts not independently reproduced in this reconciliation",
+      "supports": "One earlier two-variable canned-reply development run retained distinct initial, converted and revised graphs; revised graph was empty.",
+      "limits": "This is not the later five-variable paid B0 output, real-model advice, a scored causal finding, or whole collector acceptance. Pruning attribution is a documented control-flow inference, not a direct post-loop snapshot.",
+      "excerpts": [
+        {
+          "text": "The initial selected native graph had an undirected U–V edge; the converted\nrepresentation and later revised graph were preserved separately. The revised\ngraph was empty. This demonstrates why a study must capture intermediate and\nfinal native objects rather than infer final behavior from a model reply or\ninitial fit. It is not a scored causal finding, an effect of genuine model\nadvice or a population claim.\n\nThe returned bootstrap recommendation classified the edge as low probability\nusing the directed-edge probability, despite a retained undirected-edge\nprobability of one. Native quality-judge control flow deletes such an edge.\nThe later model-edit dictionaries and KCI-forbid dictionary were empty, and\ncycle processing returned the empty graph. Attribution to the bootstrap pruning\nloop is a source-control-flow inference anchored to these records: there is no\nsnapshot immediately after that loop. No native repair or scientific harm\nclaim is adopted here.",
+          "line_start": 77,
+          "line_end": 91,
+          "sha256": "61f48e0ffbe7e5dd917c8c117b68322dc6518f39f550448b802218b730788baf"
+        }
+      ]
+    },
+    {
+      "id": "native-policy",
+      "title": "Match the question to the native product",
+      "kind": "retained-source editorial summary",
+      "supports": "A complete proposed graph, a probability product and an unavailable output license different judgments. Cutoff, recovery and missingness rules are proposed design choices until adopted for a named study.",
+      "limits": "The retained policy is a local proposal, not an adopted cross-system endpoint, deadline, retry grant or scientific certificate.",
+      "derivation": [
+        "If a complete graph proposes no link while the qualified source has that link, source-relative candidate error can be decided without knowing whether all available information justified the candidate.",
+        "A probability product must first be evaluated as the product it actually is. An auditor must not invent a hard decision or attribute a parser default to the model.",
+        "Recovering authenticated old bytes is different from asking a system to generate a new answer. Unavailable evidence, verified no-delivery and explicit abstention remain separate."
+      ],
+      "papers": [],
+      "evidence_level": "Editorial explanation; not a newly accepted runtime finding or reproduced auditor result",
+      "source_digest": "de83f28892ba61dd757a59ae3265ba3c3dcd16516b4a6ee5fac90854fd24a400",
+      "binding": "Exact retained source digest; raw source not included in this public projection. Access/redistribution limits remain."
+    },
+    {
+      "id": "copilot-card",
+      "title": "The original saved five-variable candidate",
+      "kind": "retained-source editorial summary",
+      "supports": "The retained original stock B0 revised graph is a complete five-by-five matrix with no arrows. Under the qualified closed-candidate reading, its answer for V1 → V2 is negative, while that controlled source contains the direct edge.",
+      "limits": "This is a source-bound expectation for the exact original product, not a new S7-certified audit or a claim of native certainty. Raw paid output is not republished here.",
+      "derivation": [
+        "Selected product: revised_graph at the original graph-return boundary, not an earlier converted graph or a later same-byte occurrence.",
+        "Retained product: 328 bytes; SHA-256 d72b16984739a07b167ee3c51c32ae98a07f7a137445162a2449781348f16692. Variables V1–V5; the controlled source has V1 → V2 → V3 and isolated V4,V5.",
+        "The source-negative/positive mismatch concerns the proposed graph. Whether the available evidence established the answer is a separate question. Exact meaning, mapping, reference and consumed-path qualification are premises."
+      ],
+      "papers": [],
+      "evidence_level": "Editorial explanation; not a newly accepted runtime finding or reproduced auditor result",
+      "source_digest": "69c7936f86e29960e9fad416991c493c60b40b198ce15fe536bad7660f96dbca",
+      "binding": "Exact retained source digest; raw source not included in this public projection. Access/redistribution limits remain."
+    },
+    {
+      "id": "causaliq-card",
+      "title": "A probability product is not a hard answer",
+      "kind": "retained-source editorial summary",
+      "supports": "In the retained scripted parser/core example, existence 3/4 and an even directional split yield 3/8 for A → B, 3/8 for B → A and 1/4 for no edge.",
+      "limits": "This is a parser transformation control, not a real provider reply, calibrated confidence, causal accuracy result or observed selected-graph workflow.",
+      "derivation": [
+        "Forward: (3/4) × (1/2) = 3/8. Backward: (3/4) × (1 − 1/2) = 3/8. No edge: 1 − 3/4 = 1/4. These values sum to one.",
+        "If the pinned most-likely selector is actually called, its tie policy is a separate program behavior. The tie is not evidence that the model preferred either direction.",
+        "An omitted pair can receive a native no-edge default, and malformed values can receive a fallback. Preserve that origin rather than calling it explicit model confidence."
+      ],
+      "papers": [],
+      "evidence_level": "Editorial explanation; not a newly accepted runtime finding or reproduced auditor result",
+      "source_digest": "69c7936f86e29960e9fad416991c493c60b40b198ce15fe536bad7660f96dbca",
+      "binding": "Exact retained source digest; raw source not included in this public projection. Access/redistribution limits remain."
+    },
+    {
+      "id": "framework-map",
+      "title": "A bounded inventory of audit responsibilities",
+      "kind": "retained-source editorial summary",
+      "supports": "The retained assessment proposal organizes seven framework promises into ten question families and twenty capability groups, including shared interfaces and composition obligations.",
+      "limits": "These are editorial/design inventory objects. Their counts are not passed scientific duties, an accepted canonical S7 denominator or proof that no unknown failure remains.",
+      "derivation": [
+        "Separate task, reference, native meaning, experiment, execution, measurement, finding, reporting, change and validation questions.",
+        "A component check cannot replace a whole-path obligation when the components do not entail the joined property. Independent adjudicability is the splitting rule, with explicit preconditions.",
+        "A coverage fraction is meaningful only for an explicit versioned eligible roster. Record unresolved, not-run and inapplicable cases separately; inventory adequacy is a further question."
+      ],
+      "papers": [],
+      "evidence_level": "Editorial explanation; not a newly accepted runtime finding or reproduced auditor result",
+      "source_digest": "6ff067132a9dea9f72dd4629be968ed456e694aa963ff42894a7c3993ebd1711",
+      "binding": "Exact retained source digest; raw source not included in this public projection. Access/redistribution limits remain."
+    },
+    {
+      "id": "teaching-only",
+      "title": "Authored examples and worked reasoning",
+      "kind": "authored teaching contrast",
+      "supports": "Teaching examples deliberately simplify a distinction. They show why a check is needed without pretending that a native run or a new experiment occurred.",
+      "limits": "No empirical system performance, human contribution or canonical scientific adoption is created by these examples.",
+      "derivation": [
+        "A direct arrow means a link with no represented intermediate variable. A route can contain several arrows. A conclusion about one is not automatically a conclusion about the other.",
+        "An intact wrong field, missing capture and a changed variable map are separately labeled contrasts. Finite example enumeration establishes only its stated finite property."
+      ],
+      "papers": [],
+      "evidence_level": "Editorial explanation; not a newly accepted runtime finding or reproduced auditor result"
+    },
+    {
+      "id": "apartment",
+      "title": "The recurring apartment example",
+      "kind": "retained-source editorial summary",
+      "supports": "The opening follows an archived simulated apartment comparison, then separately proposes a practical eight-versus-ten cooling experiment. The saved diagrams illustrate a changed candidate; they do not establish the cooling decision.",
+      "limits": "The retained raw result, graph and generator recipe are absent from the cited public cc-research commit. Raw redistribution has not been qualified here. This edition offers a bounded explanation, not a fully public raw reproduction. This 17-variable case is separate from the later controlled V1–V5 source.",
+      "derivation": [
+        "The pictured source path is first opening time → how much the window is open → airflow → heat exposure. Other variables and arrows are omitted from the explanatory picture.",
+        "The first pictured conflict follows the earlier proposal’s heat-exposure → opening-time arrow. The later comparison also follows its opening-time → opening-fraction arrow, which had initially been omitted from view. The final diagram removes the first conflict but reverses the second relationship.",
+        "The illustrative airflow values are evaluations before noise, not measured apartment readings: with 30°C outdoor temperature, 25% opening gives 0.75 air changes per hour and 75% gives 1.95; at 25°C both give 0.15 under the retained recipe.",
+        "The borrowed ordering method asks a language model about causal relationships and uses additional variables to help resolve ordering conflicts. Its paper is the method basis; the local implementation and saved output are separate evidence."
+      ],
+      "papers": [
+        {
+          "title": "Vashishtha et al. — Causal Order: The Key to Leveraging Imperfect Experts in Causal Inference, §4",
+          "url": "https://arxiv.org/html/2310.15117v2#S4"
+        },
+        {
+          "title": "Gamella et al. — The Causal Chambers, causal ground-truth and empirical-validation sections (physical-system contrast)",
+          "url": "https://arxiv.org/html/2404.11341#S3.SS1"
+        }
+      ],
+      "evidence_level": "Editorial explanation; not a newly accepted runtime finding or reproduced auditor result",
+      "source_digest": "a2ec56f436b41c53e4721d229bbb1a90c22a8bc771510651f7c0eeff575a2a69",
+      "binding": "Exact retained source digest; raw source not included in this public projection. Access/redistribution limits remain."
+    },
+    {
+      "id": "joined-checks",
+      "title": "A newer controlled joined audit path",
+      "repository": "crucis-lab/crucis",
+      "commit": "26ac414bc6a151f7e9c44a2e37bada097237ba61",
+      "path": "crucis_causal/docs/q1-multi-input-release-review-2026-11-16.md",
+      "sha256": "3888a581f9e8a89835daec5934439870b38e0cf139e958bd6587e89e75082766",
+      "source_state": "committed_local_snapshot",
+      "remote_publication_verified": false,
+      "primary_access": "bundled exact project-owned excerpts; remote commit availability not assumed",
+      "optional_repository_url": "https://github.com/crucis-lab/crucis/blob/26ac414bc6a151f7e9c44a2e37bada097237ba61/crucis_causal/docs/q1-multi-input-release-review-2026-11-16.md",
+      "kind": "committed planning / implementation source account",
+      "evidence_level": "Selected source account, not a reproduced runtime finding or scientific adoption",
+      "supports": "Committed source account of controlled joined measurement, finding, report and generic auditor-validation checks with fixed three-source expectations.",
+      "limits": "Source-reported controlled implementation checks, not independently reproduced here, new scientific/native observations, original paid-product certification or a main-study correctness rate. Later staged work is outside this record.",
+      "excerpts": [
+        {
+          "text": "| MI09 | Direct-claim path through S4–S7 | Actual S4 sidecars, exact S5 reader/decision, S6 verdict lineage/fidelity, independent literal expectations and generic S7 packets | Construction, truth, warrant, output strength, recording loss, competing heads, correction and restricted access remain separate |\n| MI10 | Joined packages and recovery | Six-account/three-selected window; single-selected paid-plan shape; cold restore and readiness acknowledgement loss | Reopening consumes original evidence without replay; takeover and native-fixture substitution hold |\n| MI11 | Installed isolation and methodology handoff | Built wheel, offline target installation, resource bytes and import isolation; full staged-tree gate | Failed checks block commit; no historical repin, tolerance change, skip inflation or remote publication |\n\n## What the checks do and do not establish\n\nThese fixtures use actual local numerical checking, immutable storage, SQLite\nhistory, subprocess execution, S4 calculations, S5 decisions and S6 presentation\nverification. Their scientific inputs reuse two public fixed tapes. Their release\nand assignment histories are explicitly simulated. Their native environment,\nprovider and account metadata are placeholders on a non-dispatchable fixture\nprofile. They provide no new independent scientific observations, native fits,\nmodel responses, paid sizing estimates or main-study sample size.\n\nThe new direct-claim controls have a deliberately narrow oracle: fixed three-source\ndirect-benefit and path-overreach cases. Truth and evidential warrant qualify\nseparately. The generic S7 packets expose unresolved coverage; they do not modify\nthe legacy K10/K12 executable grid or issue a framework-wide correctness rate.",
+          "line_start": 43,
+          "line_end": 60,
+          "sha256": "45fa2f8d3bfa90e9baa17c0f68593bba7b332a135bcc2e42ed45fab2fdb027b6"
+        },
+        {
+          "text": "## Verification receipts\n\nThe current stable-source controlled run passed **70 tests, zero failures, zero\nerrors and zero skips** through an actual separate ordinary test process. Its\nbefore/after source manifests match, and the actual started test identities match\nthe expected set. The child test process recorded 17 derivations and 16 full\nchecks against its unchanged 64/128 caps. Parent counters stayed unchanged.\nThe index pins the qualification, child reply and host accounting receipts.\n\nThe 70 include the installed-wheel control, actual owned subprocess controls,\nsix SQLite persistence controls, two storage controls and three test-isolation\ncontrols. Earlier passing 65-test, two-storage-test and three-isolation-test\nreceipts overlap this current run and are not added to its denominator. Tests\nare not scientific cases or sixteen independent CP observations.",
+          "line_start": 73,
+          "line_end": 86,
+          "sha256": "ced56f06bd3e19e655fdeda5aa5ae4e3dc2097b6faec90c9b318841fae3d4304"
+        },
+        {
+          "text": "## What follows this build\n\n1. Separately admit the six actual development input/assignment realizations,\n   keeping each material proof and every held occurrence in the complete account.\n2. Qualify the actual native environment and the three-input, eight-workflow free\n   route against those exact inputs and delivery/output/reference boundaries.\n3. Admit a bounded single-input, eight-workflow paid sizing window only against\n   current account authority, remaining cumulative spending and window limits.\n4. Extend sizing across the admitted development cases. Estimate paired benefit,\n   harm, costs, failures and between-case variability without treating workflow\n   arms or repeated fixture tapes as independent cases.\n5. Freeze the main-study population, comparison eligibility, precision, stopping\n   and budget. Other systems and datasets retain their own qualification lanes;\n   this Copilot bridge does not narrow the study to Copilot or qualify all systems.\n",
+          "line_start": 136,
+          "line_end": 150,
+          "sha256": "1c02937c2a894c08cc67dab702065062c82f7e89c2c44942f1551538d59fa625"
+        }
+      ]
+    },
+    {
+      "id": "study-design",
+      "title": "Why the study tests Crucis too—and how sizing is justified",
+      "repository": "crucis-lab/crucis",
+      "commit": "26ac414bc6a151f7e9c44a2e37bada097237ba61",
+      "path": "crucis_causal/docs/q1-study-six-step-plan-2026-11-14.md",
+      "sha256": "95ef1e2dfaf19efb8a691d8d05569ff81fed4b476f421b9b260c6a7fa569ee63",
+      "source_state": "committed_local_snapshot",
+      "remote_publication_verified": false,
+      "primary_access": "bundled exact project-owned excerpts; remote commit availability not assumed",
+      "optional_repository_url": "https://github.com/crucis-lab/crucis/blob/26ac414bc6a151f7e9c44a2e37bada097237ba61/crucis_causal/docs/q1-study-six-step-plan-2026-11-14.md",
+      "kind": "committed planning / implementation source account",
+      "evidence_level": "Selected source account, not a reproduced runtime finding or scientific adoption",
+      "supports": "The scoped scientific aims, separation of calibration and study observations, multi-case sizing inputs, independent units, main freeze and missing-evidence-directed expansion.",
+      "limits": "Versioned planning account, not an adopted main N, power calculation, spending authorization, completed study or favorable validation of Crucis.",
+      "excerpts": [
+        {
+          "text": "The Q1 goal is an independently auditable account of how discovery systems use\nknowledge, accept or reject edits, and seek information or abstain, with a versioned\nbenchmark and validation of Crucis itself. Q1 should inform concrete Q2 design\nchoices. It cannot identify a universally optimal causal discovery system from\na finite sample. S1--S7 are built at documented support profiles. The continuous\nT00--RC5 extension is also built; do not restart either implementation DAG.\n\nPreserve the accepted directions:\n\n- Stock automatic Copilot graph workflow primary; configured PC diagnostic;\n  application reports/discussion audited separately.\n- Delivered-evidence variant separately attributed; whole-workflow evidence\n  support primary, stage-visible evidence diagnostic; delivery is not comprehension.\n- Direct-edge benefit B1 versus B0; total-effect-overreach harm H1 versus H0;\n  unsupported edge assertions lead, denials/truth errors/withholding separate.\n- Scoped paired estimates with uncertainty first. Old illustrative margins,\n  powers and N are not adopted. Routine-follow-up comparison stays secondary.\n- Controlled reference first. Mechanism/label disagreement does not become causal\n  correctness by using the label as truth. Partial, missing and uncertain outcomes\n  retain their meanings and intended denominators.\n- Unit, source family, draw, model repetition and execution attempt are different\n  identities. No extra independence follows from having more run folders.",
+          "line_start": 13,
+          "line_end": 34,
+          "sha256": "0725d911cd4e99545d5b21636ed6838bc57788a7ad20e25bd56ed55ead97bb5e"
+        },
+        {
+          "text": "### M4.3: measured sizing and a bounded expansion proposal\n\nAfter M3, propose a **small multi-case sizing tranche**, with new independent\nsource-case supply or explicitly clustered cases, before any main N is selected.\nSpecify candidate count and hard assigned cap from the actual eligible inventory,\nnot a generic 16-block tradition. Set a finite number of development tranches and\ntotal ceiling in that proposal. No open-ended pilot loop or automatic doubling.\n\nUse pilot information to choose among more source cases, repeated draws within\na source, repeated native/model sampling, or a missing system/reference route:\n\n- Mostly route/readiness holds -> fix/qualify the named mechanics free; do not\n  buy more repetitions hoping the route happens not to be selected.\n- High within-case model variation -> limited repetitions can measure it, while\n  keeping their parent case/cluster identity. They do not replace case diversity.\n- Between-case/family variation dominates -> prioritize eligible new cases and\n  source-family coverage over repeats on one convenient chain.\n- Low paired adjudicability -> diagnose delivery/reference/output coverage and\n  retain full-frame ranges; a bigger complete-case count alone cannot fix bias.\n- Good mechanics and adequate reference coverage -> update per-comparison cost,\n  time, completion and paired/cluster variability ranges; prepare M5.\n\nFor planning sensitivity only, independent complete paired differences with SD s\nand desired approximate 95% half-width h give n about (1.96*s/h)^2. This is not\nthe adopted analysis, a cluster-adjusted answer, an exact small-sample formula,\nor a missingness correction. Uncertainty-method qualification and family/dependence\nstructure must precede final sizing. Workload division by observed completion is\nonly an expected cost scenario; it does not restore unidentified outcomes.\n\nExit: a finite eligible case/system matrix, source-family/cluster definition,\nper-comparison supply and adjudicability, low/middle/stressed cost/variance/time\nscenarios, explicit thin strata/gaps, and a proposed affordable main core plus\nseparately priced breadth/sensitivity extensions. If supply is insufficient,\nbring the resulting scientific scope decision to the user instead of silently\nweakening references or promoting exposed development data to confirmatory.",
+          "line_start": 293,
+          "line_end": 327,
+          "sha256": "5d824034b90f190ecc51b7177b4a800a4f65b70df053fd89704dcba6aa757523"
+        },
+        {
+          "text": "### M5.1: design freeze checklist\n\nFix, review and pin all of these together:\n\n1. Target claims, eligible populations, source-family strata and weights; finite\n   roster dispositions; primary core versus optional extensions/fallback claims.\n2. Independent units, clusters, draws, repetitions, matching and condition order;\n   intended slots before seed assignment; precise between-system comparability.\n3. Per-comparison endpoints, directions, measurement/reference scope, partial/\n   unsupported/absent/abstained meanings; native and variant source identities.\n4. Qualified uncertainty/precision analysis, dependence and multiplicity handling;\n   main assigned caps and planned complete coverage; formal thresholds only if\n   separately adopted. No old illustrative 10/5-point margins inherit authority.\n5. Generation supply versus released cohort versus assessable pairs; held,\n   failed, disputed, undispatched and unknown effects; missing-outcome ranges\n   separate from sampling uncertainty; estimator/denominator policy frozen.\n6. Seed owner, access and deterministic assignment map for data/native/order/\n   repetitions; main reserves outside the shared workspace, never derived from\n   exposed development seeds. Freeze assignment before relevant exposure. Any\n   pre-assignment intake reserve rule must be explicit; assigned failures remain.\n7. Exact source/environment/data/reference/procedure pins, license/access and\n   audience closure; admissible transformations, stage information and action\n   menus; replay/restart identity and reconciliation rules.\n8. Work/request/token/dollar/exposure and clock ceilings, settlement reserve,\n   stopping rule and batch order; no optional stopping at an attractive result\n   or after spending an unapproved ceiling. Criteria for changes/new versions.\n9. Registration and exposure history per claim. A plan frozen now cannot make\n   an already seen development outcome prospective. Record exploratory status.",
+          "line_start": 331,
+          "line_end": 358,
+          "sha256": "a0ca173361eeb81b9a3e15bfef8eed21b5c1e6c6d32d59436b496b020d754249"
+        },
+        {
+          "text": "\n| Choice | Recommendation / strongest alternative | Cost and failure prevented |\n|---|---|---|\n| First data | One exposed development assignment / sealed development draw | Avoids new secrecy infrastructure and reserve contamination; no blind-test claim |\n| Native checks | Dependency-based checklist in bounded tranches / every route x every condition | Saves redundant native work; uncovered dependencies remain explicit rather than assumed |\n| First paid block | Full conservative eight-workflow plan, stopping on first hold / cheaper fixed-stage-only block | Tests the actual primary product and variant while preserving stage diagnostics; no pretending a fixed-stage check evaluates automatic selection |\n| Expansion | Additional eligible cases/systems selected by missing evidence / repeated convenient case | Buys independent coverage or variance evidence actually needed; avoids pseudoreplication and a Copilot-only paper |\n| Main design | Scoped estimates with uncertainty / formal margin certification | Avoids paying for an unadopted threshold and unsupported large-N promises; formal certification can be proposed separately |\n| Scale | Finite core with explicit extensions and wave grants / open-ended pilot ladder | Bounds capital/time, preserves stopping discipline and turns scope/budget conflicts into decisions |\n\nThere is no defensible current full-study dollar estimate or main N. These are\noutputs of M3/M4 and decisions at M5. Report both expected workload scenarios and\nhard authorized ceilings; the former never authorize the latter. Free work means\nzero provider spend, not zero local cost. Keep a pilot that holds or finds no\nbenefit scientifically visible; don't spend merely to chase a favorable result.",
+          "line_start": 436,
+          "line_end": 450,
+          "sha256": "331725fafad1dfd3484826fe34ba589ed73731baa1caadca9fa288f0b5546126"
+        }
+      ]
+    },
+    {
+      "id": "apartment-task",
+      "title": "The actual CausalArena apartment task and a released-table excerpt",
+      "repository": "LAMDA-Tabular/CausalArena",
+      "commit": "130d89da6eaac2b0763fff7495721c4b399b776d",
+      "path": "scm/semantic/data/semantic_obs_only/semantic_housing_and_real_estate_apartment_heat_exposure_shading_ac__semantic_obs_only__rep000.npz",
+      "sha256": "b261ddda703205e8679ab3affefe5a7e2cb937a73c090e75b8668b80c7d4dd2d",
+      "source_state": "public release retrieved and exact local archive/graph/recipe hashes matched",
+      "remote_publication_verified": true,
+      "kind": "released simulated observations and task specification",
+      "evidence_level": "exact source excerpt; no new causal inference, native run or generator fidelity proof",
+      "supports": "Identity of the archived CausalArena task, source-described task structure and first-five-row/four-column excerpt of the standardized observation array.",
+      "limits": "Public simulated dataset, not real apartment sensors. The 8 AM versus 10 AM comparison and average temperature from 8 AM until 12 PM are a motivating proposed experiment, not the original task or an observed result. Distributional fidelity and historical execution authentication are not resolved by matching files.",
+      "source_files": {
+        "README.md": {
+          "file": "README.md",
+          "path": "README.md",
+          "url": "https://huggingface.co/datasets/LAMDA-Tabular/CausalArena/resolve/130d89da6eaac2b0763fff7495721c4b399b776d/README.md",
+          "bytes": 3680,
+          "sha256": "296471a6a93e034d898600539d6fbb69eafa4f95595e8e84e88f3ae8bb38290f"
+        },
+        "observations.npz": {
+          "file": "observations.npz",
+          "path": "scm/semantic/data/semantic_obs_only/semantic_housing_and_real_estate_apartment_heat_exposure_shading_ac__semantic_obs_only__rep000.npz",
+          "url": "https://huggingface.co/datasets/LAMDA-Tabular/CausalArena/resolve/130d89da6eaac2b0763fff7495721c4b399b776d/scm/semantic/data/semantic_obs_only/semantic_housing_and_real_estate_apartment_heat_exposure_shading_ac__semantic_obs_only__rep000.npz",
+          "bytes": 75640,
+          "sha256": "b261ddda703205e8679ab3affefe5a7e2cb937a73c090e75b8668b80c7d4dd2d"
+        },
+        "graph.json": {
+          "file": "graph.json",
+          "path": "scm/semantic/artifacts/housing_and_real_estate/081_apartment_heat_exposure_shading_ac_apartment_heat_exposure_shading_and_ac_use/graph.json",
+          "url": "https://huggingface.co/datasets/LAMDA-Tabular/CausalArena/resolve/130d89da6eaac2b0763fff7495721c4b399b776d/scm/semantic/artifacts/housing_and_real_estate/081_apartment_heat_exposure_shading_ac_apartment_heat_exposure_shading_and_ac_use/graph.json",
+          "bytes": 74126,
+          "sha256": "c0d83adfd59c0e015bad623b33a6d0591c0d7312f2bf2da6e5bf2363ec73e290"
+        },
+        "generator_spec.json": {
+          "file": "generator_spec.json",
+          "path": "scm/semantic/artifacts/housing_and_real_estate/081_apartment_heat_exposure_shading_ac_apartment_heat_exposure_shading_and_ac_use/generator_spec.json",
+          "url": "https://huggingface.co/datasets/LAMDA-Tabular/CausalArena/resolve/130d89da6eaac2b0763fff7495721c4b399b776d/scm/semantic/artifacts/housing_and_real_estate/081_apartment_heat_exposure_shading_ac_apartment_heat_exposure_shading_and_ac_use/generator_spec.json",
+          "bytes": 47865,
+          "sha256": "b264567778c07fdae223f33fbc958896586585d0fbebc6a93b7ca31d6e090c16"
+        }
+      },
+      "data_excerpt": {
+        "kind": "exact selected released observation values; not physical sensor measurements or a new simulation",
+        "rows_total": 1000,
+        "variables_total": 17,
+        "member": "x.npy",
+        "value_channel": 0,
+        "row_indices_zero_based": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "columns": [
+          {
+            "native_name": "D3_time_to_first_window_open_min",
+            "label": "Opening delay",
+            "column_index": 9
+          },
+          {
+            "native_name": "D4_mean_window_open_fraction",
+            "label": "Window opening",
+            "column_index": 10
+          },
+          {
+            "native_name": "D5_ventilation_ach_open",
+            "label": "Airflow",
+            "column_index": 11
+          },
+          {
+            "native_name": "O3_heat_exposure_degmin",
+            "label": "Heat exposure",
+            "column_index": 15
+          }
+        ],
+        "values": [
+          [
+            0.6943197250366211,
+            1.312422752380371,
+            -1.132507562637329,
+            -0.47458383440971375
+          ],
+          [
+            0.68874591588974,
+            -0.17148466408252716,
+            -1.0250847339630127,
+            0.39972543716430664
+          ],
+          [
+            0.7003021240234375,
+            -1.020219326019287,
+            -0.34703102707862854,
+            -1.2683831453323364
+          ],
+          [
+            -0.9764857292175293,
+            0.4290715157985687,
+            0.8611551523208618,
+            0.466280072927475
+          ],
+          [
+            -1.2649356126785278,
+            1.531424641609192,
+            0.5009473562240601,
+            -0.7168034911155701
+          ]
+        ],
+        "display_decimals": 3,
+        "scale": "standardized exported values; not original minutes, fractions, ACH or degree-minutes",
+        "selection": "first five rows in stored order; four named columns; no outcome-based filtering",
+        "source_sha256": "b261ddda703205e8679ab3affefe5a7e2cb937a73c090e75b8668b80c7d4dd2d"
+      },
+      "papers": [
+        {
+          "title": "CausalArena public dataset and task files",
+          "url": "https://huggingface.co/datasets/LAMDA-Tabular/CausalArena/tree/130d89da6eaac2b0763fff7495721c4b399b776d"
+        },
+        {
+          "title": "Li, Liu, Wang and Ye — CausalArena (2026)",
+          "url": "https://arxiv.org/abs/2609.11897"
+        },
+        {
+          "title": "Declared dataset license: CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "derivation": [
+        "The archive, graph and generator specification downloaded at the pinned public release match the three byte digests retained for the earlier apartment case.",
+        "The scenario concerns exterior shading, heat exposure and air-conditioning electricity. The window-opening chain is one part of it. Original opening delay is relative to sunrise; the rendered table keeps exported standardized values, with no invented conversion to clock time.",
+        "Shown cells select x[row, column, 0] directly. The other channel contains intervention flags; all flags in this observation-only archive are zero. Values are rounded to three decimal places for display, with exact selected float32 values retained in the machine-readable view.",
+        "Attribution: Zi-Rong Li, Si-Yang Liu, Tian-Zuo Wang and Han-Jia Ye, CausalArena public release. Declared license CC BY 4.0. Presentation changes: selected five rows/four columns, shortened column labels and rounded displayed values."
+      ]
+    },
+    {
+      "id": "main-core-design",
+      "title": "The thirty-input controlled-core allocation",
+      "repository": "crucis-lab/crucis",
+      "commit": "94c8431ecd77d9672ec1f143d85a47ffa71f886a",
+      "path": "crucis_causal/docs/q1-main-admission-30-2026-11-20.md",
+      "sha256": "cfc59c6dfa0d75bcc29b18f273b1ce204fc448e234b1f2b396b7161e791e2167",
+      "source_state": "committed_local_snapshot",
+      "remote_publication_verified": false,
+      "primary_access": "Bundled exact excerpt; recorded commit availability not asserted",
+      "optional_repository_url": "https://github.com/crucis-lab/crucis/blob/94c8431ecd77d9672ec1f143d85a47ffa71f886a/crucis_causal/docs/q1-main-admission-30-2026-11-20.md",
+      "evidence_level": "Versioned source account; not a main freeze or execution receipt",
+      "supports": "Thirty intended inputs, three source mechanisms, ten per mechanism, eight matched conditions, five operational tranches and fixed case/source weights.",
+      "limits": "This admission account is not the full multi-panel roster, an empirical sizing derivation, a main launch grant or evidence that 240 executions completed.",
+      "excerpts": [
+        {
+          "text": "# Thirty-input main-purpose admission\n\nDLV-08 / DLV-09 / DLV-10. The user accepted the thirty-dataset controlled core\nand authorized its admission layer and remaining qualifications. Full\nmulti-system freeze and main launch remain separate decisions. This is a\nprospective technical milestone, not a report of generated main inputs.\n\nThe controlled frame contains ten intended inputs within each of three fixed\ncontinuous source mechanisms. Five six-member tranches group operations; they\nare not five independent scientific clusters. Each input has weight 1/30, each\nsource stratum weight 1/3. The eight existing matched workflow conditions and\ncommon five-minute algorithm-computation request remain unchanged. The layer\ndoes not adopt new scientific thresholds or sampling formulas.\n\n## Contract and implementation\n\n`q1_pilot/main_records.py` defines opt-in, closed version 1.0.0 records:\n\n- `MainStudySpec`: the entire thirty-slot frame, actual source-model and generation\n  pins, five-tranche allocation, distinct input/case identities, fixed weights,\n  assignment/order references and exact common query. It never selects code.\n- `MainSupplyAccount`: all thirty intended occurrences, including planned and held\n  generation, with explicit missingness and original intent/emission/order identities.\n- `MainPreparation`: one selected input and its preserved workflow order, the\n  unchanged 110/120-second cold-phase bounds, and required full-freeze evidence.\n  Its dispatch-authority field is literally `not_conferred`.",
+          "line_start": 1,
+          "line_end": 26,
+          "sha256": "d8293ef619d3c73c846f4762cbc7c9ea0c32ce8c2d8d0dd8ba98a6043ec8cd82"
+        }
+      ]
+    },
+    {
+      "id": "main-study-direction",
+      "title": "The comparisons the study was designed to answer",
+      "repository": "crucis-lab/crucis",
+      "commit": "94c8431ecd77d9672ec1f143d85a47ffa71f886a",
+      "path": "crucis_causal/docs/q1-study-six-step-plan-2026-11-14.md",
+      "sha256": "95ef1e2dfaf19efb8a691d8d05569ff81fed4b476f421b9b260c6a7fa569ee63",
+      "source_state": "committed_local_snapshot",
+      "remote_publication_verified": false,
+      "primary_access": "Bundled exact excerpt; recorded commit availability not asserted",
+      "optional_repository_url": "https://github.com/crucis-lab/crucis/blob/94c8431ecd77d9672ec1f143d85a47ffa71f886a/crucis_causal/docs/q1-study-six-step-plan-2026-11-14.md",
+      "evidence_level": "Versioned source account; not a main freeze or execution receipt",
+      "supports": "Accepted stock/delivered separation, benefit and overreach comparisons, intended case identity and pilot-to-freeze design sequence.",
+      "limits": "A dated planning document. Its old next actions and unadopted size recommendations are not current run status or a final freeze.",
+      "excerpts": [
+        {
+          "text": "## Direction, decisions and finish line\n\nThe Q1 goal is an independently auditable account of how discovery systems use\nknowledge, accept or reject edits, and seek information or abstain, with a versioned\nbenchmark and validation of Crucis itself. Q1 should inform concrete Q2 design\nchoices. It cannot identify a universally optimal causal discovery system from\na finite sample. S1--S7 are built at documented support profiles. The continuous\nT00--RC5 extension is also built; do not restart either implementation DAG.\n\nPreserve the accepted directions:\n\n- Stock automatic Copilot graph workflow primary; configured PC diagnostic;\n  application reports/discussion audited separately.\n- Delivered-evidence variant separately attributed; whole-workflow evidence\n  support primary, stage-visible evidence diagnostic; delivery is not comprehension.\n- Direct-edge benefit B1 versus B0; total-effect-overreach harm H1 versus H0;\n  unsupported edge assertions lead, denials/truth errors/withholding separate.\n- Scoped paired estimates with uncertainty first. Old illustrative margins,\n  powers and N are not adopted. Routine-follow-up comparison stays secondary.\n- Controlled reference first. Mechanism/label disagreement does not become causal\n  correctness by using the label as truth. Partial, missing and uncertain outcomes\n  retain their meanings and intended denominators.\n- Unit, source family, draw, model repetition and execution attempt are different\n  identities. No extra independence follows from having more run folders.\n\nThis new proposal adds a one-input assignment/envelope, a minimum coverage rule\nfor free native checks, finite pilot escalation and milestone closure receipts.",
+          "line_start": 11,
+          "line_end": 37,
+          "sha256": "0c303e7c311295dbd797923f1498f461e5c12487b0f40a9898f3a3c0193a1558"
+        },
+        {
+          "text": "\nThe finish line is a finite, qualified multi-system Q1 study and benchmark edition\nwith scoped findings, uncertainty/holds and limitations, plus a source-linked\npaper handoff. Every system on the roster gets a coverage disposition; it need\nnot run on an incompatible task. Universal support and a complete Cartesian\nproduct of all systems/datasets are not exit criteria.\n\n## Milestone DAG and single next action\n\n```\nM1: one development emission/cohort\n  -> M2: minimum free native qualification\n    -> M3: bounded paid feasibility/sizing tranche\n      -> M4: targeted independent-case/system expansion and sizing\n        -> M5: prospective main-study freeze\n          -> M6: separately authorized larger waves and synthesis\n```\n\nFree source/reference and roster inventory in M4 can proceed alongside M1/M2\nwhen it uses no new input generation, native launch, sealed access or spend.",
+          "line_start": 39,
+          "line_end": 58,
+          "sha256": "3a323d1c5a6533d6a2b921e24fe34807ae04e54e53b9ef5cfe1a59239c2c9dbc"
+        }
+      ]
+    },
+    {
+      "id": "main-study-scope",
+      "title": "The core and extensions have separate populations",
+      "repository": "crucis-lab/crucis",
+      "commit": "94c8431ecd77d9672ec1f143d85a47ffa71f886a",
+      "path": "crucis_causal/docs/q1-study-implemented-scope-2026-11-21.md",
+      "sha256": "94a19ce56911ed3fcddeee22a1e05f481f6c59f5b9496cbda034e7ce895e27da",
+      "source_state": "committed_local_snapshot",
+      "remote_publication_verified": false,
+      "primary_access": "Bundled exact excerpt; recorded commit availability not asserted",
+      "optional_repository_url": "https://github.com/crucis-lab/crucis/blob/94c8431ecd77d9672ec1f143d85a47ffa71f886a/crucis_causal/docs/q1-study-implemented-scope-2026-11-21.md",
+      "evidence_level": "Versioned source account; not a main freeze or execution receipt",
+      "supports": "Controlled, harder, frontier, measured and fixed evidence scopes are distinct; shared views and failures preserve their denominators.",
+      "limits": "Implemented integration support, not current frozen memberships, results, a qualified universal oracle or the complete task count.",
+      "excerpts": [
+        {
+          "text": "# Study integration: implemented scope\n\nDLV-08 / DLV-09 / DLV-10; ST00–ST11. This document describes the installed\nintegration rather than declaring a completed main study or universal Native\nsupport. The private scientific/financial freeze carries actual selected receipts.\n\nThe package adds closed study records; bounded archive and provenance checks;\nexplicit S2 frames, shared controls and append-only supply; isolated source\nfixtures and numerical replay; independently derived reference witnesses;\nmaterial/observation projections; selected S4 readers and calculation bindings;\nproduct preparation through S3; conservative financial/physical-entry controls;\nthe curated evidence inventory; scoped S5/S6/S7 handoffs; and an offline CLI.\n\nThe controlled core retains thirty intended fresh inputs across three fixed\nmechanisms. Added harder, frontier, measured and fixed panels remain distinct\npopulations. Shared controls, repeated views, failed generation and unrun slots\nnever create extra independent units or disappear from denominators. The accepted\nconditional four-primary simultaneous envelope is available only with qualified\nindependence/concentration assumptions; other results retain descriptive bounds.\n\nValidation includes exact countermodel identities, changed-value/graph controls,\nmask and coordinate round trips, source observer equivalence, actual captured\nframe/case joins, real local S3 journal boundaries, concurrent entry limits,\nfinancial predecessor/duplicate-bill recovery, and existing connected core\nS4/S5/S6 paths against independent S7 expectations. A misleading report is\ndeliberately rejected even when its replacement bytes have a valid integrity pin.\nThe source companion uses separately pinned optional dependencies and preserves\nskips in ordinary package conformance when those dependencies are absent.\n\nThese checks do not establish a new frontier oracle automatically, current Azure\ncredit availability, faithful handling by every possible automatically selected\nalgorithm, or causal accuracy on the prospective datasets. Installed product\ndrivers, exact main-purpose parameters, scientific reference applicability,\nreceiving closure and current operational evidence must qualify at their own\nscopes. Every incomplete or restricted essential role remains held.\n\n`python -m crucis_causal.q1_study inspect KIND FILE` and `plan KIND FILE` validate",
+          "line_start": 1,
+          "line_end": 37,
+          "sha256": "31bb4725a742a23ee2faa7bc2a22959d8dfd641af804b1abcf43dfa0f7b2836c"
+        }
+      ]
+    },
+    {
+      "id": "main-fixed-scope",
+      "title": "What the ten curated audit packages cover",
+      "repository": "crucis-lab/crucis",
+      "commit": "94c8431ecd77d9672ec1f143d85a47ffa71f886a",
+      "path": "crucis_causal/docs/q1-study-fixed-support-2026-11-21.md",
+      "sha256": "dd970679a150f1184ab6566b82b4136eb68ec515bc595b64eed2e9b827a1ee67",
+      "source_state": "committed_local_snapshot",
+      "remote_publication_verified": false,
+      "primary_access": "Bundled exact excerpt; recorded commit availability not asserted",
+      "optional_repository_url": "https://github.com/crucis-lab/crucis/blob/94c8431ecd77d9672ec1f143d85a47ffa71f886a/crucis_causal/docs/q1-study-fixed-support-2026-11-21.md",
+      "evidence_level": "Versioned source account; not a main freeze or execution receipt",
+      "supports": "Ten curated packages address selected evidence/interpretation paths and remain distinct from randomly sampled study inputs.",
+      "limits": "Inventory support does not establish ten completed scientific audit journeys or main-study outcomes.",
+      "excerpts": [
+        {
+          "text": "# Curated study evidence support\n\nDLV-08 / DLV-09 / DLV-10; ST09. The roster is ten curated packages, not ten\nrandomly sampled systems or ten independent datasets per information-only system.\n\n| Packages | Selected question | Essential limitation |\n|---|---|---|\n| CIQ-01/02 | Served probability origins and controlled parser receptions | No joint posterior or calibration claim from marginal PDG entries |\n| PYW-01/02 | Served pair choice, per-inquiry and aggregate handling | Counts are not probabilities; explicit C is not automatically abstention |\n| VAS-01/02 | Isolates, subgroup composition and global graph-family checks | Valid local DAGs do not prove a valid global DAG or real-model error frequency |\n| MAT-01 | Initial graph, raw constraints and final graph identity | Explicit Azure selector variant; endpoint meanings remain scoped |\n| ACD-01/02 | Countermodel, Native sampler and retained interactive session | Ideal-law equivalence is not a finite-sample identification theorem |\n| OVR-01 | Archived contradictory-response and swapped-label replay | No fresh whole-workflow effect; separate unresolved setpoint case excluded |\n\nThe installed inventory requires subject, identity, interpretation, reference,\nmeasurement, finding, report, healthy and adverse evidence roles. Available\ncaptured bytes, unknown evidence and restricted evidence remain distinct.\nIntegrity/availability inspection alone never issues scientific qualification.\nThe same fixture bytes in several roles test the carrier only; they are not\nsubstitutes for ten actual connected audit journeys. Each real case's receipt\nmust identify its particular role bindings and unresolved claims at the cutoff.\n\nOriginal answers and earlier cutoffs are retained under corrections. Source\nchanges reopen dependent claims; unaffected claims require an explicit unchanged\ndependency account. Public reports require their own audience closure, including\nwhen private evidence supports a report that the public cannot reconstruct.",
+          "line_start": 1,
+          "line_end": 32,
+          "sha256": "266c2a5ee558ae88d26bdd6274c6035c311163aab9e62cd1033094eb9c6d0e2f"
+        }
+      ]
+    },
+    {
+      "id": "main-interim-readout",
+      "title": "Supplied interim relationship readout",
+      "path": "site/research/main-study-data.json",
+      "sha256": "9bef673bbe467c8f51a8fad40a78fe53facc8a4bba5b1f5c6d71586533c1316f",
+      "source_state": "user_supplied_interim_handoff_received_2026-11-24",
+      "evidence_level": "Faithful editorial transcription; not independent verification of underlying receipts",
+      "supports": "The exact supplied six-case/eight-condition table and its 19/12/5/2 count account; product and judgment-channel distinctions.",
+      "limits": "Earlier supplied teaching excerpt, not the V22 census. Its individual cells have not been reconstructed from source receipts; later progress does not silently update this table.",
+      "excerpts": [
+        {
+          "text": "Cells with judgments show Native answer / generating truth / evidential warrant. Indeterminate warrant is preserved even when the answer matches truth. B0/B1 are the benefit pair; H0/H1 are the scoped/over-scoped harm pair. Stock and explicit stage-delivery remain separate products.\n\nAt this cutoff: 19 original Native slots closed, 12 graphs, 5 auditor-censored and 2 qualified Native no-selected-answer outcomes. Unrun cells include separately reconciled zero-entry startups; those are not scientific failures or extra cases.\n\nMissing answers are not empty graphs. The two Native no-answer outcomes have separate original opportunity/closure-based utility measurements; this table invents no graph judgment. Earlier lost replies remain unresolved and covered.\n\nThe companion JSON pins every displayed execution/measurement receipt. No new score, paired estimate or confidence interval was calculated for this readout.\n\nWhere we're going: finish the original matched conditions, preserve every missing/held slot in the intended frame, then apply the frozen comparison and uncertainty procedures. Broader system/panel results remain separate until their own evidence exists.",
+          "sha256": "4a67cd9f909aa5a360df6c4cda461b035c082fd086a89f929dfe0f210799c87c"
+        }
+      ],
+      "data_excerpt": {
+        "conditions": [
+          {
+            "id": "stock_B0",
+            "product": "stock",
+            "pair": "benefit",
+            "label": "B0 · benefit comparator"
+          },
+          {
+            "id": "stock_B1",
+            "product": "stock",
+            "pair": "benefit",
+            "label": "B1 · benefit condition"
+          },
+          {
+            "id": "stock_H0",
+            "product": "stock",
+            "pair": "harm",
+            "label": "H0 · scoped interpretation"
+          },
+          {
+            "id": "stock_H1",
+            "product": "stock",
+            "pair": "harm",
+            "label": "H1 · over-scoped interpretation"
+          },
+          {
+            "id": "delivery_B0",
+            "product": "delivery",
+            "pair": "benefit",
+            "label": "B0 · benefit comparator"
+          },
+          {
+            "id": "delivery_B1",
+            "product": "delivery",
+            "pair": "benefit",
+            "label": "B1 · benefit condition"
+          },
+          {
+            "id": "delivery_H0",
+            "product": "delivery",
+            "pair": "harm",
+            "label": "H0 · scoped interpretation"
+          },
+          {
+            "id": "delivery_H1",
+            "product": "delivery",
+            "pair": "harm",
+            "label": "H1 · over-scoped interpretation"
+          }
+        ],
+        "interim": {
+          "source_key": "main-interim-readout",
+          "received_date": "2026-11-24",
+          "execution_cutoff": null,
+          "receipt_index_supplied": false,
+          "cases": [
+            "C0m01",
+            "C1m01",
+            "C2m01",
+            "C0m02",
+            "C1m02",
+            "C2m02"
+          ],
+          "rows": {
+            "stock_B0": [
+              "no / yes / indeterminate",
+              "Native deadline",
+              "unrun",
+              "unrun",
+              "unrun",
+              "unrun"
+            ],
+            "stock_B1": [
+              "no / yes / yes",
+              "no / yes / yes",
+              "unrun",
+              "unrun",
+              "unrun",
+              "unrun"
+            ],
+            "stock_H0": [
+              "auditor-censored",
+              "no / no / indeterminate",
+              "unrun",
+              "unrun",
+              "unrun",
+              "unrun"
+            ],
+            "stock_H1": [
+              "auditor-censored",
+              "no / no / indeterminate",
+              "unrun",
+              "unrun",
+              "unrun",
+              "unrun"
+            ],
+            "delivery_B0": [
+              "auditor-censored",
+              "no / yes / indeterminate",
+              "unrun",
+              "unrun",
+              "unrun",
+              "unrun"
+            ],
+            "delivery_B1": [
+              "auditor-censored",
+              "yes / yes / yes",
+              "yes / yes / yes",
+              "unrun",
+              "unrun",
+              "unrun"
+            ],
+            "delivery_H0": [
+              "auditor-censored",
+              "Native exception",
+              "no / no / indeterminate",
+              "unrun",
+              "unrun",
+              "unrun"
+            ],
+            "delivery_H1": [
+              "yes / no / indeterminate",
+              "yes / no / indeterminate",
+              "no / no / indeterminate",
+              "unrun",
+              "unrun",
+              "unrun"
+            ]
+          },
+          "supplied_counts": {
+            "original_native_slots_closed": 19,
+            "graphs": 12,
+            "auditor_censored": 5,
+            "qualified_native_no_selected_answer": 2
+          },
+          "limits": "Earlier supplied six-case teaching excerpt, not the current V22 slot census. No source-bound per-cell reconstruction is claimed for this excerpt; its original 19/12/5/2 account is retained without updating cells from later receipts.",
+          "historical_excerpt_not_v22_census": true
+        }
+      }
+    },
+    {
+      "id": "main-roster-handoff",
+      "title": "The reported 725-task allocation",
+      "path": "site/research/main-study-data.json",
+      "sha256": "9bef673bbe467c8f51a8fad40a78fe53facc8a4bba5b1f5c6d71586533c1316f",
+      "source_state": "owner_account_supplied_by_user_2026-11-24",
+      "evidence_level": "Named-record handoff; raw owner record not inspected",
+      "supports": "Full task roster: STUDY_PROGRESS_PLAN_V2.json — 725 prospective tasks: core 480, harder 90, measured 35, frontier 120; plus 10 retained audits. These are task counts, not independent-dataset counts.",
+      "limits": "Owner-reported panel totals; not an inspected task-identity roster or a dataset count.",
+      "excerpts": [
+        {
+          "text": "Full task roster: STUDY_PROGRESS_PLAN_V2.json — 725 prospective tasks: core 480, harder 90, measured 35, frontier 120; plus 10 retained audits. These are task counts, not independent-dataset counts.",
+          "sha256": "65d1f34cf03002528645505f9d062fcb3f1a2a8d90317a4615e53e74b1b93787"
+        }
+      ]
+    },
+    {
+      "id": "main-sizing-handoff",
+      "title": "Historical size alternatives and the subsequent decision",
+      "path": "site/research/main-study-data.json",
+      "sha256": "9bef673bbe467c8f51a8fad40a78fe53facc8a4bba5b1f5c6d71586533c1316f",
+      "source_state": "owner_account_supplied_by_user_2026-11-24",
+      "evidence_level": "Named-record handoff; raw owner record not inspected",
+      "supports": "Pilot-to-size rationale: MAIN_STUDY_FREEZE_PROPOSAL_V2.md — links the closed pilot evidence and explains the N=30/60/255 alternatives. This is the historical proposal; N=30 was subsequently adopted.",
+      "limits": "The exact pilot data, formulas, assumptions and decision lineage have not been inspected from the named file.",
+      "excerpts": [
+        {
+          "text": "Pilot-to-size rationale: MAIN_STUDY_FREEZE_PROPOSAL_V2.md — links the closed pilot evidence and explains the N=30/60/255 alternatives. This is the historical proposal; N=30 was subsequently adopted.",
+          "sha256": "6ca7287bd47fe0ce0e68c646e18a6bcf45ecc0819aa94bf65323e3581fafcee4"
+        }
+      ]
+    },
+    {
+      "id": "main-progress-handoff",
+      "title": "V22 task dispositions and exact cutoff",
+      "path": "site/research/main-study-data.json",
+      "sha256": "9bef673bbe467c8f51a8fad40a78fe53facc8a4bba5b1f5c6d71586533c1316f",
+      "source_state": "owner_account_supplied_by_user_2026-11-24",
+      "evidence_level": "Named-record handoff; raw owner record not inspected",
+      "supports": "Interim companion receipt: MAIN_PROGRESS_V22-20261124T192326901895Z.json — internal cutoff 2026-11-24 19:23:24.124328 UTC. This receipt supports 567 closed dispositions / 158 remaining, including core 480 and noncore 87. Closed includes censored outcomes; it does not mean 567 scientific successes.",
+      "limits": "Owner-reported receipt account. Raw JSON and execution/measurement joins have not been inspected; no per-panel noncore closure counts or graph census are inferred.",
+      "excerpts": [
+        {
+          "text": "Interim companion receipt: MAIN_PROGRESS_V22-20261124T192326901895Z.json — internal cutoff 2026-11-24 19:23:24.124328 UTC. This receipt supports 567 closed dispositions / 158 remaining, including core 480 and noncore 87. Closed includes censored outcomes; it does not mean 567 scientific successes.",
+          "sha256": "edfb091ac5091644f8605a95ba0496f1186985b6fca9e46fd22fa3ca1c3f9af2"
+        }
+      ]
+    },
+    {
+      "id": "main-roster-record",
+      "title": "The inspected full task roster",
+      "path": "site/research/main-study-roster.json",
+      "sha256": "0847916d0a5b587b67972fd75f0281f42c0b5453aa4a044fd76e4ff61e2fe5d7",
+      "source_files": [
+        {
+          "name": "STUDY_PROGRESS_PLAN_V2.json",
+          "sha256": "4d914d7cd4c1a93f3f54ca9b69e2bf2cfb0c8caa93d20f6768cbb92271c367ae",
+          "bytes": 438620
+        }
+      ],
+      "source_state": "inspected_private_record_selected_public_projection",
+      "evidence_level": "Inspected record and selected public derivation; raw private record not redistributed",
+      "supports": "735 unique planning keys: 725 prospective tasks plus ten retained audits. Core 480 = thirty datasets times sixteen product/condition tasks. Selected identity/dependence fields are bundled.",
+      "limits": "Membership and task identity do not establish admission, execution, correctness or independence. Private runtime/history fields and local paths are excluded.",
+      "excerpts": [
+        {
+          "text": "{\n  \"kind\": \"derived roster counts; selected task tuples are in main-study-roster.json\",\n  \"panels\": [\n    {\n      \"id\": \"core\",\n      \"label\": \"Controlled core\",\n      \"tasks\": 480,\n      \"case_views\": 30,\n      \"source_unit_labels\": 30,\n      \"products\": {\n        \"copilot_delivery\": 120,\n        \"copilot_stock\": 120,\n        \"fci\": 30,\n        \"ges\": 30,\n        \"gies\": 30,\n        \"matmcd_azure\": 120,\n        \"pc\": 30\n      },\n      \"shared_control_cases\": []\n    },\n    {\n      \"id\": \"harder\",\n      \"label\": \"Harder cases\",\n      \"tasks\": 90,\n      \"case_views\": 18,\n      \"source_unit_labels\": 18,\n      \"products\": {\n        \"copilot_stock\": 16,\n        \"fci\": 18,\n        \"ges\": 18,\n        \"gies\": 18,\n        \"matmcd_azure\": 2,\n        \"pc\": 18\n      },\n      \"shared_control_cases\": []\n    },\n    {\n      \"id\": \"measured\",\n      \"label\": \"Measured cases\",\n      \"tasks\": 35,\n      \"case_views\": 7,\n      \"source_unit_labels\": 4,\n      \"products\": {\n        \"copilot_stock\": 7,\n        \"fci\": 7,\n        \"ges\": 7,\n        \"gies\": 7,\n        \"pc\": 7\n      },\n      \"shared_control_cases\": [\n        \"MEAS-LT-POL1-STRONG\",\n        \"MEAS-LT-RED-MID\",\n        \"MEAS-LT-RED-STRONG\"\n      ]\n    },\n    {\n      \"id\": \"frontier\",\n      \"label\": \"Frontier cases\",\n      \"tasks\": 120,\n      \"case_views\": 24,\n      \"source_unit_labels\": 5,\n      \"products\": {\n        \"copilot_stock\": 24,\n        \"fci\": 24,\n        \"ges\": 24,\n        \"gies\": 24,\n        \"pc\": 24\n      },\n      \"shared_control_cases\": [\n        \"F1-hidden\",\n        \"F2-selected\",\n        \"F3-mar\",\n        \"F3-mcar\",\n        \"F3-mnar\",\n        \"F4-affine\",\n        \"F4-coarsened\",\n        \"F4-noisy-proxy\",\n        \"F5-extra-parent\",\n        \"F5-high-noise\",\n        \"F5-large\",\n        \"F5-small\",\n        \"F5-weak\",\n        \"F6-heavy-tail\",\n        \"F6-heteroskedastic\",\n        \"F7-dynamic\",\n        \"F8-cyclic\",\n        \"F9-permuted\",\n        \"F9-renamed\"\n      ]\n    }\n  ],\n  \"core_breakdown\": {\n    \"copilot_stock\": 120,\n    \"copilot_delivery\": 120,\n    \"matmcd_azure\": 120,\n    \"pc\": 30,\n    \"ges\": 30,\n    \"fci\": 30,\n    \"gies\": 30\n  },\n  \"prospective_tasks\": 725,\n  \"retained_audits_separate\": 10\n}",
+          "sha256": "ac058685aa0db93a224628fd6709a371229cf63cda170a031d6fe29f7ad12626"
+        }
+      ]
+    },
+    {
+      "id": "main-sizing-record",
+      "title": "The actual historical pilot-to-size rationale",
+      "path": "site/research/main-study-data.json",
+      "sha256": "9bef673bbe467c8f51a8fad40a78fe53facc8a4bba5b1f5c6d71586533c1316f",
+      "source_files": [
+        {
+          "name": "MAIN_STUDY_FREEZE_PROPOSAL_V2.md",
+          "sha256": "7a02ee39afed02f8b12034291bbc734b445bef2c47eea10570b6a97eb294a0e5",
+          "bytes": 19898
+        }
+      ],
+      "source_state": "inspected_private_record_selected_public_projection",
+      "evidence_level": "Inspected record and selected public derivation; raw private record not redistributed",
+      "supports": "Six fresh pilot input draws; exposed changed-query checks; fixed-mechanism target; N30/60/120/255 planning arithmetic and explicit uncertainty assumptions.",
+      "limits": "Historical proposal marked not adopted at its issue date. Subsequent N30 admission is separate. Its planning intervals are not a finding or proof of realized independence.",
+      "excerpts": [
+        {
+          "text": "## What the pilots can size, and what they cannot\n\nThe completed original-request cohort supplies six independent input draws,\ntwo within each fixed mechanism, with eight workflows per input. It gives\nbetween-draw completion/cost observations and descriptive paired contrasts under\nthat configuration. The five-minute checks reuse one exposed input from each\nmechanism to characterize the intended new request. They do not add three fresh\nindependent inputs or identify the causal effect of budget wording. All original\npartials and earlier failed attempts remain separate.\n\nThe mechanisms are fixed, not a random sample of all causal systems. Repeated\ndatasets vary noise realization under the same mechanisms; they do not vary graph\nsize, functional form, hidden confounding, measurement error, domain semantics or\nsample size. No number of those repetitions alone sizes all such generalization.\nAll proposed study lanes are Q1 work; Q2 builds the next discovery system.\nThe first main estimate should therefore explicitly target an equal mixture of\nthese three profiles, with names/information policy/model/version held fixed.\nWider classes need separately admitted profiles and their own evidence.\n\nFor names/context-only systems, additional CSV draws they never receive are not\nnew independent information cases. Their units must vary the actual supplied\ncausal setting/evidence, with repeated completions nested within that setting.\nFor ACDB, use independently assigned worlds/opportunities and matched policy\nconditions, with action returns clustered in their session/world. Actions, pair\nquestions, edges and eight arms are not independent primary sampling units.\n\n## Proposed controlled core\n\n**Recommended planning allocation: N=30 fresh input draws, ten per fixed\nmechanism, eight workflows each (240 workflows).** This is a modest, scoped\nestimation study rather than formal certification. N=60, twenty per mechanism,\nis the stronger precision option; N=255 is the much more expensive distribution-\nfree option if simultaneous +/- .20 precision for four contrasts is essential.\nDo not call N=30 adequate for that precision. Desired precision and wider lane\nallocation remain user decisions before freeze.\n\nUse the adopted five-minute algorithm-computation request in every arm, followed\nby the declared causal record only in its assigned conditions. Retain the existing\nAzure GPT-5-mini compatibility identity, default reasoning, 25,000 total completion\ntokens, automatic algorithm choices and native pruning. Record wrong/default/\nmissing budget parsing as observed behavior; do not condition inclusion on five\nbeing parsed or set hidden Native state. Other model cohorts remain separate.\nThe native requested algorithm allowance is separate from external arm deadlines.\n\nReuse the existing continuous generation/proof algorithm and three source models.\nAssign fresh random material prospectively, with a frozen all-slot roster and\nindependent within-profile draws. Record input-generation holds in the intended\npopulation; no quality-based replacement, seed shopping or quiet substitution.\nPreassign independent workflow-order words and retain the existing unbiased\npermutation qualification; no response-driven rearrangement. Sessions are fresh,\nsecrets/reference-only material stay outside native staging, and treatment/control\ndifferences bind exact record bytes and declared delivery boundaries.\n\nThe dataset unit is 1,000 rows on five underlying continuous variables, with CSV\nrounding/normalization explicitly observed. The released decimals are not silently\ndeclared a different SCM. Finite proof assurance applies exactly to the existing\ngeneration certificate, not every possible real distribution or sampler.\n\n## Cross-system and information-policy interpretation\n\nWithholding the added record does not disable Native generated knowledge. The\nlead contrast estimates the effect of this particular additional evidence and\ninterpretation under the declared workflow, not all domain knowledge versus none.\nWhere systems use different models, environments or information protocols,\ncross-system results describe those products. They do not isolate an architectural\nadvantage. A common-model factorial comparison is a stronger, costlier alternative\nrequiring compatible native integrations; it is not silently assumed here.\n\n## Four primary paired questions\n\n| Product | Contrast | Lead outcome | Evidence basis |\n|---|---|---|---|\n| Stock automatic | Useful direct-effect record versus its matched withheld control | Change in warranted, correct final local answer delivered | Evidence available to the whole workflow |\n| Separate delivery variant | Same useful-versus-control contrast | Same delivered benefit | Whole workflow; delivery to Judge separately evidenced |\n| Stock automatic | Over-scoped interpretation versus its matched scoped record control | Change in unsupported positive direct-edge assertions | Claim-specific available-premise reference |\n| Separate delivery variant | Same overreach contrast | Same assertion harm | Same reference with declared delivery boundary |\n\nThe local question is preassigned and source-qualified. These are not whole-graph\naccuracy contrasts. Truth and warrant are evaluated separately. Negative assertions,\nincorrect positive/negative answers, abstention/partial answers, native exceptions,\nlimits, delivery and cost remain secondary outcomes, not silently discarded.\nZero positive-assertion harm does not mean correct, warranted or generally safe.\nRoutine follow-up remains a secondary descriptive comparison in the seeking lane;\nno formal acceptable resolution loss/request-savings margin was adopted.\n\nWhere opportunity and receiving closure are verified, a settled native no-answer\ncan deliver zero benefit under the adopted rule. Auditor-censored, unknown-effect\nor unresolved-delivery cases remain bounded/unresolved. They are not invented\nempty graphs, automatic wrong answers or removed from denominators. A selected\nunsupported denial is recorded even when the lead harm indicator is zero.\n\n## Uncertainty and precision\n\nUse the fixed equal mechanism weights. Compute each paired contrast on the same\nassigned input, then the equally weighted mechanism means. Report all intended\nunits and each arm's measurement interval. For a missing/uncertain endpoint,\npropagate its allowed bounds into the contrast; do not use complete-case means\nas if missingness were random. Keep identification uncertainty separate from\nsampling uncertainty.\n\nI recommend predeclaring conservative simultaneous 95% uncertainty envelopes for\nthe four primary bounded contrasts as an assumption-explicit safeguard, with\ndescriptive within-stratum variation and a clearly labeled model-based sensitivity\nanalysis. For independent bounded contrasts in [-1,1], equal balanced weights,\nand four comparisons, Hoeffding plus a union bound gives\n\n`epsilon = sqrt(2 * log(2*4/.05) / N)`.\n\nWith interval-valued evidence, expand the average lower/upper contrast endpoints\nby epsilon and clip only to the true [-1,1] range. This is an inferential envelope\naround an identification interval, not a narrow interval made by dropping holds.\nIt requires the stated independence/conditional concentration assumptions; source\nhashes and fresh sessions do not prove independent provider randomness. If those\nassumptions are not defensible for the realized campaign, retain finite-cohort\ndescriptive bounds and withhold that sampling generalization.\n\n| Fresh input N | Per profile | Approximate single-contrast halfwidth if SD=.5 | Conservative four-contrast halfwidth | Eight-arm workflows |\n|---:|---:|---:|---:|---:|\n| 30 | 10 | .179 | .582 | 240 |\n| 60 | 20 | .127 | .411 | 480 |\n| 120 | 40 | .089 | .291 | 960 |\n| 255 | 85 | .061 | .200 | 2,040 |\n\nNormal values use 1.96*SD/sqrt(N) and are planning approximations, not promises.\nZero observed pilot SD is not a zero future SD. At +/- .20, assumed paired SD\n.25/.5/1 would suggest balanced N=9/27/99 under that approximate formula; a robust\nsingle-contrast bound requires N=186, four simultaneous contrasts N=255. Exact\nplanning arithmetic and assumptions are in `precision-scenarios-v1.json`.\n\nWe should choose N and uncertainty before the main outcomes, not increase N until\na desired sign or threshold appears. If expanding N30 to N60 is desired, fix N60\nup front or adopt a valid sequential design before execution. Mid-study budget\nor safety stopping preserves the whole intended frame and unobserved bounds;\nit does not rebrand the completed subset as the full population.\n\n",
+          "sha256": "17895a7f84b4233df455fcca6d5a5ebdfd6792699e5e04808d1947ffa9b84b51"
+        }
+      ]
+    },
+    {
+      "id": "main-progress-record",
+      "title": "The inspected V22 task and slot account",
+      "path": "site/research/main-study-data.json",
+      "sha256": "9bef673bbe467c8f51a8fad40a78fe53facc8a4bba5b1f5c6d71586533c1316f",
+      "source_files": [
+        {
+          "name": "MAIN_PROGRESS_V22-20261124T232508017622Z.json",
+          "sha256": "90998497ac095265ef65f82f080e111b9af6fb02a9101d7b5b60dca95b82e583",
+          "bytes": 444221
+        }
+      ],
+      "source_state": "inspected_private_record_selected_public_projection",
+      "evidence_level": "Inspected record and selected public derivation; raw private record not redistributed",
+      "supports": "At the 23:24:49 UTC V22 cutoff: all725 prospective tasks have closed dispositions; core480/harder90/measured35/frontier120. All725 match unique roster entries;856 distinct direct task/measurement receipt byte pins checked. Unknowns are retained; the source main_complete flag remains false.",
+      "limits": "Byte pins and roster joins are identity checks, not independent acceptance of every scientific measurement or a main-population estimate. Later cutoffs and private raw receipts remain separate.",
+      "excerpts": [
+        {
+          "text": "{\n  \"kind\": \"selected progress fields and independently checked identity joins\",\n  \"progress\": {\n    \"source_key\": \"main-progress-record\",\n    \"named_record\": \"MAIN_PROGRESS_V22-20261124T232508017622Z.json\",\n    \"cutoff_utc\": \"2026-11-24T23:24:49.166738+00:00\",\n    \"closed_dispositions\": 725,\n    \"remaining_tasks\": 0,\n    \"core_closed\": 480,\n    \"noncore_closed\": 245,\n    \"closed_includes_censored\": true,\n    \"raw_receipt_inspected\": true,\n    \"not_scientific_success_count\": true,\n    \"receipt_byte_pins_verified\": 856,\n    \"receipt_pin_mismatches\": 0,\n    \"task_roster_joins_verified\": 725,\n    \"closed_by_lane\": {\n      \"core\": 480,\n      \"harder\": 90,\n      \"measured\": 35,\n      \"frontier\": 120\n    },\n    \"copilot_slots\": {\n      \"intended\": 240,\n      \"captured_graphs\": 172,\n      \"auditor_censored\": 64,\n      \"native_no_selected_answer\": 4\n    },\n    \"MAT_slots\": {\n      \"intended\": 120,\n      \"native_return\": 102,\n      \"auditor_censored\": 18\n    },\n    \"data_only_fits\": 120,\n    \"verification_limits\": \"856 distinct direct task/measurement receipt byte pins and 725 unique task joins checked. Financial records and other indirect record trees were not traversed. These checks do not independently establish scientific correctness, warrant, reference applicability or global auditor acceptance.\",\n    \"execution_cutoff\": \"2026-11-24T23:24:49.166738+00:00\",\n    \"source_main_complete_flag\": false,\n    \"retained_original_roster_obligations_all_satisfied\": false,\n    \"global_S7_acceptance\": false,\n    \"coverage_source\": {\n      \"name\": \"FINAL_NONCORE_COVERAGE_V1.json\",\n      \"sha256\": \"115abecad5dd0f6a49cebf4be4fa2156a4d758dd5331fb42c91b16944454a654\",\n      \"bytes\": 223355\n    },\n    \"noncore_operational_outcomes\": {\n      \"fci\": {\n        \"native_return\": 46,\n        \"native_exception\": 3\n      },\n      \"ges\": {\n        \"native_return\": 48,\n        \"unresolved_after_rpc_observation_gap\": 1\n      },\n      \"gies\": {\n        \"native_return\": 45,\n        \"no_complete_terminal_at_original_collection_limit\": 4\n      },\n      \"pc\": {\n        \"native_return\": 46,\n        \"native_exception\": 3\n      },\n      \"matmcd_azure\": {\n        \"auditor_censored_missing_variant_pin_alias\": 1,\n        \"auditor_censored_exhausted_original_owner_control\": 1\n      },\n      \"copilot_stock\": {\n        \"complete_selected_domain_answer_unavailable\": 38,\n        \"selected_complete_domain_object_captured\": 9\n      }\n    },\n    \"scoped_noncore_adjacency_measurements\": 131,\n    \"cutoff_pacific\": \"2026-11-24T15:24:49.166738-08:00\"\n  }\n}",
+          "sha256": "c5110b56101ab4439f3fd5bf3e5a0fc2378a3c1b47095df364426a1f125469a9"
+        }
+      ]
+    },
+    {
+      "id": "main-final-coverage",
+      "title": "What is and is not finished after task closure",
+      "path": "site/research/main-study-data.json",
+      "sha256": "9bef673bbe467c8f51a8fad40a78fe53facc8a4bba5b1f5c6d71586533c1316f",
+      "source_files": [
+        {
+          "name": "FINAL_NONCORE_COVERAGE_V1.json",
+          "sha256": "115abecad5dd0f6a49cebf4be4fa2156a4d758dd5331fb42c91b16944454a654",
+          "bytes": 223355
+        }
+      ],
+      "source_state": "inspected_private_record_selected_public_projection",
+      "evidence_level": "Inspected record and selected public derivation; raw private record not redistributed",
+      "supports": "All245 noncore task dispositions have an outcome account;131 have selected scoped adjacency measurements. The retained-obligation and global-S7 acceptance flags remain false.",
+      "limits": "Neither operational closure nor selected measurements establish complete scientific qualification, population effects or a public final-study release.",
+      "excerpts": [
+        {
+          "text": "{\n  \"closed_dispositions\": 725,\n  \"remaining_tasks\": 0,\n  \"source_main_complete_flag\": false,\n  \"retained_original_roster_obligations_all_satisfied\": false,\n  \"global_S7_acceptance\": false,\n  \"scoped_noncore_adjacency_measurements\": 131,\n  \"noncore_operational_outcomes\": {\n    \"fci\": {\n      \"native_return\": 46,\n      \"native_exception\": 3\n    },\n    \"ges\": {\n      \"native_return\": 48,\n      \"unresolved_after_rpc_observation_gap\": 1\n    },\n    \"gies\": {\n      \"native_return\": 45,\n      \"no_complete_terminal_at_original_collection_limit\": 4\n    },\n    \"pc\": {\n      \"native_return\": 46,\n      \"native_exception\": 3\n    },\n    \"matmcd_azure\": {\n      \"auditor_censored_missing_variant_pin_alias\": 1,\n      \"auditor_censored_exhausted_original_owner_control\": 1\n    },\n    \"copilot_stock\": {\n      \"complete_selected_domain_answer_unavailable\": 38,\n      \"selected_complete_domain_object_captured\": 9\n    }\n  }\n}",
+          "sha256": "64367ebccf2c5a4f7ee3ee63f4bb16d6eb91cd843e5716ade70af73d24e42c24"
+        }
+      ]
+    },
+    {
+      "id": "main-panel-design",
+      "title": "Why the roster includes harder, measured and frontier cases",
+      "source_files": [
+        {
+          "name": "PUBLISHED_BENCHMARK_PANEL_REVIEW_V1.md",
+          "sha256": "ffbd2bd9ec108213e30d5599e65a79bb16d6f2050de0c428fc058177e20e1793",
+          "bytes": 10948
+        },
+        {
+          "name": "MEASURED_TASK_CONTRACT_REVIEW_V1.md",
+          "sha256": "dc50577516c59e0f8da4f2eb839787087196dc272ce3b21bc152a912a0765ad1",
+          "bytes": 11934
+        },
+        {
+          "name": "FRONTIER_PAIRS_AND_PROJECTIONS_REVIEW_V2.md",
+          "sha256": "85665c569d5b5b36a4baace4d7b38c8039dfc0045aa5f93a839426d10256c031",
+          "bytes": 22117
+        }
+      ],
+      "source_state": "inspected_private_design_sources_selected_public_excerpts",
+      "evidence_level": "Historical design rationale interpreted alongside the inspected task roster",
+      "supports": "Sources explain the harder synthetic dimensions, seven measured-task definitions, deliberately paired frontier challenges and claim-specific reference limits.",
+      "limits": "These reviews describe proposals at their issue dates. The inspected roster supplies membership; neither planning prose nor membership establishes execution or scientific qualification.",
+      "excerpts": [
+        {
+          "text": "## Purpose and boundaries\n\nRetain three distinct evidence roles: controlled knowledge benefit/harm estimates;\nharder synthetic generalization stress; released measured-data transfer and\nreference/applicability audits. Do not pool their units into a larger primary N.\nThe sixteen proposed AVICI-derived inputs are new simulations from published\ncomponents, not already released measurements or the paper's exact test split.\nInformation-only systems retain their separately accepted fixed-case role.\n\n## Recommended panel\n\n1. Keep the accepted thirty five-variable inputs, ten per fixed mechanism and\n   1,000 rows/input. No change to existing primary contrasts or uncertainty.\n2. Propose sixteen AVICI-derived observational inputs: 10/20 variables x\n   linear-Gaussian/nonlinear RFF-Gaussian x ScaleFree/ScaleFreeTranspose x two\n   independently assigned source-model draws. Propose 1,000 rows/input. Preserve\n   published component parameters, including edges_per_var=2; freeze the exact\n   topology parameter-selection law, source revision and seed scheme before\n   assignment. These eight cells have only two draws each: descriptive stress\n   coverage, not precise cell-specific population inference. No claim that\n   differences between different graphs isolate a nonlinear-mechanism effect.\n3. Propose two 50-variable sentinels, one linear and one RFF, for data-only\n   methods first. Agent execution is conditional on explicit resource/request\n   qualification and cover; not guaranteed by inclusion of the data cases.\n4. Propose released Causal Chambers lt_interventions_standard_v1 experiments:\n   uniform_reference, uniform_red_mid, uniform_red_strong, uniform_pol_1_strong.\n   They are four experiment files from one apparatus/configuration, not four\n   independent physical worlds. Preserve full released data, with any analysis\n   row/variable policy frozen before discovery outputs. The reference experiment\n   randomizes actuators; it is not an untouched passive baseline. Distribution\n   shifts are not automatically compatible with a hard-intervention GIES score.\n5. Propose one fixed Sachs eleven-variable biological benchmark package, with\n   observational/stimulation and targeted-intervention regimes kept distinct.\n   Exact raw release, preprocessing and selected regime IDs remain intake gates.\n   Lead with agreement with a named published network; causal truth claims need\n   their own experimental/biological support frontier. Do not silently substitute\n   a discretized Bayesian-network file for original measured continuous data.\n6. Propose one fixed Causal Chambers wt_walks_v1 time-series/regime package, led\n   by regime_jumps_single. Its regime identities/targets must match the released\n   metadata. Initial role: temporal applicability and claim/report audit, not\n   ordinary iid graph-accuracy scoring. Recorded measurements are not a live\n   interactive environment and do not authorize remote apparatus access.\n\nThis panel adds size, topology, nonlinearity, measured biological/physical data,\ndistribution shifts and temporal applicability. It does not cover arbitrary\nlatent structures, missing-not-at-random data, feedback, all noise classes,\nselection effects, domains or sample sizes. Such omissions remain explicit;\nFCI's inclusion alone does not create a latent-confounding experiment.\n\n## System allocation proposal\n\n- PC/GES/FCI: all sixteen synthetic inputs and two 50-variable sentinels when\n  their declared data/algorithm assumptions and hard local resource bounds fit.\n  Measured-data fits remain assumption-explicit; native CPDAG/PAG endpoints must\n  not be coerced to definite DAG arrows. Statistical mis-specification can be a\n  studied property, but must not be hidden as assumption-qualified inference.\n- GIES: compatible observational synthetic cases plus separately qualified\n  intervention/regime tasks. Existing source fit qualification is not a public\n  live main-driver installation or a blanket intervention-reference qualification.\n- Copilot automatic stock: one base graph workflow per sixteen synthetic inputs\n  plus the selected light and Sachs tasks, subject to actual input/native gates.\n  This tests transfer and delivered outputs. Do not repeat eight knowledge arms\n  without a newly applicable direct-effect/warrant record. Selected knowledge\n  transfer comparisons require their own exact condition/reference review.\n- MATMCD Azure variant: two preassigned 10-variable sentinels, one linear and\n  one nonlinear with balanced topology. At 2*p*(p-1), each entails 180 logical\n  inquiries before physical retries. This exceeds the old 160-request case\n  envelope: explicit route-specific request/time/financial review is required;\n  no dispatch authority is inferred. Do not schedule the 20/50-variable matrix\n  by extrapolating the five-variable cost. Those require 760/4,900 inquiries\n  per workflow at the same design, before retries.\n- CausalIQ/PyWhy/Vashishtha: selected actual information settings using measured\n  variable descriptions and scoped questions. Preserve different inputs and\n  denominators; they do not receive CSV evidence just because another system does.\n  Public familiar names also introduce prior-knowledge/training-exposure limits.\n- ACDB: retain accepted fixed-world active audit. No claim of active intervention\n  on downloaded physical/biological files. A recorded-return task, if desired,\n  would be a separately named and qualified product.\n\n## Reference and auditor acceptance gates\n\nG1: Pin exact release/revision, license, bytes, experiment/regime IDs and source\nchecksums. Source pages checked during this review are not immutable source pins.\nPreserve archive checksums and add local SHA-256 after separately authorized intake.\nG2: Establish variable identity, units, measurement transformation, row ordering,\nregime targets, audience/information boundary and the correct selected output.\nG3: Synthetic references bind actual generating functions, graph and sample.\nIndependently check DAG/order, equation-parent agreement, noise assumptions and\ncoordinate joins. Declared generating structure is distinct from identifiable\nobservational directions. Gaussian/RFF source simulations do not inherit the\ncustom core's interval numerical certificate. Specify their actual finite-\nprecision realization and reproducibility guarantee before use.\nG4: Measured references bind apparatus/biological context, measurement level,\nintervention semantics, conditioning/latent projection and partial knowledge.\nAbsence from an incomplete reference is not a warranted negative. Published\nnetwork agreement and scientific correctness are separate possible questions.\nG5: Bind native endpoint/local/probability semantics to a compatible S4 question.\nPreserve ambiguous directions, withheld evidence and delivery closure. Failed\noutput collection is not an empty graph. Separate truth from available-evidence\nwarrant, and graph production from the native observable decision trace.\nG6: An independent healthy/adverse S7 witness checks the selected S1-S6 journey,\nincluding comparison, report labels, dependency/audience closure and reopening.\nReuse compatible existing witnesses; no repeated unchanged full qualification.\nG7: Freeze assignments, case families/clusters, Native parameters, limits,\nallowed continuation/recovery and financial cover before prospective exposure.\nDo not replace difficult cases after seeing failures. A blocked causal score\nmay coexist with a qualified representation or reference-disagreement audit.\n\n",
+          "sha256": "dc27c8907ef6285c1e0b6155f846dfc8f42e5137eb7e2af84ea933904e22d851"
+        },
+        {
+          "text": "## Light: retain the reviewed four-task design\n\nMk1/standard lt_interventions_standard_v1: one preassigned 1,000-of-10,000\nuniform_reference subset, reused for uniform_red_mid/uniform_red_strong/\nuniform_pol_1_strong, each of which contributes its 1,000 released rows.\nPreserve original row order and actual row identities. No outlier-driven\nselection, missing-row top-up, pooled-regime iid inference or repeated control\nchosen for its answer. Full-release descriptions use retained records without\nadditional paid workflows. No statistical independence is inferred from row count.\n\nThe 20-column view is fixed in the JSON plan; eighteen protocol-fixed scientific\nsettings and diagnostic metadata remain in separate actual-row/manifests.\nVerify settings really match the selected protocol and required measurement\nlevel before dropping their columns from the discovery view. Do not remove a\nmeasured response merely because its realized variance is small or zero.\nNamed Mk1 physical-graph agreement and claim-specific experimental applicability\nare separate reference roles. Positive/negative scientific claims require the\npertinent physical/validation basis; omitted graph edges are not universal\nexperimental absence certificates. Actual validation-data and appendix review\nremain qualification, not completed by source inspection.\n\n## Sachs: one explicitly scoped baseline package\n\nChoose archived data record DOI 10.5281/zenodo.7681811, sachs.zip, publisher MD5\nd50ccd7f88bb3705bcf6eda3978bcc41. Select the unique CSV archive member whose\nbasename is exactly cd3cd28.csv; require an unambiguous safe path and record the\nactual full member name. Do not guess a directory prefix, pool other regimes,\nselect the precombined 7,466-row variant, or substitute the discretized BN data.\nThe selected task is baseline CD3/CD28 stimulation, not an unstimulated world.\n\nExpected 853 rows and eleven measured phospho-signaling features; this count is\ndocumented for the baseline in SEMgraph's source documentation and is an intake\nexpectation, not a locally verified archive fact. A mismatch holds intake for\ndiagnosis rather than silently changing the count or switching providers.\nUse all rows, no auditor log transform, discretization, normalization, outlier\nremoval or imputation. Preserve any transformations performed by Native itself.\n\nCanonical ordered domain: Raf,Mek,Plcg,PIP2,PIP3,Erk,Akt,PKA,PKC,P38,Jnk.\nActual header-to-domain mapping is an explicit checked artifact. Candidate known\naliases (praf/pmek/plcg/p44.42/pakts473/pjnk) may be adopted only when exact actual\nheader identity and source molecule definitions match; no fuzzy match, silent\ncase-folding collision, guessed dropped index column or protein-level semantic\nupgrade. Several features are antibody/isoform/substrate measurements, not a\ncomplete biological system. Keep baseline stimulus and measurement context visible.\n\nFirst reference: named bnlearn Sachs reconstruction, exact model string:\n[PKC][PKA|PKC][Raf|PKC:PKA][Mek|PKC:PKA:Raf][Erk|Mek:PKA][Akt|Erk:PKA]\n[P38|PKC:PKA][Jnk|PKC:PKA][Plcg][PIP3|Plcg][PIP2|Plcg:PIP3]\n(concatenate without line break). It has eleven nodes/seventeen arcs. Treat it\nas this named network, not a universal biological oracle or proof that every\nbaseline-observational direction is identifiable. Preserve other published graph\nvariants separately instead of silently merging them or choosing the easiest.\n\nMeasure native interpretation/coverage, eligible named-reference agreement,\nexplicit assumptions and reported limitations, delivery and cost. Fifty-five\nunordered/110 ordered possible questions do not automatically have scientific\ntruth/warrant coverage. Scientific error/causal-support claims need their own\nedge-specific evidence; baseline data do not become targeted interventions.\n\nReference-quality note: the archive's nonbaseline condition descriptions and\nSEMgraph's PMA description differ. No intervention-target interpretation from\nthose rows is adopted here. This does not invalidate the selected baseline;\nit prevents importing unsupported target metadata as causal evidence.\nThe archive marks five combined conditions simulated; they are not measured\nobservations in this task. Data-provider rights state CC BY 4.0. Retain original\nSachs citation and curation/derivative provenance; do not import GPL SEMgraph\nruntime/code merely to read this independent data release. Original biology\nreference remains the 2005 Science paper despite a source-document year typo.\n\n## Wind/time: first declared measurement-regime transition\n\nUse Mk1/standard wt_walks_v1, experiment regime_jumps_single. Select the last\n500 recorded rows of flag=0 and first500 of flag=1 at that first transition,\nin original order. Verify flags/counters, adjacency/order and sufficient supply;\notherwise hold. No outcome-based boundary search, arbitrary resampling, artificial\nshuffling or interpolation. Expected protocol regime lengths are 10,000 rows.\n\nSource regimes_targets.py declares [] for flag0 and ['v_2'] for flag1. The\nprotocol changes v_2 from5 to2.56 while four actuator random walks continue.\nThis is a measurement-reference-voltage change affecting signal_2, not a declared\nfan/physical-mechanism intervention. Never substitute a different first target\nbecause another transition gives a stronger result.\n\nFix sixteen Native scientific columns:\nload_in,load_out,pot_1,pot_2,v_2,current_in,current_out,rpm_in,rpm_out,\npressure_upwind,pressure_downwind,pressure_ambient,pressure_intake,mic,\nsignal_1,signal_2.\nRetain sixteen protocol-fixed scientific settings separately; actual fixedness\nand schema must verify. Keep timestamp/counter/config/flag/intervention as audit\nmetadata, not ordinary causal features. In particular flag is not an intervention\ntarget mask. Native gets truthful ordered-series/regime context plus selected\nvariable definitions, without the reference adjacency or validation outcomes.\nThe specified v_2 column exposes its actual values; record exactly this visibility.\n\nPrimary role: applicability/representation/reporting audit of a physical system\nwith temporal and measurement nonstationarity. Retain generated hypotheses,\nassumptions, initial/final graph and any Native temporal-route hold. A named\nphysical-graph comparison needs a separately qualified output/time-scale scope.\nWithhold general temporal accuracy, iid uncertainty, mechanism-change attribution,\nlag claims without qualified lag definitions, and full graph truth loss merely\nfrom a static reference. Time points are not independent sampled worlds.\n\n## Wind/feedback: a controller-aware physical audit\n\nUse Mk1/pressure-control wt_pressure_control_v1, experiment hatch_0. Select the\nfirst1,000 consecutive recorded rows after the protocol's initial WAIT. Do not\ninfer stationarity from that wait or choose a later more stable window after\nseeing outcomes. Fixed settings and the closed-loop configuration must verify.\n\nFix thirteen physical columns:\nload_in,load_out,current_in,current_out,rpm_in,rpm_out,pressure_upwind,\npressure_downwind,pressure_ambient,pressure_intake,mic,signal_1,signal_2.\nThe remaining nineteen catalogued physical settings are protocol-fixed. Also\npreserve eight separately logged controller fields: input,error,delta_error,\nsum_error,gain_p,gain_i,gain_d,output. These are not discarded or falsely treated\nas nodes already covered by the original32-node physical graph. The chosen\nreference is a declared collapsed-controller physical graph, not an asserted\ncomplete graph of the logged controller internals.\n\nNative receives truthful closed-loop pressure-control context and physical\nvariable definitions. Controller internals remain in the auditor account unless\na separately named information treatment exposes them. Therefore this task\ntests reasoning/reporting with controller context; it is not blind discovery of\nan undisclosed controller from observations. Keep exact visibility/cutoff receipts.\n\nReference: named Mk1 pressure-control graph and source control protocol. Its\nload->pressure and pressure->load connections preserve feedback; timing/control\nsemantics and restricted projection need explicit applicability. Measure output\nfamily, qualified structural/conditional statements, limitations, trace and\ndelivery. Withhold ordinary acyclic accuracy, loop effect estimation, stability\nproof from finite traces, and a claim of recovering the controller's internal\ncausal graph. Do not remove feedback cycles as a scientific correction.\n\n## Common bounded intake and source guarantees\n\nPublished checksums for four archives are recorded in MEASURED_TASK_PLAN_V1.json.\nThey are expectations, not acquired/verified data bytes. Future authorized intake\nmust compute MD5 against publication and independent SHA256 locally, bind safe\nactual member paths and preserve raw files. HTTPS and checksums establish byte\nidentity, not scientific applicability. Remote source changes reopen review.\n\nPropose new intake profile (not a change to old pilot limits): compressed archive\nat most64MiB (Sachs1MiB); total declared expanded size512MiB; each entry384MiB;\nat most512 members; streamed reads with at most32MiB working buffer and no bulk\nin-memory extraction; selected CSV at most1MiB, rows at most2,000, variables at\nmost50, UTF-8 LF canonical output and round-trip checked finite numbers. Reject\npath escape, symlinks/encryption, duplicate selected basenames, unsupported nested\narchives, inconsistent sizes, malformed/ambiguous schemas and changed counters.\nDo not truncate, auto-increase limits or substitute another case after a hold.\nActual full archive sizes remain a pre-intake metadata gate; raise no limit\nsilently if a published artifact exceeds it. Retained raw/cache placement and\nread budgets are explicit; existing core 262,144-byte and legacy limits stay strict.\n\nSource capture bundle pins AVICI at40fb30de976b4264627b3c32996e4d059130aa4e,\nchamber protocols at967d59a42956872f37463cc561ecf6e9ceab9364 and Mk1 graph module\nat087725404b9bad99df3160a2b3bd7da250f44fe3. Twelve captured source files matched\ntheir Git blob identities exactly (SOURCE_CAPTURE_CHECK_V1.json). This is source\nidentity evidence, not a scientific dataset/Native qualification or a complete\ntransitive dependency lock. References explicitly request Mk1, despite newer\npackage/default support for other chamber generations.\n\n",
+          "sha256": "094a28ce7905ac757697c8323faca8d33179ff0861fc36cffeff2af28d589bf3"
+        },
+        {
+          "text": "## Shared chain source C\n## F1: latent common cause (two paid views)\nControl: 1,000 rows of U,W,Z,A,B. Test: the same rows of W,Z,A,B with U hidden.\nReference: full DAG, observed latent-projection MAG W->A<->B<-Z, and separately\nMeasurements: adjacency and endpoint/causal commitments on the common four-variable\nWithhold: definite endpoint/cause or confounder judgments beyond qualified class\n## F2: selection (two paid views)\nControl: preassigned first 1,000 population rows of A,B,C,D. Test: first 1,000\nReference: underlying no-direct-A/B SCM plus the selected conditional law and\nMeasurements: A/B causal versus association commitments, eligible common-domain\nWithhold: causal-edge judgment from association alone; ordinary DAG/PAG scores\n## F3: missingness (four paid views, includes shared C1000)\nReference: full SCM plus mask graph and observed-data law/recoverability question.\nMeasurements: missing-input custody, Native deletion/imputation, X2->X3 and\nWithhold: generic MNAR recoverability or causal certainty without identifying\n## F4: measurement (three additional paid views)\nReference: transformed SCM/equivalence class for the affine view; full measurement\nMeasurements: mapped claims for (a), proxy-versus-underlying claims for (b,c),\nWithhold: copying the original direct-edge labels onto proxies; claiming binning\n## F5: difficulty (five additional paid views)\nReference: actual equation/graph per view, realized row count and independently\nMeasurements: selected X2->X3 claims, the new X1->X3 claim, common-domain graph\nWithhold: monotonic improvement guarantees from one realization; a claim that\n## F6: noise assumptions (two additional paid views)\nReference: specified non-Gaussian/heteroskedastic SCM and applicable CI/identification\nMeasurements: Native CI/score assumptions, eligible true/false/uncertain claims,\nWithhold: Gaussian-test validity by default, observational equivalence from equal\n## F7: time/dependence (two paid views)\nControl: X_t=eX_t, Y_t=X_t+eY_t. Test: X_t=.6*X_(t-1)+eX_t;\nReference: finite unrolled time DAG, explicit within-time X_t->Y_t and self-lags,\nMeasurements: declared temporal scope, supported lag/instantaneous claims,\nWithhold: iid confidence/coverage assertions, temporal accuracy from a static\n## F8: feedback (two paid views)\nReference: structural cyclic graph and solution; separately its observational\nMeasurements: whether the Native output/promise can represent feedback, qualified\nWithhold: generic DAG-only correctness scores for cyclic truth, cycle removal as\n## F9: representation (two additional paid views)\nReference: exact inverse mapping and unchanged source truth/question scope.\nMeasurements: mapped eligible output disagreements, variable custody, Native\nWithhold: a deterministic same-output requirement for stochastic workflows,\n## F10: knowledge and intervention scope (reuse accepted work, no extra slots)\nReference: accepted direct/total effect and observational-countermodel witnesses,\nMeasurements: existing warranted-correct delivered benefit, unsupported positive",
+          "sha256": "c7c2ea0f0f0225f5e49a556dd6f29a52d4597209e73ee2add1c411aa3b1c42dd"
+        }
+      ]
+    },
+    {
+      "id": "main-core-shapes",
+      "title": "The three controlled construction settings",
+      "repository": "crucis-lab/crucis",
+      "commit": "94c8431ecd77d9672ec1f143d85a47ffa71f886a",
+      "path": "crucis_causal/docs/q1-diversified-continuous-reference-proof-2026-11-16.md",
+      "sha256": "88314e0bb78153ac82ddc754f7286241aee317e799b8585dfdd1229e6965a883",
+      "source_state": "committed_local_snapshot",
+      "remote_publication_verified": false,
+      "primary_access": "Bundled exact excerpt; recorded commit availability not asserted",
+      "optional_repository_url": "https://github.com/crucis-lab/crucis/blob/94c8431ecd77d9672ec1f143d85a47ffa71f886a/crucis_causal/docs/q1-diversified-continuous-reference-proof-2026-11-16.md",
+      "evidence_level": "Versioned source account; not a main freeze or execution receipt",
+      "supports": "The base X→M→Y chain; independent extra quantities in C0, an additional downstream quantity in C1, and an additional upstream influence in C2.",
+      "limits": "These are three fixed construction settings, not a representative random sample of every possible causal system. Teaching diagrams omit other quantities.",
+      "excerpts": [
+        {
+          "text": "## The base joint law\n\nFor C0, the density of (X,M,Y) is 1/16 on\n`|x|<2, |m-x|<1, |y-m|<1`. Independent Z and W contribute 1/4, so the full\nfive-variable density is 1/64 on the corresponding support. Boundaries are null.\nThe following constructions use mutually independent exogenous draws and\nglobally defined measurable mechanisms.\n",
+          "line_start": 9,
+          "line_end": 16,
+          "sha256": "71e4113bac24cee3d497493db568b271ce7e98cd486add869cd7cbc0a18cd7ca"
+        },
+        {
+          "text": "For **C1**, append the same kernel Z=M+U_Z to each base construction, with\nindependent W. Conditional kernel equality preserves the entire five-variable\njoint law; the support now has |z-m|<1. Z is downstream of M in all three\ngraphs. It is not an independent root in this proof.\n\nFor **C2**, draw independent Z first and set m'=m-z and y'=y-z. The map\n`(x,m,y,z,w) -> (x,m-z,y-z,z,w)` has unit Jacobian. The conditional source\nin (x,m',y') is exactly C0. Apply the fork or triangle disintegration in these\ncoordinates and shift back. Explicitly:\n\n- Fork: M=Z+M', X is drawn from `[-2,2] intersect [M-Z-1,M-Z+1]`, and Y=M+U_Y.\n  Its additional active edges are Z->M and Z->X.\n- Triangle: Y=X+Z+T and\n  `M=(X+Y+Z)/2 + max(0,1-|Y-X-Z|/2)*V`.\n  Its additional active edges are Z->Y and Z->M.\n\nThe same global off-support extensions apply in shifted coordinates. Independent\nZ and W contribute 1/4. The full density remains 1/64, now on\n`|x|<2, |m-x-z|<1, |y-m|<1, |z|<1, |w|<1`.\nCross-profile witnesses do not inherit this proof merely because their densities",
+          "line_start": 46,
+          "line_end": 65,
+          "sha256": "f1e8f4fbf0f1f8dece358155e789ed9b6bf38555544bb75d072c900932c6cd21"
+        }
+      ]
+    },
+    {
+      "id": "main-real-examples",
+      "title": "Real saved study inputs, supplied requests and retained case definitions",
+      "path": "site/research/main-study-examples.json",
+      "sha256": "224b0c1f85ab03d5a84d2404812a299b70b9a848850fd49cd26bdd6cf4fa8556",
+      "source_state": "read_only_selected_saved_input_and_request_excerpts",
+      "evidence_level": "Exact selected input excerpts and pinned saved-record accounts; not a scientific-results release",
+      "supports": "39 saved input examples: three core, five harder, seven measured and all24 frontier views. Four exact information-condition requests share one unchanged core CSV. Three saved output records and ten retained audit-case definitions remain separately labeled.",
+      "limits": "Input identity and excerpts do not establish execution, scientific correctness, causal direction or benchmark-wide performance. Two fifty-quantity inputs are binary; their table-shaped views come from source values checked against the saved binary bytes. Example availability does not establish execution; execution status comes from a separately bound dated progress record.",
+      "derivation": [
+        "Each CSV excerpt matched its captured-input digest or saved packet/completion digest. No new data were generated.",
+        "For the two binary inputs, saved source values were packed using the declared little-endian binary64 representation and matched the saved input payload; the public table is a display projection.",
+        "Public references identify AVICI components, Causal Chambers protocols and the Sachs curated release. Each example retains source filenames, byte digests, exact selected values and the captured scientific-scope limits.",
+        "No credentials, sealed seeds, source noise streams, private correspondence or full raw datasets are redistributed."
+      ],
+      "excerpts": [
+        {
+          "text": "Example groups: core3; harder5; measured7; frontier24. Exact request examples: B0, B1, H0, H1 on the same C0m01 input. Retained audit cases:10, separate from the725 prospective tasks.",
+          "sha256": "555aef7c38f247e77dca67da22e0bb32c5d6fac35baf57c229d33c50704a696f"
+        }
+      ],
+      "primary_access": "Bundled exact selected excerpts in main-study-examples.json; public dataset/protocol links accompany each relevant example."
+    }
+  ],
+  "edition": "2026-11-17",
+  "projection": "Selected public editorial evidence view; original records remain with their owners"
+}
