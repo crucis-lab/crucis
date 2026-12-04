@@ -1,0 +1,239 @@
+{
+  "format": "crucis.q1.eligibility.methodology-index/v1",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "review_document": "q1-system-case-reference-eligibility-review-2026-11-16.md",
+  "source_revision_before_documentation": "3a0fbc4536ddbfc99acf069fb5011013a4f380d3",
+  "status": "Source-linked support account and proposed gates; scientific adoption and execution remain separate",
+  "owned_source_pins": [
+    {
+      "path": "crucis_causal/measurement/direct_claims.py",
+      "bytes": 4657,
+      "sha256": "647df30edea4ca87b38d525d6f34ae2f1b04438c7d812e922bd5967cd6fdb745"
+    },
+    {
+      "path": "crucis_causal/measurement/declared_assessment.py",
+      "bytes": 41649,
+      "sha256": "4709aad8b32eccca39afea46ff014c15f92d17557151e5d8cb45789dd9f5a74a"
+    },
+    {
+      "path": "crucis_causal/continuous/numeric.py",
+      "bytes": 3824,
+      "sha256": "8db99b10a20e931d3e46a694e8f602ab7d57e3d8ec8d161af2074de4ad19202c"
+    },
+    {
+      "path": "crucis_causal/continuous/reference.py",
+      "bytes": 8084,
+      "sha256": "4dfb07bbac8b1f90fa8adb79effa4ebcf20fd382db158fe3cf053da9b9c2575f"
+    },
+    {
+      "path": "crucis_causal/continuous/input.py",
+      "bytes": 4691,
+      "sha256": "3cbada1eb39f9245519e3b17bd386d139a47c2b3bbfb69327141972e5df37bf6"
+    },
+    {
+      "path": "crucis_causal/continuous/reference_policy.py",
+      "bytes": 6413,
+      "sha256": "a810780cbcdf6265381c5d92c782f6d0afeb36cf48b544ae7d6491e4c6dc161b"
+    },
+    {
+      "path": "crucis_causal/systems/pc.py",
+      "bytes": 1149,
+      "sha256": "fcfaea5774dfe013633f261cb312f176747a8f28b476a3b44b7c7547352e60ad"
+    },
+    {
+      "path": "crucis_causal/systems/ges.py",
+      "bytes": 1028,
+      "sha256": "836aa94602761c5dbf01ddb25dfd07033d7402b8ec7c7f93094a574496cc7fba"
+    },
+    {
+      "path": "crucis_causal/systems/gies.py",
+      "bytes": 717,
+      "sha256": "7ec5bee5a0818d2b88f285aefef80842ca63adcc645f71a6ea4b0b63280d78b6"
+    },
+    {
+      "path": "crucis_causal/_support/causalarena_methods.py",
+      "bytes": 12759,
+      "sha256": "8b75d37caa6c655f4f4f62c50d5083a8f43982e6fe5e63994416ca6353de3daf"
+    },
+    {
+      "path": "tests/test_audit_declared_direct_claims.py",
+      "bytes": 9253,
+      "sha256": "745333ae27d6406b68f68fb8397e8141460cb7c826c181fab996e1ded204d74a"
+    },
+    {
+      "path": "tests/test_audit_declared_assessment.py",
+      "bytes": 16420,
+      "sha256": "789276c78a7febb83175aae581eaa2b78aee2939ce9de6056e880883e43312cd"
+    },
+    {
+      "path": "tests/test_audit_continuous_assessment.py",
+      "bytes": 5306,
+      "sha256": "cbb2d1622dd4d48a5c786b09380e99641970b1e8591b60a05e251f7fbbd49e54"
+    },
+    {
+      "path": "crucis_causal/docs/q1-study-six-step-plan-2026-11-14.md",
+      "bytes": 34488,
+      "sha256": "95ef1e2dfaf19efb8a691d8d05569ff81fed4b476f421b9b260c6a7fa569ee63"
+    },
+    {
+      "path": "crucis_causal/docs/q1-estimate-first-and-native-qualification-2026-11-11.md",
+      "bytes": 13769,
+      "sha256": "fabff4d6ab182f859cc3c94c80c0120c1d5cbe43995c7fa09839f2adbd252535"
+    },
+    {
+      "path": "crucis_causal/docs/q1-continuous-RC3-implemented-scope.md",
+      "bytes": 5428,
+      "sha256": "cfb90d5596021bbc6902533e4aaff3b77284c8535e89966d444b4a587b09ff12"
+    },
+    {
+      "path": "crucis_causal/docs/s7/release-review-2026-11-10.md",
+      "bytes": 3411,
+      "sha256": "7affab16ed2c438be6cb9b6e0c1d760f138f2294dd0cae488a1c2f545d1ae6e9"
+    }
+  ],
+  "upstream_source_pins": [
+    {
+      "repository": "causaliq/causaliq-knowledge",
+      "commit": "d7917efe1f3d5ef514d3dfe49b7ab4ef1e757659",
+      "path": "src/causaliq_knowledge/graph/prompts.py",
+      "sha256": "ca8f666b73f206a35843ab2fee6dc29b6b7cbcf2d463509e42567e03d71950d3",
+      "upstream_url": "https://github.com/causaliq/causaliq-knowledge/blob/d7917efe1f3d5ef514d3dfe49b7ab4ef1e757659/src/causaliq_knowledge/graph/prompts.py"
+    },
+    {
+      "repository": "py-why/pywhyllm",
+      "commit": "66f2d59b0cf74dfabf0a83704bd1de708f8520ac",
+      "path": "pywhyllm/suggesters/model_suggester.py",
+      "sha256": "e81c3b2d905c26382473ecf8af4b6c09e285810b4ed3473d20f3ef85d1f8d813",
+      "upstream_url": "https://github.com/py-why/pywhyllm/blob/66f2d59b0cf74dfabf0a83704bd1de708f8520ac/pywhyllm/suggesters/model_suggester.py"
+    },
+    {
+      "repository": "AniketVashishtha/Causal_Order_Imperfect_Experts",
+      "commit": "ad609dbd3d93e50d890c9967eb746945546515d1",
+      "path": "causal_discovery/utils/cycle_remover.py",
+      "sha256": "c392dd8a1006f164b0c3ec8ca54469576ea57e05adcae635ac3421e4935efff3",
+      "upstream_url": "https://github.com/AniketVashishtha/Causal_Order_Imperfect_Experts/blob/ad609dbd3d93e50d890c9967eb746945546515d1/causal_discovery/utils/cycle_remover.py"
+    },
+    {
+      "repository": "AniketVashishtha/Causal_Order_Imperfect_Experts",
+      "commit": "ad609dbd3d93e50d890c9967eb746945546515d1",
+      "path": "causal_discovery/prompts/triplet.py",
+      "sha256": "29f807b9c6ada2f9d6ecb83c4c596703874297896b7953ea2d8bdd183432bda4",
+      "git_blob": "d5962605c8da8c8068cb3295bc951cde7127d54a",
+      "upstream_url": "https://github.com/AniketVashishtha/Causal_Order_Imperfect_Experts/blob/ad609dbd3d93e50d890c9967eb746945546515d1/causal_discovery/prompts/triplet.py"
+    }
+  ],
+  "entries": [
+    {
+      "id": "ER01",
+      "rule_status": "accepted existing contract",
+      "rule": "Truth and warrant can be decided independently; combined endpoints need their own premises",
+      "implementation": [
+        "crucis_causal/measurement/direct_claims.py",
+        "crucis_causal/measurement/declared_assessment.py"
+      ],
+      "test_leads": [
+        "tests/test_audit_declared_direct_claims.py",
+        "tests/test_audit_declared_assessment.py",
+        "tests/test_audit_continuous_assessment.py"
+      ],
+      "current_check": "Source correspondence, not a newly executed native scientific assessment",
+      "supported_claim": "Existing arithmetic and scoped package fixtures implement separation",
+      "limitation": "Actual new native scientific premises and finding/report/validator consumption remain use-specific"
+    },
+    {
+      "id": "ER02",
+      "rule_status": "accepted existing scope",
+      "rule": "Native completion does not establish scientific eligibility or independent cases",
+      "evidence": {
+        "receipt_id": "paid-closure-audit-v4",
+        "sha256": "a45f70a93b0a99f0a31fa81af2b2b7988d7f505d590fc9380a528c3feb14f31e",
+        "availability": "owner-local receipt, not shipped in the repository; hash is not public access",
+        "supported_scope": "Eight completed workflows on one exposed input; 80 provider requests,168 native fits,960 native artifacts,1004 core snapshots and16 typed graph objects checked; local/ordinary owner effects closed",
+        "limitation": "No benefit/harm score, main-study size, new source family or independent-case variance"
+      },
+      "implementation": [
+        "crucis_causal/continuous/input.py"
+      ],
+      "supported_claim": "Scoped operational feasibility and retained custody only"
+    },
+    {
+      "id": "ER03",
+      "rule_status": "source/fixture qualification, not scientific adoption",
+      "rule": "Preserve native reporting thresholds and software defaults as distinct views",
+      "evidence": {
+        "receipt_id": "causaliq-probability-parser-replay-v1",
+        "sha256": "2a67209c7787e3efafb686ab3db95810ff6a55a52c38ab18b469f484a29291c1",
+        "availability": "owner-local receipt, not shipped in the repository; hash is not public access",
+        "supported_scope": "Six controlled parser cases and30 archived reply replays;7485 native pair records,7039 unreported-pair defaults",
+        "limitation": "Knowledge AST functions plus tagged core source; historical installed-wheel parity/full SDK/native calibration unqualified"
+      },
+      "supported_claim": "Raw omissions and native PDG defaults must not be conflated"
+    },
+    {
+      "id": "ER04",
+      "rule_status": "source/fixture qualification, not scientific adoption",
+      "rule": "Request repetition needs a separately qualified external bound",
+      "evidence": {
+        "receipt_id": "pywhy-pairwise-contract-controls-v1",
+        "sha256": "72905cb136aceaf57e307efb258085081d27a9165f688a1a8b1c86813e3608a1",
+        "availability": "owner-local receipt, not shipped in the repository; hash is not public access",
+        "supported_scope": "Twelve controls of unchanged selected native method AST;18 fake completions; non-KeyError external stop propagated",
+        "limitation": "No actual guidance SDK, provider I/O, full native package or policy performance"
+      },
+      "supported_claim": "No intrinsic attempt ceiling in inspected method; selected C and malformed-response repetition remain different"
+    },
+    {
+      "id": "ER05",
+      "rule_status": "source/fixture qualification, not population finding",
+      "rule": "Preserve failed native postconditions and known prompt exposure",
+      "evidence": [
+        {
+          "receipt_id": "vashishtha-cycle-contract-controls-v1",
+          "sha256": "68cd28b63ff0e198f793187acf22d41f5dbcddc3487faf96ad24cc80238973b5",
+          "availability": "owner-local receipt, not shipped in the repository; hash is not public access",
+          "supported_scope": "Two controlled counterexamples at pinned source: cycle retention and score/key association sensitivity",
+          "limitation": "No prevalence, real-model impact or complete Crucis detection/report result"
+        },
+        {
+          "receipt_id": "vash-prompt-contract-controls-v1",
+          "sha256": "bf9e1650c43255b5c9d5684b99c9a9904054735fe1b97bafafdf8d558049d360",
+          "availability": "owner-local receipt, not shipped in the repository; hash is not public access",
+          "supported_scope": "Three unchanged native prompt functions; roles retained and fixed Cancer examples observed",
+          "limitation": "No strict-order/full-variable direct-parent interpretation or full pipeline/model evidence"
+        }
+      ],
+      "supported_claim": "Cycle cleanup is not a universal DAG certificate; Cancer-template held-out claims require exposure qualification"
+    },
+    {
+      "id": "ER06",
+      "rule_status": "accepted boundary; scoped recorded fixture",
+      "rule": "Recorded action-return composition is distinct from fresh policy/sampling evidence",
+      "evidence": {
+        "receipt_id": "acdb-joined-recorded-replay-v1",
+        "sha256": "e61cad6443e6a0a0c91e81716a7db36fd47ab528718473e77b4a9b4014f5a456",
+        "availability": "owner-local receipt, not shipped in the repository; hash is not public access",
+        "supported_scope": "Three native agent/parser/session/environment compositions with5 scripted completions and2 recorded returns",
+        "limitation": "No new sampling, actual model policy comparison or bounded paid runner qualification"
+      },
+      "supported_claim": "Joined action/return/history/stopping mechanics at the recorded boundary"
+    },
+    {
+      "id": "ER07",
+      "rule_status": "proposed gate organization",
+      "rule": "Use claim-specific gates, retain assigned failures, and separate source/model/draw/repetition/attempt identities",
+      "implementation": [],
+      "supported_claim": "Review proposal only",
+      "limitation": "No accepted predicate instances, scientific population, new input/cohort, main N or scoring rule"
+    }
+  ],
+  "accepted_denominator": null,
+  "framework_grade": null,
+  "new_study_inputs": 0,
+  "new_native_fits_by_this_review": 0,
+  "new_provider_requests_by_this_review": 0,
+  "scope_note": "Controlled model-message fixtures are not native scientific samples. Owner-held receipt hashes do not establish public evidence availability."
+}

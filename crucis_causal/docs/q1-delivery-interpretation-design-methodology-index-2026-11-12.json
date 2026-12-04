@@ -1,0 +1,334 @@
+{
+  "document_schema": "crucis-q1-delivery-interpretation-design-methodology/v1",
+  "date_local": "2026-11-12",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "status": "DESIGN_PROPOSAL_TWO_PENDING_USER_MEASUREMENT_CHOICES",
+  "source_head": "4ea6f5b59453c0eae0520d2a73354b569ad5ea3f",
+  "branch": "study/delivery-interpretation-design",
+  "runtime_implemented": false,
+  "runtime_registered": false,
+  "build_authorized": false,
+  "new_scientific_procedure_adopted": false,
+  "new_paid_authority": false,
+  "accepted_scope": [
+    "Stock automatic graph workflow primary; reports/discussion separately scoped.",
+    "Design separately labeled delivered-evidence variant after knowledge generation and before selection.",
+    "Direct-edge benefit and separate total-effect overreach harm; ancestry separate.",
+    "Scoped estimates first; formal historical margins not adopted."
+  ],
+  "accepted_scope_receipt": {
+    "path": ".tooling/q1-post-matched-qualification-2026-11-12/accepted-design-choices-2026-11-12.json",
+    "bytes": 2755,
+    "sha256": "fdb5e1f34247e6c999a8dc8195a6cb0f1e5b8d0c7f575aaf6fd0688a254882a1"
+  },
+  "pending_decisions": [
+    {
+      "id": "AS01",
+      "status": "PENDING_USER",
+      "question": "Primary knowledge support basis: evidence actually received by the whole workflow, or Judge-visible evidence only?",
+      "recommended": "workflow_received for primary, recipient_visible for stage diagnostics",
+      "alternative": "recipient_visible at Judge for knowledge outcomes",
+      "reason": "Primary product is the whole graph workflow; earlier stages already receive the record. Neither basis proves comprehension/use."
+    },
+    {
+      "id": "AS02",
+      "status": "PENDING_USER",
+      "question": "Lead overreach harm: unsupported direct-edge assertions with denials separate, or false-edge assertions against generating truth with support separate?",
+      "recommended": "unsupported positive direct-edge assertions; unsupported denials, incorrect answers and withholding separate",
+      "alternative": "false-edge assertions lead; evidence support separate",
+      "reason": "All-sign unsupported commitment can be saturated when complete graphs must say edge or no edge under indeterminate directness."
+    }
+  ],
+  "pending_decision_receipt": {
+    "path": ".tooling/q1-delivery-contract-design-2026-11-12/pending-design-decisions-v1.json",
+    "bytes": 1818,
+    "sha256": "6ce4c17269e64cd01a52a249aa4a888ef124d0b410378884dec58b525175f4c7"
+  },
+  "proposal_documents": [
+    {
+      "path": "crucis/crucis_causal/docs/q1-delivery-admission-contract-design-2026-11-12.md",
+      "bytes": 25817,
+      "sha256": "3cb029ec73cdf5834b9a3601847977540c17bc9c3ca190152e25f4204b75063c"
+    },
+    {
+      "path": "crucis/crucis_causal/docs/q1-output-interpretation-contract-design-2026-11-12.md",
+      "bytes": 23810,
+      "sha256": "5818c255570c04787a2bc65ff69a41b5e7072be10674fbda49d273dd6d10a74e"
+    },
+    {
+      "path": "crucis/crucis_causal/docs/q1-delivery-interpretation-build-plan-2026-11-12.md",
+      "bytes": 17395,
+      "sha256": "447cef5cf3d216c7da01a5a124c7c8e9503c9ff2f088f51455b933fdbf6751a8"
+    },
+    {
+      "path": "crucis/crucis_causal/docs/q1-delivery-interpretation-contract-catalog-2026-11-12.json",
+      "bytes": 20500,
+      "sha256": "19d9d86db834b0dffdbb0d5ee78c8bf93c3a4516e4f1c21ebe4cb675be810b31"
+    }
+  ],
+  "existing_source_pins": [
+    {
+      "path": "crucis/crucis_causal/execution/api.py",
+      "bytes": 26056,
+      "sha256": "3115e935c9f9fce143e12bd4b6fa7c8c03f0a83734f71056dfc68b83b2b5ba7f"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/coordinator.py",
+      "bytes": 56375,
+      "sha256": "66ad4ac55eb48d0f6a9d9a8d3618b63f242d99f5e9f94fa5cea07e607e69ea04"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/scientific.py",
+      "bytes": 15135,
+      "sha256": "f933b6597eabde421466a766a7f82ceebca663d777ab1e05e813219681616e98"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/interaction.py",
+      "bytes": 6625,
+      "sha256": "bddfff0d7e155c6e1ad573881bb1fd80afcfd1677e73516d9f9dfef45c9c3578"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/recovery.py",
+      "bytes": 13289,
+      "sha256": "96ba1d1d5dc9467bdd612d370ad4a8eddcf6863bc62b3d7eb1693d176221785d"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/registry.py",
+      "bytes": 13798,
+      "sha256": "a018afafe3e40a75d708d82fe7791ec690e22ad93d5431eb11420afc09e5549e"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/owners.py",
+      "bytes": 40429,
+      "sha256": "330535bab65df8fd581b3d6653c15b3930061f64261a118893209275a1f6f9c1"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/catalog.json",
+      "bytes": 126958,
+      "sha256": "c9251a7ce9dfa4714b492a2c7dbf5b9c68acab47b00594d5139b92588c773f00"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/schema.py",
+      "bytes": 10551,
+      "sha256": "bcb29cde99f1ddf2c9651460ece5da85d4a25f34743afcf8d60d8be5f03c7049"
+    },
+    {
+      "path": "crucis/crucis_causal/experiments/catalog.json",
+      "bytes": 93644,
+      "sha256": "d3c3bf3897a77f3cda60c2209b317475b4f9d041d6b263f5c9ff22d9f7babd36"
+    },
+    {
+      "path": "crucis/crucis_causal/experiments/handoff.py",
+      "bytes": 27667,
+      "sha256": "4f760e9e04c4675c3f6ff60ce8d2ce9d233b9b617611dd049ff3593a43106ae8"
+    },
+    {
+      "path": "crucis/crucis_causal/connections/schema.py",
+      "bytes": 23586,
+      "sha256": "0edc3efa8a77af1c9d9b948b3ad0bee5315a78ef16db0eff74c969fc2cf7ba4b"
+    },
+    {
+      "path": "crucis/crucis_causal/measurement/judgment.py",
+      "bytes": 12063,
+      "sha256": "8ca10902abf1a7b4286bec9d39db97974808ece85ad7040b398e6fdf56152ba4"
+    },
+    {
+      "path": "crucis/crucis_causal/measurement/calculation.py",
+      "bytes": 4442,
+      "sha256": "4812d51159e816342d83bf336af540dc9398fc07e8f50c8ef0ad55f95cf4b82c"
+    },
+    {
+      "path": "crucis/crucis_causal/measurement/paired.py",
+      "bytes": 12039,
+      "sha256": "d28d6b953baaca8616cbb126604acd49c37424287a0fe52b27b1d422b664ff4b"
+    }
+  ],
+  "native_source_commit": "a31aa7cab277d7e19478bc326dbec154525969cc",
+  "native_source_pins": [
+    {
+      "path": ".tooling/graph-copilot-owned-source-v1/native/main.py",
+      "bytes": 16732,
+      "sha256": "d3f2a41a19485decc8c46625e7b4511fe521b9c50ec86cc71fae9eedab1c2b70"
+    },
+    {
+      "path": ".tooling/graph-copilot-owned-source-v1/native/preprocess/dataset.py",
+      "bytes": 12114,
+      "sha256": "fe71da51b9d8bbeb6dc27a309d533a45a75a07c55771b98a306d6195ca2ea270"
+    },
+    {
+      "path": ".tooling/graph-copilot-owned-source-v1/native/causal_discovery/filter.py",
+      "bytes": 4498,
+      "sha256": "8b5c1ff98618d972d5f7266a8bcbeba0c7af1f27e864a35e3cac03ecaf4a9570"
+    },
+    {
+      "path": ".tooling/graph-copilot-owned-source-v1/native/postprocess/judge.py",
+      "bytes": 15020,
+      "sha256": "e9928c111359b5eba3d622b97c801b578d70fb8c21f097f61a4795203da5dd89"
+    },
+    {
+      "path": ".tooling/graph-copilot-owned-source-v1/native/postprocess/judge_functions.py",
+      "bytes": 27499,
+      "sha256": "78a4bf6746ca0426b3737243dfe462f113f9193cccd981c345b224666e4d678c"
+    },
+    {
+      "path": ".tooling/graph-copilot-owned-source-v1/native/postprocess/visualization.py",
+      "bytes": 25305,
+      "sha256": "dfba9ccd69c0bf632e1eec309a13e704c9a91c8d7890f99bb30c507549a59b66"
+    },
+    {
+      "path": ".tooling/graph-copilot-owned-source-v1/native/postprocess/context/pruning_prompt.txt",
+      "bytes": 3254,
+      "sha256": "8fd6c188fd9be0ae5105b24139802c5b6f27448b6034c07d01bee3e71111f427"
+    }
+  ],
+  "source_url": "https://github.com/Lancelot39/Causal-Copilot/tree/a31aa7cab277d7e19478bc326dbec154525969cc",
+  "prior_qualification_references": [
+    {
+      "path": ".tooling/q1-post-matched-qualification-2026-11-12/local-milestone-closure-v1.json",
+      "bytes": 10169,
+      "sha256": "5d2f8ac11731ec8881971628cac03488e200eb45366696be34078c1a5e34fb33"
+    },
+    {
+      "path": ".tooling/q1-post-matched-qualification-2026-11-12/information-route-review-v1.json",
+      "bytes": 4053,
+      "sha256": "8857306ec6f7352ce41bf09977200872fc725d62a2555b495e401f779b332573"
+    },
+    {
+      "path": ".tooling/q1-post-matched-qualification-2026-11-12/output-reference-boundary-v1.json",
+      "bytes": 6501,
+      "sha256": "47f47a4a193daf084d0431c540aa9557c600bb97ccbe19a06e81a2da15abb100"
+    },
+    {
+      "path": ".tooling/q1-post-matched-qualification-2026-11-12/independent-case-supply-review-v1.json",
+      "bytes": 24841,
+      "sha256": "fe9a4b9366e3ecb94d51a1826f235233b7ef57de745dcb8817e7876461b6deb6"
+    },
+    {
+      "path": ".tooling/q1-post-matched-qualification-2026-11-12/candidate-reference-crosscheck-v1.json",
+      "bytes": 1876,
+      "sha256": "bce912bdd2fbf662cba4cfa2f579a43c5036f6912b350e909e3a17c13c982487"
+    },
+    {
+      "path": ".tooling/q1-post-matched-qualification-2026-11-12/fci-conversion-scope-v1.json",
+      "bytes": 5018,
+      "sha256": "73eabfdcff0d9a795b1ff888c15084ef521a475f25d4d9cdaceaf8d9d21a7b9a"
+    },
+    {
+      "path": ".tooling/q1-post-matched-qualification-2026-11-12/direct-effect-benefit-candidate-review-v1.json",
+      "bytes": 6718,
+      "sha256": "c2f24ec62edab19dc82eca7442caafb2164579c9e96b87290c33e8848c355d98"
+    },
+    {
+      "path": ".tooling/q1-post-matched-qualification-2026-11-12/design-question-crosswalk-v1.json",
+      "bytes": 7949,
+      "sha256": "439ae15dec1d0f91159dbe7d91ff5f13a7871a8457bbbeb8fe38ab3ae5fb5b27"
+    }
+  ],
+  "design_review": {
+    "path": ".tooling/q1-delivery-contract-design-2026-11-12/design-document-review-v3.json",
+    "bytes": 3019,
+    "sha256": "7946771842eb11e93fc3833bc6a2802a6cb5ac3f65807c6e126b973608750eff"
+  },
+  "documentation_preparation": [
+    {
+      "path": ".tooling/q1-delivery-contract-design-2026-11-12/prepare_catalog.py",
+      "bytes": 17499,
+      "sha256": "abdc8a0ae5eb09d32506a34173459444842c67ceef5a4462c0a2020500a7ab7b"
+    },
+    {
+      "path": ".tooling/q1-delivery-contract-design-2026-11-12/review_design.py",
+      "bytes": 4920,
+      "sha256": "a7bd5867361545c74fddef13abbc917e20c5006068ed9ac023888411732a03c3"
+    },
+    {
+      "path": ".tooling/q1-delivery-contract-design-2026-11-12/prepare_methodology_index.py",
+      "bytes": 9122,
+      "sha256": "9e407590d1b4bc5f77b9dfef04203371e9ed538a8cc414286c93688dba0a62da"
+    },
+    {
+      "path": ".tooling/q1-delivery-contract-design-2026-11-12/finalize_index.py",
+      "bytes": 2012,
+      "sha256": "bce1d4de9febd7b38409c754624b8d0a73cbebfbe88bbe06a1f6477d94b12a11"
+    }
+  ],
+  "claim_chains": [
+    {
+      "rule": "Scientific eligibility, live authority and actual effect are distinct.",
+      "foundation": "Existing S3 _scientific hold, fixed delivery checks, issuer-owned grants and journal boundaries.",
+      "proposal": "Opt-in pinned scientific-channel registry with existing delivery roles and new explicit typed validity/plan payloads.",
+      "implemented_change": "None; current hold remains.",
+      "planned_qualification": [
+        "wrong run/channel/attempt/stage/payload/audience",
+        "default holds",
+        "unknown critical semantics",
+        "partial owners",
+        "stale grant"
+      ],
+      "supported_claim_now": "The extension is specified for review, not qualified for dispatch."
+    },
+    {
+      "rule": "Output syntax, generating truth and evidence warrant have separate scopes.",
+      "foundation": "S1 native-object preservation and existing S4 judgment ledger/partial-family holds.",
+      "proposal": "I0-I4 derived interpretation and signed adjudication; I5 ancestry/completion remains separate.",
+      "implemented_change": "None; no Q01 behavior or denominator changed.",
+      "planned_qualification": [
+        "unknown endpoint combinations",
+        "empty versus missing",
+        "conflicting messages",
+        "changed maps/cutoffs",
+        "same answer changed warrant",
+        "all-sign saturation"
+      ],
+      "supported_claim_now": "Proposed typed ledgers and outcome definitions; no new scientific score or native finding."
+    },
+    {
+      "rule": "Retry storage/reconciliation is not another scientific action.",
+      "foundation": "Existing one-use effect gates, owner epochs, journals and exact lookup APIs.",
+      "proposal": "Stage receiver applying fence and preserved unknown effect between append and committed observation.",
+      "implemented_change": "None; broker/receiver process guarantees not yet demonstrated.",
+      "planned_qualification": [
+        "kill before append",
+        "kill after append before receipt",
+        "stale coordinator",
+        "cold lookup",
+        "deadline/collection closure"
+      ],
+      "supported_claim_now": "Recovery obligations and must-show tests; not an exactly-once or isolation certificate."
+    },
+    {
+      "rule": "Qualification cost and scientific replication use different units.",
+      "foundation": "Earlier exact conditional model checks and source-backed current native route inventory.",
+      "proposal": "One binary fixture profile, up to six canned workflows/144 fits/zero provider requests under proposed clocks.",
+      "implemented_change": "None; no fixture generated or route rerun.",
+      "planned_qualification": [
+        "pinned dependency/CI/input handling",
+        "actual traffic/process control",
+        "complete capture",
+        "intended denominators",
+        "restricted audience"
+      ],
+      "supported_claim_now": "A bounded build/qualification proposal; zero new native-ready blocks or independent benchmark sources."
+    }
+  ],
+  "evidence_limits": [
+    "Static document checks are not tests of the proposed runtime.",
+    "Prior receipts are reused at their original scopes, not freshly rerun native studies.",
+    "Same-investigator crosschecks are not external review or an S7 certificate.",
+    "Public BN probability tables do not establish physical causal truth.",
+    "Both user choices remain unanswered at this document cutoff; no elapsed-time acceptance.",
+    "A later answer needs a separate decision record; do not rewrite this cutoff during validation."
+  ],
+  "next": "Resolve AS01/AS02, review exact proposal and adopt D00 before implementation. Any paid sizing tranche requires separate approval.",
+  "no_writes_to": [
+    "research paper/frozen evidence",
+    "analysis/score/harness",
+    "tracker/site",
+    "private/sealed stores",
+    "remote branches/publication"
+  ],
+  "review_history": "Earlier v1/v2 static receipts are retained outside the checkout at their draft cutoffs; v3 binds the current four proposed documents."
+}

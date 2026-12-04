@@ -1,0 +1,215 @@
+{
+  "schema": "crucis-native-bridge-methodology-index/v1",
+  "date": "2026-11-13",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "scope": "Intermediate implementation; actual Native Copilot qualification, complete packages and release review are open.",
+  "accepted_design": [
+    "q1-delivery-interpretation-d00-review-2026-11-12.md",
+    "q1-delivery-interpretation-build-plan-2026-11-12.md",
+    "q1-delivery-s4-scope-projection-review-2026-11-12.md"
+  ],
+  "source_pins": [
+    {
+      "path": "crucis/crucis_causal/execution/actuator_accessor.py",
+      "bytes": 1532,
+      "sha256": "af6be7846196679f27da64310814475f6767dd0ca2f784e6640e9b545e270969"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/canned_spool.py",
+      "bytes": 6102,
+      "sha256": "119c5db20bf7ef7ecf968e04aa993595ea1713fcf583be1131529ec773ec7f7d"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/fit_budget.py",
+      "bytes": 4117,
+      "sha256": "ffcf8369a01d1b868ade46bf90e546542b0b01a6195d56f287e3ddec9475495e"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/private_actuator.py",
+      "bytes": 13019,
+      "sha256": "cdbfbed762c2ae0483c86a9982560a8b8c2acd476cc0ef5f90e8e2a90485428f"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/scheduled_launch.py",
+      "bytes": 3634,
+      "sha256": "9a5d76b15265605aa4d81fcdb30790f64a85b54a6e1ae72913e22debde055d67"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/stage_connection.py",
+      "bytes": 3425,
+      "sha256": "77e2f0e6a72815a621085719f6f11868f1211b3e805013afd0fa2a4492901cce"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/stage_owner_guard.py",
+      "bytes": 4489,
+      "sha256": "746d9ff26b8a3a7944da6fd954ffcf53e746914ebec7f1cdb6b072eb6529a37e"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/staged_process.py",
+      "bytes": 4020,
+      "sha256": "5272a5d10c380157416531dea74bb47cbcd854cb7c5047c6995d87d62b7657b6"
+    },
+    {
+      "path": "crucis/crucis_causal/experiments/declared_case.py",
+      "bytes": 3733,
+      "sha256": "78b11522049790ecbd7e5d01b8262056a166a5509929b1550cd1bd5ecd71b463"
+    },
+    {
+      "path": "crucis/crucis_causal/systems/copilot_bootstrap_observer.py",
+      "bytes": 2442,
+      "sha256": "99307cdc754ead28a5893120b02300de225d03fceb0120021ca74058547bd59b"
+    },
+    {
+      "path": "crucis/crucis_causal/systems/copilot_canned_worker.py",
+      "bytes": 46630,
+      "sha256": "dbe79ca5d1a54bc3ae5224b41e9ac0e0dc85a4dc10c924d4c88804e7c77dc106"
+    },
+    {
+      "path": "crucis/crucis_causal/systems/copilot_live_list.py",
+      "bytes": 1481,
+      "sha256": "547b6a88c576ea356644dc4ef6e8a29abd8582cc71e6a585968a9ed05c2e329d"
+    },
+    {
+      "path": "crucis/crucis_causal/systems/windows_time.py",
+      "bytes": 9322,
+      "sha256": "77bc15ae32b7b8eadbedaa6c012e40b82d8b09bd9ed282c9ce3358453776c026"
+    },
+    {
+      "path": "crucis/tests/audit_fixtures/declared_stage/actuator_worker.py",
+      "bytes": 2599,
+      "sha256": "9ddf45dc2b5ef2e9c0724ed371597c4c3ac9bba77c34f6aec88a15709c905591"
+    },
+    {
+      "path": "crucis/tests/test_audit_declared_actuator.py",
+      "bytes": 9400,
+      "sha256": "c38ea26a576691f4e1273ebaf5db3ecc4d1117bf8bb85db5b5a4c896d6764707"
+    },
+    {
+      "path": "crucis/tests/test_audit_declared_canned_spool.py",
+      "bytes": 4437,
+      "sha256": "40684bdd74a369a6453c1f2e7985d87839ccbd4d6591203e07cde41808d18a1b"
+    },
+    {
+      "path": "crucis/tests/test_audit_declared_canned_worker.py",
+      "bytes": 2494,
+      "sha256": "50cf5db06adf34615d14bd78722c88895e9bb8e7a2f2eb73570e73464cbfd898"
+    },
+    {
+      "path": "crucis/tests/test_audit_declared_case.py",
+      "bytes": 3312,
+      "sha256": "acb09bfa5258c236433bba4dfb7901518bdb9f808f32d1de4dd9c0f307cfb7e6"
+    },
+    {
+      "path": "crucis/tests/test_audit_declared_fit_budget.py",
+      "bytes": 6035,
+      "sha256": "97ad22683f12d6f25e38e2d60c4e5788b49f504f8f26bb9d392e97b8e045c596"
+    },
+    {
+      "path": "crucis/tests/test_audit_declared_owner_guard.py",
+      "bytes": 4191,
+      "sha256": "8df151744c55ae37bea8e0fc714c8b3c1227323cfe7e81cf9b1e8cd8898c8c2f"
+    },
+    {
+      "path": "crucis/tests/test_audit_declared_reported_clock.py",
+      "bytes": 4706,
+      "sha256": "ecc9dbd94ec5f4e76ed73f359e2f5a3b1e8c77699d19fe706da286a98845d4f8"
+    },
+    {
+      "path": "crucis/tests/test_audit_declared_scheduled_launch.py",
+      "bytes": 5601,
+      "sha256": "ed4b62cd6cbe2e2eddd9ad7d29858f7037dfa269a3d3c3e3b549c629c3c26525"
+    },
+    {
+      "path": "crucis/tests/test_audit_declared_staged_process.py",
+      "bytes": 10443,
+      "sha256": "e3bb5f270884b8156bb0b01beae5a30fbe4f7d9f5096e2e32fe23c126c32c9a9"
+    }
+  ],
+  "groups": {
+    "guarded_launch": [
+      "crucis_causal/execution/staged_process.py",
+      "crucis_causal/execution/scheduled_launch.py",
+      "tests/test_audit_declared_staged_process.py",
+      "tests/test_audit_declared_scheduled_launch.py"
+    ],
+    "host_native_boundary": [
+      "crucis_causal/execution/private_actuator.py",
+      "crucis_causal/execution/actuator_accessor.py",
+      "crucis_causal/execution/stage_owner_guard.py",
+      "crucis_causal/execution/stage_connection.py",
+      "crucis_causal/systems/copilot_live_list.py",
+      "tests/test_audit_declared_actuator.py",
+      "tests/test_audit_declared_owner_guard.py"
+    ],
+    "bounded_fixture": [
+      "crucis_causal/execution/canned_spool.py",
+      "crucis_causal/execution/fit_budget.py",
+      "crucis_causal/systems/copilot_bootstrap_observer.py",
+      "crucis_causal/systems/copilot_canned_worker.py",
+      "tests/test_audit_declared_canned_spool.py",
+      "tests/test_audit_declared_canned_worker.py",
+      "tests/test_audit_declared_fit_budget.py"
+    ],
+    "declared_case": [
+      "crucis_causal/experiments/declared_case.py",
+      "tests/test_audit_declared_case.py"
+    ],
+    "conditional_clock": [
+      "crucis_causal/systems/windows_time.py",
+      "tests/test_audit_declared_reported_clock.py"
+    ]
+  },
+  "focused_receipt": {
+    "path": ".tooling/q1-delivery-build-2026-11-12/native-bridge-focused-v3.json",
+    "bytes": 75593,
+    "sha256": "0f3157426fad481b483f584a5a70035c012af7eb6f8d837d00c1f679b1d1a9d7",
+    "public_checkout_contains_receipt": false,
+    "ran": 43,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "source_stable": true
+  },
+  "metadata_only_receipts": [
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/native-case-author-literal-control-v6.json",
+      "bytes": 3676,
+      "sha256": "c2b3260cee95f34a4ff5c70c7de6dae0668ed9b4c35fcff8faa8a06ac9ca6950"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/runtime-plan-literal-control-v2.json",
+      "bytes": 4757,
+      "sha256": "a51062f58c622d4453b709618b030920faf6fc7ca5fc16a2fda836961b71299e"
+    }
+  ],
+  "conditional_clock_receipt": {
+    "path": ".tooling/q1-delivery-build-2026-11-12/clock-source-qualified-v3.json",
+    "bytes": 2952,
+    "sha256": "1bf371c6d60a5bb0816f80813f56e2b2532bd19299b6cfec00c70a2931a045cd",
+    "raw_evidence_private": true,
+    "independent_utc_calibration": false
+  },
+  "previous_commit": "017403592d6ff72654389aae6b01239c3d8f6e85",
+  "claims": [
+    "Scoped guarded launch/replay and local receiver/connection behavior on synthetic controlled processes",
+    "Exact pure case/entry projection and bounded fixture transport/counters",
+    "Conditional reported clock envelope with private raw lineage"
+  ],
+  "withheld": [
+    "Native Copilot algorithm/cutoff qualification",
+    "Scientific benefit/harm or between-case estimate",
+    "Universal causal-system support",
+    "Independent UTC calibration",
+    "Hostile isolation or distributed exactly-once guarantee",
+    "S7 population certificate",
+    "Main-study N or paid authorization"
+  ],
+  "native_window_started": false,
+  "seed_assigned": false,
+  "dataset_sampled": false,
+  "provider_requests": 0
+}

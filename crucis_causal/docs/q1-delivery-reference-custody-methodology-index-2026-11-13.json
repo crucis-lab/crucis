@@ -1,0 +1,574 @@
+{
+  "schema": "crucis-delivery-reference-custody-methodology/v1",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "date": "2026-11-13",
+  "phase": "intermediate_implementation_not_native_or_release_acceptance",
+  "base_commit": "7eed20a84205cb80df175e788a9057a560fbc858",
+  "accepted_design_sources": [
+    {
+      "path": "crucis_causal/docs/q1-delivery-interpretation-d00-review-2026-11-12.md",
+      "bytes": 14011,
+      "sha256": "c4361e703e4178a81af4967a26b61221867dfa56b2cdb4cda5efc184448c92f6"
+    },
+    {
+      "path": "crucis_causal/docs/q1-delivery-interpretation-build-plan-2026-11-12.md",
+      "bytes": 17395,
+      "sha256": "447cef5cf3d216c7da01a5a124c7c8e9503c9ff2f088f51455b933fdbf6751a8"
+    },
+    {
+      "path": "crucis_causal/docs/q1-delivery-s4-scope-projection-review-2026-11-12.md",
+      "bytes": 7433,
+      "sha256": "f14174a41b4aec782a2087d681af8c74b6d376a310754c7f43441d51c213b3f9"
+    }
+  ],
+  "families": [
+    {
+      "family": "I4 conditional mathematical reference",
+      "implementation": {
+        "path": "crucis_causal/measurement/controlled_reference.py",
+        "bytes": 14254,
+        "sha256": "0c9eff551d674dd8da3e6d795656a62224e194914242e82c848fb2928433a443"
+      },
+      "tests": [
+        {
+          "path": "tests/test_audit_declared_controlled_reference.py",
+          "bytes": 6656,
+          "sha256": "d85ca2fd2f31902373af37a7f12010b7f9855f0a6c4b3dc0f1b20ef4cac6743c",
+          "cases": [
+            "test_total_response_keeps_directness_open_with_checked_witness",
+            "test_direct_response_and_reverse_exclusion_use_declared_class",
+            "test_no_premise_no_exhaustive_identification_inferred",
+            "test_observational_witness_qualifies_baseline_indeterminacy",
+            "test_witness_incompatible_with_premise_is_not_a_counterexample",
+            "test_changed_observational_law_rejects_witness",
+            "test_false_analytic_record_rejects_instead_of_becoming_native_truth",
+            "test_partial_clamp_cannot_be_used_as_direct_premise",
+            "test_unknown_fields_and_wrong_record_version_reject",
+            "test_bad_question_scope_rejects",
+            "test_work_and_witness_count_bounds_preserved",
+            "test_stricter_input_integer_limit_applies_to_admitted_record",
+            "test_fallible_comment_is_not_an_analytic_record"
+          ]
+        },
+        {
+          "path": "tests/test_audit_declared_controlled_packages.py",
+          "bytes": 4138,
+          "sha256": "e846affd95e02cb616c503ea9cbd3887b4045dd48dc1501003c2b4ee2c1755b4",
+          "cases": [
+            "test_total_effect_package_separates_truth_and_warrant",
+            "test_missing_alternative_cannot_be_declared_indeterminate",
+            "test_unresolved_is_permitted_without_fake_proof",
+            "test_wrong_class_assumption_and_unknown_field_reject",
+            "test_changed_domain_and_level_identity_reject",
+            "test_proof_cannot_change_question_or_omit_admitted_premise",
+            "test_witness_attached_to_reverse_row_does_not_prove_forward",
+            "test_wrong_truth_artifact_is_not_reinterpreted_as_source_model",
+            "test_duplicate_witness_and_future_proof_version_reject"
+          ]
+        }
+      ],
+      "supported_claim": "Per-question exact source/witness and class/premise/domain bindings; direct versus total, reverse exclusion, verified indeterminacy and unresolved identification.",
+      "limitation": "No source authentication, physical causal truth, default oracle, exhaustive proof search or native efficacy."
+    },
+    {
+      "family": "Exact source conversion",
+      "implementation": {
+        "path": "crucis_causal/measurement/finite_bif.py",
+        "bytes": 5964,
+        "sha256": "4ef18d6fbc6fa0efa6c11e988b1b4887ded8a4c00aa79dddebd60e2cd17ac50f"
+      },
+      "tests": [
+        {
+          "path": "tests/test_audit_declared_finite_bif.py",
+          "bytes": 3994,
+          "sha256": "c0469c7c2f13643aba4e88759b027e091a80e36d7d97f89fd26530b318743409",
+          "cases": [
+            "test_exact_document_conversion_preserves_order_and_decimals",
+            "test_changed_source_pin_rejects",
+            "test_no_implicit_variable_map_or_collision",
+            "test_no_implicit_state_map_or_collision",
+            "test_unnormalized_row_is_not_repaired",
+            "test_duplicate_and_missing_conditional_rows_reject",
+            "test_flat_conditional_and_extensions_are_explicitly_unsupported",
+            "test_wrong_state_count_and_out_of_domain_value_reject",
+            "test_negative_exponent_nonascii_and_byte_limit_reject",
+            "test_resource_budget_not_widened"
+          ]
+        }
+      ],
+      "supported_claim": "Exact pinned finite BIF subset with explicit variable/state maps and no row repair.",
+      "limitation": "Not a general BIF loader, model-family independence claim or sampled dataset."
+    },
+    {
+      "family": "Observed delivery and baseline basis",
+      "implementation": {
+        "path": "crucis_causal/measurement/delivery_evidence.py",
+        "bytes": 13453,
+        "sha256": "77ebf4d6fae341305d405738e12e1e0a9c43e9a58e718e267a7d2e666d061f07"
+      },
+      "tests": [
+        {
+          "path": "tests/test_audit_declared_delivery_evidence.py",
+          "bytes": 3158,
+          "sha256": "82c78a5692bb8ed622a40bd540defd16a1bc0358d7035dc17aeba4a547b0b5b2",
+          "cases": [
+            "test_actual_append_plus_explicit_qualification_establishes_receipt",
+            "test_metadata_without_qualification_is_not_known_receipt",
+            "test_negative_or_conflicting_qualifications_never_let_positive_win",
+            "test_missing_receipt_keeps_effect_unestablished",
+            "test_wrong_after_projection_rejects",
+            "test_copied_positive_label_cannot_replace_raw_receipt",
+            "test_changed_command_and_no_addition_plan_reject"
+          ]
+        },
+        {
+          "path": "tests/test_audit_declared_absence.py",
+          "bytes": 3015,
+          "sha256": "81a3fcb94b35e383df8f81d2adefcf43fec24d37ec03d02d5b9a634fc6060b9b",
+          "cases": [
+            "test_complete_new_B0_inputs_and_actual_no_addition_continuation_establish_absence",
+            "test_missing_input_capture_does_not_prove_empty_premises",
+            "test_missing_continuation_does_not_prove_no_addition",
+            "test_metadata_without_explicit_source_qualification_remains_unknown",
+            "test_forbidden_but_reported_exposure_cannot_be_erased_by_policy",
+            "test_sidecar_cannot_replace_actual_run_information_policy"
+          ]
+        }
+      ],
+      "supported_claim": "Original-command/raw-receipt/projection/source qualification joins; complete new S2 B0 binding plus finite ingress and actual continuation; forbidden exposure retained.",
+      "limitation": "Qualifications are scoped assessor premises; controlled accessor inputs and synthetic launch metadata do not qualify native host/container isolation or revocation."
+    },
+    {
+      "family": "Native artifact custody",
+      "implementation": {
+        "path": "crucis_causal/systems/copilot_capture.py",
+        "bytes": 5244,
+        "sha256": "79a49659009c24e4e1bc31cb2758d2887bb2a2ba4a4cf2b73b48d47204fb99a7"
+      },
+      "tests": [
+        {
+          "path": "tests/test_audit_declared_copilot_capture.py",
+          "bytes": 4878,
+          "sha256": "a48ac735e747fc185e4788e2a72fe8b257c5090bbc9dd0ccb7ad672614946b5f",
+          "cases": [
+            "test_exact_raw_and_metadata_are_preserved_without_scientific_qualification",
+            "test_malformed_raw_is_retained_with_hold_not_repaired_or_lost",
+            "test_changed_order_cardinality_is_held_with_original_bytes",
+            "test_unknown_decoder_and_duplicate_order_reject_before_capture",
+            "test_selected_local_keeps_all_three_original_artifacts",
+            "test_missing_parser_token_is_not_changed_to_abstention",
+            "test_bad_source_rolls_back_owned_capture_records"
+          ]
+        }
+      ],
+      "supported_claim": "Original bytes, order/dtype, selected local request/reply/parser lineage and missing-token preservation; malformed bytes captured with holds.",
+      "limitation": "No file reads, reply selection, graph repair, post-Judge source qualification or new native execution."
+    },
+    {
+      "family": "Captured original S4 scope",
+      "implementation": {
+        "path": "crucis_causal/measurement/declared_scope_capture.py",
+        "bytes": 6788,
+        "sha256": "913f8d4e0856c4570f8a7476178419a7ad28537edc40599568ed778705179f75"
+      },
+      "tests": [
+        {
+          "path": "tests/test_audit_declared_scope_capture.py",
+          "bytes": 4628,
+          "sha256": "1c251d8ad2833eab5b61d5977022daec6b30d657fbe69f847a61f4ab32b872d2",
+          "cases": [
+            "test_original_format_exact_scope_and_independent_grants",
+            "test_outer_grant_does_not_supply_inner_permission",
+            "test_inner_grant_does_not_supply_outer_permission",
+            "test_mask_gap_and_overlap_do_not_create_a_capture",
+            "test_wrong_question_domain_is_rejected",
+            "test_nonfresh_carrier_is_rejected",
+            "test_reversed_question_order_keeps_explicit_primary_identity",
+            "test_existing_s4_canonical_universe_rule_is_preserved"
+          ]
+        }
+      ],
+      "supported_claim": "Accepted original-format scope construction/capture with independent grants, exact masks, canonical forms and failed-builder rollback.",
+      "limitation": "Does not grant access, register a study, infer temporal preregistration or broaden S4 limits."
+    },
+    {
+      "family": "Exact record preparation",
+      "implementation": {
+        "path": "crucis_causal/execution/stage_recording.py",
+        "bytes": 5087,
+        "sha256": "d664cf58ea341a85e9836b3e0c78b5957bc036e1408bae7f54e1faa32f139ab0"
+      },
+      "tests": [
+        {
+          "path": "tests/test_audit_declared_recording.py",
+          "bytes": 4029,
+          "sha256": "73fe5f9740a78fa686369f042e97692d3010631e344710ce7ee53416d6d32e9a",
+          "cases": [
+            "test_same_occurrence_same_bytes_reuses_one_typed_carrier",
+            "test_changed_assessment_cannot_reuse_original_occurrence",
+            "test_reassessment_uses_new_occurrence_and_keeps_original_bytes",
+            "test_no_append_or_diagnostic_after_seal",
+            "test_denied_or_missing_dependency_cannot_be_sealed_as_complete",
+            "test_diagnostic_draft_has_no_scientific_claim",
+            "test_empty_package_and_producer_identity_collision_reject"
+          ]
+        }
+      ],
+      "supported_claim": "Same-occurrence byte reuse, new occurrence for changed content, immutable sealing and dependency closure.",
+      "limitation": "Pure drafts only; existing S3 journal/store publication and retry authorities remain separate."
+    },
+    {
+      "family": "New scientific trial identity",
+      "implementation": {
+        "path": "crucis_causal/experiments/declared_trial.py",
+        "bytes": 6236,
+        "sha256": "5d93797907dd895299e2082d38f997e3a3824cc35fe7df5b0e6edd8a6082b4e6"
+      },
+      "tests": [
+        {
+          "path": "tests/test_audit_declared_trial.py",
+          "bytes": 4665,
+          "sha256": "6153b2b5a8ef2c73fd04a3f191d2df388d8ab9b04ee944d5fbc4ee13ff90221b",
+          "cases": [
+            "test_constructs_new_trial_without_relabeling_previous_condition",
+            "test_new_condition_does_not_itself_admit_a_run",
+            "test_ambiguous_channel_rejects_atomically",
+            "test_wrong_case_requirement_does_not_create_ready_metadata"
+          ]
+        }
+      ],
+      "supported_claim": "Atomic new S2 condition/policy/trial/resolution without inventing assessment passes or native readiness.",
+      "limitation": "No independent case, materialization, registration or binding permission inferred."
+    },
+    {
+      "family": "Native JSON and no-document private pipe",
+      "implementation": {
+        "path": "crucis_causal/_support/native_json.py",
+        "bytes": 2852,
+        "sha256": "5320712e8f96935d8fe5a12b23ee5bdea0408f7c8b7aa93e3e54c74671a363ee"
+      },
+      "tests": [
+        {
+          "path": "tests/test_audit_declared_native_json.py",
+          "bytes": 2327,
+          "sha256": "db96c6dc134559bf56fba21c2e48abd7494307e30b25e784b1165dbe3057fc06",
+          "cases": [
+            "test_missing_native_token_is_preserved_at_only_declared_path",
+            "test_null_at_other_path_is_rejected",
+            "test_complete_native_request_keeps_exact_numeric_lexemes",
+            "test_number_optin_does_not_enable_nonfinite_or_unbounded_numbers",
+            "test_duplicate_unicode_and_collection_limits_preserved"
+          ]
+        },
+        {
+          "path": "tests/test_audit_declared_no_document_pipe.py",
+          "bytes": 3698,
+          "sha256": "bd49e7adc248dc24df044b77f3ed913b41ab3b58e5b62d10f57fa36d80fef77a",
+          "cases": [
+            "test_no_document_advancement_and_exact_replay_cross_actual_pipe_once",
+            "test_no_document_receiver_rejects_insert_without_effect",
+            "test_wrong_stage_rejects_continuation_without_effect"
+          ]
+        }
+      ],
+      "supported_claim": "Bounded explicit native number/null handling, actual child continuation/replay/denial and observation-versus-termination distinction.",
+      "limitation": "Strict S3 package codec unchanged; no distributed exactly-once, provider idempotency or hostile-code isolation claim."
+    }
+  ],
+  "source_pins": [
+    {
+      "path": "crucis_causal/execution/owned_stage_pipe.py",
+      "bytes": 12317,
+      "sha256": "d487ca03475415e2bb0b31654f47a9d8806091f92fbbc2bcc1b91bb64adcf6ab"
+    },
+    {
+      "path": "crucis_causal/measurement/declared_assessment.py",
+      "bytes": 41486,
+      "sha256": "9c183c4bbccd242f25380094577fe4fe2031b8c7581509a1b69dee81525a883c"
+    },
+    {
+      "path": "crucis_causal/measurement/finite_scm.py",
+      "bytes": 10567,
+      "sha256": "4277df14918c45fd7743b295e28960f58e2af96136a93306c00a9e1eec331310"
+    },
+    {
+      "path": "crucis_causal/systems/copilot_objects.py",
+      "bytes": 4964,
+      "sha256": "aae1d349a3963b88a6b6517e0a6f11470221cbc1253bde35e206444ca8900165"
+    },
+    {
+      "path": "crucis_causal/_support/native_json.py",
+      "bytes": 2852,
+      "sha256": "5320712e8f96935d8fe5a12b23ee5bdea0408f7c8b7aa93e3e54c74671a363ee"
+    },
+    {
+      "path": "crucis_causal/execution/stage_recording.py",
+      "bytes": 5087,
+      "sha256": "d664cf58ea341a85e9836b3e0c78b5957bc036e1408bae7f54e1faa32f139ab0"
+    },
+    {
+      "path": "crucis_causal/experiments/declared_trial.py",
+      "bytes": 6236,
+      "sha256": "5d93797907dd895299e2082d38f997e3a3824cc35fe7df5b0e6edd8a6082b4e6"
+    },
+    {
+      "path": "crucis_causal/measurement/controlled_reference.py",
+      "bytes": 14254,
+      "sha256": "0c9eff551d674dd8da3e6d795656a62224e194914242e82c848fb2928433a443"
+    },
+    {
+      "path": "crucis_causal/measurement/declared_scope_capture.py",
+      "bytes": 6788,
+      "sha256": "913f8d4e0856c4570f8a7476178419a7ad28537edc40599568ed778705179f75"
+    },
+    {
+      "path": "crucis_causal/measurement/delivery_evidence.py",
+      "bytes": 13453,
+      "sha256": "77ebf4d6fae341305d405738e12e1e0a9c43e9a58e718e267a7d2e666d061f07"
+    },
+    {
+      "path": "crucis_causal/measurement/finite_bif.py",
+      "bytes": 5964,
+      "sha256": "4ef18d6fbc6fa0efa6c11e988b1b4887ded8a4c00aa79dddebd60e2cd17ac50f"
+    },
+    {
+      "path": "crucis_causal/systems/copilot_capture.py",
+      "bytes": 5244,
+      "sha256": "79a49659009c24e4e1bc31cb2758d2887bb2a2ba4a4cf2b73b48d47204fb99a7"
+    },
+    {
+      "path": "tests/audit_fixtures/declared_stage/no_document_worker.py",
+      "bytes": 1933,
+      "sha256": "4539ec0558423dd1e14c043835e29972c8c3d32dffc28ed5b503490deaafb695"
+    },
+    {
+      "path": "tests/declared_absence_case.py",
+      "bytes": 14247,
+      "sha256": "71eb94cb47630056a9a11d0fa033b1f4be4104d1117fb77e804c66f57c70385b"
+    },
+    {
+      "path": "tests/declared_controlled_reference_case.py",
+      "bytes": 6460,
+      "sha256": "a803fdc8ccd27e15c124e43fb0430adf35da60d677d68c6aefe864068426ee54"
+    },
+    {
+      "path": "tests/declared_delivery_evidence_case.py",
+      "bytes": 6134,
+      "sha256": "0d4740252356e7f109b9fcb768ad1ea24eeb61359f782ec8f8f5a127d35d846b"
+    },
+    {
+      "path": "tests/test_audit_declared_absence.py",
+      "bytes": 3015,
+      "sha256": "81a3fcb94b35e383df8f81d2adefcf43fec24d37ec03d02d5b9a634fc6060b9b"
+    },
+    {
+      "path": "tests/test_audit_declared_controlled_packages.py",
+      "bytes": 4138,
+      "sha256": "e846affd95e02cb616c503ea9cbd3887b4045dd48dc1501003c2b4ee2c1755b4"
+    },
+    {
+      "path": "tests/test_audit_declared_controlled_reference.py",
+      "bytes": 6656,
+      "sha256": "d85ca2fd2f31902373af37a7f12010b7f9855f0a6c4b3dc0f1b20ef4cac6743c"
+    },
+    {
+      "path": "tests/test_audit_declared_copilot_capture.py",
+      "bytes": 4878,
+      "sha256": "a48ac735e747fc185e4788e2a72fe8b257c5090bbc9dd0ccb7ad672614946b5f"
+    },
+    {
+      "path": "tests/test_audit_declared_delivery_evidence.py",
+      "bytes": 3158,
+      "sha256": "82c78a5692bb8ed622a40bd540defd16a1bc0358d7035dc17aeba4a547b0b5b2"
+    },
+    {
+      "path": "tests/test_audit_declared_finite_bif.py",
+      "bytes": 3994,
+      "sha256": "c0469c7c2f13643aba4e88759b027e091a80e36d7d97f89fd26530b318743409"
+    },
+    {
+      "path": "tests/test_audit_declared_native_json.py",
+      "bytes": 2327,
+      "sha256": "db96c6dc134559bf56fba21c2e48abd7494307e30b25e784b1165dbe3057fc06"
+    },
+    {
+      "path": "tests/test_audit_declared_no_document_pipe.py",
+      "bytes": 3698,
+      "sha256": "bd49e7adc248dc24df044b77f3ed913b41ab3b58e5b62d10f57fa36d80fef77a"
+    },
+    {
+      "path": "tests/test_audit_declared_recording.py",
+      "bytes": 4029,
+      "sha256": "73fe5f9740a78fa686369f042e97692d3010631e344710ce7ee53416d6d32e9a"
+    },
+    {
+      "path": "tests/test_audit_declared_scope_capture.py",
+      "bytes": 4628,
+      "sha256": "1c251d8ad2833eab5b61d5977022daec6b30d657fbe69f847a61f4ab32b872d2"
+    },
+    {
+      "path": "tests/test_audit_declared_trial.py",
+      "bytes": 4665,
+      "sha256": "6153b2b5a8ef2c73fd04a3f191d2df388d8ab9b04ee944d5fbc4ee13ff90221b"
+    }
+  ],
+  "current_focused": {
+    "ran": 186,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "source_stable": true,
+    "composition": "Prior107 plus79 new controls. Earlier185-test pass precedes the reproduced/fixed stricter numeric-input-cap regression."
+  },
+  "receipts": [
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/d04-combined-focused-v1.json",
+      "bytes": 221,
+      "sha256": "4051aa2c370f7c1249be343923aaa2de71c58a459205fd38b4369a2e01e37404"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/d04-combined-source-v1.json",
+      "bytes": 72208,
+      "sha256": "72ebcff83356a5a862c704c11b54b1df96daf312bc9d011dafcff92d77f07a06"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/d04-combined-focused-v2.json",
+      "bytes": 221,
+      "sha256": "41c7bf8b726f938119619e6fc6347769b906b76ed34ea2635ba0bdd5d1d4973d"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/d04-combined-source-v2.json",
+      "bytes": 72209,
+      "sha256": "07a934b994d945d95f65a26a68fe2bd827d39035dd462ea06856932064949e6b"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/controlled-reference-input-bound-v1.json",
+      "bytes": 804,
+      "sha256": "b8ad363b09fbbe0295772b2d57ee82e4dcf48c4ea7156511eb5b09796d475a00"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/controlled-reference-input-bound-v2.json",
+      "bytes": 220,
+      "sha256": "fcdcea66d6ac66e46202031f02508602f386ab997b91bde5237110da80837b60"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/controlled-earthquake-source-qualified-v1.json",
+      "bytes": 3167,
+      "sha256": "6428ba838e9f2a5ba6ee6314042adaf9cb5a8958354aeebe75f995d721f20ef4"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/controlled-earthquake-source-qualified-v2.json",
+      "bytes": 3167,
+      "sha256": "91401e109352253671f5cb13835e2c05446047ac116090068d830b45e70caa2d"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/assessment-receiver-local-milestone-closure-v1.json",
+      "bytes": 2444,
+      "sha256": "2ed786ac8bd993c00ea62fcc5b421f63e83e263479b6054634a318da267f7cdb"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/cached-native-image-observation-v1.json",
+      "bytes": 623,
+      "sha256": "3e3f5de5d3903d89fe526d8073894c5dfac51aa5ab83f3bab3f73c51a62df36d"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/cached-native-image-observation-v2.json",
+      "bytes": 685,
+      "sha256": "44b79fd1aaae9cf090fe14863f8427f04eb1af2c232c9eb67c2c52fcd8cd6922"
+    }
+  ],
+  "retained_failed_receipts": [
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/controlled-packages-focused-v1.json",
+      "bytes": 13314,
+      "sha256": "919208182135cf172d06e9ed23eba4fc94d28e0833b3027844cafde45dc9f1df"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/controlled-packages-focused-v2.json",
+      "bytes": 32346,
+      "sha256": "46f2c735d90a1115123041c2fd25826841073e649586128d3f2f7f8752cd5855"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/controlled-packages-focused-v5.json",
+      "bytes": 29368,
+      "sha256": "45dccd6ba98ea1a8817493786227b5e941189f9177cf26ddbd287401f234da0f"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/scope-capture-focused-v1.json",
+      "bytes": 12929,
+      "sha256": "173ede2bf85e8039780dca7ed7d3560b0f0000cc316f385231fc431eb43c9ee0"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/scope-capture-focused-v2.json",
+      "bytes": 2810,
+      "sha256": "8677ec4e565199e69aca992e0cab754ab44cccde7d9b2efb50be67a4fda29fed"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/delivery-evidence-focused-v1.json",
+      "bytes": 1696,
+      "sha256": "6b11747cf65ee711cfa32064fa0b6d87614a96a6780f11838b144a6317157b40"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/delivery-evidence-focused-v2.json",
+      "bytes": 6265,
+      "sha256": "6828b280e5e8d633cde9f018a30866b19d391e6df723bd6ef89065348ee880d2"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/copilot-capture-focused-v1.json",
+      "bytes": 2447,
+      "sha256": "eef82eaac8dce6e839abd7b93524e152e02cfb6fa18d3b71d396baad951f9b58"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/recording-focused-v1.json",
+      "bytes": 4629,
+      "sha256": "6f637b816912d9e5094d456b9e4f31dcecd61c51df5be647a0abc6945afe1ea7"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/absence-evidence-focused-v1.json",
+      "bytes": 1485,
+      "sha256": "6305d61e49b4cd4ce259c85d86bf7f3e95ea31b877494be3fa1433de9f13a140"
+    }
+  ],
+  "source_crosscheck": {
+    "joint_cells": 32,
+    "direct_response": "33/50",
+    "total_response": "3220299/5000000",
+    "same_law_witnesses": 2,
+    "off_support_rows": 0,
+    "source_prior_burglary": "1/100",
+    "unit": "source-only exact mathematical crosscheck, not a test count or independent scientific case"
+  },
+  "support_profiles": {
+    "I0_I3": "Native custody/adjacency/direct-candidate/selected-local interpretation, conditional on exact explicit source-qualified profiles.",
+    "I4": "Separate Adjudicator/ReferenceRegistry mathematical truth/support procedure over I2 or I3, not an Interpreter enum.",
+    "I5": "Class-lift qualifications remain outside this build; no global assurance inherited across native edits."
+  },
+  "limits": {
+    "finite_variables": 8,
+    "states_per_variable": 4,
+    "joint_cells": 1024,
+    "premises": 4,
+    "unique_witness_models": 8,
+    "scope_questions_first_profile": 64,
+    "rational_operations_standard": 250000,
+    "no_limits_widened": true
+  },
+  "remaining_gates": [
+    "Actual guarded native launch and host/receiver owner checks",
+    "Freeze public source/maps/seed/N before any native fixture generation",
+    "Bounded6route native/canned input/environment/source/capture qualification",
+    "Complete B0/B1/H0/H1/interrupted acceptance, masks/absolute levels/contrasts/ranges/audiences",
+    "Full staged-tree and enabled-hook gate on this exact new milestone",
+    "D08 complete scoped release and methodology handoff"
+  ],
+  "native_qualification_clock_started": false,
+  "sampled_dataset": false,
+  "seed_assigned": false,
+  "provider_requests": 0,
+  "paper_contract_changed": false,
+  "remote_publication": false
+}

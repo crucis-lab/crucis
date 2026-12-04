@@ -1,0 +1,13 @@
+{
+  "contract": {"name":"crucis.multi_input.fixture_manifest","version":"0.1.0-design.2"},
+  "scope":"test_fixture",
+  "source_roster":["chain","branch","collider"],
+  "public_seed_words":["0","3735928495"],
+  "order_words":["0","1","40319","40320"],
+  "process_cases":["three_success","one_success","lost_ack","partial_interruption","backpressure","deadline","capture_limit","settlement_unavailable"],
+  "claim_cases":["CP01","CP02","CP03","CP04","CP05","CP06","CP07","CP08","CP09","CP10","CP11","CP12","CP13","CP14","CP15","CP16"],
+  "expected_failures":["wrong_occurrence","wrong_source","wrong_product","wrong_plan","restricted_dependency","conflicting_head","order_tail","late_result","unsettled_worker","stale_owner","counter_exhausted","unreserved_provider_attempt","fixture_native_dispatch"],
+  "native_dispatch":false,
+  "scientific_entropy_assignments":"0",
+  "provider_requests":"0"
+}

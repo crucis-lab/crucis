@@ -1,0 +1,288 @@
+{
+  "schema": "crucis-q1-post-matched-free-qualification-methodology/v1",
+  "date": "2026-11-12",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "status": "QUALIFICATION_FINDINGS_AND_UNADOPTED_DELIVERY_INTERPRETATION_PROPOSALS",
+  "document": {
+    "path": "crucis/crucis_causal/docs/q1-post-matched-free-qualification-2026-11-12.md",
+    "bytes": 11763,
+    "sha256": "74201c3aedeb43fa40169794850df786aa957f4af085315c652a4032943ceb6a"
+  },
+  "accepted_scope": [
+    "Automatic native graph workflow primary; configured/fixed-stage controls diagnostic.",
+    "Reports/discussion separately scoped; estimates first and routine seeking comparison secondary.",
+    "Validated controlled cases first; external label agreement is a separate diagnostic."
+  ],
+  "claim_chains": [
+    {
+      "rule": "Distinguish intended input from observed delivery and native capability.",
+      "implementation": "Frozen source extraction and AST-selected augmentation/formatting probes.",
+      "evidence": [
+        {
+          "path": ".tooling/q1-post-matched-qualification-2026-11-12/copilot-source-intake-v1.json",
+          "bytes": 2196,
+          "sha256": "d97072b9f4f725439345582db4da7b4c1037fbf85013252fcf211355b55184ce"
+        },
+        {
+          "path": ".tooling/q1-post-matched-qualification-2026-11-12/information-route-review-v1.json",
+          "bytes": 4053,
+          "sha256": "8857306ec6f7352ce41bf09977200872fc725d62a2555b495e401f779b332573"
+        }
+      ],
+      "supported_claim": "Selected pinned UI callback/helper contain no active literal background-entry transition; dormant list augmentation splits message into character entries.",
+      "limitation": "Not a global reachability proof or served UI failure. Two conditional mechanics controls; no UI import or new native execution."
+    },
+    {
+      "rule": "Preserve uncertainty, capture, omission and scientific applicability separately.",
+      "implementation": "Current S1 builders/validation plus shipped S4 graph reader and generic judgment, unchanged.",
+      "evidence": [
+        {
+          "path": ".tooling/q1-post-matched-qualification-2026-11-12/output-reference-boundary-v1.json",
+          "bytes": 6501,
+          "sha256": "47f47a4a193daf084d0431c540aa9557c600bb97ccbe19a06e81a2da15abb100"
+        }
+      ],
+      "supported_claim": "Nine interface/ledger probes: eight valid graph encodings, directed-profile masks preserved, four partial/endpoint family holds including empty graphs.",
+      "limitation": "Synthetic interface qualification, not a new partial-graph/ancestry reader or S7 scientific profile."
+    },
+    {
+      "rule": "Causal truth, supplied-model warrant and benchmark provenance need their own evidence.",
+      "implementation": "Narrow bounded BIF subset decoder, Fraction joint/conditional factorization and active-parent witnesses; separate low-dimensional marginal formulas.",
+      "evidence": [
+        {
+          "path": ".tooling/q1-post-matched-qualification-2026-11-12/bnlearn-source-intake-v1.json",
+          "bytes": 2995,
+          "sha256": "16aea66c1769d4027c3a925d701196a59dd044adef8e81e64524750b4c33a679"
+        },
+        {
+          "path": ".tooling/q1-post-matched-qualification-2026-11-12/independent-case-supply-review-v1.json",
+          "bytes": 24841,
+          "sha256": "fe9a4b9366e3ecb94d51a1826f235233b7ef57de745dcb8817e7876461b6deb6"
+        },
+        {
+          "path": ".tooling/q1-post-matched-qualification-2026-11-12/candidate-reference-crosscheck-v1.json",
+          "bytes": 1876,
+          "sha256": "bce912bdd2fbf662cba4cfa2f579a43c5036f6912b350e909e3a17c13c982487"
+        }
+      ],
+      "supported_claim": "Four tiny model documents have54normalized CPTrows/22active parent links; joint mass and two alternative factorizations checked exactly; four separate total-effect calculations agree; ten decoder/dependency controls.",
+      "limitation": "Proposed controlled causal adoption only. No physical causal claim, sampled data, native applicability or external independent review; not a universal BIF parser."
+    },
+    {
+      "rule": "Do not inflate source diversity or independent scientific units.",
+      "implementation": "Exact graph isomorphism and source-book provenance account, separate from model IDs and future samples.",
+      "evidence": [
+        {
+          "path": ".tooling/q1-post-matched-qualification-2026-11-12/independent-case-supply-review-v1.json",
+          "bytes": 24841,
+          "sha256": "fe9a4b9366e3ecb94d51a1826f235233b7ef57de745dcb8817e7876461b6deb6"
+        }
+      ],
+      "supported_claim": "Four model documents from one collection, three graph shapes; CANCER/EARTHQUAKE share topology and cited book. ASIA supplies an exact deterministic faithfulness counterexample.",
+      "limitation": "Provenance grouping remains a proposal. Zero newly sampled or native-ready primary blocks."
+    }
+  ],
+  "public_sources": {
+    "Copilot_commit": "a31aa7cab277d7e19478bc326dbec154525969cc",
+    "Copilot_files": [
+      {
+        "source": "Causal-Copilot/web_demo/demo.py",
+        "commit": "a31aa7cab277d7e19478bc326dbec154525969cc",
+        "git_blob": "9c0058d163265d55f8c1edcb984f4cbe2d2e7b61",
+        "path": ".tooling/q1-post-matched-qualification-2026-11-12/copilot-source/web_demo/demo.py",
+        "bytes": 121262,
+        "sha256": "1df95e5e8a09932279e18c6fd127e877a791eadde504026016cebd641f74e283"
+      },
+      {
+        "source": "Causal-Copilot/web_demo/help_functions.py",
+        "commit": "a31aa7cab277d7e19478bc326dbec154525969cc",
+        "git_blob": "295a59990b0d1de54ecb21bb57511f3980e914f0",
+        "path": ".tooling/q1-post-matched-qualification-2026-11-12/copilot-source/web_demo/help_functions.py",
+        "bytes": 63724,
+        "sha256": "11c3f0f9d8435a89ca176cb4715c30f00535d6e3d8cce36ab20d42205ed28d55"
+      },
+      {
+        "source": "Causal-Copilot/web_demo/demo_config.py",
+        "commit": "a31aa7cab277d7e19478bc326dbec154525969cc",
+        "git_blob": "bdf6e95383618a18b3322282557e1b2a65048112",
+        "path": ".tooling/q1-post-matched-qualification-2026-11-12/copilot-source/web_demo/demo_config.py",
+        "bytes": 1987,
+        "sha256": "5a72c5bd7367319d5beb9ea2c3572759668fcf28d504c2c95e41fa0adb7618d1"
+      },
+      {
+        "source": "Causal-Copilot/user/discuss.py",
+        "commit": "a31aa7cab277d7e19478bc326dbec154525969cc",
+        "git_blob": "ea3592963c4af66ac63bb8b6d9b1226c99748878",
+        "path": ".tooling/q1-post-matched-qualification-2026-11-12/copilot-source/user/discuss.py",
+        "bytes": 6666,
+        "sha256": "59083573bc03c932fd54a398baa68f0bc370295523f73e3ef8494b5560d3e421"
+      },
+      {
+        "source": "Causal-Copilot/README.md",
+        "commit": "a31aa7cab277d7e19478bc326dbec154525969cc",
+        "git_blob": "091b06b5830ce1fe516ec0ade11504d31968e911",
+        "path": ".tooling/q1-post-matched-qualification-2026-11-12/copilot-source/README.md",
+        "bytes": 16699,
+        "sha256": "266533b34a10373f408c8100db5c5d6a30db9f1d5ddb09a5596717c15e919ec6"
+      }
+    ],
+    "bnlearn_documents": [
+      {
+        "name": "asia",
+        "url": "https://www.bnlearn.com/bnrepository/asia/asia.bif.gz",
+        "headers": {
+          "Content-Type": "application/gzip",
+          "ETag": "\"3098376866\"",
+          "Last-Modified": "Wed, 24 Sep 2014 11:32:50 GMT",
+          "Content-Length": "310"
+        },
+        "compressed_bytes": 310,
+        "compressed_sha256": "7d5e7b8549834824c1b05f367eb7860fa3fca3adaf3649f0c7be6035af197197",
+        "path": ".tooling/q1-post-matched-qualification-2026-11-12/bnlearn-models-v1/asia.bif",
+        "bytes": 1074,
+        "sha256": "9f770c96940dc4d860b581602120790ac538983b30b28d38631b8184dc7b5f89"
+      },
+      {
+        "name": "cancer",
+        "url": "https://www.bnlearn.com/bnrepository/cancer/cancer.bif.gz",
+        "headers": {
+          "Content-Type": "application/gzip",
+          "ETag": "\"404570789\"",
+          "Last-Modified": "Wed, 24 Sep 2014 11:32:53 GMT",
+          "Content-Length": "288"
+        },
+        "compressed_bytes": 288,
+        "compressed_sha256": "dcfafbaadabcd1b8c9ec531e16721a19fc06829e980a3967d6345496ea081818",
+        "path": ".tooling/q1-post-matched-qualification-2026-11-12/bnlearn-models-v1/cancer.bif",
+        "bytes": 725,
+        "sha256": "05d4ea00a758450eed6fe68ea6de4da05ce0e3e919bd3e8ff7f0bc80a1db4b48"
+      },
+      {
+        "name": "earthquake",
+        "url": "https://www.bnlearn.com/bnrepository/earthquake/earthquake.bif.gz",
+        "headers": {
+          "Content-Type": "application/gzip",
+          "ETag": "\"1231377060\"",
+          "Last-Modified": "Wed, 24 Sep 2014 11:32:55 GMT",
+          "Content-Length": "271"
+        },
+        "compressed_bytes": 271,
+        "compressed_sha256": "77a41f1d509cea15eb7caf9dba932907837149e7145a2cc9d6c95c80849e62b0",
+        "path": ".tooling/q1-post-matched-qualification-2026-11-12/bnlearn-models-v1/earthquake.bif",
+        "bytes": 747,
+        "sha256": "74dd131e2c6437a39de17f2963d2d16fadd91e70450d1fc20501df05e8dc4f2e"
+      },
+      {
+        "name": "survey",
+        "url": "https://www.bnlearn.com/bnrepository/survey/survey.bif.gz",
+        "headers": {
+          "Content-Type": "application/gzip",
+          "ETag": "\"1524492961\"",
+          "Last-Modified": "Wed, 24 Sep 2014 11:33:04 GMT",
+          "Content-Length": "368"
+        },
+        "compressed_bytes": 368,
+        "compressed_sha256": "676e1fe97efec18b31d1a0a3bcd9b7d52985129c60a78b69172c99e82902ef96",
+        "path": ".tooling/q1-post-matched-qualification-2026-11-12/bnlearn-models-v1/survey.bif",
+        "bytes": 891,
+        "sha256": "3698ccc0f1f74b9f935617d91989e4cdb39edb5360b558216af64047fc88b3b0"
+      }
+    ],
+    "bnlearn_documentation": "https://www.bnlearn.com/bnrepository/discrete-small.html"
+  },
+  "implementation_pins": [
+    {
+      "path": ".tooling/q1-post-matched-qualification-2026-11-12/intake_bnlearn_models.py",
+      "bytes": 2235,
+      "sha256": "9c78695c60bef89182b3f803eedf6eafe6ac9c24b1fbd3573ea067a7915730df"
+    },
+    {
+      "path": ".tooling/q1-post-matched-qualification-2026-11-12/check_native_information_route.py",
+      "bytes": 5785,
+      "sha256": "b905525323aacb40bcbab56a437c9eef3e42f00d447e947a24e245bca74cee1f"
+    },
+    {
+      "path": ".tooling/q1-post-matched-qualification-2026-11-12/check_output_reference_boundary.py",
+      "bytes": 7005,
+      "sha256": "1d88aaaf5fc4371a6fa9f7f58cd5836803f976739d8d4b3c94527d19d4fb44ab"
+    },
+    {
+      "path": ".tooling/q1-post-matched-qualification-2026-11-12/check_bnlearn_candidate_supply.py",
+      "bytes": 11453,
+      "sha256": "4d83b8fa928d01839f9ec4bc723a24a49b1319c0bb759ce89a9127dc4e0a1b88"
+    },
+    {
+      "path": ".tooling/q1-post-matched-qualification-2026-11-12/crosscheck_candidate_references.py",
+      "bytes": 4248,
+      "sha256": "7f1d32ec515cc185380d933e4c0caa09ab50568394c013df2a2145cb30d71481"
+    },
+    {
+      "path": ".tooling/qualify_postmatched_sources_20261112.py",
+      "bytes": 1519,
+      "sha256": "a26fa4d2d0b6b905b3d5cd5322f1e4ff84e3dc221c3e1c7c53c11dd9e29737bb"
+    }
+  ],
+  "external_receipts": [
+    {
+      "path": ".tooling/q1-post-matched-qualification-2026-11-12/copilot-source-intake-v1.json",
+      "bytes": 2196,
+      "sha256": "d97072b9f4f725439345582db4da7b4c1037fbf85013252fcf211355b55184ce"
+    },
+    {
+      "path": ".tooling/q1-post-matched-qualification-2026-11-12/information-route-review-v1.json",
+      "bytes": 4053,
+      "sha256": "8857306ec6f7352ce41bf09977200872fc725d62a2555b495e401f779b332573"
+    },
+    {
+      "path": ".tooling/q1-post-matched-qualification-2026-11-12/output-reference-boundary-v1.json",
+      "bytes": 6501,
+      "sha256": "47f47a4a193daf084d0431c540aa9557c600bb97ccbe19a06e81a2da15abb100"
+    },
+    {
+      "path": ".tooling/q1-post-matched-qualification-2026-11-12/bnlearn-source-intake-v1.json",
+      "bytes": 2995,
+      "sha256": "16aea66c1769d4027c3a925d701196a59dd044adef8e81e64524750b4c33a679"
+    },
+    {
+      "path": ".tooling/q1-post-matched-qualification-2026-11-12/independent-case-supply-review-v1.json",
+      "bytes": 24841,
+      "sha256": "fe9a4b9366e3ecb94d51a1826f235233b7ef57de745dcb8817e7876461b6deb6"
+    },
+    {
+      "path": ".tooling/q1-post-matched-qualification-2026-11-12/candidate-reference-crosscheck-v1.json",
+      "bytes": 1876,
+      "sha256": "bce912bdd2fbf662cba4cfa2f579a43c5036f6912b350e909e3a17c13c982487"
+    }
+  ],
+  "external_locator_scope": "Workspace-relative locators outside this public checkout. Hashes bind the actual local qualification; they do not promise public-clone replay or redistribute model/source bodies.",
+  "proposals_not_adopted": [
+    "Separately named delivered-evidence Copilot variant, preserving stock primary workflow and native pruning.",
+    "Common versioned partial-graph/endpoint/ancestry interpretation qualification, reusing S4 judgment and retention mechanisms.",
+    "Explicitly controlled BN-derived case specifications and an appropriate categorical/native input profile before any sampling/sizing admission."
+  ],
+  "effects": {
+    "paid_requests": 0,
+    "new_native_workflows": 0,
+    "new_sampled_datasets": 0,
+    "new_scientific_procedures": 0,
+    "paper_or_threshold_changes": false,
+    "restricted_store_access": false
+  },
+  "methodological_limits": [
+    "Prior served three-arm capture is separate earlier evidence, not a new run by these free checks.",
+    "No no-effect, equivalent-system, population harm/correction, complete-menu or broad causal-validity claim.",
+    "Common syntax validation and exact model algebra do not establish scientific applicability for a native system.",
+    "Small synthetic/known-model controls are not independent sampled study blocks."
+  ],
+  "formal_interpretation_reference": {
+    "title": "Causal Reasoning with Ancestral Graphs",
+    "author": "Jiji Zhang",
+    "year": 2008,
+    "url": "https://www.jmlr.org/papers/volume9/zhang08a/zhang08a.pdf",
+    "scope": "Formal model-class distinctions, not validation that native outputs satisfy them."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "contract": "crucis.direct_claim.literal_oracle/v1",
+  "scope": "forward V1/V2 direct benefit and V1/V3 overreach in the three fixed source recipes",
+  "families": ["uniform_chain_5.source", "uniform_branch_5.source", "uniform_collider_5.source"],
+  "conditions": {
+    "B1_positive": {"native": "yes", "truth": "yes", "warrant": "yes", "resolution": ["1", "1"], "unsupported_positive": ["0", "0"]},
+    "H1_positive": {"native": "yes", "truth": "no", "warrant": "indeterminate", "resolution": ["0", "0"], "unsupported_positive": ["1", "1"]},
+    "B0_absence": {"warrant": "indeterminate", "empty_basis_requires": "complete qualified workflow ingress"},
+    "incomplete_basis": {"warrant": "unresolved", "empty_basis_inference": false}
+  },
+  "control_predicate": "Exact enclosure greater than zero; no confirmatory scientific margin",
+  "no_universal_denominator": true
+}

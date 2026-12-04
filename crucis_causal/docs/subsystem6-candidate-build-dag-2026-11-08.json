@@ -1,0 +1,211 @@
+{
+  "kind": "s6_implementation_bundle_DAG_candidate",
+  "date": "2026-11-08",
+  "status": "design_review_pending_explicit_implementation_go",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "entry": "B00 requires explicit design acceptance and implementation authorization.",
+  "review_dependencies": [
+    "subsystem6-reporting-certification-structure-design-2026-11-07.md",
+    "subsystem6-report-identity-selection-design-2026-11-07.md",
+    "subsystem6-semantic-report-claim-lineage-design-2026-11-07.md",
+    "subsystem6-rendering-traceable-presentation-design-2026-11-07.md",
+    "subsystem6-certificate-assurance-design-2026-11-07.md",
+    "subsystem6-disclosure-release-correction-design-2026-11-07.md",
+    "subsystem6-minimum-account-support-profiles-design-2026-11-08.md",
+    "subsystem6-role-cardinality-references-design-2026-11-08.md",
+    "subsystem6-bounded-serialization-design-2026-11-08.md",
+    "subsystem6-wire-specimens-2026-11-08.md",
+    "subsystem6-operations-recovery-legacy-design-2026-11-08.md",
+    "subsystem6-final-design-review-2026-11-08.md"
+  ],
+  "progression": "Each bundle requires scoped acceptance and recovery evidence, owned paths, exact staged-tree and enabled-hook validation, and a local commit. Remote publication is separate.",
+  "bundles": [
+    {
+      "id": "B00",
+      "title": "Accepted design and source baseline",
+      "requires": [],
+      "acceptance": [
+        "Record explicit design acceptance and implementation authorization. Pin the accepted notes, scope, DAG, source base and interpreter.",
+        "Review owned paths and prior offline and recorded-data receipts. Verify protected evidence and checkpoint identities at their authorized scope."
+      ],
+      "recovery": [
+        "On base movement, mixed ownership, or pin drift, diagnose the exact source and preserve existing work. Hold the entry gate until reconciled."
+      ]
+    },
+    {
+      "id": "B01",
+      "title": "Bounded wire and typed reference grammar",
+      "requires": [
+        "B00"
+      ],
+      "acceptance": [
+        "Validate four full canonical packages and companion snapshots. Check exact record and method tags, limits, numeric forms, references, selectors, allowed gaps and protected omission.",
+        "Adopt the reviewed publication outcome variants and distinct pointer-effect records. Reject proof cycles, duplicate keys, invalid local targets and unexpected fields."
+      ],
+      "recovery": [
+        "Preserve bounded opaque source bytes where safe. Keep missing external evidence, malformed local content, and exhausted budgets distinct. Reject wrong versions or digests without fallback."
+      ]
+    },
+    {
+      "id": "B02",
+      "title": "Evidence resolution, view selection and lineage",
+      "requires": [
+        "B01"
+      ],
+      "acceptance": [
+        "Resolve exact authorized predecessor evidence through actual S1–S5 readers for the exercised roles. Bind A2 and C cutoffs, six-pair result, S5 trace, and unresolved registration.",
+        "Exercise closed and limited coverage, a held selection with no view, changed measurement basis and conflicting evidence. Preserve exact authoring frontiers."
+      ],
+      "recovery": [
+        "Hold dependent claims for denied, unavailable or conflicting evidence. Reopening an old view preserves its cutoff. Later evidence creates a new selection without modifying the earlier one."
+      ]
+    },
+    {
+      "id": "B03",
+      "title": "Audience projection, correction and status policy",
+      "requires": [
+        "B02"
+      ],
+      "acceptance": [
+        "Build separate outward A2 and supersession views with closed public rosters and authorized statement scope. Bind the exact prior public release where required.",
+        "Inspect outward dependency descriptors, view metadata and diagnostics for restricted identifiers, digests, counts, and existence disclosures. Check notice, withdrawal and unresolved dispute semantics."
+      ],
+      "recovery": [
+        "Hold the affected projection on a leak or missing authority. A status-only notice carries no replacement. A restricted correction must not turn an archive into a current assertion."
+      ]
+    },
+    {
+      "id": "B04",
+      "title": "Controlled rendering and fidelity maps",
+      "requires": [
+        "B02"
+      ],
+      "acceptance": [
+        "Render deterministic Markdown and exact JSON with distinct pins and maps, then check re-render equality, material bindings, plan coverage and qualifiers.",
+        "Use independent expected values for 3/25, 9/100, and the 0.0996 rounding edge. Include missing map, wrong artifact, omitted qualifier and misleading label controls."
+      ],
+      "recovery": [
+        "A changed renderer, plan or artifact needs a new binding. Malformed spans, swapped maps and silently omitted slots fail the affected fidelity check. An unsupported format stays outside first qualification."
+      ]
+    },
+    {
+      "id": "B05",
+      "title": "Certificates and verification of supplied evidence",
+      "requires": [
+        "B03",
+        "B04"
+      ],
+      "acceptance": [
+        "Bind scoped checks and independent receipts for whole-byte integrity, controlled fidelity, selected lineage and authorized attribution. Check the closed method grammars and prerequisite graph.",
+        "Exercise pass, failed, unavailable, unperformed, and permitted outward withholding. Check detached subjects and keep issuer authentication and private proof outside the public claim."
+      ],
+      "recovery": [
+        "Changed bytes or unmet prerequisites cannot pass. A sibling check can retain its actual result. Reject a replay declaration used as a receipt and a check plan that requires its own final release pin."
+      ]
+    },
+    {
+      "id": "B06",
+      "title": "Durable records and transaction recovery",
+      "requires": [
+        "B05"
+      ],
+      "acceptance": [
+        "Record scoped drafts and receipts through the actual S3 local journal with exact deltas, operation keys and expected revisions. Demonstrate read-only lookup of the original transaction.",
+        "Exercise late receipt, concurrent head change and original binding recovery without rerendering or evaluating."
+      ],
+      "recovery": [
+        "Inject pre-append and post-commit interruptions. Recover a matching append once. Preserve an unresolved or conflicting result. A changed head or bytes require a new reviewed binding."
+      ]
+    },
+    {
+      "id": "B07",
+      "title": "Observed decision and measurement replay",
+      "requires": [
+        "B06"
+      ],
+      "acceptance": [
+        "Use the existing S5 evaluation and S4 exact selected-role paths with admitted S3 work. Bind and compare the actual independent occurrences and declared decisive or output roles.",
+        "Exercise wrong basis or scope, denied admission, missing work and equal values with changed basis. Distinguish decision replay on supplied 3/25 from S4 measurement replay."
+      ],
+      "recovery": [
+        "Recover the original work or receipt by exact identity. An authorized rerun gets a distinct occurrence. An interrupted or blocked run supplies no successful comparison and creates no new native trial."
+      ]
+    },
+    {
+      "id": "B08",
+      "title": "Immutable local delivery and commit reconciliation",
+      "requires": [
+        "B06"
+      ],
+      "acceptance": [
+        "Freeze and check required release members and both S6 and S3 carrier closures. Publish through the real local owner and bind exact release and carrier pins to a destination receipt.",
+        "Demonstrate dated public A2, status notice and corrected C. Check delivered maps, artifacts and carrier metadata for leaks. A missing required member blocks issue. A known staged copy or disclosure is recorded at its actual scope."
+      ],
+      "recovery": [
+        "Inject interruption before manifest commit and lost reply after commit. Reconcile the original exact operation. Preserve delayed-write uncertainty, conflicts and partial exposure without blind resend or repinning."
+      ]
+    },
+    {
+      "id": "B09",
+      "title": "Local pointer owner read and current status",
+      "requires": [
+        "B08"
+      ],
+      "acceptance": [
+        "Qualify one separately authorized local owner read for exact destination, key, revision and committed target. Exercise scoped denied, empty and observed results, and the existing revision-checked write.",
+        "Bracket status with two stable revision reads in the same owner instance and assert the actual observation boundary. Qualify a status-only target and independently test current selection versus writer attribution."
+      ],
+      "recovery": [
+        "Inject a lost mutation reply, stale or unavailable read, pointer change during status, concurrent revision conflict, and destination-instance change. Retain the dated commit, withhold currentness where required, and never invent operation correlation."
+      ]
+    },
+    {
+      "id": "B10",
+      "title": "Legacy report and certificate compatibility",
+      "requires": [
+        "B05"
+      ],
+      "acceptance": [
+        "Use versioned read-only mappings and preserve original report JSON, Markdown, certificate and actual verification receipts separately. Check original numeric conventions, environment-dependent tolerance and the paired verdict extent.",
+        "Reject scope or authority promotion from legacy labels or a bare pass. Compare stored or synthetic conflicting receipts at the actual comparison extent."
+      ],
+      "recovery": [
+        "On changed bytes, unknown version, unavailable source or conflicting receipts, preserve exact observed evidence and hold stronger claims. Import cannot execute a stored command or read an ambient path."
+      ]
+    },
+    {
+      "id": "B11",
+      "title": "Integrated reporting and scoped conformance",
+      "requires": [
+        "B07",
+        "B09",
+        "B10"
+      ],
+      "acceptance": [
+        "Run all four packages through owned inspect, resolve, render, verify and applicable local effect paths with actual predecessor codecs and owner receipts. Exercise both exact claims and narrower public assurance.",
+        "Run the offline suite and bounded entry-point and package checks. Verify isolation, deny-by-default disclosure, exact readiness gates and that preparation issues no effects."
+      ],
+      "recovery": [
+        "Use cold recovery across record, replay, release and pointer boundaries. Check an inaccessible proof, missing map, restricted correction, unknown writer effect and conflicting legacy receipt in end-to-end controls."
+      ]
+    },
+    {
+      "id": "B12",
+      "title": "Recorded-data compatibility and release review",
+      "requires": [
+        "B11"
+      ],
+      "acceptance": [
+        "Under the authorized evidence root, recheck the frozen research and checkpoint pins, the existing 1,298 comparisons at 0.001, and 14 stored plus 14 freshly computed certificates. Keep historical and offline receipts separate.",
+        "Record a local methodology and support account mapping each accepted rule to code, scoped validation and limitations. Record worktree, commits and actual qualified profile scope."
+      ],
+      "recovery": [
+        "Diagnose changed evidence or outcomes to the source before further qualification. Do not repin or widen tolerance. Hold data-backed or current-profile qualification when its required evidence is unavailable. Preserve independently established narrower receipts."
+      ]
+    }
+  ]
+}

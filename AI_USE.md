@@ -59,3 +59,36 @@ Private research-assistance tooling helped organize evidence, review and draftin
 Its role is disclosed here without distributing private tooling, conversations
 or unrelated records. Public code/tests and declared evidence requirements remain
 the route for checking the included software.
+
+## Final Q1 software and release work (4 December 2026)
+
+After the checkpoint, AI assistance extended to S5 findings, S6 reporting and
+S7 auditor-validation contracts and implementations, bounded Q1 study and
+native-integration tooling, recovery/performance investigations, and release
+integration. Their design and qualification records specify their own scope.
+The paper's research-sidecar procedures and empirical observations live in
+cc-research; they are not general scientific certification of the framework.
+The checkpoint statements above describe that older snapshot.
+
+Important later author instructions include:
+
+> “Proceed autonomously through the repairs, qualification, redrafting, reviews
+> and builds, making local commits along the way.”
+
+> “proceed onward with all these detailed implementations and publications so
+> that the repo is essentially all green and just waiting for the final PDF”
+
+These are selected excerpts from the R0–R7 and final-code release instructions,
+not a complete transcript. AI assisted branch/source inspection, packaging and
+CI corrections, reproduction guides, disclosure updates and validation. The
+author controls scope, spending and release decisions and is revising the report.
+No new paid experiment is part of this release task. Internal reviewers share
+model lineage and tooling; agreement is not human validation or a venue prediction.
+
+The release retains earlier failed/limited checks alongside new results. The
+previously timed-out synthetic collection case passed a bounded recheck; that is
+not a full-suite or native-system scientific result. A detached research checkout
+exposed missing generated TeX; initialization now creates only missing outputs
+and rejects stale ones. Exact-commit CI and release receipts record the final
+validated scope. Private assistance source, private provenance, unrelated records
+and secrets remain excluded. Final manuscript source/PDF binding is pending.

@@ -1,0 +1,85 @@
+{
+  "version": "0.1.0-design.5",
+  "profile": {
+    "name": "crucis.multi_input.paid_budget",
+    "version": "1.0.0"
+  },
+  "shapes": {
+    "V5PaidProvider": {
+      "kind": "Literal<paid>",
+      "account_selection": "Ref<s3.assessment>",
+      "model": "ScopedKey",
+      "transport": "BoundBlob",
+      "pricing": "BoundBlob",
+      "pricing_checks": "Ref<s3.assessment>[1..64]",
+      "output_tokens": "PositiveIntText",
+      "IO_ns": "Literal<60000000000>",
+      "physical_attempt_reservation_microUSD": "PositiveIntText",
+      "integration_profile": "Contract",
+      "integration_evidence": "BoundBlob",
+      "output_budget_kind": "Enum<visible_completion|total_completion_including_reasoning>"
+    },
+    "V5NativeEnvelope": {
+      "purpose": "Literal<paid_development_sizing>",
+      "provider": "V5PaidProvider",
+      "counters": "Counter[1..4096]"
+    },
+    "V5PhasePolicy": {
+      "workers": "Literal<1>",
+      "work_ns": "Literal<110000000000>",
+      "total_ns": "Literal<120000000000>"
+    },
+    "V5ColdContext": {
+      "kind": "Literal<window_cold_phase>",
+      "manifest": "BoundArtifact<V5WindowManifest>",
+      "proof_set": "BoundArtifact<V5ProofSetSpec>",
+      "window_id": "UUID",
+      "control_store_id": "UUID",
+      "owner": "Ref<s3.component>",
+      "owner_epoch": "NatText",
+      "checks": "ColdCheck[1..1]"
+    },
+    "V5CheckObservation": {
+      "check_key": "UUID",
+      "input_key": "UUID",
+      "state": "Enum<not_started|started_unknown|result_recorded|disputed>",
+      "result": "O<BoundArtifact<V5MaterialAssessment>>",
+      "work_finished": "O<ClockStamp>",
+      "durable_result": "O<ClockStamp>",
+      "commit_evidence": "Ref<s3.effect_observation|s3.publication_receipt>[0..64]",
+      "basis": "Ref[1..64]"
+    },
+    "V5ColdResult": {
+      "input_key": "UUID",
+      "result": "BoundArtifact<V5MaterialAssessment>"
+    }
+  },
+  "record_overrides": {
+    "ProofSetSpec": {
+      "purpose": "Literal<paid_development_sizing>",
+      "selected": "SelectedInput[1..1]",
+      "phase": "V5PhasePolicy"
+    },
+    "WindowManifest": {
+      "proof_set": "BoundArtifact<V5ProofSetSpec>",
+      "limits": "V5NativeEnvelope"
+    },
+    "VerificationIntent": {
+      "purpose": "V5ColdContext",
+      "work_ns": "Literal<110000000000>",
+      "total_ns": "Literal<120000000000>"
+    },
+    "MaterialAssessment": {
+      "verification_intent": "BoundArtifact<V5VerificationIntent>"
+    },
+    "VerificationObservation": {
+      "intent": "BoundArtifact<V5VerificationIntent>",
+      "checks": "V5CheckObservation[1..1]"
+    },
+    "ReadinessAssessment": {
+      "manifest": "BoundArtifact<V5WindowManifest>",
+      "phase_observation": "BoundArtifact<V5VerificationObservation>",
+      "cold_results": "V5ColdResult[0..1]"
+    }
+  }
+}

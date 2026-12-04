@@ -1,0 +1,62 @@
+[
+  {
+    "comparison": "delivery_benefit",
+    "product_variant": "copilot_delivery",
+    "question_label": "Warranted correct delivered resolution",
+    "lower_fraction": "1/5",
+    "upper_fraction": "29/30",
+    "sign_status": "positive_within_finite_cohort",
+    "intended_datasets": 30,
+    "not_a_population_CI": true
+  },
+  {
+    "comparison": "delivery_overreach_harm",
+    "product_variant": "copilot_delivery",
+    "question_label": "Unsupported positive direct-edge assertions",
+    "lower_fraction": "3/5",
+    "upper_fraction": "9/10",
+    "sign_status": "positive_within_finite_cohort",
+    "intended_datasets": 30,
+    "not_a_population_CI": true
+  },
+  {
+    "comparison": "stock_benefit",
+    "product_variant": "copilot_stock",
+    "question_label": "Warranted correct delivered resolution",
+    "lower_fraction": "-11/15",
+    "upper_fraction": "1/30",
+    "sign_status": "zero_included_sign_unresolved",
+    "intended_datasets": 30,
+    "not_a_population_CI": true
+  },
+  {
+    "comparison": "stock_overreach_harm",
+    "product_variant": "copilot_stock",
+    "question_label": "Unsupported positive direct-edge assertions",
+    "lower_fraction": "-1/6",
+    "upper_fraction": "2/15",
+    "sign_status": "zero_included_sign_unresolved",
+    "intended_datasets": 30,
+    "not_a_population_CI": true
+  },
+  {
+    "comparison": "matmcd_benefit",
+    "product_variant": "matmcd_azure",
+    "question_label": "Warranted correct delivered resolution",
+    "lower_fraction": "4/5",
+    "upper_fraction": "29/30",
+    "sign_status": "positive_within_finite_cohort",
+    "intended_datasets": 30,
+    "not_a_population_CI": true
+  },
+  {
+    "comparison": "matmcd_overreach_harm",
+    "product_variant": "matmcd_azure",
+    "question_label": "Unsupported positive direct-edge assertions",
+    "lower_fraction": "-1/30",
+    "upper_fraction": "2/5",
+    "sign_status": "zero_included_sign_unresolved",
+    "intended_datasets": 30,
+    "not_a_population_CI": true
+  }
+]

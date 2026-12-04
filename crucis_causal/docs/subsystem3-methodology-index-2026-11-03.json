@@ -1295,7 +1295,7 @@
       "implementation": "crucis_causal.execution.coordinator.Coordinator.open",
       "source": "crucis_causal/execution/coordinator.py",
       "source_line": 156,
-      "sha256": "66ad4ac55eb48d0f6a9d9a8d3618b63f242d99f5e9f94fa5cea07e607e69ea04",
+      "sha256": "892ff4b7564d955cbc9f76a365d4812b218139d849b501fc5362e8b7be7cde4a",
       "arguments": [
         "commission",
         "context"
@@ -1397,7 +1397,7 @@
       "implementation": "crucis_causal.execution.coordinator.Coordinator.plan",
       "source": "crucis_causal/execution/coordinator.py",
       "source_line": 283,
-      "sha256": "66ad4ac55eb48d0f6a9d9a8d3618b63f242d99f5e9f94fa5cea07e607e69ea04",
+      "sha256": "892ff4b7564d955cbc9f76a365d4812b218139d849b501fc5362e8b7be7cde4a",
       "arguments": [
         "view",
         "request",
@@ -1556,7 +1556,7 @@
       "implementation": "crucis_causal.execution.coordinator.Coordinator.compile",
       "source": "crucis_causal/execution/coordinator.py",
       "source_line": 379,
-      "sha256": "66ad4ac55eb48d0f6a9d9a8d3618b63f242d99f5e9f94fa5cea07e607e69ea04",
+      "sha256": "892ff4b7564d955cbc9f76a365d4812b218139d849b501fc5362e8b7be7cde4a",
       "arguments": [
         "run",
         "occurrence",
@@ -1663,7 +1663,7 @@
       "implementation": "crucis_causal.execution.coordinator.Coordinator.admit",
       "source": "crucis_causal/execution/coordinator.py",
       "source_line": 468,
-      "sha256": "66ad4ac55eb48d0f6a9d9a8d3618b63f242d99f5e9f94fa5cea07e607e69ea04",
+      "sha256": "892ff4b7564d955cbc9f76a365d4812b218139d849b501fc5362e8b7be7cde4a",
       "arguments": [
         "prepared",
         "expected_head",
@@ -1791,7 +1791,7 @@
       "implementation": "crucis_causal.execution.coordinator.Coordinator.issue",
       "source": "crucis_causal/execution/coordinator.py",
       "source_line": 555,
-      "sha256": "66ad4ac55eb48d0f6a9d9a8d3618b63f242d99f5e9f94fa5cea07e607e69ea04",
+      "sha256": "892ff4b7564d955cbc9f76a365d4812b218139d849b501fc5362e8b7be7cde4a",
       "arguments": [
         "admission",
         "context",
@@ -1927,8 +1927,8 @@
       "port": "Coordinator.recover",
       "implementation": "crucis_causal.execution.coordinator.Coordinator.recover",
       "source": "crucis_causal/execution/coordinator.py",
-      "source_line": 758,
-      "sha256": "66ad4ac55eb48d0f6a9d9a8d3618b63f242d99f5e9f94fa5cea07e607e69ea04",
+      "source_line": 761,
+      "sha256": "892ff4b7564d955cbc9f76a365d4812b218139d849b501fc5362e8b7be7cde4a",
       "arguments": [
         "view",
         "goal",
@@ -2090,8 +2090,8 @@
       "port": "Coordinator.freeze",
       "implementation": "crucis_causal.execution.coordinator.Coordinator.freeze",
       "source": "crucis_causal/execution/coordinator.py",
-      "source_line": 763,
-      "sha256": "66ad4ac55eb48d0f6a9d9a8d3618b63f242d99f5e9f94fa5cea07e607e69ea04",
+      "source_line": 766,
+      "sha256": "892ff4b7564d955cbc9f76a365d4812b218139d849b501fc5362e8b7be7cde4a",
       "arguments": [
         "view",
         "audience",
@@ -3122,8 +3122,8 @@
       "port": "Driver.invoke",
       "implementation": "crucis_causal.execution.drivers.NativeDriver.invoke",
       "source": "crucis_causal/execution/drivers.py",
-      "source_line": 282,
-      "sha256": "c8b43ab57cfb0a94921452d96420823420c0b79309c91ee095d3adf9df514a39",
+      "source_line": 285,
+      "sha256": "aa3ce12d0bcea79f21625a30de971877424b07e550687498f2cf329fdc7de277",
       "arguments": [
         "request",
         "context",
@@ -3227,8 +3227,8 @@
       "port": "Driver.lookup",
       "implementation": "crucis_causal.execution.drivers.NativeDriver.lookup",
       "source": "crucis_causal/execution/drivers.py",
-      "source_line": 285,
-      "sha256": "c8b43ab57cfb0a94921452d96420823420c0b79309c91ee095d3adf9df514a39",
+      "source_line": 288,
+      "sha256": "aa3ce12d0bcea79f21625a30de971877424b07e550687498f2cf329fdc7de277",
       "arguments": [
         "request",
         "context",
@@ -3312,8 +3312,8 @@
       "port": "Driver.attach",
       "implementation": "crucis_causal.execution.drivers.NativeDriver.attach",
       "source": "crucis_causal/execution/drivers.py",
-      "source_line": 288,
-      "sha256": "c8b43ab57cfb0a94921452d96420823420c0b79309c91ee095d3adf9df514a39",
+      "source_line": 291,
+      "sha256": "aa3ce12d0bcea79f21625a30de971877424b07e550687498f2cf329fdc7de277",
       "arguments": [
         "request",
         "context",
@@ -6257,5 +6257,114 @@
     "traceability": "crucis_causal/docs/subsystem3-release-traceability-2026-11-04.json",
     "receipt_root": "<external-build-root>",
     "completion_rule": "Final S3-B13 gate/commit receipt is external; no self-hash claim"
-  }
+  },
+  "source_updates": [
+    {
+      "recorded_date": "2026-11-22",
+      "kind": "current_source_identity_update",
+      "predecessor_index": {
+        "commit": "22e1216c23b0c8c27b120361e1168a9baa657981",
+        "path": "crucis_causal/docs/subsystem3-methodology-index-2026-11-03.json",
+        "sha256": "e4bc73109064ee843ccf71be3e110db1fddd0d765ed7a9a506f58388b4ef50ad"
+      },
+      "sources": {
+        "crucis_causal/execution/coordinator.py": {
+          "previous_sha256": "66ad4ac55eb48d0f6a9d9a8d3618b63f242d99f5e9f94fa5cea07e607e69ea04",
+          "current_sha256": "892ff4b7564d955cbc9f76a365d4812b218139d849b501fc5362e8b7be7cde4a"
+        },
+        "crucis_causal/execution/drivers.py": {
+          "previous_sha256": "c8b43ab57cfb0a94921452d96420823420c0b79309c91ee095d3adf9df514a39",
+          "current_sha256": "aa3ce12d0bcea79f21625a30de971877424b07e550687498f2cf329fdc7de277"
+        }
+      },
+      "methods": [
+        {
+          "port": "Coordinator.open",
+          "source": "crucis_causal/execution/coordinator.py",
+          "previous_sha256": "66ad4ac55eb48d0f6a9d9a8d3618b63f242d99f5e9f94fa5cea07e607e69ea04",
+          "current_sha256": "892ff4b7564d955cbc9f76a365d4812b218139d849b501fc5362e8b7be7cde4a",
+          "previous_source_line": 156,
+          "current_source_line": 156
+        },
+        {
+          "port": "Coordinator.plan",
+          "source": "crucis_causal/execution/coordinator.py",
+          "previous_sha256": "66ad4ac55eb48d0f6a9d9a8d3618b63f242d99f5e9f94fa5cea07e607e69ea04",
+          "current_sha256": "892ff4b7564d955cbc9f76a365d4812b218139d849b501fc5362e8b7be7cde4a",
+          "previous_source_line": 283,
+          "current_source_line": 283
+        },
+        {
+          "port": "Coordinator.compile",
+          "source": "crucis_causal/execution/coordinator.py",
+          "previous_sha256": "66ad4ac55eb48d0f6a9d9a8d3618b63f242d99f5e9f94fa5cea07e607e69ea04",
+          "current_sha256": "892ff4b7564d955cbc9f76a365d4812b218139d849b501fc5362e8b7be7cde4a",
+          "previous_source_line": 379,
+          "current_source_line": 379
+        },
+        {
+          "port": "Coordinator.admit",
+          "source": "crucis_causal/execution/coordinator.py",
+          "previous_sha256": "66ad4ac55eb48d0f6a9d9a8d3618b63f242d99f5e9f94fa5cea07e607e69ea04",
+          "current_sha256": "892ff4b7564d955cbc9f76a365d4812b218139d849b501fc5362e8b7be7cde4a",
+          "previous_source_line": 468,
+          "current_source_line": 468
+        },
+        {
+          "port": "Coordinator.issue",
+          "source": "crucis_causal/execution/coordinator.py",
+          "previous_sha256": "66ad4ac55eb48d0f6a9d9a8d3618b63f242d99f5e9f94fa5cea07e607e69ea04",
+          "current_sha256": "892ff4b7564d955cbc9f76a365d4812b218139d849b501fc5362e8b7be7cde4a",
+          "previous_source_line": 555,
+          "current_source_line": 555
+        },
+        {
+          "port": "Coordinator.recover",
+          "source": "crucis_causal/execution/coordinator.py",
+          "previous_sha256": "66ad4ac55eb48d0f6a9d9a8d3618b63f242d99f5e9f94fa5cea07e607e69ea04",
+          "current_sha256": "892ff4b7564d955cbc9f76a365d4812b218139d849b501fc5362e8b7be7cde4a",
+          "previous_source_line": 758,
+          "current_source_line": 761
+        },
+        {
+          "port": "Coordinator.freeze",
+          "source": "crucis_causal/execution/coordinator.py",
+          "previous_sha256": "66ad4ac55eb48d0f6a9d9a8d3618b63f242d99f5e9f94fa5cea07e607e69ea04",
+          "current_sha256": "892ff4b7564d955cbc9f76a365d4812b218139d849b501fc5362e8b7be7cde4a",
+          "previous_source_line": 763,
+          "current_source_line": 766
+        },
+        {
+          "port": "Driver.invoke",
+          "source": "crucis_causal/execution/drivers.py",
+          "previous_sha256": "c8b43ab57cfb0a94921452d96420823420c0b79309c91ee095d3adf9df514a39",
+          "current_sha256": "aa3ce12d0bcea79f21625a30de971877424b07e550687498f2cf329fdc7de277",
+          "previous_source_line": 282,
+          "current_source_line": 285
+        },
+        {
+          "port": "Driver.lookup",
+          "source": "crucis_causal/execution/drivers.py",
+          "previous_sha256": "c8b43ab57cfb0a94921452d96420823420c0b79309c91ee095d3adf9df514a39",
+          "current_sha256": "aa3ce12d0bcea79f21625a30de971877424b07e550687498f2cf329fdc7de277",
+          "previous_source_line": 285,
+          "current_source_line": 288
+        },
+        {
+          "port": "Driver.attach",
+          "source": "crucis_causal/execution/drivers.py",
+          "previous_sha256": "c8b43ab57cfb0a94921452d96420823420c0b79309c91ee095d3adf9df514a39",
+          "current_sha256": "aa3ce12d0bcea79f21625a30de971877424b07e550687498f2cf329fdc7de277",
+          "previous_source_line": 288,
+          "current_source_line": 291
+        }
+      ],
+      "reason": "Release two temporary validation resolvers after their final use; no other source AST change.",
+      "review": "crucis_causal/docs/execution-index-lifetimes-2026-11-22.md",
+      "methodology": "crucis_causal/docs/execution-index-lifetimes-methodology-2026-11-22.json",
+      "new_control": "tests/test_audit_execution_index_lifetimes.py",
+      "historical_contract_and_receipt_pins_changed": false,
+      "claim_limit": "Current file hashes and method locations are updated. Existing acceptance history is retained, not relabeled as a new Native or scientific result."
+    }
+  ]
 }

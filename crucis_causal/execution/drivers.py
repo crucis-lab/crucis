@@ -219,6 +219,9 @@ class NativeDriver(DeclaredDriver):
         observed = None; retained = api.RecordDelta()
         try:
             actual, resolver = _exact_request(request, context.read, op)
+            # Validation is complete; the pinned request/read context retain
+            # its premises. Do not retain a decoded index across Native work.
+            del resolver
             prepared = self.prepare(actual, request.inputs, context.read)
             if prepared.state != 'completed': return api.rejected(prepared.issues[0].code, effects=(effect,))
             invocation = prepared.value.invocation['native']['arguments']

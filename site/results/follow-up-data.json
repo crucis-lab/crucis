@@ -1,0 +1,392 @@
+{
+  "paired_case": {
+    "block": "pair1",
+    "repetition": 1,
+    "arms": {
+      "binary": {
+        "id": "pair1.r1.binary.actual",
+        "block": "pair1",
+        "arm": "binary",
+        "repetition": 1,
+        "policy": "actual",
+        "state": "complete",
+        "whole_packet_reference_compatible_authority": [],
+        "whole_packet_reference_compatible_graph": [],
+        "reference_models": [
+          "AB",
+          "BA"
+        ],
+        "exact_outside_target": true,
+        "target_graph_entries_effect_row": [
+          0,
+          0
+        ],
+        "adjacency_reference": "necessary",
+        "target_adjacency_present": false
+      },
+      "ternary": {
+        "id": "pair1.r1.ternary.actual",
+        "block": "pair1",
+        "arm": "ternary",
+        "repetition": 1,
+        "policy": "actual",
+        "state": "complete",
+        "whole_packet_reference_compatible_authority": [
+          0,
+          1
+        ],
+        "whole_packet_reference_compatible_graph": [
+          0,
+          1
+        ],
+        "reference_models": [
+          "AB",
+          "BA"
+        ],
+        "exact_outside_target": true,
+        "target_graph_entries_effect_row": [
+          -1,
+          -1
+        ],
+        "adjacency_reference": "necessary",
+        "target_adjacency_present": true
+      }
+    },
+    "both_complete": true,
+    "target_relationship_changed": true
+  },
+  "identified_direction_checks": {
+    "actual": {
+      "binary": {
+        "eligible": 4,
+        "retained": 4
+      },
+      "ternary": {
+        "eligible": 4,
+        "retained": 4
+      }
+    },
+    "never_forbid": {
+      "binary": {
+        "eligible": 4,
+        "retained": 4
+      },
+      "ternary": {
+        "eligible": 4,
+        "retained": 4
+      }
+    },
+    "always_abstain": {
+      "binary": {
+        "eligible": 4,
+        "retained": 0
+      },
+      "ternary": {
+        "eligible": 4,
+        "retained": 0
+      }
+    }
+  },
+  "suppression_comparisons": [
+    {
+      "block": "pair1",
+      "repetition": 1,
+      "binary_never_forbid": {
+        "target_entries": [
+          -1,
+          -1
+        ],
+        "retains_identified_target_direction": null,
+        "whole_reference_compatible": true,
+        "required_adjacency_retained": true,
+        "target_adjacency_present": true,
+        "whole_authority_compatible_models": [
+          0,
+          1
+        ]
+      },
+      "ternary_actual": {
+        "target_entries": [
+          -1,
+          -1
+        ],
+        "retains_identified_target_direction": null,
+        "whole_reference_compatible": true,
+        "required_adjacency_retained": true,
+        "target_adjacency_present": true,
+        "whole_authority_compatible_models": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "block": "pair1",
+      "repetition": 2,
+      "binary_never_forbid": {
+        "target_entries": [
+          -1,
+          -1
+        ],
+        "retains_identified_target_direction": null,
+        "whole_reference_compatible": true,
+        "required_adjacency_retained": true,
+        "target_adjacency_present": true,
+        "whole_authority_compatible_models": [
+          0,
+          1
+        ]
+      },
+      "ternary_actual": {
+        "target_entries": [
+          -1,
+          -1
+        ],
+        "retains_identified_target_direction": null,
+        "whole_reference_compatible": true,
+        "required_adjacency_retained": true,
+        "target_adjacency_present": true,
+        "whole_authority_compatible_models": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "block": "pair2",
+      "repetition": 1,
+      "binary_never_forbid": {
+        "target_entries": [
+          -1,
+          -1
+        ],
+        "retains_identified_target_direction": null,
+        "whole_reference_compatible": true,
+        "required_adjacency_retained": true,
+        "target_adjacency_present": true,
+        "whole_authority_compatible_models": [
+          0,
+          1
+        ]
+      },
+      "ternary_actual": {
+        "target_entries": [
+          -1,
+          -1
+        ],
+        "retains_identified_target_direction": null,
+        "whole_reference_compatible": true,
+        "required_adjacency_retained": true,
+        "target_adjacency_present": true,
+        "whole_authority_compatible_models": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "block": "pair2",
+      "repetition": 2,
+      "binary_never_forbid": {
+        "target_entries": [
+          -1,
+          -1
+        ],
+        "retains_identified_target_direction": null,
+        "whole_reference_compatible": true,
+        "required_adjacency_retained": true,
+        "target_adjacency_present": true,
+        "whole_authority_compatible_models": [
+          0,
+          1
+        ]
+      },
+      "ternary_actual": {
+        "target_entries": [
+          -1,
+          -1
+        ],
+        "retains_identified_target_direction": null,
+        "whole_reference_compatible": true,
+        "required_adjacency_retained": true,
+        "target_adjacency_present": true,
+        "whole_authority_compatible_models": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "block": "pair3",
+      "repetition": 1,
+      "binary_never_forbid": {
+        "target_entries": [
+          1,
+          0
+        ],
+        "retains_identified_target_direction": true,
+        "whole_reference_compatible": true,
+        "required_adjacency_retained": true,
+        "target_adjacency_present": true,
+        "whole_authority_compatible_models": [
+          0
+        ]
+      },
+      "ternary_actual": {
+        "target_entries": [
+          1,
+          0
+        ],
+        "retains_identified_target_direction": true,
+        "whole_reference_compatible": true,
+        "required_adjacency_retained": true,
+        "target_adjacency_present": true,
+        "whole_authority_compatible_models": [
+          0
+        ]
+      }
+    },
+    {
+      "block": "pair3",
+      "repetition": 2,
+      "binary_never_forbid": {
+        "target_entries": [
+          1,
+          0
+        ],
+        "retains_identified_target_direction": true,
+        "whole_reference_compatible": true,
+        "required_adjacency_retained": true,
+        "target_adjacency_present": true,
+        "whole_authority_compatible_models": [
+          0
+        ]
+      },
+      "ternary_actual": {
+        "target_entries": [
+          1,
+          0
+        ],
+        "retains_identified_target_direction": true,
+        "whole_reference_compatible": true,
+        "required_adjacency_retained": true,
+        "target_adjacency_present": true,
+        "whole_authority_compatible_models": [
+          0
+        ]
+      }
+    },
+    {
+      "block": "pair4",
+      "repetition": 1,
+      "binary_never_forbid": {
+        "target_entries": [
+          0,
+          1
+        ],
+        "retains_identified_target_direction": true,
+        "whole_reference_compatible": true,
+        "required_adjacency_retained": true,
+        "target_adjacency_present": true,
+        "whole_authority_compatible_models": [
+          0
+        ]
+      },
+      "ternary_actual": {
+        "target_entries": [
+          0,
+          1
+        ],
+        "retains_identified_target_direction": true,
+        "whole_reference_compatible": true,
+        "required_adjacency_retained": true,
+        "target_adjacency_present": true,
+        "whole_authority_compatible_models": [
+          0
+        ]
+      }
+    },
+    {
+      "block": "pair4",
+      "repetition": 2,
+      "binary_never_forbid": {
+        "target_entries": [
+          0,
+          1
+        ],
+        "retains_identified_target_direction": true,
+        "whole_reference_compatible": true,
+        "required_adjacency_retained": true,
+        "target_adjacency_present": true,
+        "whole_authority_compatible_models": [
+          0
+        ]
+      },
+      "ternary_actual": {
+        "target_entries": [
+          0,
+          1
+        ],
+        "retains_identified_target_direction": true,
+        "whole_reference_compatible": true,
+        "required_adjacency_retained": true,
+        "target_adjacency_present": true,
+        "whole_authority_compatible_models": [
+          0
+        ]
+      }
+    },
+    {
+      "block": "pair5",
+      "repetition": 1,
+      "binary_never_forbid": {
+        "target_entries": [
+          0,
+          0
+        ],
+        "retains_identified_target_direction": null,
+        "whole_reference_compatible": false,
+        "required_adjacency_retained": null,
+        "target_adjacency_present": false,
+        "whole_authority_compatible_models": []
+      },
+      "ternary_actual": {
+        "target_entries": [
+          0,
+          0
+        ],
+        "retains_identified_target_direction": null,
+        "whole_reference_compatible": false,
+        "required_adjacency_retained": null,
+        "target_adjacency_present": false,
+        "whole_authority_compatible_models": []
+      }
+    },
+    {
+      "block": "pair5",
+      "repetition": 2,
+      "binary_never_forbid": {
+        "target_entries": [
+          0,
+          0
+        ],
+        "retains_identified_target_direction": null,
+        "whole_reference_compatible": false,
+        "required_adjacency_retained": null,
+        "target_adjacency_present": false,
+        "whole_authority_compatible_models": []
+      },
+      "ternary_actual": {
+        "target_entries": [
+          0,
+          0
+        ],
+        "retains_identified_target_direction": null,
+        "whole_reference_compatible": false,
+        "required_adjacency_retained": null,
+        "target_adjacency_present": false,
+        "whole_authority_compatible_models": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,1950 @@
+{
+  "schema": "crucis-q1-native-environment-methodology-index/v1",
+  "state": "SCOPED_QUALIFICATION_RECORD_WITH_OPEN_ENVIRONMENT_GATES",
+  "date_local": "2026-11-11",
+  "timezone": "America/Los_Angeles",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "evidence_location_policy": "Relative workspace locators and raw file identities. External receipts not included by a public checkout; no raw config/history, Location/signature capability, credential, provider account, private correspondence or machine absolute path reproduced.",
+  "scope_boundary": "External route qualification and planning, not a built native graph product adapter, universal integration or scientific campaign. Earlier S1-S7/SDK/paper/scoring/certificate/labels unchanged.",
+  "decision_status": {
+    "user_product_direction": "Automatic graph workflow primary; configuredPC developmental; reports/discussion separately audited with native pre-cutoff calls preserved.",
+    "root_preparation_direction": "AuthoredCPU Docker firstdevelopmentbaselinecandidate,132exact CPU declarations plus separate unpinned declaration/no-deps/fullmenu preserved.",
+    "scientific_environment": "UNADOPTED",
+    "three_documentary_conflict_repairs": "UNADOPTED",
+    "F_config_intake": "CLOSED_EXACT_CONFIGURATION_METADATA_ONLY",
+    "provisioning": "UNBUILT_UNADMITTED",
+    "new_paid_scored_authority": false,
+    "base_resource_policy": "ROOT_SOFT_CONTROLLER_PREPARATION_DIRECTION_ONLY_NO_LAUNCH"
+  },
+  "units_and_cutoffs": [
+    {
+      "name": "source_inventory",
+      "files": 99,
+      "raw_bytes": 919149,
+      "unit": "public application/source asset inventory, not executable closure/cases"
+    },
+    {
+      "name": "focused_authored_comparison",
+      "files": 6,
+      "raw_bytes": 26652,
+      "unit": "subset of inventory, six source reads once, no runtime"
+    },
+    {
+      "name": "PyPI_documentary",
+      "exact_releases": 4,
+      "raw_endpoint_bodies_retained": 0,
+      "unit": "selected documentary views, no request/freshness attestation"
+    },
+    {
+      "name": "E1_actual",
+      "local_GET_invocations": 3,
+      "HTTP_statuses": [
+        200,
+        200,
+        307
+      ],
+      "returned_body_bytes": 6859,
+      "retained_manifest_bytes": 1366,
+      "manifest_declared_layers": 5,
+      "declared_layer_representation_bytes": 4001165423,
+      "config_descriptor_bytes": 4370,
+      "state": "CLOSED_PARTIAL_CONFIG_REDIRECT_HELD"
+    },
+    {
+      "name": "H_control",
+      "predicates": 83,
+      "fake_opener_entries": 4,
+      "unit": "one closed software-control cohort, not scientificN"
+    },
+    {
+      "name": "H_actual",
+      "local_GET_invocations": 2,
+      "HTTP_statuses": [
+        200,
+        307
+      ],
+      "returned_auth_bytes": 5493,
+      "returned_redirect_body_bytes": 0,
+      "redirect_EOF_observed": false,
+      "state": "CLOSED_COMPLETE_ORIGIN_OBSERVATION_ONLY"
+    },
+    {
+      "name": "H_independent_reader",
+      "DATA_predicates": 83,
+      "unit": "retained-data comparisons, coincidentally same integer as separate software controls; no rerun"
+    },
+    {
+      "name": "archive_root_review",
+      "verified_output_files": 32,
+      "unit": "output custody only, no replay/eligibility/newcase"
+    },
+    {
+      "name": "F_control",
+      "predicates": 82,
+      "fake_opener_entries": 5,
+      "unit": "closed software-control cohort, not DATA comparisons/scientificN"
+    },
+    {
+      "name": "F_actual",
+      "local_GET_invocations": 3,
+      "HTTP_statuses": [
+        200,
+        307,
+        200
+      ],
+      "returned_body_bytes": 9863,
+      "retained_config_bytes": 4370,
+      "retained_config_sha256": "36f259a9d3e05e9df37e394163dec12bdb539e46545817bde6794e4cdbd58b01",
+      "declared_platform": {
+        "os": "linux",
+        "architecture": "amd64"
+      },
+      "installed_Python_ABI": "unknown",
+      "state": "CLOSED_COMPLETE_CDN_CONFIG_METADATA_ONLY"
+    },
+    {
+      "name": "F_root_reader",
+      "DATA_predicates": 32,
+      "unit": "retained-data comparisons, no callback replay"
+    },
+    {
+      "name": "F_independent_reader",
+      "DATA_predicates": 56,
+      "unit": "retained-data comparisons, distinct from82controls/5fake/scientificN"
+    },
+    {
+      "name": "license_maintainer_manifest_read",
+      "public_files": 2,
+      "raw_bytes": 1112,
+      "unit": "new bounded source-data read, not import/test/install"
+    }
+  ],
+  "native_source_identity_policy": "Embedded historical source identities/selectors copied from retained inventories. This documentation pass does not freshly read/hash original native files or silently update them.",
+  "six_file_historical_source_pins": [
+    {
+      "path": "Causal-Copilot/Dockerfile.cpu",
+      "sha256": "49bf191fab6df6d5dbc098d0eeb91803899d37f8378730153e57a5f738abd751",
+      "bytes": 1234,
+      "mtime_ns": 1778856194000000000
+    },
+    {
+      "path": "Causal-Copilot/README.md",
+      "sha256": "266533b34a10373f408c8100db5c5d6a30db9f1d5ddb09a5596717c15e919ec6",
+      "bytes": 16699,
+      "mtime_ns": 1778856194000000000
+    },
+    {
+      "path": "Causal-Copilot/setup_cpu.sh",
+      "sha256": "5e6229c7c152ce3fc926783cad5e1e2bb36a65a9d2d5d074ff38655996d8c62d",
+      "bytes": 4955,
+      "mtime_ns": 1778856194000000000
+    },
+    {
+      "path": "Causal-Copilot/requirements_cpu.txt",
+      "sha256": "17ae8f6a1a8ea11c43e7304260f7e893cf8cf3e612d55a60a255aa9ba6dca409",
+      "bytes": 2206,
+      "mtime_ns": 1778856194000000000
+    },
+    {
+      "path": "Causal-Copilot/requirements_latex.txt",
+      "sha256": "cc29849e1d562e614e85d19e2d8b0df09085cfec066139859f5d6ab68d9fb7fa",
+      "bytes": 1455,
+      "mtime_ns": 1778856194000000000
+    },
+    {
+      "path": "Causal-Copilot/.gitmodules",
+      "sha256": "c4add22a4006f74d34726c3510b3b5494ef3ae2c910cfa5a83a7d51609e8f00a",
+      "bytes": 103,
+      "mtime_ns": 1778856194000000000
+    }
+  ],
+  "related_public_records": [
+    "q1-copilot-automatic-primary-decision-2026-11-11.md",
+    "q1-copilot-sdk-client-mechanism-qualification-2026-11-11.md",
+    "q1-copilot-retained-body-compatibility-qualification-2026-11-11.md"
+  ],
+  "primary_documentary_sources": [
+    {
+      "id": "ENV-P01",
+      "url": "https://docs.docker.com/desktop/enterprise/allow-list/",
+      "support": "Retained documentary proposal names possible registry/CDN hosts; no per-blob path or authority.",
+      "retained_selection_artifact_ids": [
+        "ENV-A28",
+        "ENV-A56"
+      ]
+    },
+    {
+      "id": "ENV-P02",
+      "url": "https://docs.docker.com/reference/api/registry/auth/",
+      "support": "Retained documentary anonymous public Bearer protocol selection; no future token-format promise or CDN Bearer authority.",
+      "retained_selection_artifact_ids": [
+        "ENV-A28",
+        "ENV-A56"
+      ]
+    },
+    {
+      "id": "ENV-P03",
+      "url": "https://pypi.org/pypi/causalnex/0.12.1/json",
+      "support": "Selected exact-version documentary metadata; cached/crawled views possible, no raw body/hash/request-count/freshness or complete-catalog claim.",
+      "retained_selection_artifact_ids": [
+        "ENV-A12",
+        "ENV-A13"
+      ]
+    },
+    {
+      "id": "ENV-P04",
+      "url": "https://pypi.org/pypi/torch/2.2.2/json",
+      "support": "Selected exact-version documentary metadata; cached/crawled views possible, no raw body/hash/request-count/freshness or complete-catalog claim.",
+      "retained_selection_artifact_ids": [
+        "ENV-A12",
+        "ENV-A13"
+      ]
+    },
+    {
+      "id": "ENV-P05",
+      "url": "https://pypi.org/pypi/gradio/5.40.0/json",
+      "support": "Selected exact-version documentary metadata; cached/crawled views possible, no raw body/hash/request-count/freshness or complete-catalog claim.",
+      "retained_selection_artifact_ids": [
+        "ENV-A12",
+        "ENV-A13"
+      ]
+    },
+    {
+      "id": "ENV-P06",
+      "url": "https://pypi.org/pypi/pandas/1.5.3/json",
+      "support": "Selected exact-version documentary metadata; cached/crawled views possible, no raw body/hash/request-count/freshness or complete-catalog claim.",
+      "retained_selection_artifact_ids": [
+        "ENV-A12",
+        "ENV-A13"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "ENV-A01",
+      "evidence_kind": "accepted_user_product_direction",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/q1-copilot-automatic-primary-decision-v1.json",
+      "sha256": "7bdee04eb087498100ef0b34870cdc3acf5626f2d88b9245b07edd8343917591",
+      "bytes": 1476
+    },
+    {
+      "id": "ENV-A02",
+      "evidence_kind": "root_planning_direction_no_provisioning_authority",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/root-development-environment-direction-v1.json",
+      "sha256": "0773d5cf932eadfe87b65bf04b44967e861c02e79c1c13ce6a3299e51650ac70",
+      "bytes": 3140
+    },
+    {
+      "id": "ENV-A03",
+      "evidence_kind": "source_inventory_and_unbuilt_obligations",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-env-route-proposal/environment-and-route-obligations-v2.json",
+      "sha256": "c775132c63d5e40b74287086f3fa9ad9c75e874c2699c1b534f957d3e1994b75",
+      "bytes": 59251
+    },
+    {
+      "id": "ENV-A04",
+      "evidence_kind": "source_proposal_narrative",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-env-route-proposal/environment-and-route-obligations-v2.md",
+      "sha256": "2e21573c695c99372feac309b0ddabfab26eee40b056079d4f5ca511e897b652",
+      "bytes": 16493
+    },
+    {
+      "id": "ENV-A05",
+      "evidence_kind": "preserved_source_wording_clarification",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-env-route-proposal/environment-and-route-obligations-v2-import-startup-clarification.json",
+      "sha256": "843657f57e25fd17cc65b05f7de6526a30db1a1f03ddf364308a3f1845ee8b9e",
+      "bytes": 2520
+    },
+    {
+      "id": "ENV-A06",
+      "evidence_kind": "preserved_asset_format_clarification",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-env-route-proposal/environment-and-route-obligations-v2-asset-scope-clarification.json",
+      "sha256": "578f9330c626c3d737a80bc8ae7222423eeba09ae0b2f7be72848460bc3f6510",
+      "bytes": 1205
+    },
+    {
+      "id": "ENV-A07",
+      "evidence_kind": "wrapper_source_inventory_no_native_execution",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-env-route-proposal/wrapper-source-obligations-v1.json",
+      "sha256": "c0ad7a6583f201c2cdd23a4044bd99975bba2f4ff8110d890e24bb25ed92e00c",
+      "bytes": 256583
+    },
+    {
+      "id": "ENV-A08",
+      "evidence_kind": "three_JSON_one_text_asset_inventory",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-env-route-proposal/runtime-asset-obligations-v1.json",
+      "sha256": "aed2fd41802183ad3ba3c46a15eb5d89a37a9db7bfcaada0cfe6f66505a837ca",
+      "bytes": 11852
+    },
+    {
+      "id": "ENV-A09",
+      "evidence_kind": "six_file_numbered_source_DATA_packet",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-authored-environment-comparison-v1/source-DATA-packet-v1.json",
+      "sha256": "b153ab9adf885f337be1249f333acfea6be2317b9ebd6e4ea8c348c4f99545a2",
+      "bytes": 77211
+    },
+    {
+      "id": "ENV-A10",
+      "evidence_kind": "authored_route_comparison_no_environment_selection",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-authored-environment-comparison-v1/comparison-v1.md",
+      "sha256": "eb88cf4a19cc7031b5dcbdb5b52ecb098763dd4b9bcd8153dcce4534dc47f454",
+      "bytes": 8930
+    },
+    {
+      "id": "ENV-A11",
+      "evidence_kind": "comparison_and_unadmitted_next_packet",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-authored-environment-comparison-v1/comparison-and-next-metadata-manifest-v1.json",
+      "sha256": "b7dfb153b29119713a5614a4a1ef39b7df560c3c1830c80fc7783127c96eee07",
+      "bytes": 13647
+    },
+    {
+      "id": "ENV-A12",
+      "evidence_kind": "documentary_PyPI_constraints_not_raw_intake",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-authored-environment-comparison-v1/research-primary-metadata-v1/report.md",
+      "sha256": "2312b8ac711d2ab00cdb31d23bebce1151d582d0a24f49c0497f40f4476daf78",
+      "bytes": 4078
+    },
+    {
+      "id": "ENV-A13",
+      "evidence_kind": "selected_documentary_fields_no_raw_body_or_freshness_attestation",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-authored-environment-comparison-v1/research-primary-metadata-v1/derived-metadata.json",
+      "sha256": "58c06bfaa6a501cb890aea739b3865754ee76ae7a12438b3ce93221f0767b050",
+      "bytes": 6580
+    },
+    {
+      "id": "ENV-A14",
+      "evidence_kind": "later_engine_cache_DATA_join",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-metadata-prep-v1/e2-current-engine-and-cache-readiness-addendum-v1.json",
+      "sha256": "24965162474146d44b752c8d104ea339b035109b0e073fadaa70088eb0261c4e",
+      "bytes": 4676
+    },
+    {
+      "id": "ENV-A15",
+      "evidence_kind": "recorded_engine_version_utility_receipt",
+      "path": ".tooling/graph-env-final-readiness-v1/receipt.json",
+      "sha256": "23a1ef2cb44b3a19318047ce7da84088c1f8c33a09f9bfa25fff92ea2a890c05",
+      "bytes": 630
+    },
+    {
+      "id": "ENV-A16",
+      "evidence_kind": "exact_engine_version_output",
+      "path": ".tooling/graph-env-final-readiness-v1/stdout.bin",
+      "sha256": "1fd438819a14fb387e8453b8e8e17d16a12d052b5ca3f0a5e8c665ba89a2f857",
+      "bytes": 26
+    },
+    {
+      "id": "ENV-A17",
+      "evidence_kind": "recorded_exact_reference_cache_utility_receipt",
+      "path": ".tooling/graph-env-base-cache-v1/receipt.json",
+      "sha256": "2c00c88b79ffae7ed539089ed018cb16ccc8cc6e668e906a48774ca0e28d034f",
+      "bytes": 701
+    },
+    {
+      "id": "ENV-A18",
+      "evidence_kind": "exact_reference_cache_absence_output",
+      "path": ".tooling/graph-env-base-cache-v1/stderr.bin",
+      "sha256": "95946cd76833a92d8c55c3daab14a35d2c28259e583a09c1ca3743fe00167959",
+      "bytes": 89
+    },
+    {
+      "id": "ENV-A19",
+      "evidence_kind": "frozen_E1_V3_metadata_profile",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-metadata-prep-v1/registry-profile-v3.json",
+      "sha256": "a31d477319fef7e9ce8ab8840362717b553902f75ee78432fbbc06131ca58b1c",
+      "bytes": 15245
+    },
+    {
+      "id": "ENV-A20",
+      "evidence_kind": "external_owned_E1_collector_not_product_adapter",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-metadata-prep-v1/registry_collector_v3.py",
+      "sha256": "ce5a8d356303d827123e613eed388a1d9804da8c394f169b3af17d4f4d1d85bd",
+      "bytes": 31650
+    },
+    {
+      "id": "ENV-A21",
+      "evidence_kind": "external_owned_E1_supervisor",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-metadata-prep-v1/registry_supervisor_v3.py",
+      "sha256": "e27205ec2e061db59d705c368bc22b029e80d81c8c9bcbdefb1183c8d62d8322",
+      "bytes": 8781
+    },
+    {
+      "id": "ENV-A22",
+      "evidence_kind": "retained_V1_synthetic_controls",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-metadata-prep-v1/synthetic-qualification-v1/receipt.json",
+      "sha256": "9d1d500607f72394a6a3d2beb9323794d4a4ed3b77d9d18ae40a5a6d36d894ce",
+      "bytes": 8818
+    },
+    {
+      "id": "ENV-A23",
+      "evidence_kind": "retained_V2_pure16_no_openers",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-metadata-prep-v1/v2-zero-opener-receipt.json",
+      "sha256": "0dfedf6fa8e1de8ddddfed9342a8e9e4df0794a909e6a282a348e76cf33b8f23",
+      "bytes": 2604
+    },
+    {
+      "id": "ENV-A24",
+      "evidence_kind": "retained_V3_pure24_no_openers",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-metadata-prep-v1/v3-zero-opener-receipt.json",
+      "sha256": "8fdf4e5c61228a7f81ff46b7304522b8929dcc70d72b05ce28446fddfd6bc9d9",
+      "bytes": 2610
+    },
+    {
+      "id": "ENV-A25",
+      "evidence_kind": "actual_closed_E1_partial_worker_record",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-metadata-prep-v1/registry-account-v3/terminal.json",
+      "sha256": "cc5e92aa48e08e06f8cb17705fc662043f55b62167ca70cb4df0e5f57aeaaeae",
+      "bytes": 4507
+    },
+    {
+      "id": "ENV-A26",
+      "evidence_kind": "root_closed_E1_DATA_review",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-metadata-prep-v1/root-registry-v3-closed-review.json",
+      "sha256": "85d9104b5b4f877376c4179968a622288c77ac1164b5b8b8fe49c042dd470ad9",
+      "bytes": 8591
+    },
+    {
+      "id": "ENV-A27",
+      "evidence_kind": "independent_closed_E1_DATA_reconciliation",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-metadata-prep-v1/e1-actual-v3-data-reconciliation-v1.json",
+      "sha256": "8a9c3c69eff7e62a28c78d3bf9c2967c8c3584b7a6c776dd2dc30b0514be6ee5",
+      "bytes": 85290
+    },
+    {
+      "id": "ENV-A28",
+      "evidence_kind": "Docker_documentary_origin_and_H_F_proposal",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-route-plan-v1/proposal.md",
+      "sha256": "a01ba12f7b48ee67c341704a76c82c2eae7ba833f0316466208f0fbea9f0fb21",
+      "bytes": 5196
+    },
+    {
+      "id": "ENV-A29",
+      "evidence_kind": "frozen_H_V3_profile",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-origin-prep-v1/config-origin-profile-v3.json",
+      "sha256": "9ab3b205f3d76f9d529b742b836ed17be1e1a7effa1623ddbf6b5f73af8c3d8e",
+      "bytes": 12893
+    },
+    {
+      "id": "ENV-A30",
+      "evidence_kind": "external_owned_H_collector",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-origin-prep-v1/config_origin_collector_v3.py",
+      "sha256": "4a14173f9d09f0fe6917c2eab53eb1ecfe6f01fce5f455ed2f9aa1846b437aaf",
+      "bytes": 29647
+    },
+    {
+      "id": "ENV-A31",
+      "evidence_kind": "external_owned_H_supervisor",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-origin-prep-v1/config_origin_supervisor_v3.py",
+      "sha256": "e8e98cae52b1ae3d79b6f7f8e276e99ab6d92f5efec459ecc04969ff4ff446e0",
+      "bytes": 8756
+    },
+    {
+      "id": "ENV-A32",
+      "evidence_kind": "unexecuted_H_V2_source_discrepancies",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-origin-prep-v1/independent-config-origin-v2-static-review-sdk-docs-v1.json",
+      "sha256": "999df49b82df8cd1c8499762093970a331383269656426f0cab44ac4344ccd1b",
+      "bytes": 8807
+    },
+    {
+      "id": "ENV-A33",
+      "evidence_kind": "H_V3_precontrol_static_review_no_execution",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-origin-prep-v1/independent-config-origin-v3-static-review-sdk-docs-v1.json",
+      "sha256": "54b4b308464c8d8506fc65ab18d0b17b0457c6265d185d3e728f7d1e898e8a31",
+      "bytes": 8314
+    },
+    {
+      "id": "ENV-A34",
+      "evidence_kind": "H_single_four_fake_control_plan",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-origin-prep-v1/finite-control-plan-v3.json",
+      "sha256": "57ed341fc3be5c16482f44c33bf44b9b0133967262cca89e7644cf470d565e8c",
+      "bytes": 5025
+    },
+    {
+      "id": "ENV-A35",
+      "evidence_kind": "owned_control_source_no_scientific_unit",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-origin-prep-v1/test_config_origin_controls_v2.py",
+      "sha256": "a47d66f4c688236e3ec270d23e1f4c518205b0e9e0469c425e0173b42df7526d",
+      "bytes": 15444
+    },
+    {
+      "id": "ENV-A36",
+      "evidence_kind": "actual_H_83_predicate_four_fake_software_cohort",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-origin-prep-v1/synthetic-qualification-v2/receipt.json",
+      "sha256": "8801a61c5ecaf7db0624d961d6f0b529d18f881215bd1aab7a6493d3f0bf95c8",
+      "bytes": 6124
+    },
+    {
+      "id": "ENV-A37",
+      "evidence_kind": "actual_H_authority_scope_join",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-origin-prep-v1/config-origin-account-v3/scope.json",
+      "sha256": "80d018a49b4b0b8baeb9dd67f2f046d73521e329ffff2fe254ebaab3cbcabbf4",
+      "bytes": 1129
+    },
+    {
+      "id": "ENV-A38",
+      "evidence_kind": "actual_H_origin_only_worker_record",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-origin-prep-v1/config-origin-account-v3/terminal.json",
+      "sha256": "50af7cef6a2dd2d33f01410bafed819775df28630aac967a47e83e3871f36d74",
+      "bytes": 5035
+    },
+    {
+      "id": "ENV-A39",
+      "evidence_kind": "root_H_closed_DATA_review",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-origin-prep-v1/root-H-closed-review-v1.json",
+      "sha256": "4401a9765e6ca1256451cba38fed975706ebe7c4eb98bebf6adaf148ecdf4a01",
+      "bytes": 7884
+    },
+    {
+      "id": "ENV-A40",
+      "evidence_kind": "independent_H_83_DATA_predicates_distinct_from_controls",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-origin-prep-v1/independent-H-closed-account-review-sdk-docs-v1.json",
+      "sha256": "0b71c0681c073d8a3b5618c1262b26d99cefae86c69963873201f71d38baef15",
+      "bytes": 22165
+    },
+    {
+      "id": "ENV-A41",
+      "evidence_kind": "bounded_archive_export_locator_no_new_delivery",
+      "path": ".tooling/q1-minimized-delivery-export-locator-v1/report.md",
+      "sha256": "25fbf82a855236151e185ea40ff06befddc43a038b785bba97731ad4d0b6ff37",
+      "bytes": 4540
+    },
+    {
+      "id": "ENV-A42",
+      "evidence_kind": "current_writer_source_semantics_and_historical_limits",
+      "path": ".tooling/q1-summary-log-writer-source-plan-v1/report.md",
+      "sha256": "ef77bb04973419131f49b42a085e471efd9713a20548fba8d4007f354175d8f6",
+      "bytes": 6649
+    },
+    {
+      "id": "ENV-A43",
+      "evidence_kind": "root_32_output_pin_verification_not_source_reexecution",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/root-archive-qualification-plan-review-v1.json",
+      "sha256": "716034fcda3c00cf7853468645fbc39d11afffc30137b9741fe2629d758fb946",
+      "bytes": 9237
+    },
+    {
+      "id": "ENV-A44",
+      "evidence_kind": "source_writer_schema_map_not_safe_assessor_delivery",
+      "path": ".tooling/q1-summary-log-writer-source-plan-v1/writer-schema-map.json",
+      "sha256": "f911eb16103cf5772c57119a7bf02cf3e9e2b21292f517f1e2101ef398f9c6eb",
+      "bytes": 5349
+    },
+    {
+      "id": "ENV-A45",
+      "evidence_kind": "E1_V1_header_counterexample_source_hold",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-metadata-prep-v1/independent-e1-preexec-source-review-v1.json",
+      "sha256": "f0b2c058b7c7239e0e3e6725d586882d6787196a4b0f4c28f0b588f59c9c4919",
+      "bytes": 6978
+    },
+    {
+      "id": "ENV-A46",
+      "evidence_kind": "E1_V2_computed_identity_counterexample_source_hold",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-metadata-prep-v1/independent-e1-v2-static-review-sdk-docs-v1.json",
+      "sha256": "4c4b9e1693f2b504d697cb5c9c0f0a76784e97541010f6fccbf77af5ab2a45c6",
+      "bytes": 6665
+    },
+    {
+      "id": "ENV-A47",
+      "evidence_kind": "E1_V3_revised_post_adoption_scope_source_review",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-metadata-prep-v1/independent-e1-v3-static-review-sdk-docs-v1.json",
+      "sha256": "e19e1bd120a306c395baf785f276249eb3c0715a0c77e82de0a0fb36db02fd49",
+      "bytes": 7453
+    },
+    {
+      "id": "ENV-A48",
+      "evidence_kind": "preserved_unexecuted_H_V1_tuple",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-origin-prep-v1/artifact-manifest-v1.json",
+      "sha256": "27262de4068d5febd018dbed5435945fa4e368c19488a90a591791d42102b867",
+      "bytes": 2013
+    },
+    {
+      "id": "ENV-A49",
+      "evidence_kind": "preserved_unexecuted_H_V2_tuple",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-origin-prep-v1/artifact-manifest-v2.json",
+      "sha256": "dbc46ba45d2a14a489f7b25a5a2bf4b7e95bf5373973b168fd32c505be2c2d7f",
+      "bytes": 4147
+    },
+    {
+      "id": "ENV-A50",
+      "evidence_kind": "actual_H_named_process_exit_scope",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-origin-prep-v1/config-origin-account-v3/supervisor-terminal.json",
+      "sha256": "3d0e66bb0ab7cfbf17c7fa70ce96081270b249d2d9ffde308ea52b7313df0fac",
+      "bytes": 803
+    },
+    {
+      "id": "ENV-A51",
+      "evidence_kind": "prior_two_gate_local_SDK_documentation_milestone",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/client-sdk-combined-milestone-completion-v1.json",
+      "sha256": "8d153b6888d5bfa2df285469b54b2230f32c0574ae1dacbb9d3684c728308f64",
+      "bytes": 16779
+    },
+    {
+      "id": "ENV-A52",
+      "evidence_kind": "closed_six_file_source_read_scope",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-authored-environment-comparison-v1/source-read-plan-v1.json",
+      "sha256": "7c06b4f1538662b0e6d6816e4f98b6138313d1ca05769df1bfa560d5fb3cc975",
+      "bytes": 1517
+    },
+    {
+      "id": "ENV-A53",
+      "evidence_kind": "H_control_grant_distinct_from_live_admission",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-origin-prep-v1/root-H-control-grant-v1.json",
+      "sha256": "39359c1e9503bbe657ed79dcde92c9b7dd4f7673a2f45ecf46fb65e366881e01",
+      "bytes": 12112
+    },
+    {
+      "id": "ENV-A54",
+      "evidence_kind": "H_one_live_cohort_admission_now_closed",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-origin-prep-v1/root-H-admission-v1.json",
+      "sha256": "f3d7212b86fd79f5591018f29a81c3b8ffbc6615929d73b5f15e8a645fc257ac",
+      "bytes": 801
+    },
+    {
+      "id": "ENV-A55",
+      "evidence_kind": "E1_one_live_plan_now_closed",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-metadata-prep-v1/root-live-E1-plan-v3.json",
+      "sha256": "7ea9d1cbafa956a1969851ec6dc8bbc1441d2ded042be1579925bb24259cc77e",
+      "bytes": 2954
+    },
+    {
+      "id": "ENV-A56",
+      "evidence_kind": "documentary_source_selection_and_unadmitted_F_contract",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-route-plan-v1/proposal.json",
+      "sha256": "280c19035be9bff9a3ffb2d0a9529c48b0064ff39fe3a07bed83f774d9ac9048",
+      "bytes": 8366
+    },
+    {
+      "id": "ENV-A57",
+      "evidence_kind": "frozen_F_profile",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-intake-prep-v1/config-intake-profile-v1.json",
+      "sha256": "5b7b5379ba10b84b0480aa79b2a08184aca545cae0b8b2dc2dd0b912f8a63393",
+      "bytes": 12804
+    },
+    {
+      "id": "ENV-A58",
+      "evidence_kind": "external_owned_F_collector_not_graph_adapter",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-intake-prep-v1/config_intake_collector_v1.py",
+      "sha256": "17d92c19d2d080a746830878d4fba7b42da0e1958230204123539155990df942",
+      "bytes": 35022
+    },
+    {
+      "id": "ENV-A59",
+      "evidence_kind": "external_owned_F_supervisor",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-intake-prep-v1/config_intake_supervisor_v1.py",
+      "sha256": "92a1b2baa693e05335bdf327440249b22b0ba5d7d68cce769b3b8e5d3d5c1ee3",
+      "bytes": 8747
+    },
+    {
+      "id": "ENV-A60",
+      "evidence_kind": "F_finite_control_source",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-intake-prep-v1/test_config_intake_controls_v1.py",
+      "sha256": "888cf40bd0e008cc7ff8c8091b0c90b39ed48a01c506df3cc70baafec6b4a21f",
+      "bytes": 13383
+    },
+    {
+      "id": "ENV-A61",
+      "evidence_kind": "F_five_fake_plan",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-intake-prep-v1/finite-control-plan-v1.json",
+      "sha256": "34ce12080d9c332612ebde073abe767ade262a35b7299ba8fc349da0aa342044",
+      "bytes": 3354
+    },
+    {
+      "id": "ENV-A62",
+      "evidence_kind": "F_precontrol_independent_source_review",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-intake-prep-v1/independent-F-source-plan-review-sdk-docs-v1.json",
+      "sha256": "732675455f098bb87abea141e6a5568c17ff5d3d34be049f1013edc366cde26e",
+      "bytes": 8962
+    },
+    {
+      "id": "ENV-A63",
+      "evidence_kind": "actual_F_82_predicate_five_fake_control_cohort",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-intake-prep-v1/synthetic-qualification-v1/receipt.json",
+      "sha256": "0abbd160280212146a1bcdbe6520dc9fd3763ca5faaf16238b2a96d06df07d55",
+      "bytes": 5701
+    },
+    {
+      "id": "ENV-A64",
+      "evidence_kind": "actual_F_authority_scope",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-intake-prep-v1/config-intake-account-v1/scope.json",
+      "sha256": "387b2358da5f3f68050cf01490af5edee01645fa0d70e76462d537bbfc2d2aa3",
+      "bytes": 1150
+    },
+    {
+      "id": "ENV-A65",
+      "evidence_kind": "actual_F_closed_exact_config_worker_record",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-intake-prep-v1/config-intake-account-v1/terminal.json",
+      "sha256": "60d24a92f7427cf4f0f98667e3fbc260e5d5af52fdbb34a7714119ae54137e6d",
+      "bytes": 5619
+    },
+    {
+      "id": "ENV-A66",
+      "evidence_kind": "external_exact_config_identity_only_no_raw_payload_copied",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-intake-prep-v1/config-intake-account-v1/attempt-03/body.bin",
+      "sha256": "36f259a9d3e05e9df37e394163dec12bdb539e46545817bde6794e4cdbd58b01",
+      "bytes": 4370
+    },
+    {
+      "id": "ENV-A67",
+      "evidence_kind": "actual_F_named_process_exit_scope",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-intake-prep-v1/config-intake-account-v1/supervisor-terminal.json",
+      "sha256": "9416daf7573ee64327875b699a29327bd7ea47664c793ad6f1c5700d3351cbb8",
+      "bytes": 791
+    },
+    {
+      "id": "ENV-A68",
+      "evidence_kind": "root_F_32_DATA_predicates",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-intake-prep-v1/root-F-closed-review-v1.json",
+      "sha256": "ead37b065ec3dae5d1949679da950d9c9bc375fe79d4c8975b386e0b7773680b",
+      "bytes": 9192
+    },
+    {
+      "id": "ENV-A69",
+      "evidence_kind": "independent_F_56_DATA_predicates",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-intake-prep-v1/independent-F-closed-account-review-sdk-docs-v1.json",
+      "sha256": "b0aee46e4512da60a4deda759d3ea67c145254804a2f683da4469cef8a0fb4da",
+      "bytes": 16196
+    },
+    {
+      "id": "ENV-A70",
+      "evidence_kind": "F_one_live_admission_now_closed",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-intake-prep-v1/root-F-admission-v1.json",
+      "sha256": "273b7fc68b8bc6104db5dc13c3eb5ae12a04ef2aeb39e473152af397c15ed139",
+      "bytes": 832
+    },
+    {
+      "id": "ENV-A71",
+      "evidence_kind": "F_control_grant_now_closed",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-intake-prep-v1/root-F-control-grant-v1.json",
+      "sha256": "b3d77a6b2efc8bee85b6efbccc1b7128dea0cf6c2a706884a0c3dda59d36d821",
+      "bytes": 10736
+    },
+    {
+      "id": "ENV-A72",
+      "evidence_kind": "F_control_to_live_plan_now_closed",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-intake-prep-v1/root-F-controls-verification-and-live-plan-v1.json",
+      "sha256": "004109c047f84261eca70296e37b917dc93c43e1c9f508477cecf948343d6431",
+      "bytes": 3113
+    },
+    {
+      "id": "ENV-A73",
+      "evidence_kind": "immutable_base_acquisition_proposal_no_pull_grant",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-stock-base-provisioning-plan-v1/plan-v1.md",
+      "sha256": "f0acbf9a88c8de19a5ac72bd18b01c90d197296acd2f49c460be343d5b6f8c80",
+      "bytes": 8648
+    },
+    {
+      "id": "ENV-A74",
+      "evidence_kind": "base_resource_pull_settlement_plan_not_execution",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-stock-base-provisioning-plan-v1/plan-v1.json",
+      "sha256": "8a21f349ef6bf4765521b30ca05812d142beb6f8b5ade20e9b80bfc43ed58846",
+      "bytes": 13895
+    },
+    {
+      "id": "ENV-A75",
+      "evidence_kind": "two_public_license_maintainer_manifest_DATA_reads",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-stock-base-provisioning-plan-v1/public-read-receipt-v1.json",
+      "sha256": "af32348d77f1d3f1f4290cde62e3d260b68073ceac4ab14f23c8212d0fcbddc6",
+      "bytes": 2052
+    },
+    {
+      "id": "ENV-A76",
+      "evidence_kind": "preserved_H_to_F_source_proposal",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-intake-prep-v1/source-delta-and-preparation-v1.json",
+      "sha256": "16d8c789df682cef68b92f216fe50a126dcfa20e79cdd6fbeefe6e757a6055f7",
+      "bytes": 43827
+    },
+    {
+      "id": "ENV-A77",
+      "evidence_kind": "F_frozen_preparation_manifest",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-registry-config-intake-prep-v1/artifact-manifest-v1.json",
+      "sha256": "a07ff017a59dd3366c055b56bd60703c5334e6a45d04b1986dc3bc5bfd7ad756",
+      "bytes": 2310
+    },
+    {
+      "id": "ENV-A78",
+      "evidence_kind": "operational_resource_receipt_identity_only_private_fields_not_copied",
+      "path": ".tooling/graph-stock-base-resource-v1/receipt.json",
+      "sha256": "5d858d85b570b090d3bceee6ce82256851825da44e52f8e2f22d3359e7f51b59",
+      "bytes": 3330
+    },
+    {
+      "id": "ENV-A79",
+      "evidence_kind": "operational_proxy_classification_identity_only_private_fields_not_copied",
+      "path": ".tooling/graph-stock-proxy-classification-v1/receipt.json",
+      "sha256": "32aba55d16fa52277d6dd29ccbe3f77e500a6a70edf4a46432d901708aa52df6",
+      "bytes": 831
+    },
+    {
+      "id": "ENV-A80",
+      "evidence_kind": "owner_reported_backing_mapping_identity_no_personal_path_copied",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-stock-base-provisioning-plan-v1/owner-backing-mapping-v1.json",
+      "sha256": "d37c3e6d7817ee35df31ce015eda4c0dda8ef00b5579c02ee1d7643cea9c5cdd",
+      "bytes": 547
+    },
+    {
+      "id": "ENV-A81",
+      "evidence_kind": "mapped_volume_capacity_receipt_identity_only_no_private_quantities_copied",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-stock-base-provisioning-plan-v1/mapped-C-capacity-v1.json",
+      "sha256": "93bb10226efb6d7e336bc15e6b26048fa24a87aa8ecf139545cea896982c1265",
+      "bytes": 801
+    },
+    {
+      "id": "ENV-A82",
+      "evidence_kind": "root_soft_controller_preparation_policy_not_launch_authority",
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-stock-base-provisioning-plan-v1/root-soft-resource-direction-v1.json",
+      "sha256": "ac57490d9872a36e2b59c4130caf0cfd2be1ca43d0b0e93f998397ecac742843",
+      "bytes": 2705
+    }
+  ],
+  "rules": [
+    {
+      "id": "ENV-R01",
+      "tickets": [
+        "DLV-08",
+        "DLV-09",
+        "DLV-10"
+      ],
+      "principle": "Product choice, root preparation direction and scientific environment authority remain separate.",
+      "decision_or_support_status": "User product direction accepted; root Docker development preparation chosen; scientific environment open.",
+      "implementation_or_proposal": [
+        {
+          "artifact_id": "ENV-A01",
+          "evidence_kind": "accepted_user_product_direction"
+        },
+        {
+          "artifact_id": "ENV-A02",
+          "evidence_kind": "root_planning_direction_no_provisioning_authority"
+        }
+      ],
+      "specific_evidence": [
+        {
+          "artifact_id": "ENV-A01",
+          "evidence_kind": "accepted_user_product_direction"
+        },
+        {
+          "artifact_id": "ENV-A02",
+          "evidence_kind": "root_planning_direction_no_provisioning_authority"
+        },
+        {
+          "artifact_id": "ENV-A51",
+          "evidence_kind": "prior_two_gate_local_SDK_documentation_milestone"
+        }
+      ],
+      "source_symbols_or_selectors": [],
+      "primary_source_ids": [],
+      "supported_claim": "Automatic graph workflow is primary, configured PC developmental; root prepares authoredCPU Docker first while preserving132pins/no-deps/fullmenu.",
+      "withheld_claims": [
+        "User adoption of a scientific environment",
+        "Provisioning or native execution authority",
+        "Pin repairs or selection-menu narrowing"
+      ]
+    },
+    {
+      "id": "ENV-R02",
+      "tickets": [
+        "DLV-08",
+        "DLV-09",
+        "DLV-10"
+      ],
+      "principle": "Finite source inventories establish identities and obligations before reachability claims.",
+      "decision_or_support_status": "Source-only inventory/proposal with preserved clarifications.",
+      "implementation_or_proposal": [
+        {
+          "artifact_id": "ENV-A03",
+          "evidence_kind": "source_inventory_and_unbuilt_obligations"
+        },
+        {
+          "artifact_id": "ENV-A04",
+          "evidence_kind": "source_proposal_narrative"
+        },
+        {
+          "artifact_id": "ENV-A07",
+          "evidence_kind": "wrapper_source_inventory_no_native_execution"
+        },
+        {
+          "artifact_id": "ENV-A08",
+          "evidence_kind": "three_JSON_one_text_asset_inventory"
+        }
+      ],
+      "specific_evidence": [
+        {
+          "artifact_id": "ENV-A03",
+          "evidence_kind": "source_inventory_and_unbuilt_obligations"
+        },
+        {
+          "artifact_id": "ENV-A05",
+          "evidence_kind": "preserved_source_wording_clarification"
+        },
+        {
+          "artifact_id": "ENV-A06",
+          "evidence_kind": "preserved_asset_format_clarification"
+        }
+      ],
+      "source_symbols_or_selectors": [
+        "ENV-A03#/source_scope",
+        "ENV-A05#/selectors",
+        "ENV-A06#/correction"
+      ],
+      "primary_source_ids": [],
+      "supported_claim": "99public source/assets/919149B inventoried; runtime assets are3JSON+1text, and logger startup needs its own operational-body policy.",
+      "withheld_claims": [
+        "Complete third-party executable/resource closure",
+        "Native import success",
+        "All constructors zero"
+      ]
+    },
+    {
+      "id": "ENV-R03",
+      "tickets": [
+        "DLV-08",
+        "DLV-09",
+        "DLV-10"
+      ],
+      "principle": "Information, startup effects, source identity and writes require explicit staging ownership.",
+      "decision_or_support_status": "Unbuilt graph staging/import obligations.",
+      "implementation_or_proposal": [
+        {
+          "artifact_id": "ENV-A03",
+          "evidence_kind": "source_inventory_and_unbuilt_obligations"
+        },
+        {
+          "artifact_id": "ENV-A04",
+          "evidence_kind": "source_proposal_narrative"
+        },
+        {
+          "artifact_id": "ENV-A05",
+          "evidence_kind": "preserved_source_wording_clarification"
+        }
+      ],
+      "specific_evidence": [
+        {
+          "artifact_id": "ENV-A03",
+          "evidence_kind": "source_inventory_and_unbuilt_obligations"
+        },
+        {
+          "artifact_id": "ENV-A05",
+          "evidence_kind": "preserved_source_wording_clarification"
+        }
+      ],
+      "source_symbols_or_selectors": [
+        "Native selectors preserved in ENV-A03; original native files not reopened by this documentation pass."
+      ],
+      "primary_source_ids": [],
+      "supported_claim": "Dotenv ancestry, startup logger/environment behavior, relativewrites and process/resource permissions require separate closed profiles.",
+      "withheld_claims": [
+        "Original/sibling dotenv access",
+        "Native references/seeds/dataset access",
+        "Graph import or subprocess cleanup qualification"
+      ]
+    },
+    {
+      "id": "ENV-R04",
+      "tickets": [
+        "DLV-08",
+        "DLV-09",
+        "DLV-10"
+      ],
+      "principle": "Preserve heterogeneous native outputs, domains and endpoint meanings before measuring.",
+      "decision_or_support_status": "Unbuilt graph output and reference-applicability obligations.",
+      "implementation_or_proposal": [
+        {
+          "artifact_id": "ENV-A03",
+          "evidence_kind": "source_inventory_and_unbuilt_obligations"
+        },
+        {
+          "artifact_id": "ENV-A04",
+          "evidence_kind": "source_proposal_narrative"
+        },
+        {
+          "artifact_id": "ENV-A07",
+          "evidence_kind": "wrapper_source_inventory_no_native_execution"
+        }
+      ],
+      "specific_evidence": [
+        {
+          "artifact_id": "ENV-A03",
+          "evidence_kind": "source_inventory_and_unbuilt_obligations"
+        },
+        {
+          "artifact_id": "ENV-A07",
+          "evidence_kind": "wrapper_source_inventory_no_native_execution"
+        }
+      ],
+      "source_symbols_or_selectors": [],
+      "primary_source_ids": [],
+      "supported_claim": "Raw/derived matrices/graph/MB siblings and reduced/restored domains need explicit mappings; TS/nonTS stages have distinct obligations.",
+      "withheld_claims": [
+        "Every output is a DAG",
+        "Matrix cast establishes absence/coverage/reference applicability",
+        "Executed wrapper conversion or scoring result"
+      ]
+    },
+    {
+      "id": "ENV-R05",
+      "tickets": [
+        "DLV-08",
+        "DLV-09",
+        "DLV-10"
+      ],
+      "principle": "Authored setup paths must be compared as actual command declarations, not labels.",
+      "decision_or_support_status": "Completed bounded six-file source-as-data comparison.",
+      "implementation_or_proposal": [
+        {
+          "artifact_id": "ENV-A09",
+          "evidence_kind": "six_file_numbered_source_DATA_packet"
+        },
+        {
+          "artifact_id": "ENV-A10",
+          "evidence_kind": "authored_route_comparison_no_environment_selection"
+        },
+        {
+          "artifact_id": "ENV-A11",
+          "evidence_kind": "comparison_and_unadmitted_next_packet"
+        }
+      ],
+      "specific_evidence": [
+        {
+          "artifact_id": "ENV-A09",
+          "evidence_kind": "six_file_numbered_source_DATA_packet"
+        },
+        {
+          "artifact_id": "ENV-A11",
+          "evidence_kind": "comparison_and_unadmitted_next_packet"
+        },
+        {
+          "artifact_id": "ENV-A52",
+          "evidence_kind": "closed_six_file_source_read_scope"
+        }
+      ],
+      "source_symbols_or_selectors": [
+        "Dockerfile.cpu:1,10-48",
+        "README.md:117-192;195-231 is HTML-commented",
+        "setup_cpu.sh:11-153",
+        "requirements_cpu.txt",
+        "requirements_latex.txt",
+        ".gitmodules:1-3"
+      ],
+      "primary_source_ids": [],
+      "supported_claim": "Six already-inventoried files26652B distinguish Docker no-deps and source mount from Conda setup follow-up resolution; CPUbase isCUDA-bearing.",
+      "withheld_claims": [
+        "Conda smaller/GPU-free",
+        "Built/installed route",
+        "HTML-comment README manual block treated as active setup"
+      ]
+    },
+    {
+      "id": "ENV-R06",
+      "tickets": [
+        "DLV-08",
+        "DLV-09",
+        "DLV-10"
+      ],
+      "principle": "Documentary metadata keeps freshness, completeness and raw-intake limits explicit.",
+      "decision_or_support_status": "Four exact-version primary-source documentary views; no raw endpoint bodies retained.",
+      "implementation_or_proposal": [
+        {
+          "artifact_id": "ENV-A12",
+          "evidence_kind": "documentary_PyPI_constraints_not_raw_intake"
+        },
+        {
+          "artifact_id": "ENV-A13",
+          "evidence_kind": "selected_documentary_fields_no_raw_body_or_freshness_attestation"
+        }
+      ],
+      "specific_evidence": [
+        {
+          "artifact_id": "ENV-A12",
+          "evidence_kind": "documentary_PyPI_constraints_not_raw_intake"
+        },
+        {
+          "artifact_id": "ENV-A13",
+          "evidence_kind": "selected_documentary_fields_no_raw_body_or_freshness_attestation"
+        }
+      ],
+      "source_symbols_or_selectors": [
+        "ENV-A13#/method",
+        "ENV-A13#/releases",
+        "ENV-A13#/comparison_to_prior_native_source"
+      ],
+      "primary_source_ids": [
+        "ENV-P03",
+        "ENV-P04",
+        "ENV-P05",
+        "ENV-P06"
+      ],
+      "supported_claim": "Selected ranges intersect at normalPython3.10; three declared NumPy/Ruff/safehttpx disagreements remain; CP310 wheel candidate is not solved closure.",
+      "withheld_claims": [
+        "Raw response identity or freshness/request-count attestation",
+        "Complete dependency/artifact catalogs",
+        "Installed packages or native operation failure",
+        "Automatic pin repair"
+      ]
+    },
+    {
+      "id": "ENV-R07",
+      "tickets": [
+        "DLV-08",
+        "DLV-09",
+        "DLV-10"
+      ],
+      "principle": "Local engine metadata, exact cache identity and image runtime identity are different questions.",
+      "decision_or_support_status": "Later bounded local utility observations, joined as DATA.",
+      "implementation_or_proposal": [
+        {
+          "artifact_id": "ENV-A14",
+          "evidence_kind": "later_engine_cache_DATA_join"
+        }
+      ],
+      "specific_evidence": [
+        {
+          "artifact_id": "ENV-A14",
+          "evidence_kind": "later_engine_cache_DATA_join"
+        },
+        {
+          "artifact_id": "ENV-A15",
+          "evidence_kind": "recorded_engine_version_utility_receipt"
+        },
+        {
+          "artifact_id": "ENV-A16",
+          "evidence_kind": "exact_engine_version_output"
+        },
+        {
+          "artifact_id": "ENV-A17",
+          "evidence_kind": "recorded_exact_reference_cache_utility_receipt"
+        },
+        {
+          "artifact_id": "ENV-A18",
+          "evidence_kind": "exact_reference_cache_absence_output"
+        }
+      ],
+      "source_symbols_or_selectors": [],
+      "primary_source_ids": [],
+      "supported_claim": "Selected Docker client/server29.0.1/linuxamd64 available; exact requested base absent from inspected cache.",
+      "withheld_claims": [
+        "All caches/aliases/layers absent",
+        "Actual image platform/ID/disk/ABI",
+        "Fresh executable rehash by addendum",
+        "Engine startup/pull/run/build permission"
+      ]
+    },
+    {
+      "id": "ENV-R08",
+      "tickets": [
+        "DLV-08",
+        "DLV-09",
+        "DLV-10"
+      ],
+      "principle": "Immutable raw manifest/config descriptor identities do not establish acquired layers or ABI.",
+      "decision_or_support_status": "Actual E1 partial metadata record.",
+      "implementation_or_proposal": [
+        {
+          "artifact_id": "ENV-A19",
+          "evidence_kind": "frozen_E1_V3_metadata_profile"
+        },
+        {
+          "artifact_id": "ENV-A20",
+          "evidence_kind": "external_owned_E1_collector_not_product_adapter"
+        }
+      ],
+      "specific_evidence": [
+        {
+          "artifact_id": "ENV-A25",
+          "evidence_kind": "actual_closed_E1_partial_worker_record"
+        },
+        {
+          "artifact_id": "ENV-A26",
+          "evidence_kind": "root_closed_E1_DATA_review"
+        },
+        {
+          "artifact_id": "ENV-A27",
+          "evidence_kind": "independent_closed_E1_DATA_reconciliation"
+        }
+      ],
+      "source_symbols_or_selectors": [
+        "ENV-A20 select_manifest/checked_digest; exact source pin supplied",
+        "ENV-A27#/observations/tag_manifest",
+        "ENV-A27#/observations/layers"
+      ],
+      "primary_source_ids": [],
+      "supported_claim": "Retained1366B Docker-v2 manifest digest870ac2... identifies5declared representations4001165423B and a4370B config descriptor.",
+      "withheld_claims": [
+        "Downloaded/unpacked disk bytes",
+        "Configuration observed",
+        "Requested platform confirmed",
+        "Installed ABI or native compatibility"
+      ]
+    },
+    {
+      "id": "ENV-R09",
+      "tickets": [
+        "DLV-08",
+        "DLV-09",
+        "DLV-10"
+      ],
+      "principle": "Token/audience custody must cover computed identities and retain failed source cutoffs.",
+      "decision_or_support_status": "E1 versioned source correction plus bounded synthetic/pure qualification.",
+      "implementation_or_proposal": [
+        {
+          "artifact_id": "ENV-A20",
+          "evidence_kind": "external_owned_E1_collector_not_product_adapter"
+        },
+        {
+          "artifact_id": "ENV-A21",
+          "evidence_kind": "external_owned_E1_supervisor"
+        }
+      ],
+      "specific_evidence": [
+        {
+          "artifact_id": "ENV-A22",
+          "evidence_kind": "retained_V1_synthetic_controls"
+        },
+        {
+          "artifact_id": "ENV-A23",
+          "evidence_kind": "retained_V2_pure16_no_openers"
+        },
+        {
+          "artifact_id": "ENV-A24",
+          "evidence_kind": "retained_V3_pure24_no_openers"
+        },
+        {
+          "artifact_id": "ENV-A45",
+          "evidence_kind": "E1_V1_header_counterexample_source_hold"
+        },
+        {
+          "artifact_id": "ENV-A46",
+          "evidence_kind": "E1_V2_computed_identity_counterexample_source_hold"
+        },
+        {
+          "artifact_id": "ENV-A47",
+          "evidence_kind": "E1_V3_revised_post_adoption_scope_source_review"
+        }
+      ],
+      "source_symbols_or_selectors": [
+        "ENV-A20 parsed_headers/check_body_token_safety/checked_retention_bytes/Collector.get/Collector.run"
+      ],
+      "primary_source_ids": [],
+      "supported_claim": "V1header andV2computed-digest source counterexamples led to V3 guards before body publication/finalclear; collisions can withhold identity.",
+      "withheld_claims": [
+        "Observed historical credential leak",
+        "Universal obfuscation/OS-memory erasure proof",
+        "Retroactive V1/V2 source-clear or live success"
+      ]
+    },
+    {
+      "id": "ENV-R10",
+      "tickets": [
+        "DLV-08",
+        "DLV-09",
+        "DLV-10"
+      ],
+      "principle": "A partial held metadata record is useful, closed and distinct from native compatibility.",
+      "decision_or_support_status": "Actual E1V3closed on configuration307, independently reconciled as DATA.",
+      "implementation_or_proposal": [
+        {
+          "artifact_id": "ENV-A19",
+          "evidence_kind": "frozen_E1_V3_metadata_profile"
+        },
+        {
+          "artifact_id": "ENV-A20",
+          "evidence_kind": "external_owned_E1_collector_not_product_adapter"
+        },
+        {
+          "artifact_id": "ENV-A21",
+          "evidence_kind": "external_owned_E1_supervisor"
+        },
+        {
+          "artifact_id": "ENV-A55",
+          "evidence_kind": "E1_one_live_plan_now_closed"
+        }
+      ],
+      "specific_evidence": [
+        {
+          "artifact_id": "ENV-A25",
+          "evidence_kind": "actual_closed_E1_partial_worker_record"
+        },
+        {
+          "artifact_id": "ENV-A26",
+          "evidence_kind": "root_closed_E1_DATA_review"
+        },
+        {
+          "artifact_id": "ENV-A27",
+          "evidence_kind": "independent_closed_E1_DATA_reconciliation"
+        }
+      ],
+      "source_symbols_or_selectors": [
+        "ENV-A20 Collector.get/run; ENV-A21 run",
+        "ENV-A27#/observations"
+      ],
+      "primary_source_ids": [],
+      "supported_claim": "3localGET/200,200,307/6859returnedbytes; authunretained, configunavailable, noLocation/follow; allallowancesclosed.",
+      "withheld_claims": [
+        "Complete metadata success",
+        "Compatibility failure",
+        "Known E1 redirect origin",
+        "Retry/resume/follow authority"
+      ]
+    },
+    {
+      "id": "ENV-R11",
+      "tickets": [
+        "DLV-08",
+        "DLV-09",
+        "DLV-10"
+      ],
+      "principle": "Answer the scoped origin question while preserving a held configuration GET and close uncertainty.",
+      "decision_or_support_status": "Hsource correction before controls; actual closed origin-only completion.",
+      "implementation_or_proposal": [
+        {
+          "artifact_id": "ENV-A29",
+          "evidence_kind": "frozen_H_V3_profile"
+        },
+        {
+          "artifact_id": "ENV-A30",
+          "evidence_kind": "external_owned_H_collector"
+        },
+        {
+          "artifact_id": "ENV-A31",
+          "evidence_kind": "external_owned_H_supervisor"
+        }
+      ],
+      "specific_evidence": [
+        {
+          "artifact_id": "ENV-A33",
+          "evidence_kind": "H_V3_precontrol_static_review_no_execution"
+        },
+        {
+          "artifact_id": "ENV-A36",
+          "evidence_kind": "actual_H_83_predicate_four_fake_software_cohort"
+        },
+        {
+          "artifact_id": "ENV-A38",
+          "evidence_kind": "actual_H_origin_only_worker_record"
+        },
+        {
+          "artifact_id": "ENV-A39",
+          "evidence_kind": "root_H_closed_DATA_review"
+        },
+        {
+          "artifact_id": "ENV-A50",
+          "evidence_kind": "actual_H_named_process_exit_scope"
+        }
+      ],
+      "source_symbols_or_selectors": [
+        "ENV-A30 final_collection_reason/Collector.get/Collector.run",
+        "ENV-A31 run"
+      ],
+      "primary_source_ids": [],
+      "supported_claim": "Close-unknown overrides expectedredirect; actualHclose_returned permits origin-only completion, never config or ABI proof.",
+      "withheld_claims": [
+        "Config GET succeeded",
+        "Untested close/Popen/OS failure paths dynamically qualified",
+        "Unexecuted H versions retrospectively passed"
+      ]
+    },
+    {
+      "id": "ENV-R12",
+      "tickets": [
+        "DLV-08",
+        "DLV-09",
+        "DLV-10"
+      ],
+      "principle": "Sanitized origin syntax does not become exact routing or trust evidence.",
+      "decision_or_support_status": "H V3 bounded projection and corrected source claims.",
+      "implementation_or_proposal": [
+        {
+          "artifact_id": "ENV-A28",
+          "evidence_kind": "Docker_documentary_origin_and_H_F_proposal"
+        },
+        {
+          "artifact_id": "ENV-A29",
+          "evidence_kind": "frozen_H_V3_profile"
+        },
+        {
+          "artifact_id": "ENV-A30",
+          "evidence_kind": "external_owned_H_collector"
+        }
+      ],
+      "specific_evidence": [
+        {
+          "artifact_id": "ENV-A32",
+          "evidence_kind": "unexecuted_H_V2_source_discrepancies"
+        },
+        {
+          "artifact_id": "ENV-A33",
+          "evidence_kind": "H_V3_precontrol_static_review_no_execution"
+        },
+        {
+          "artifact_id": "ENV-A38",
+          "evidence_kind": "actual_H_origin_only_worker_record"
+        },
+        {
+          "artifact_id": "ENV-A39",
+          "evidence_kind": "root_H_closed_DATA_review"
+        },
+        {
+          "artifact_id": "ENV-A40",
+          "evidence_kind": "independent_H_83_DATA_predicates_distinct_from_controls"
+        }
+      ],
+      "source_symbols_or_selectors": [
+        "ENV-A30 redirect_origin/one_location; Collector.get call passes self.token",
+        "ENV-A29#/redirect_projection"
+      ],
+      "primary_source_ids": [
+        "ENV-P01",
+        "ENV-P02"
+      ],
+      "supported_claim": "RecordedHTTPS production.cloudfront.docker.com:443 implicitport, rawsyntaxflags and nonemptyquery; rawknown token checked beforelowercase.",
+      "withheld_claims": [
+        "Full Location/path/query/signature known or retained",
+        "DNS/IP/IDNA/ownership validation",
+        "CDN allowlist adoption or request authority",
+        "No transformed-secret encoding ever possible"
+      ]
+    },
+    {
+      "id": "ENV-R13",
+      "tickets": [
+        "DLV-08",
+        "DLV-09",
+        "DLV-10"
+      ],
+      "principle": "Control strengths and live scientific units remain separate.",
+      "decision_or_support_status": "One closed H synthetic cohort,83predicates/4fake entries.",
+      "implementation_or_proposal": [
+        {
+          "artifact_id": "ENV-A34",
+          "evidence_kind": "H_single_four_fake_control_plan"
+        },
+        {
+          "artifact_id": "ENV-A35",
+          "evidence_kind": "owned_control_source_no_scientific_unit"
+        },
+        {
+          "artifact_id": "ENV-A53",
+          "evidence_kind": "H_control_grant_distinct_from_live_admission"
+        }
+      ],
+      "specific_evidence": [
+        {
+          "artifact_id": "ENV-A36",
+          "evidence_kind": "actual_H_83_predicate_four_fake_software_cohort"
+        }
+      ],
+      "source_symbols_or_selectors": [
+        "ENV-A35 pure_origin/pure_custody/redirect_flow/wrong_digest_flow/source_invariants"
+      ],
+      "primary_source_ids": [],
+      "supported_claim": "Syntheticredirect/wrongdigest and puregrammar/custody/source-order cases passed within own finite control profile.",
+      "withheld_claims": [
+        "Actual TLS or CDN behavior",
+        "Positive full real4370B flow",
+        "Supervisor dynamic failure/cleanup/OS deadline coverage",
+        "Scientific sample size83 or4"
+      ]
+    },
+    {
+      "id": "ENV-R14",
+      "tickets": [
+        "DLV-08",
+        "DLV-09",
+        "DLV-10"
+      ],
+      "principle": "Retained-data reconciliation checks identity and scoped observations without rerunning effects.",
+      "decision_or_support_status": "Actual H2GET origin-only account closed; separate root25 and independent83DATA checks.",
+      "implementation_or_proposal": [
+        {
+          "artifact_id": "ENV-A29",
+          "evidence_kind": "frozen_H_V3_profile"
+        },
+        {
+          "artifact_id": "ENV-A30",
+          "evidence_kind": "external_owned_H_collector"
+        },
+        {
+          "artifact_id": "ENV-A31",
+          "evidence_kind": "external_owned_H_supervisor"
+        },
+        {
+          "artifact_id": "ENV-A54",
+          "evidence_kind": "H_one_live_cohort_admission_now_closed"
+        }
+      ],
+      "specific_evidence": [
+        {
+          "artifact_id": "ENV-A37",
+          "evidence_kind": "actual_H_authority_scope_join"
+        },
+        {
+          "artifact_id": "ENV-A38",
+          "evidence_kind": "actual_H_origin_only_worker_record"
+        },
+        {
+          "artifact_id": "ENV-A39",
+          "evidence_kind": "root_H_closed_DATA_review"
+        },
+        {
+          "artifact_id": "ENV-A40",
+          "evidence_kind": "independent_H_83_DATA_predicates_distinct_from_controls"
+        },
+        {
+          "artifact_id": "ENV-A50",
+          "evidence_kind": "actual_H_named_process_exit_scope"
+        }
+      ],
+      "source_symbols_or_selectors": [
+        "ENV-A40#/checks",
+        "ENV-A40#/custody_limits"
+      ],
+      "primary_source_ids": [],
+      "supported_claim": "13accountfiles and authority/source/process joins reconcile;2localGET/200,307/5493authbytes; no body/destination/config observed.",
+      "withheld_claims": [
+        "Raw auth/token or origin projection independently recomputed",
+        "Wire/OS/global secret absence attestation",
+        "83DATA predicates equal83control predicates in unit",
+        "New scientific case or paid result"
+      ]
+    },
+    {
+      "id": "ENV-R15",
+      "tickets": [
+        "DLV-08",
+        "DLV-09",
+        "DLV-10"
+      ],
+      "principle": "A new following operation requires fresh exact capability/audience authority; later data availability preserves earlier cutoffs.",
+      "decision_or_support_status": "F separately qualified/admitted/executed and closed as exact-configuration metadata only.",
+      "implementation_or_proposal": [
+        {
+          "artifact_id": "ENV-A57",
+          "evidence_kind": "frozen_F_profile"
+        },
+        {
+          "artifact_id": "ENV-A58",
+          "evidence_kind": "external_owned_F_collector_not_graph_adapter"
+        },
+        {
+          "artifact_id": "ENV-A59",
+          "evidence_kind": "external_owned_F_supervisor"
+        },
+        {
+          "artifact_id": "ENV-A60",
+          "evidence_kind": "F_finite_control_source"
+        },
+        {
+          "artifact_id": "ENV-A61",
+          "evidence_kind": "F_five_fake_plan"
+        }
+      ],
+      "specific_evidence": [
+        {
+          "artifact_id": "ENV-A62",
+          "evidence_kind": "F_precontrol_independent_source_review"
+        },
+        {
+          "artifact_id": "ENV-A63",
+          "evidence_kind": "actual_F_82_predicate_five_fake_control_cohort"
+        },
+        {
+          "artifact_id": "ENV-A64",
+          "evidence_kind": "actual_F_authority_scope"
+        },
+        {
+          "artifact_id": "ENV-A65",
+          "evidence_kind": "actual_F_closed_exact_config_worker_record"
+        },
+        {
+          "artifact_id": "ENV-A66",
+          "evidence_kind": "external_exact_config_identity_only_no_raw_payload_copied"
+        },
+        {
+          "artifact_id": "ENV-A67",
+          "evidence_kind": "actual_F_named_process_exit_scope"
+        },
+        {
+          "artifact_id": "ENV-A68",
+          "evidence_kind": "root_F_32_DATA_predicates"
+        },
+        {
+          "artifact_id": "ENV-A69",
+          "evidence_kind": "independent_F_56_DATA_predicates"
+        },
+        {
+          "artifact_id": "ENV-A70",
+          "evidence_kind": "F_one_live_admission_now_closed"
+        },
+        {
+          "artifact_id": "ENV-A71",
+          "evidence_kind": "F_control_grant_now_closed"
+        },
+        {
+          "artifact_id": "ENV-A72",
+          "evidence_kind": "F_control_to_live_plan_now_closed"
+        }
+      ],
+      "source_symbols_or_selectors": [
+        "ENV-A58 approved_cdn_location/location_custody_markers/checked_retention_bytes/Collector.get/Collector.run",
+        "ENV-A60 pure_route/pure_custody/wrong_CDN_digest/unapproved_origin/source_invariants"
+      ],
+      "primary_source_ids": [
+        "ENV-P01",
+        "ENV-P02"
+      ],
+      "supported_claim": "F82software predicates/5fake followed by one actual3GET/9863B cohort retained exact4370B configSHA36f259...; declaredlinuxamd64/no3selectedEnvhints. Root32/independent56DATA joins closed; source/control-qualified audience and recorded gates, raw signed request/wire headers unavailable.",
+      "withheld_claims": [
+        "Installed Python ABI/image/runtime/graph scientific qualification",
+        "Independent raw signedURL/token/wire-header recomputation",
+        "H proved full path/query",
+        "Cryptographic signature or expiry-time validity",
+        "Retry/resume or another cohort authority",
+        "Prelaunch positive real4370B fixture existed"
+      ]
+    },
+    {
+      "id": "ENV-R16",
+      "tickets": [
+        "DLV-08",
+        "DLV-09",
+        "DLV-10"
+      ],
+      "principle": "Prepare a faithful baseline before separately adjudicating compatibility interventions.",
+      "decision_or_support_status": "Root development preparation choice only;132exactpins/no-deps/menu preserved.",
+      "implementation_or_proposal": [
+        {
+          "artifact_id": "ENV-A02",
+          "evidence_kind": "root_planning_direction_no_provisioning_authority"
+        },
+        {
+          "artifact_id": "ENV-A03",
+          "evidence_kind": "source_inventory_and_unbuilt_obligations"
+        },
+        {
+          "artifact_id": "ENV-A11",
+          "evidence_kind": "comparison_and_unadmitted_next_packet"
+        }
+      ],
+      "specific_evidence": [
+        {
+          "artifact_id": "ENV-A02",
+          "evidence_kind": "root_planning_direction_no_provisioning_authority"
+        },
+        {
+          "artifact_id": "ENV-A12",
+          "evidence_kind": "documentary_PyPI_constraints_not_raw_intake"
+        },
+        {
+          "artifact_id": "ENV-A13",
+          "evidence_kind": "selected_documentary_fields_no_raw_body_or_freshness_attestation"
+        },
+        {
+          "artifact_id": "ENV-A14",
+          "evidence_kind": "later_engine_cache_DATA_join"
+        }
+      ],
+      "source_symbols_or_selectors": [],
+      "primary_source_ids": [],
+      "supported_claim": "AuthoredCPU Docker is firstdevelopmentcandidate; acquisition/system/vendored/license/staging/recovery plans remain prerequisites.",
+      "withheld_claims": [
+        "Provisioning performed or granted",
+        "Three declared conflicts repaired",
+        "Scientific primary environment adopted",
+        "Stock label for modified pins/modules/menu"
+      ]
+    },
+    {
+      "id": "ENV-R17",
+      "tickets": [
+        "DLV-08",
+        "DLV-09",
+        "DLV-10"
+      ],
+      "principle": "Current writer/source custody cannot authenticate historical delivery or warrant.",
+      "decision_or_support_status": "Two bounded archive planning reports; root32output pins verified.",
+      "implementation_or_proposal": [
+        {
+          "artifact_id": "ENV-A41",
+          "evidence_kind": "bounded_archive_export_locator_no_new_delivery"
+        },
+        {
+          "artifact_id": "ENV-A42",
+          "evidence_kind": "current_writer_source_semantics_and_historical_limits"
+        },
+        {
+          "artifact_id": "ENV-A44",
+          "evidence_kind": "source_writer_schema_map_not_safe_assessor_delivery"
+        }
+      ],
+      "specific_evidence": [
+        {
+          "artifact_id": "ENV-A41",
+          "evidence_kind": "bounded_archive_export_locator_no_new_delivery"
+        },
+        {
+          "artifact_id": "ENV-A42",
+          "evidence_kind": "current_writer_source_semantics_and_historical_limits"
+        },
+        {
+          "artifact_id": "ENV-A43",
+          "evidence_kind": "root_32_output_pin_verification_not_source_reexecution"
+        }
+      ],
+      "source_symbols_or_selectors": [],
+      "primary_source_ids": [],
+      "supported_claim": "No minimized six-key export located/accepted in scope; diagnostic truth/metrics stay outside delivery evidence; historical producer/cutoff/warrant unresolved.",
+      "withheld_claims": [
+        "Raw archive body admission",
+        "Historical delivery/finalgraph/genuine-or-harm eligibility",
+        "New independent case/denominator",
+        "Root output hashes are source replay"
+      ]
+    },
+    {
+      "id": "ENV-R18",
+      "tickets": [
+        "DLV-08",
+        "DLV-09",
+        "DLV-10"
+      ],
+      "principle": "Progressive cheap qualification must preserve the scientific and spending gates.",
+      "decision_or_support_status": "Next stage plan, not execution authority.",
+      "implementation_or_proposal": [
+        {
+          "artifact_id": "ENV-A02",
+          "evidence_kind": "root_planning_direction_no_provisioning_authority"
+        },
+        {
+          "artifact_id": "ENV-A03",
+          "evidence_kind": "source_inventory_and_unbuilt_obligations"
+        },
+        {
+          "artifact_id": "ENV-A04",
+          "evidence_kind": "source_proposal_narrative"
+        },
+        {
+          "artifact_id": "ENV-A28",
+          "evidence_kind": "Docker_documentary_origin_and_H_F_proposal"
+        }
+      ],
+      "specific_evidence": [
+        {
+          "artifact_id": "ENV-A02",
+          "evidence_kind": "root_planning_direction_no_provisioning_authority"
+        },
+        {
+          "artifact_id": "ENV-A26",
+          "evidence_kind": "root_closed_E1_DATA_review"
+        },
+        {
+          "artifact_id": "ENV-A39",
+          "evidence_kind": "root_H_closed_DATA_review"
+        },
+        {
+          "artifact_id": "ENV-A43",
+          "evidence_kind": "root_32_output_pin_verification_not_source_reexecution"
+        },
+        {
+          "artifact_id": "ENV-A68",
+          "evidence_kind": "root_F_32_DATA_predicates"
+        },
+        {
+          "artifact_id": "ENV-A69",
+          "evidence_kind": "independent_F_56_DATA_predicates"
+        },
+        {
+          "artifact_id": "ENV-A73",
+          "evidence_kind": "immutable_base_acquisition_proposal_no_pull_grant"
+        },
+        {
+          "artifact_id": "ENV-A74",
+          "evidence_kind": "base_resource_pull_settlement_plan_not_execution"
+        }
+      ],
+      "source_symbols_or_selectors": [],
+      "primary_source_ids": [],
+      "supported_claim": "Use closed F metadata and owner-reported backing mapping to finish resource/daemon/controller/staging proposals before any acquisition; then Copilot configured-PC full-route DataFrame/output and automatic-output/case/study/auditor gates before scored runs.",
+      "withheld_claims": [
+        "New paid or scored approval",
+        "Paper contract/scoring/certificate/population change",
+        "Restart of historical build plan",
+        "All-system/fullgraph integration claim"
+      ]
+    },
+    {
+      "id": "ENV-R19",
+      "tickets": [
+        "DLV-08",
+        "DLV-09",
+        "DLV-10"
+      ],
+      "principle": "Immutable-base acquisition, available artifact and settled daemon/resource effects require separate evidence.",
+      "decision_or_support_status": "Base-only proposal; owner-reported C: mapping received; root soft resource policy adopted for controller preparation only, no launch/control grant.",
+      "implementation_or_proposal": [
+        {
+          "artifact_id": "ENV-A02",
+          "evidence_kind": "root_planning_direction_no_provisioning_authority"
+        },
+        {
+          "artifact_id": "ENV-A73",
+          "evidence_kind": "immutable_base_acquisition_proposal_no_pull_grant"
+        },
+        {
+          "artifact_id": "ENV-A74",
+          "evidence_kind": "base_resource_pull_settlement_plan_not_execution"
+        },
+        {
+          "artifact_id": "ENV-A82",
+          "evidence_kind": "root_soft_controller_preparation_policy_not_launch_authority"
+        }
+      ],
+      "specific_evidence": [
+        {
+          "artifact_id": "ENV-A68",
+          "evidence_kind": "root_F_32_DATA_predicates"
+        },
+        {
+          "artifact_id": "ENV-A73",
+          "evidence_kind": "immutable_base_acquisition_proposal_no_pull_grant"
+        },
+        {
+          "artifact_id": "ENV-A74",
+          "evidence_kind": "base_resource_pull_settlement_plan_not_execution"
+        },
+        {
+          "artifact_id": "ENV-A78",
+          "evidence_kind": "operational_resource_receipt_identity_only_private_fields_not_copied"
+        },
+        {
+          "artifact_id": "ENV-A79",
+          "evidence_kind": "operational_proxy_classification_identity_only_private_fields_not_copied"
+        },
+        {
+          "artifact_id": "ENV-A80",
+          "evidence_kind": "owner_reported_backing_mapping_identity_no_personal_path_copied"
+        },
+        {
+          "artifact_id": "ENV-A81",
+          "evidence_kind": "mapped_volume_capacity_receipt_identity_only_no_private_quantities_copied"
+        },
+        {
+          "artifact_id": "ENV-A82",
+          "evidence_kind": "root_soft_controller_preparation_policy_not_launch_authority"
+        }
+      ],
+      "source_symbols_or_selectors": [
+        "ENV-A74 proposed resource/pull/reconciliation contracts; original plan cutoff remains unchanged",
+        "ENV-A80 owner-reported mapping; ENV-A82 preparation policy only, grant=false"
+      ],
+      "primary_source_ids": [],
+      "supported_claim": "Owner reports backing driveC without directory/VHD/settings-content reads. Root adopts only soft-monitored controller-preparation policy; reviewed source/controls and fresh explicit admission remain prerequisites. Client exit/kill differs from daemon/resource settlement; private path/hardware quantities omitted.",
+      "withheld_claims": [
+        "Pull/provision/build/run/install admission or execution",
+        "Hard per-pull storage/CPU/RAM quota established",
+        "Zero daemon retries/network-byte cap or daemon termination",
+        "Image/config metadata proves installed ABI",
+        "Private hardware or daemon identifiers disclosed"
+      ]
+    },
+    {
+      "id": "ENV-R20",
+      "tickets": [
+        "DLV-08",
+        "DLV-09",
+        "DLV-10"
+      ],
+      "principle": "Application license and maintainer manifest have their own identity and scope.",
+      "decision_or_support_status": "Two public source-data reads,1112B; no maintainer/runtime execution.",
+      "implementation_or_proposal": [
+        {
+          "artifact_id": "ENV-A73",
+          "evidence_kind": "immutable_base_acquisition_proposal_no_pull_grant"
+        },
+        {
+          "artifact_id": "ENV-A74",
+          "evidence_kind": "base_resource_pull_settlement_plan_not_execution"
+        }
+      ],
+      "specific_evidence": [
+        {
+          "artifact_id": "ENV-A75",
+          "evidence_kind": "two_public_license_maintainer_manifest_DATA_reads"
+        }
+      ],
+      "source_symbols_or_selectors": [
+        "Native LICENSE1084B/MIT/retained2026contributor notice",
+        "requirements_dev.txt28B:pytest8.4.2,ruff0.15.13"
+      ],
+      "primary_source_ids": [],
+      "supported_claim": "Native license matches recordedP0 identity; maintainer manifest differs from CPU runtimeRuff0.7.2. Preserve notice/provenance and distinct manifests in future staging.",
+      "withheld_claims": [
+        "MIT covers all foreign images/system/vendored dependencies",
+        "Maintainer test/script executed",
+        "Runtime conflicts repaired or packages coinstalled",
+        "Framework Apache2 license changed"
+      ]
+    }
+  ],
+  "reader_limits": [
+    "Raw auth/Location intentionally unavailable: origin projection and token absence cannot be independently recomputed from original data.",
+    "HTTP body counters exclude headers/TLS/wire/prebuffer/unread redirect bodies.",
+    "No operational helper, native source, SDK/model/system/engine/network or gate/test rerun by this documentation writer.",
+    "F supplies exact configuration bytes and Linux/amd64 declarations only; installedABI/executed image behavior/fullgraph closure remain unqualified. Raw Env/history not included."
+  ],
+  "documentation_writer": {
+    "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/build_public_environment_draft_v3.py",
+    "sha256": "47afb68061baf5f7d2c85886e1e677882814f554ded2e53697192d252096fc63",
+    "bytes": 6963
+  },
+  "validation_policy": "Construction validation covers retained DATA/raw identities, reference closure and public-payload/privacy checks only. Subsequent staged-tree acceptance and local commit have separate receipts; neither is asserted by this record.",
+  "draft_generation": 3,
+  "preserved_prior_draft": [
+    {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/public-environment-qualification-draft-v1/q1-copilot-native-environment-readiness-2026-11-11.md",
+      "sha256": "da234cd984c152b039da5c6e75157f29b77cbdcbd594b10ff84e4762c5b41d96",
+      "bytes": 21552
+    },
+    {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/public-environment-qualification-draft-v1/q1-copilot-native-environment-methodology-index-2026-11-11.json",
+      "sha256": "34d51dd08f3d2cd46292680b49714ded0ec94d08de803e2d0e0cc80e06d6ec08",
+      "bytes": 58393
+    },
+    {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/public-environment-qualification-draft-v2/q1-copilot-native-environment-readiness-2026-11-11.md",
+      "sha256": "2195ca718cc14dca1046b1e0728f5c3d9cecce8a24a31c17f6cc1395882cb317",
+      "bytes": 27275
+    },
+    {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/public-environment-qualification-draft-v2/q1-copilot-native-environment-methodology-index-2026-11-11.json",
+      "sha256": "fa55edbefd11bee97320f8267a054f0be0f9d3ee8d2d3519d52e2fa0c76ae6bd",
+      "bytes": 75676
+    }
+  ],
+  "current_configuration_knowledge": {
+    "exact_bytes_retained": true,
+    "bytes": 4370,
+    "declared_platform": {
+      "os": "linux",
+      "architecture": "amd64"
+    },
+    "three_selected_Python_Env_hint_names_found": [],
+    "installed_Python_ABI": "unknown",
+    "image_runtime_execution": "unqualified",
+    "earlier_E1_H_unknowns": "Preserved at their original cutoffs, no backfill"
+  },
+  "current_operational_planning_status": {
+    "root_direction_receipt": "ENV-A02",
+    "scientific_environment": "unadopted",
+    "pull_provisioning_authority": false,
+    "backing_volume_clarification": "Owner-reported C: mapping received at later cutoff; no directory/VHD/settings-content read. Earlier pending-question cutoffs preserved.",
+    "private_resource_metadata": "Receipt identities only; no personal backing path, hardware/capacity quantities, daemon identifiers, proxy URLs or UI captures copied.",
+    "future_public_reproduction": "Raw external receipts/helper code/config remain workspace-local and outside installed wheel; paper/artifact release requires separate audience/provenance packaging.",
+    "root_base_resource_policy": "Soft-monitored controller-preparation direction only; no base control, CLI entry or pull authority.",
+    "controller_status": "SOURCE_PLAN_IN_PROGRESS_NOT_ADMITTED"
+  },
+  "repository_paths": [
+    "crucis_causal/docs/q1-copilot-native-environment-readiness-2026-11-11.md",
+    "crucis_causal/docs/q1-copilot-native-environment-methodology-index-2026-11-11.json"
+  ]
+}

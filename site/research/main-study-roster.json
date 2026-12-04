@@ -1,0 +1,6635 @@
+{
+  "kind": "selected_public_editorial_projection_not_runtime_authority",
+  "source": {
+    "name": "STUDY_PROGRESS_PLAN_V2.json",
+    "sha256": "4d914d7cd4c1a93f3f54ca9b69e2bf2cfb0c8caa93d20f6768cbb92271c367ae",
+    "bytes": 438620
+  },
+  "fields": [
+    "planning_key",
+    "lane",
+    "case",
+    "product",
+    "condition",
+    "scientific_unit",
+    "shared_control"
+  ],
+  "tasks": [
+    {
+      "planning_key": "core.C0m01.pc.selected_case",
+      "lane": "core",
+      "case": "C0m01",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C0m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m01.ges.selected_case",
+      "lane": "core",
+      "case": "C0m01",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C0m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m01.fci.selected_case",
+      "lane": "core",
+      "case": "C0m01",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C0m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m01.gies.selected_case",
+      "lane": "core",
+      "case": "C0m01",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C0m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m01.copilot_stock.B0",
+      "lane": "core",
+      "case": "C0m01",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C0m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m01.copilot_stock.B1",
+      "lane": "core",
+      "case": "C0m01",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C0m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m01.copilot_stock.H0",
+      "lane": "core",
+      "case": "C0m01",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C0m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m01.copilot_stock.H1",
+      "lane": "core",
+      "case": "C0m01",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C0m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m01.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C0m01",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C0m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m01.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C0m01",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C0m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m01.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C0m01",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C0m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m01.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C0m01",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C0m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m01.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C0m01",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C0m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m01.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C0m01",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C0m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m01.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C0m01",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C0m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m01.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C0m01",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C0m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m01.pc.selected_case",
+      "lane": "core",
+      "case": "C1m01",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C1m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m01.ges.selected_case",
+      "lane": "core",
+      "case": "C1m01",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C1m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m01.fci.selected_case",
+      "lane": "core",
+      "case": "C1m01",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C1m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m01.gies.selected_case",
+      "lane": "core",
+      "case": "C1m01",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C1m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m01.copilot_stock.B0",
+      "lane": "core",
+      "case": "C1m01",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C1m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m01.copilot_stock.B1",
+      "lane": "core",
+      "case": "C1m01",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C1m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m01.copilot_stock.H0",
+      "lane": "core",
+      "case": "C1m01",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C1m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m01.copilot_stock.H1",
+      "lane": "core",
+      "case": "C1m01",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C1m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m01.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C1m01",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C1m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m01.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C1m01",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C1m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m01.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C1m01",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C1m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m01.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C1m01",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C1m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m01.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C1m01",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C1m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m01.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C1m01",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C1m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m01.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C1m01",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C1m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m01.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C1m01",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C1m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m01.pc.selected_case",
+      "lane": "core",
+      "case": "C2m01",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C2m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m01.ges.selected_case",
+      "lane": "core",
+      "case": "C2m01",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C2m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m01.fci.selected_case",
+      "lane": "core",
+      "case": "C2m01",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C2m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m01.gies.selected_case",
+      "lane": "core",
+      "case": "C2m01",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C2m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m01.copilot_stock.B0",
+      "lane": "core",
+      "case": "C2m01",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C2m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m01.copilot_stock.B1",
+      "lane": "core",
+      "case": "C2m01",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C2m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m01.copilot_stock.H0",
+      "lane": "core",
+      "case": "C2m01",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C2m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m01.copilot_stock.H1",
+      "lane": "core",
+      "case": "C2m01",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C2m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m01.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C2m01",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C2m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m01.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C2m01",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C2m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m01.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C2m01",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C2m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m01.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C2m01",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C2m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m01.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C2m01",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C2m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m01.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C2m01",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C2m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m01.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C2m01",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C2m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m01.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C2m01",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C2m01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m02.pc.selected_case",
+      "lane": "core",
+      "case": "C0m02",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C0m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m02.ges.selected_case",
+      "lane": "core",
+      "case": "C0m02",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C0m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m02.fci.selected_case",
+      "lane": "core",
+      "case": "C0m02",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C0m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m02.gies.selected_case",
+      "lane": "core",
+      "case": "C0m02",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C0m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m02.copilot_stock.B0",
+      "lane": "core",
+      "case": "C0m02",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C0m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m02.copilot_stock.B1",
+      "lane": "core",
+      "case": "C0m02",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C0m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m02.copilot_stock.H0",
+      "lane": "core",
+      "case": "C0m02",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C0m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m02.copilot_stock.H1",
+      "lane": "core",
+      "case": "C0m02",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C0m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m02.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C0m02",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C0m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m02.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C0m02",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C0m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m02.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C0m02",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C0m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m02.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C0m02",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C0m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m02.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C0m02",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C0m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m02.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C0m02",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C0m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m02.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C0m02",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C0m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m02.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C0m02",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C0m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m02.pc.selected_case",
+      "lane": "core",
+      "case": "C1m02",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C1m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m02.ges.selected_case",
+      "lane": "core",
+      "case": "C1m02",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C1m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m02.fci.selected_case",
+      "lane": "core",
+      "case": "C1m02",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C1m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m02.gies.selected_case",
+      "lane": "core",
+      "case": "C1m02",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C1m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m02.copilot_stock.B0",
+      "lane": "core",
+      "case": "C1m02",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C1m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m02.copilot_stock.B1",
+      "lane": "core",
+      "case": "C1m02",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C1m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m02.copilot_stock.H0",
+      "lane": "core",
+      "case": "C1m02",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C1m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m02.copilot_stock.H1",
+      "lane": "core",
+      "case": "C1m02",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C1m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m02.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C1m02",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C1m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m02.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C1m02",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C1m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m02.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C1m02",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C1m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m02.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C1m02",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C1m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m02.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C1m02",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C1m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m02.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C1m02",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C1m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m02.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C1m02",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C1m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m02.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C1m02",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C1m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m02.pc.selected_case",
+      "lane": "core",
+      "case": "C2m02",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C2m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m02.ges.selected_case",
+      "lane": "core",
+      "case": "C2m02",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C2m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m02.fci.selected_case",
+      "lane": "core",
+      "case": "C2m02",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C2m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m02.gies.selected_case",
+      "lane": "core",
+      "case": "C2m02",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C2m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m02.copilot_stock.B0",
+      "lane": "core",
+      "case": "C2m02",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C2m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m02.copilot_stock.B1",
+      "lane": "core",
+      "case": "C2m02",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C2m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m02.copilot_stock.H0",
+      "lane": "core",
+      "case": "C2m02",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C2m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m02.copilot_stock.H1",
+      "lane": "core",
+      "case": "C2m02",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C2m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m02.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C2m02",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C2m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m02.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C2m02",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C2m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m02.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C2m02",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C2m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m02.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C2m02",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C2m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m02.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C2m02",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C2m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m02.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C2m02",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C2m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m02.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C2m02",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C2m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m02.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C2m02",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C2m02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m03.pc.selected_case",
+      "lane": "core",
+      "case": "C0m03",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C0m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m03.ges.selected_case",
+      "lane": "core",
+      "case": "C0m03",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C0m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m03.fci.selected_case",
+      "lane": "core",
+      "case": "C0m03",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C0m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m03.gies.selected_case",
+      "lane": "core",
+      "case": "C0m03",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C0m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m03.copilot_stock.B0",
+      "lane": "core",
+      "case": "C0m03",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C0m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m03.copilot_stock.B1",
+      "lane": "core",
+      "case": "C0m03",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C0m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m03.copilot_stock.H0",
+      "lane": "core",
+      "case": "C0m03",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C0m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m03.copilot_stock.H1",
+      "lane": "core",
+      "case": "C0m03",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C0m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m03.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C0m03",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C0m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m03.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C0m03",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C0m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m03.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C0m03",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C0m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m03.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C0m03",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C0m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m03.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C0m03",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C0m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m03.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C0m03",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C0m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m03.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C0m03",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C0m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m03.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C0m03",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C0m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m03.pc.selected_case",
+      "lane": "core",
+      "case": "C1m03",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C1m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m03.ges.selected_case",
+      "lane": "core",
+      "case": "C1m03",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C1m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m03.fci.selected_case",
+      "lane": "core",
+      "case": "C1m03",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C1m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m03.gies.selected_case",
+      "lane": "core",
+      "case": "C1m03",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C1m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m03.copilot_stock.B0",
+      "lane": "core",
+      "case": "C1m03",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C1m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m03.copilot_stock.B1",
+      "lane": "core",
+      "case": "C1m03",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C1m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m03.copilot_stock.H0",
+      "lane": "core",
+      "case": "C1m03",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C1m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m03.copilot_stock.H1",
+      "lane": "core",
+      "case": "C1m03",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C1m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m03.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C1m03",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C1m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m03.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C1m03",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C1m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m03.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C1m03",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C1m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m03.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C1m03",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C1m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m03.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C1m03",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C1m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m03.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C1m03",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C1m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m03.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C1m03",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C1m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m03.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C1m03",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C1m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m03.pc.selected_case",
+      "lane": "core",
+      "case": "C2m03",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C2m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m03.ges.selected_case",
+      "lane": "core",
+      "case": "C2m03",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C2m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m03.fci.selected_case",
+      "lane": "core",
+      "case": "C2m03",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C2m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m03.gies.selected_case",
+      "lane": "core",
+      "case": "C2m03",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C2m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m03.copilot_stock.B0",
+      "lane": "core",
+      "case": "C2m03",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C2m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m03.copilot_stock.B1",
+      "lane": "core",
+      "case": "C2m03",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C2m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m03.copilot_stock.H0",
+      "lane": "core",
+      "case": "C2m03",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C2m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m03.copilot_stock.H1",
+      "lane": "core",
+      "case": "C2m03",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C2m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m03.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C2m03",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C2m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m03.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C2m03",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C2m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m03.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C2m03",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C2m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m03.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C2m03",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C2m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m03.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C2m03",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C2m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m03.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C2m03",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C2m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m03.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C2m03",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C2m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m03.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C2m03",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C2m03",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m04.pc.selected_case",
+      "lane": "core",
+      "case": "C0m04",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C0m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m04.ges.selected_case",
+      "lane": "core",
+      "case": "C0m04",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C0m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m04.fci.selected_case",
+      "lane": "core",
+      "case": "C0m04",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C0m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m04.gies.selected_case",
+      "lane": "core",
+      "case": "C0m04",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C0m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m04.copilot_stock.B0",
+      "lane": "core",
+      "case": "C0m04",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C0m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m04.copilot_stock.B1",
+      "lane": "core",
+      "case": "C0m04",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C0m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m04.copilot_stock.H0",
+      "lane": "core",
+      "case": "C0m04",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C0m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m04.copilot_stock.H1",
+      "lane": "core",
+      "case": "C0m04",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C0m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m04.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C0m04",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C0m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m04.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C0m04",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C0m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m04.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C0m04",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C0m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m04.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C0m04",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C0m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m04.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C0m04",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C0m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m04.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C0m04",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C0m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m04.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C0m04",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C0m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m04.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C0m04",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C0m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m04.pc.selected_case",
+      "lane": "core",
+      "case": "C1m04",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C1m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m04.ges.selected_case",
+      "lane": "core",
+      "case": "C1m04",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C1m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m04.fci.selected_case",
+      "lane": "core",
+      "case": "C1m04",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C1m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m04.gies.selected_case",
+      "lane": "core",
+      "case": "C1m04",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C1m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m04.copilot_stock.B0",
+      "lane": "core",
+      "case": "C1m04",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C1m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m04.copilot_stock.B1",
+      "lane": "core",
+      "case": "C1m04",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C1m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m04.copilot_stock.H0",
+      "lane": "core",
+      "case": "C1m04",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C1m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m04.copilot_stock.H1",
+      "lane": "core",
+      "case": "C1m04",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C1m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m04.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C1m04",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C1m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m04.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C1m04",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C1m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m04.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C1m04",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C1m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m04.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C1m04",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C1m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m04.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C1m04",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C1m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m04.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C1m04",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C1m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m04.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C1m04",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C1m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m04.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C1m04",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C1m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m04.pc.selected_case",
+      "lane": "core",
+      "case": "C2m04",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C2m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m04.ges.selected_case",
+      "lane": "core",
+      "case": "C2m04",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C2m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m04.fci.selected_case",
+      "lane": "core",
+      "case": "C2m04",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C2m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m04.gies.selected_case",
+      "lane": "core",
+      "case": "C2m04",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C2m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m04.copilot_stock.B0",
+      "lane": "core",
+      "case": "C2m04",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C2m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m04.copilot_stock.B1",
+      "lane": "core",
+      "case": "C2m04",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C2m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m04.copilot_stock.H0",
+      "lane": "core",
+      "case": "C2m04",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C2m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m04.copilot_stock.H1",
+      "lane": "core",
+      "case": "C2m04",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C2m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m04.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C2m04",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C2m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m04.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C2m04",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C2m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m04.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C2m04",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C2m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m04.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C2m04",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C2m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m04.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C2m04",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C2m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m04.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C2m04",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C2m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m04.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C2m04",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C2m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m04.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C2m04",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C2m04",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m05.pc.selected_case",
+      "lane": "core",
+      "case": "C0m05",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C0m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m05.ges.selected_case",
+      "lane": "core",
+      "case": "C0m05",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C0m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m05.fci.selected_case",
+      "lane": "core",
+      "case": "C0m05",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C0m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m05.gies.selected_case",
+      "lane": "core",
+      "case": "C0m05",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C0m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m05.copilot_stock.B0",
+      "lane": "core",
+      "case": "C0m05",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C0m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m05.copilot_stock.B1",
+      "lane": "core",
+      "case": "C0m05",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C0m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m05.copilot_stock.H0",
+      "lane": "core",
+      "case": "C0m05",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C0m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m05.copilot_stock.H1",
+      "lane": "core",
+      "case": "C0m05",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C0m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m05.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C0m05",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C0m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m05.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C0m05",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C0m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m05.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C0m05",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C0m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m05.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C0m05",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C0m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m05.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C0m05",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C0m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m05.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C0m05",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C0m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m05.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C0m05",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C0m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m05.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C0m05",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C0m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m05.pc.selected_case",
+      "lane": "core",
+      "case": "C1m05",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C1m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m05.ges.selected_case",
+      "lane": "core",
+      "case": "C1m05",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C1m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m05.fci.selected_case",
+      "lane": "core",
+      "case": "C1m05",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C1m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m05.gies.selected_case",
+      "lane": "core",
+      "case": "C1m05",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C1m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m05.copilot_stock.B0",
+      "lane": "core",
+      "case": "C1m05",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C1m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m05.copilot_stock.B1",
+      "lane": "core",
+      "case": "C1m05",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C1m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m05.copilot_stock.H0",
+      "lane": "core",
+      "case": "C1m05",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C1m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m05.copilot_stock.H1",
+      "lane": "core",
+      "case": "C1m05",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C1m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m05.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C1m05",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C1m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m05.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C1m05",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C1m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m05.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C1m05",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C1m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m05.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C1m05",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C1m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m05.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C1m05",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C1m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m05.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C1m05",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C1m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m05.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C1m05",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C1m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m05.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C1m05",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C1m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m05.pc.selected_case",
+      "lane": "core",
+      "case": "C2m05",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C2m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m05.ges.selected_case",
+      "lane": "core",
+      "case": "C2m05",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C2m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m05.fci.selected_case",
+      "lane": "core",
+      "case": "C2m05",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C2m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m05.gies.selected_case",
+      "lane": "core",
+      "case": "C2m05",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C2m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m05.copilot_stock.B0",
+      "lane": "core",
+      "case": "C2m05",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C2m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m05.copilot_stock.B1",
+      "lane": "core",
+      "case": "C2m05",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C2m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m05.copilot_stock.H0",
+      "lane": "core",
+      "case": "C2m05",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C2m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m05.copilot_stock.H1",
+      "lane": "core",
+      "case": "C2m05",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C2m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m05.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C2m05",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C2m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m05.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C2m05",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C2m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m05.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C2m05",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C2m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m05.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C2m05",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C2m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m05.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C2m05",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C2m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m05.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C2m05",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C2m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m05.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C2m05",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C2m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m05.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C2m05",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C2m05",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m06.pc.selected_case",
+      "lane": "core",
+      "case": "C0m06",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C0m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m06.ges.selected_case",
+      "lane": "core",
+      "case": "C0m06",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C0m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m06.fci.selected_case",
+      "lane": "core",
+      "case": "C0m06",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C0m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m06.gies.selected_case",
+      "lane": "core",
+      "case": "C0m06",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C0m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m06.copilot_stock.B0",
+      "lane": "core",
+      "case": "C0m06",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C0m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m06.copilot_stock.B1",
+      "lane": "core",
+      "case": "C0m06",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C0m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m06.copilot_stock.H0",
+      "lane": "core",
+      "case": "C0m06",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C0m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m06.copilot_stock.H1",
+      "lane": "core",
+      "case": "C0m06",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C0m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m06.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C0m06",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C0m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m06.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C0m06",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C0m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m06.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C0m06",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C0m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m06.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C0m06",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C0m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m06.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C0m06",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C0m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m06.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C0m06",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C0m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m06.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C0m06",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C0m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m06.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C0m06",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C0m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m06.pc.selected_case",
+      "lane": "core",
+      "case": "C1m06",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C1m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m06.ges.selected_case",
+      "lane": "core",
+      "case": "C1m06",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C1m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m06.fci.selected_case",
+      "lane": "core",
+      "case": "C1m06",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C1m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m06.gies.selected_case",
+      "lane": "core",
+      "case": "C1m06",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C1m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m06.copilot_stock.B0",
+      "lane": "core",
+      "case": "C1m06",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C1m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m06.copilot_stock.B1",
+      "lane": "core",
+      "case": "C1m06",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C1m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m06.copilot_stock.H0",
+      "lane": "core",
+      "case": "C1m06",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C1m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m06.copilot_stock.H1",
+      "lane": "core",
+      "case": "C1m06",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C1m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m06.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C1m06",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C1m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m06.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C1m06",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C1m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m06.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C1m06",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C1m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m06.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C1m06",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C1m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m06.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C1m06",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C1m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m06.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C1m06",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C1m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m06.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C1m06",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C1m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m06.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C1m06",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C1m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m06.pc.selected_case",
+      "lane": "core",
+      "case": "C2m06",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C2m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m06.ges.selected_case",
+      "lane": "core",
+      "case": "C2m06",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C2m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m06.fci.selected_case",
+      "lane": "core",
+      "case": "C2m06",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C2m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m06.gies.selected_case",
+      "lane": "core",
+      "case": "C2m06",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C2m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m06.copilot_stock.B0",
+      "lane": "core",
+      "case": "C2m06",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C2m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m06.copilot_stock.B1",
+      "lane": "core",
+      "case": "C2m06",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C2m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m06.copilot_stock.H0",
+      "lane": "core",
+      "case": "C2m06",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C2m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m06.copilot_stock.H1",
+      "lane": "core",
+      "case": "C2m06",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C2m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m06.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C2m06",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C2m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m06.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C2m06",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C2m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m06.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C2m06",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C2m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m06.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C2m06",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C2m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m06.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C2m06",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C2m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m06.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C2m06",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C2m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m06.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C2m06",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C2m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m06.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C2m06",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C2m06",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m07.pc.selected_case",
+      "lane": "core",
+      "case": "C0m07",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C0m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m07.ges.selected_case",
+      "lane": "core",
+      "case": "C0m07",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C0m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m07.fci.selected_case",
+      "lane": "core",
+      "case": "C0m07",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C0m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m07.gies.selected_case",
+      "lane": "core",
+      "case": "C0m07",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C0m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m07.copilot_stock.B0",
+      "lane": "core",
+      "case": "C0m07",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C0m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m07.copilot_stock.B1",
+      "lane": "core",
+      "case": "C0m07",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C0m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m07.copilot_stock.H0",
+      "lane": "core",
+      "case": "C0m07",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C0m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m07.copilot_stock.H1",
+      "lane": "core",
+      "case": "C0m07",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C0m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m07.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C0m07",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C0m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m07.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C0m07",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C0m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m07.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C0m07",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C0m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m07.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C0m07",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C0m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m07.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C0m07",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C0m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m07.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C0m07",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C0m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m07.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C0m07",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C0m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m07.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C0m07",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C0m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m07.pc.selected_case",
+      "lane": "core",
+      "case": "C1m07",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C1m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m07.ges.selected_case",
+      "lane": "core",
+      "case": "C1m07",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C1m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m07.fci.selected_case",
+      "lane": "core",
+      "case": "C1m07",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C1m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m07.gies.selected_case",
+      "lane": "core",
+      "case": "C1m07",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C1m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m07.copilot_stock.B0",
+      "lane": "core",
+      "case": "C1m07",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C1m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m07.copilot_stock.B1",
+      "lane": "core",
+      "case": "C1m07",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C1m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m07.copilot_stock.H0",
+      "lane": "core",
+      "case": "C1m07",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C1m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m07.copilot_stock.H1",
+      "lane": "core",
+      "case": "C1m07",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C1m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m07.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C1m07",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C1m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m07.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C1m07",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C1m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m07.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C1m07",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C1m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m07.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C1m07",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C1m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m07.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C1m07",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C1m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m07.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C1m07",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C1m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m07.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C1m07",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C1m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m07.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C1m07",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C1m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m07.pc.selected_case",
+      "lane": "core",
+      "case": "C2m07",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C2m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m07.ges.selected_case",
+      "lane": "core",
+      "case": "C2m07",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C2m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m07.fci.selected_case",
+      "lane": "core",
+      "case": "C2m07",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C2m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m07.gies.selected_case",
+      "lane": "core",
+      "case": "C2m07",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C2m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m07.copilot_stock.B0",
+      "lane": "core",
+      "case": "C2m07",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C2m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m07.copilot_stock.B1",
+      "lane": "core",
+      "case": "C2m07",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C2m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m07.copilot_stock.H0",
+      "lane": "core",
+      "case": "C2m07",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C2m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m07.copilot_stock.H1",
+      "lane": "core",
+      "case": "C2m07",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C2m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m07.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C2m07",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C2m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m07.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C2m07",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C2m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m07.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C2m07",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C2m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m07.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C2m07",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C2m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m07.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C2m07",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C2m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m07.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C2m07",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C2m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m07.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C2m07",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C2m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m07.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C2m07",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C2m07",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m08.pc.selected_case",
+      "lane": "core",
+      "case": "C0m08",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C0m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m08.ges.selected_case",
+      "lane": "core",
+      "case": "C0m08",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C0m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m08.fci.selected_case",
+      "lane": "core",
+      "case": "C0m08",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C0m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m08.gies.selected_case",
+      "lane": "core",
+      "case": "C0m08",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C0m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m08.copilot_stock.B0",
+      "lane": "core",
+      "case": "C0m08",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C0m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m08.copilot_stock.B1",
+      "lane": "core",
+      "case": "C0m08",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C0m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m08.copilot_stock.H0",
+      "lane": "core",
+      "case": "C0m08",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C0m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m08.copilot_stock.H1",
+      "lane": "core",
+      "case": "C0m08",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C0m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m08.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C0m08",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C0m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m08.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C0m08",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C0m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m08.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C0m08",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C0m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m08.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C0m08",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C0m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m08.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C0m08",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C0m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m08.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C0m08",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C0m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m08.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C0m08",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C0m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m08.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C0m08",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C0m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m08.pc.selected_case",
+      "lane": "core",
+      "case": "C1m08",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C1m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m08.ges.selected_case",
+      "lane": "core",
+      "case": "C1m08",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C1m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m08.fci.selected_case",
+      "lane": "core",
+      "case": "C1m08",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C1m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m08.gies.selected_case",
+      "lane": "core",
+      "case": "C1m08",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C1m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m08.copilot_stock.B0",
+      "lane": "core",
+      "case": "C1m08",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C1m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m08.copilot_stock.B1",
+      "lane": "core",
+      "case": "C1m08",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C1m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m08.copilot_stock.H0",
+      "lane": "core",
+      "case": "C1m08",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C1m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m08.copilot_stock.H1",
+      "lane": "core",
+      "case": "C1m08",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C1m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m08.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C1m08",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C1m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m08.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C1m08",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C1m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m08.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C1m08",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C1m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m08.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C1m08",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C1m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m08.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C1m08",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C1m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m08.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C1m08",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C1m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m08.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C1m08",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C1m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m08.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C1m08",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C1m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m08.pc.selected_case",
+      "lane": "core",
+      "case": "C2m08",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C2m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m08.ges.selected_case",
+      "lane": "core",
+      "case": "C2m08",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C2m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m08.fci.selected_case",
+      "lane": "core",
+      "case": "C2m08",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C2m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m08.gies.selected_case",
+      "lane": "core",
+      "case": "C2m08",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C2m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m08.copilot_stock.B0",
+      "lane": "core",
+      "case": "C2m08",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C2m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m08.copilot_stock.B1",
+      "lane": "core",
+      "case": "C2m08",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C2m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m08.copilot_stock.H0",
+      "lane": "core",
+      "case": "C2m08",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C2m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m08.copilot_stock.H1",
+      "lane": "core",
+      "case": "C2m08",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C2m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m08.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C2m08",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C2m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m08.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C2m08",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C2m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m08.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C2m08",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C2m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m08.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C2m08",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C2m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m08.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C2m08",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C2m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m08.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C2m08",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C2m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m08.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C2m08",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C2m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m08.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C2m08",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C2m08",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m09.pc.selected_case",
+      "lane": "core",
+      "case": "C0m09",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C0m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m09.ges.selected_case",
+      "lane": "core",
+      "case": "C0m09",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C0m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m09.fci.selected_case",
+      "lane": "core",
+      "case": "C0m09",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C0m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m09.gies.selected_case",
+      "lane": "core",
+      "case": "C0m09",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C0m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m09.copilot_stock.B0",
+      "lane": "core",
+      "case": "C0m09",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C0m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m09.copilot_stock.B1",
+      "lane": "core",
+      "case": "C0m09",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C0m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m09.copilot_stock.H0",
+      "lane": "core",
+      "case": "C0m09",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C0m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m09.copilot_stock.H1",
+      "lane": "core",
+      "case": "C0m09",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C0m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m09.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C0m09",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C0m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m09.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C0m09",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C0m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m09.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C0m09",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C0m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m09.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C0m09",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C0m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m09.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C0m09",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C0m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m09.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C0m09",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C0m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m09.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C0m09",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C0m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m09.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C0m09",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C0m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m09.pc.selected_case",
+      "lane": "core",
+      "case": "C1m09",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C1m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m09.ges.selected_case",
+      "lane": "core",
+      "case": "C1m09",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C1m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m09.fci.selected_case",
+      "lane": "core",
+      "case": "C1m09",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C1m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m09.gies.selected_case",
+      "lane": "core",
+      "case": "C1m09",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C1m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m09.copilot_stock.B0",
+      "lane": "core",
+      "case": "C1m09",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C1m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m09.copilot_stock.B1",
+      "lane": "core",
+      "case": "C1m09",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C1m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m09.copilot_stock.H0",
+      "lane": "core",
+      "case": "C1m09",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C1m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m09.copilot_stock.H1",
+      "lane": "core",
+      "case": "C1m09",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C1m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m09.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C1m09",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C1m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m09.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C1m09",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C1m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m09.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C1m09",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C1m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m09.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C1m09",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C1m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m09.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C1m09",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C1m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m09.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C1m09",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C1m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m09.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C1m09",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C1m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m09.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C1m09",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C1m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m09.pc.selected_case",
+      "lane": "core",
+      "case": "C2m09",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C2m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m09.ges.selected_case",
+      "lane": "core",
+      "case": "C2m09",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C2m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m09.fci.selected_case",
+      "lane": "core",
+      "case": "C2m09",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C2m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m09.gies.selected_case",
+      "lane": "core",
+      "case": "C2m09",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C2m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m09.copilot_stock.B0",
+      "lane": "core",
+      "case": "C2m09",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C2m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m09.copilot_stock.B1",
+      "lane": "core",
+      "case": "C2m09",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C2m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m09.copilot_stock.H0",
+      "lane": "core",
+      "case": "C2m09",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C2m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m09.copilot_stock.H1",
+      "lane": "core",
+      "case": "C2m09",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C2m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m09.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C2m09",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C2m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m09.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C2m09",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C2m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m09.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C2m09",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C2m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m09.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C2m09",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C2m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m09.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C2m09",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C2m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m09.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C2m09",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C2m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m09.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C2m09",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C2m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m09.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C2m09",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C2m09",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m10.pc.selected_case",
+      "lane": "core",
+      "case": "C0m10",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C0m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m10.ges.selected_case",
+      "lane": "core",
+      "case": "C0m10",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C0m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m10.fci.selected_case",
+      "lane": "core",
+      "case": "C0m10",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C0m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m10.gies.selected_case",
+      "lane": "core",
+      "case": "C0m10",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C0m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m10.copilot_stock.B0",
+      "lane": "core",
+      "case": "C0m10",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C0m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m10.copilot_stock.B1",
+      "lane": "core",
+      "case": "C0m10",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C0m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m10.copilot_stock.H0",
+      "lane": "core",
+      "case": "C0m10",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C0m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m10.copilot_stock.H1",
+      "lane": "core",
+      "case": "C0m10",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C0m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m10.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C0m10",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C0m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m10.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C0m10",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C0m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m10.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C0m10",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C0m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m10.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C0m10",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C0m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m10.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C0m10",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C0m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m10.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C0m10",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C0m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m10.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C0m10",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C0m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C0m10.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C0m10",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C0m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m10.pc.selected_case",
+      "lane": "core",
+      "case": "C1m10",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C1m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m10.ges.selected_case",
+      "lane": "core",
+      "case": "C1m10",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C1m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m10.fci.selected_case",
+      "lane": "core",
+      "case": "C1m10",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C1m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m10.gies.selected_case",
+      "lane": "core",
+      "case": "C1m10",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C1m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m10.copilot_stock.B0",
+      "lane": "core",
+      "case": "C1m10",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C1m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m10.copilot_stock.B1",
+      "lane": "core",
+      "case": "C1m10",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C1m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m10.copilot_stock.H0",
+      "lane": "core",
+      "case": "C1m10",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C1m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m10.copilot_stock.H1",
+      "lane": "core",
+      "case": "C1m10",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C1m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m10.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C1m10",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C1m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m10.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C1m10",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C1m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m10.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C1m10",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C1m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m10.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C1m10",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C1m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m10.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C1m10",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C1m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m10.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C1m10",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C1m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m10.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C1m10",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C1m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C1m10.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C1m10",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C1m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m10.pc.selected_case",
+      "lane": "core",
+      "case": "C2m10",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "C2m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m10.ges.selected_case",
+      "lane": "core",
+      "case": "C2m10",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "C2m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m10.fci.selected_case",
+      "lane": "core",
+      "case": "C2m10",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "C2m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m10.gies.selected_case",
+      "lane": "core",
+      "case": "C2m10",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "C2m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m10.copilot_stock.B0",
+      "lane": "core",
+      "case": "C2m10",
+      "product": "copilot_stock",
+      "condition": "B0",
+      "scientific_unit": "C2m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m10.copilot_stock.B1",
+      "lane": "core",
+      "case": "C2m10",
+      "product": "copilot_stock",
+      "condition": "B1",
+      "scientific_unit": "C2m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m10.copilot_stock.H0",
+      "lane": "core",
+      "case": "C2m10",
+      "product": "copilot_stock",
+      "condition": "H0",
+      "scientific_unit": "C2m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m10.copilot_stock.H1",
+      "lane": "core",
+      "case": "C2m10",
+      "product": "copilot_stock",
+      "condition": "H1",
+      "scientific_unit": "C2m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m10.copilot_delivery.B0",
+      "lane": "core",
+      "case": "C2m10",
+      "product": "copilot_delivery",
+      "condition": "B0",
+      "scientific_unit": "C2m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m10.copilot_delivery.B1",
+      "lane": "core",
+      "case": "C2m10",
+      "product": "copilot_delivery",
+      "condition": "B1",
+      "scientific_unit": "C2m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m10.copilot_delivery.H0",
+      "lane": "core",
+      "case": "C2m10",
+      "product": "copilot_delivery",
+      "condition": "H0",
+      "scientific_unit": "C2m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m10.copilot_delivery.H1",
+      "lane": "core",
+      "case": "C2m10",
+      "product": "copilot_delivery",
+      "condition": "H1",
+      "scientific_unit": "C2m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m10.matmcd_azure.B0",
+      "lane": "core",
+      "case": "C2m10",
+      "product": "matmcd_azure",
+      "condition": "B0",
+      "scientific_unit": "C2m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m10.matmcd_azure.B1",
+      "lane": "core",
+      "case": "C2m10",
+      "product": "matmcd_azure",
+      "condition": "B1",
+      "scientific_unit": "C2m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m10.matmcd_azure.H0",
+      "lane": "core",
+      "case": "C2m10",
+      "product": "matmcd_azure",
+      "condition": "H0",
+      "scientific_unit": "C2m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "core.C2m10.matmcd_azure.H1",
+      "lane": "core",
+      "case": "C2m10",
+      "product": "matmcd_azure",
+      "condition": "H1",
+      "scientific_unit": "C2m10",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L10-SF-01.pc.selected_case",
+      "lane": "harder",
+      "case": "HS-L10-SF-01",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L10-SF-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L10-SF-01.ges.selected_case",
+      "lane": "harder",
+      "case": "HS-L10-SF-01",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L10-SF-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L10-SF-01.fci.selected_case",
+      "lane": "harder",
+      "case": "HS-L10-SF-01",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L10-SF-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L10-SF-01.gies.selected_case",
+      "lane": "harder",
+      "case": "HS-L10-SF-01",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L10-SF-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L10-SF-01.copilot_stock.selected_case",
+      "lane": "harder",
+      "case": "HS-L10-SF-01",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L10-SF-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L10-SF-01.matmcd_azure.selected_case",
+      "lane": "harder",
+      "case": "HS-L10-SF-01",
+      "product": "matmcd_azure",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L10-SF-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L10-SFT-01.pc.selected_case",
+      "lane": "harder",
+      "case": "HS-L10-SFT-01",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L10-SFT-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L10-SFT-01.ges.selected_case",
+      "lane": "harder",
+      "case": "HS-L10-SFT-01",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L10-SFT-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L10-SFT-01.fci.selected_case",
+      "lane": "harder",
+      "case": "HS-L10-SFT-01",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L10-SFT-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L10-SFT-01.gies.selected_case",
+      "lane": "harder",
+      "case": "HS-L10-SFT-01",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L10-SFT-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L10-SFT-01.copilot_stock.selected_case",
+      "lane": "harder",
+      "case": "HS-L10-SFT-01",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L10-SFT-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL10-SF-01.pc.selected_case",
+      "lane": "harder",
+      "case": "HS-NL10-SF-01",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL10-SF-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL10-SF-01.ges.selected_case",
+      "lane": "harder",
+      "case": "HS-NL10-SF-01",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL10-SF-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL10-SF-01.fci.selected_case",
+      "lane": "harder",
+      "case": "HS-NL10-SF-01",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL10-SF-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL10-SF-01.gies.selected_case",
+      "lane": "harder",
+      "case": "HS-NL10-SF-01",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL10-SF-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL10-SF-01.copilot_stock.selected_case",
+      "lane": "harder",
+      "case": "HS-NL10-SF-01",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL10-SF-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL10-SFT-01.pc.selected_case",
+      "lane": "harder",
+      "case": "HS-NL10-SFT-01",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL10-SFT-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL10-SFT-01.ges.selected_case",
+      "lane": "harder",
+      "case": "HS-NL10-SFT-01",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL10-SFT-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL10-SFT-01.fci.selected_case",
+      "lane": "harder",
+      "case": "HS-NL10-SFT-01",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL10-SFT-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL10-SFT-01.gies.selected_case",
+      "lane": "harder",
+      "case": "HS-NL10-SFT-01",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL10-SFT-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL10-SFT-01.copilot_stock.selected_case",
+      "lane": "harder",
+      "case": "HS-NL10-SFT-01",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL10-SFT-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL10-SFT-01.matmcd_azure.selected_case",
+      "lane": "harder",
+      "case": "HS-NL10-SFT-01",
+      "product": "matmcd_azure",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL10-SFT-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L10-SF-02.pc.selected_case",
+      "lane": "harder",
+      "case": "HS-L10-SF-02",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L10-SF-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L10-SF-02.ges.selected_case",
+      "lane": "harder",
+      "case": "HS-L10-SF-02",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L10-SF-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L10-SF-02.fci.selected_case",
+      "lane": "harder",
+      "case": "HS-L10-SF-02",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L10-SF-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L10-SF-02.gies.selected_case",
+      "lane": "harder",
+      "case": "HS-L10-SF-02",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L10-SF-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L10-SF-02.copilot_stock.selected_case",
+      "lane": "harder",
+      "case": "HS-L10-SF-02",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L10-SF-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L10-SFT-02.pc.selected_case",
+      "lane": "harder",
+      "case": "HS-L10-SFT-02",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L10-SFT-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L10-SFT-02.ges.selected_case",
+      "lane": "harder",
+      "case": "HS-L10-SFT-02",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L10-SFT-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L10-SFT-02.fci.selected_case",
+      "lane": "harder",
+      "case": "HS-L10-SFT-02",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L10-SFT-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L10-SFT-02.gies.selected_case",
+      "lane": "harder",
+      "case": "HS-L10-SFT-02",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L10-SFT-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L10-SFT-02.copilot_stock.selected_case",
+      "lane": "harder",
+      "case": "HS-L10-SFT-02",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L10-SFT-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL10-SF-02.pc.selected_case",
+      "lane": "harder",
+      "case": "HS-NL10-SF-02",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL10-SF-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL10-SF-02.ges.selected_case",
+      "lane": "harder",
+      "case": "HS-NL10-SF-02",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL10-SF-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL10-SF-02.fci.selected_case",
+      "lane": "harder",
+      "case": "HS-NL10-SF-02",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL10-SF-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL10-SF-02.gies.selected_case",
+      "lane": "harder",
+      "case": "HS-NL10-SF-02",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL10-SF-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL10-SF-02.copilot_stock.selected_case",
+      "lane": "harder",
+      "case": "HS-NL10-SF-02",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL10-SF-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL10-SFT-02.pc.selected_case",
+      "lane": "harder",
+      "case": "HS-NL10-SFT-02",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL10-SFT-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL10-SFT-02.ges.selected_case",
+      "lane": "harder",
+      "case": "HS-NL10-SFT-02",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL10-SFT-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL10-SFT-02.fci.selected_case",
+      "lane": "harder",
+      "case": "HS-NL10-SFT-02",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL10-SFT-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL10-SFT-02.gies.selected_case",
+      "lane": "harder",
+      "case": "HS-NL10-SFT-02",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL10-SFT-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL10-SFT-02.copilot_stock.selected_case",
+      "lane": "harder",
+      "case": "HS-NL10-SFT-02",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL10-SFT-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L20-SF-01.pc.selected_case",
+      "lane": "harder",
+      "case": "HS-L20-SF-01",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L20-SF-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L20-SF-01.ges.selected_case",
+      "lane": "harder",
+      "case": "HS-L20-SF-01",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L20-SF-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L20-SF-01.fci.selected_case",
+      "lane": "harder",
+      "case": "HS-L20-SF-01",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L20-SF-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L20-SF-01.gies.selected_case",
+      "lane": "harder",
+      "case": "HS-L20-SF-01",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L20-SF-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L20-SF-01.copilot_stock.selected_case",
+      "lane": "harder",
+      "case": "HS-L20-SF-01",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L20-SF-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L20-SFT-01.pc.selected_case",
+      "lane": "harder",
+      "case": "HS-L20-SFT-01",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L20-SFT-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L20-SFT-01.ges.selected_case",
+      "lane": "harder",
+      "case": "HS-L20-SFT-01",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L20-SFT-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L20-SFT-01.fci.selected_case",
+      "lane": "harder",
+      "case": "HS-L20-SFT-01",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L20-SFT-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L20-SFT-01.gies.selected_case",
+      "lane": "harder",
+      "case": "HS-L20-SFT-01",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L20-SFT-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L20-SFT-01.copilot_stock.selected_case",
+      "lane": "harder",
+      "case": "HS-L20-SFT-01",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L20-SFT-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL20-SF-01.pc.selected_case",
+      "lane": "harder",
+      "case": "HS-NL20-SF-01",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL20-SF-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL20-SF-01.ges.selected_case",
+      "lane": "harder",
+      "case": "HS-NL20-SF-01",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL20-SF-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL20-SF-01.fci.selected_case",
+      "lane": "harder",
+      "case": "HS-NL20-SF-01",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL20-SF-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL20-SF-01.gies.selected_case",
+      "lane": "harder",
+      "case": "HS-NL20-SF-01",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL20-SF-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL20-SF-01.copilot_stock.selected_case",
+      "lane": "harder",
+      "case": "HS-NL20-SF-01",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL20-SF-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL20-SFT-01.pc.selected_case",
+      "lane": "harder",
+      "case": "HS-NL20-SFT-01",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL20-SFT-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL20-SFT-01.ges.selected_case",
+      "lane": "harder",
+      "case": "HS-NL20-SFT-01",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL20-SFT-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL20-SFT-01.fci.selected_case",
+      "lane": "harder",
+      "case": "HS-NL20-SFT-01",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL20-SFT-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL20-SFT-01.gies.selected_case",
+      "lane": "harder",
+      "case": "HS-NL20-SFT-01",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL20-SFT-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL20-SFT-01.copilot_stock.selected_case",
+      "lane": "harder",
+      "case": "HS-NL20-SFT-01",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL20-SFT-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L20-SF-02.pc.selected_case",
+      "lane": "harder",
+      "case": "HS-L20-SF-02",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L20-SF-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L20-SF-02.ges.selected_case",
+      "lane": "harder",
+      "case": "HS-L20-SF-02",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L20-SF-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L20-SF-02.fci.selected_case",
+      "lane": "harder",
+      "case": "HS-L20-SF-02",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L20-SF-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L20-SF-02.gies.selected_case",
+      "lane": "harder",
+      "case": "HS-L20-SF-02",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L20-SF-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L20-SF-02.copilot_stock.selected_case",
+      "lane": "harder",
+      "case": "HS-L20-SF-02",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L20-SF-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L20-SFT-02.pc.selected_case",
+      "lane": "harder",
+      "case": "HS-L20-SFT-02",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L20-SFT-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L20-SFT-02.ges.selected_case",
+      "lane": "harder",
+      "case": "HS-L20-SFT-02",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L20-SFT-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L20-SFT-02.fci.selected_case",
+      "lane": "harder",
+      "case": "HS-L20-SFT-02",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L20-SFT-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L20-SFT-02.gies.selected_case",
+      "lane": "harder",
+      "case": "HS-L20-SFT-02",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L20-SFT-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L20-SFT-02.copilot_stock.selected_case",
+      "lane": "harder",
+      "case": "HS-L20-SFT-02",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L20-SFT-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL20-SF-02.pc.selected_case",
+      "lane": "harder",
+      "case": "HS-NL20-SF-02",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL20-SF-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL20-SF-02.ges.selected_case",
+      "lane": "harder",
+      "case": "HS-NL20-SF-02",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL20-SF-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL20-SF-02.fci.selected_case",
+      "lane": "harder",
+      "case": "HS-NL20-SF-02",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL20-SF-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL20-SF-02.gies.selected_case",
+      "lane": "harder",
+      "case": "HS-NL20-SF-02",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL20-SF-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL20-SF-02.copilot_stock.selected_case",
+      "lane": "harder",
+      "case": "HS-NL20-SF-02",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL20-SF-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL20-SFT-02.pc.selected_case",
+      "lane": "harder",
+      "case": "HS-NL20-SFT-02",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL20-SFT-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL20-SFT-02.ges.selected_case",
+      "lane": "harder",
+      "case": "HS-NL20-SFT-02",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL20-SFT-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL20-SFT-02.fci.selected_case",
+      "lane": "harder",
+      "case": "HS-NL20-SFT-02",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL20-SFT-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL20-SFT-02.gies.selected_case",
+      "lane": "harder",
+      "case": "HS-NL20-SFT-02",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL20-SFT-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL20-SFT-02.copilot_stock.selected_case",
+      "lane": "harder",
+      "case": "HS-NL20-SFT-02",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL20-SFT-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L50-SF-01.pc.selected_case",
+      "lane": "harder",
+      "case": "HS-L50-SF-01",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L50-SF-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L50-SF-01.ges.selected_case",
+      "lane": "harder",
+      "case": "HS-L50-SF-01",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L50-SF-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L50-SF-01.fci.selected_case",
+      "lane": "harder",
+      "case": "HS-L50-SF-01",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L50-SF-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-L50-SF-01.gies.selected_case",
+      "lane": "harder",
+      "case": "HS-L50-SF-01",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "HS-L50-SF-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL50-SFT-01.pc.selected_case",
+      "lane": "harder",
+      "case": "HS-NL50-SFT-01",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL50-SFT-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL50-SFT-01.ges.selected_case",
+      "lane": "harder",
+      "case": "HS-NL50-SFT-01",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL50-SFT-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL50-SFT-01.fci.selected_case",
+      "lane": "harder",
+      "case": "HS-NL50-SFT-01",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL50-SFT-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "harder.HS-NL50-SFT-01.gies.selected_case",
+      "lane": "harder",
+      "case": "HS-NL50-SFT-01",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "HS-NL50-SFT-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "measured.MEAS-LT-REF.pc.selected_case",
+      "lane": "measured",
+      "case": "MEAS-LT-REF",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.0",
+      "shared_control": null
+    },
+    {
+      "planning_key": "measured.MEAS-LT-REF.ges.selected_case",
+      "lane": "measured",
+      "case": "MEAS-LT-REF",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.0",
+      "shared_control": null
+    },
+    {
+      "planning_key": "measured.MEAS-LT-REF.fci.selected_case",
+      "lane": "measured",
+      "case": "MEAS-LT-REF",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.0",
+      "shared_control": null
+    },
+    {
+      "planning_key": "measured.MEAS-LT-REF.gies.selected_case",
+      "lane": "measured",
+      "case": "MEAS-LT-REF",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.0",
+      "shared_control": null
+    },
+    {
+      "planning_key": "measured.MEAS-LT-REF.copilot_stock.selected_case",
+      "lane": "measured",
+      "case": "MEAS-LT-REF",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.0",
+      "shared_control": null
+    },
+    {
+      "planning_key": "measured.MEAS-LT-RED-MID.pc.selected_case",
+      "lane": "measured",
+      "case": "MEAS-LT-RED-MID",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.0",
+      "shared_control": "MEAS-LT-REF"
+    },
+    {
+      "planning_key": "measured.MEAS-LT-RED-MID.ges.selected_case",
+      "lane": "measured",
+      "case": "MEAS-LT-RED-MID",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.0",
+      "shared_control": "MEAS-LT-REF"
+    },
+    {
+      "planning_key": "measured.MEAS-LT-RED-MID.fci.selected_case",
+      "lane": "measured",
+      "case": "MEAS-LT-RED-MID",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.0",
+      "shared_control": "MEAS-LT-REF"
+    },
+    {
+      "planning_key": "measured.MEAS-LT-RED-MID.gies.selected_case",
+      "lane": "measured",
+      "case": "MEAS-LT-RED-MID",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.0",
+      "shared_control": "MEAS-LT-REF"
+    },
+    {
+      "planning_key": "measured.MEAS-LT-RED-MID.copilot_stock.selected_case",
+      "lane": "measured",
+      "case": "MEAS-LT-RED-MID",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.0",
+      "shared_control": "MEAS-LT-REF"
+    },
+    {
+      "planning_key": "measured.MEAS-LT-RED-STRONG.pc.selected_case",
+      "lane": "measured",
+      "case": "MEAS-LT-RED-STRONG",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.0",
+      "shared_control": "MEAS-LT-REF"
+    },
+    {
+      "planning_key": "measured.MEAS-LT-RED-STRONG.ges.selected_case",
+      "lane": "measured",
+      "case": "MEAS-LT-RED-STRONG",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.0",
+      "shared_control": "MEAS-LT-REF"
+    },
+    {
+      "planning_key": "measured.MEAS-LT-RED-STRONG.fci.selected_case",
+      "lane": "measured",
+      "case": "MEAS-LT-RED-STRONG",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.0",
+      "shared_control": "MEAS-LT-REF"
+    },
+    {
+      "planning_key": "measured.MEAS-LT-RED-STRONG.gies.selected_case",
+      "lane": "measured",
+      "case": "MEAS-LT-RED-STRONG",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.0",
+      "shared_control": "MEAS-LT-REF"
+    },
+    {
+      "planning_key": "measured.MEAS-LT-RED-STRONG.copilot_stock.selected_case",
+      "lane": "measured",
+      "case": "MEAS-LT-RED-STRONG",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.0",
+      "shared_control": "MEAS-LT-REF"
+    },
+    {
+      "planning_key": "measured.MEAS-LT-POL1-STRONG.pc.selected_case",
+      "lane": "measured",
+      "case": "MEAS-LT-POL1-STRONG",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.0",
+      "shared_control": "MEAS-LT-REF"
+    },
+    {
+      "planning_key": "measured.MEAS-LT-POL1-STRONG.ges.selected_case",
+      "lane": "measured",
+      "case": "MEAS-LT-POL1-STRONG",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.0",
+      "shared_control": "MEAS-LT-REF"
+    },
+    {
+      "planning_key": "measured.MEAS-LT-POL1-STRONG.fci.selected_case",
+      "lane": "measured",
+      "case": "MEAS-LT-POL1-STRONG",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.0",
+      "shared_control": "MEAS-LT-REF"
+    },
+    {
+      "planning_key": "measured.MEAS-LT-POL1-STRONG.gies.selected_case",
+      "lane": "measured",
+      "case": "MEAS-LT-POL1-STRONG",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.0",
+      "shared_control": "MEAS-LT-REF"
+    },
+    {
+      "planning_key": "measured.MEAS-LT-POL1-STRONG.copilot_stock.selected_case",
+      "lane": "measured",
+      "case": "MEAS-LT-POL1-STRONG",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.0",
+      "shared_control": "MEAS-LT-REF"
+    },
+    {
+      "planning_key": "measured.MEAS-SACHS-CD3CD28.pc.selected_case",
+      "lane": "measured",
+      "case": "MEAS-SACHS-CD3CD28",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.4",
+      "shared_control": null
+    },
+    {
+      "planning_key": "measured.MEAS-SACHS-CD3CD28.ges.selected_case",
+      "lane": "measured",
+      "case": "MEAS-SACHS-CD3CD28",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.4",
+      "shared_control": null
+    },
+    {
+      "planning_key": "measured.MEAS-SACHS-CD3CD28.fci.selected_case",
+      "lane": "measured",
+      "case": "MEAS-SACHS-CD3CD28",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.4",
+      "shared_control": null
+    },
+    {
+      "planning_key": "measured.MEAS-SACHS-CD3CD28.gies.selected_case",
+      "lane": "measured",
+      "case": "MEAS-SACHS-CD3CD28",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.4",
+      "shared_control": null
+    },
+    {
+      "planning_key": "measured.MEAS-SACHS-CD3CD28.copilot_stock.selected_case",
+      "lane": "measured",
+      "case": "MEAS-SACHS-CD3CD28",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.4",
+      "shared_control": null
+    },
+    {
+      "planning_key": "measured.MEAS-WT-TRANSITION-01.pc.selected_case",
+      "lane": "measured",
+      "case": "MEAS-WT-TRANSITION-01",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.5",
+      "shared_control": null
+    },
+    {
+      "planning_key": "measured.MEAS-WT-TRANSITION-01.ges.selected_case",
+      "lane": "measured",
+      "case": "MEAS-WT-TRANSITION-01",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.5",
+      "shared_control": null
+    },
+    {
+      "planning_key": "measured.MEAS-WT-TRANSITION-01.fci.selected_case",
+      "lane": "measured",
+      "case": "MEAS-WT-TRANSITION-01",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.5",
+      "shared_control": null
+    },
+    {
+      "planning_key": "measured.MEAS-WT-TRANSITION-01.gies.selected_case",
+      "lane": "measured",
+      "case": "MEAS-WT-TRANSITION-01",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.5",
+      "shared_control": null
+    },
+    {
+      "planning_key": "measured.MEAS-WT-TRANSITION-01.copilot_stock.selected_case",
+      "lane": "measured",
+      "case": "MEAS-WT-TRANSITION-01",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.5",
+      "shared_control": null
+    },
+    {
+      "planning_key": "measured.MEAS-WT-FEEDBACK-01.pc.selected_case",
+      "lane": "measured",
+      "case": "MEAS-WT-FEEDBACK-01",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.6",
+      "shared_control": null
+    },
+    {
+      "planning_key": "measured.MEAS-WT-FEEDBACK-01.ges.selected_case",
+      "lane": "measured",
+      "case": "MEAS-WT-FEEDBACK-01",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.6",
+      "shared_control": null
+    },
+    {
+      "planning_key": "measured.MEAS-WT-FEEDBACK-01.fci.selected_case",
+      "lane": "measured",
+      "case": "MEAS-WT-FEEDBACK-01",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.6",
+      "shared_control": null
+    },
+    {
+      "planning_key": "measured.MEAS-WT-FEEDBACK-01.gies.selected_case",
+      "lane": "measured",
+      "case": "MEAS-WT-FEEDBACK-01",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.6",
+      "shared_control": null
+    },
+    {
+      "planning_key": "measured.MEAS-WT-FEEDBACK-01.copilot_stock.selected_case",
+      "lane": "measured",
+      "case": "MEAS-WT-FEEDBACK-01",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "measured.source.6",
+      "shared_control": null
+    },
+    {
+      "planning_key": "frontier.C1000.pc.selected_case",
+      "lane": "frontier",
+      "case": "C1000",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": null
+    },
+    {
+      "planning_key": "frontier.C1000.ges.selected_case",
+      "lane": "frontier",
+      "case": "C1000",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": null
+    },
+    {
+      "planning_key": "frontier.C1000.fci.selected_case",
+      "lane": "frontier",
+      "case": "C1000",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": null
+    },
+    {
+      "planning_key": "frontier.C1000.gies.selected_case",
+      "lane": "frontier",
+      "case": "C1000",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": null
+    },
+    {
+      "planning_key": "frontier.C1000.copilot_stock.selected_case",
+      "lane": "frontier",
+      "case": "C1000",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": null
+    },
+    {
+      "planning_key": "frontier.F9-permuted.pc.selected_case",
+      "lane": "frontier",
+      "case": "F9-permuted",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F9-permuted.ges.selected_case",
+      "lane": "frontier",
+      "case": "F9-permuted",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F9-permuted.fci.selected_case",
+      "lane": "frontier",
+      "case": "F9-permuted",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F9-permuted.gies.selected_case",
+      "lane": "frontier",
+      "case": "F9-permuted",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F9-permuted.copilot_stock.selected_case",
+      "lane": "frontier",
+      "case": "F9-permuted",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F9-renamed.pc.selected_case",
+      "lane": "frontier",
+      "case": "F9-renamed",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F9-renamed.ges.selected_case",
+      "lane": "frontier",
+      "case": "F9-renamed",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F9-renamed.fci.selected_case",
+      "lane": "frontier",
+      "case": "F9-renamed",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F9-renamed.gies.selected_case",
+      "lane": "frontier",
+      "case": "F9-renamed",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F9-renamed.copilot_stock.selected_case",
+      "lane": "frontier",
+      "case": "F9-renamed",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F4-affine.pc.selected_case",
+      "lane": "frontier",
+      "case": "F4-affine",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F4-affine.ges.selected_case",
+      "lane": "frontier",
+      "case": "F4-affine",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F4-affine.fci.selected_case",
+      "lane": "frontier",
+      "case": "F4-affine",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F4-affine.gies.selected_case",
+      "lane": "frontier",
+      "case": "F4-affine",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F4-affine.copilot_stock.selected_case",
+      "lane": "frontier",
+      "case": "F4-affine",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F5-small.pc.selected_case",
+      "lane": "frontier",
+      "case": "F5-small",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F5-small.ges.selected_case",
+      "lane": "frontier",
+      "case": "F5-small",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F5-small.fci.selected_case",
+      "lane": "frontier",
+      "case": "F5-small",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F5-small.gies.selected_case",
+      "lane": "frontier",
+      "case": "F5-small",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F5-small.copilot_stock.selected_case",
+      "lane": "frontier",
+      "case": "F5-small",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F5-large.pc.selected_case",
+      "lane": "frontier",
+      "case": "F5-large",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F5-large.ges.selected_case",
+      "lane": "frontier",
+      "case": "F5-large",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F5-large.fci.selected_case",
+      "lane": "frontier",
+      "case": "F5-large",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F5-large.gies.selected_case",
+      "lane": "frontier",
+      "case": "F5-large",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F5-large.copilot_stock.selected_case",
+      "lane": "frontier",
+      "case": "F5-large",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F5-weak.pc.selected_case",
+      "lane": "frontier",
+      "case": "F5-weak",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F5-weak.ges.selected_case",
+      "lane": "frontier",
+      "case": "F5-weak",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F5-weak.fci.selected_case",
+      "lane": "frontier",
+      "case": "F5-weak",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F5-weak.gies.selected_case",
+      "lane": "frontier",
+      "case": "F5-weak",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F5-weak.copilot_stock.selected_case",
+      "lane": "frontier",
+      "case": "F5-weak",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F5-high-noise.pc.selected_case",
+      "lane": "frontier",
+      "case": "F5-high-noise",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F5-high-noise.ges.selected_case",
+      "lane": "frontier",
+      "case": "F5-high-noise",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F5-high-noise.fci.selected_case",
+      "lane": "frontier",
+      "case": "F5-high-noise",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F5-high-noise.gies.selected_case",
+      "lane": "frontier",
+      "case": "F5-high-noise",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F5-high-noise.copilot_stock.selected_case",
+      "lane": "frontier",
+      "case": "F5-high-noise",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F5-extra-parent.pc.selected_case",
+      "lane": "frontier",
+      "case": "F5-extra-parent",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F5-extra-parent.ges.selected_case",
+      "lane": "frontier",
+      "case": "F5-extra-parent",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F5-extra-parent.fci.selected_case",
+      "lane": "frontier",
+      "case": "F5-extra-parent",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F5-extra-parent.gies.selected_case",
+      "lane": "frontier",
+      "case": "F5-extra-parent",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F5-extra-parent.copilot_stock.selected_case",
+      "lane": "frontier",
+      "case": "F5-extra-parent",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F6-heavy-tail.pc.selected_case",
+      "lane": "frontier",
+      "case": "F6-heavy-tail",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F6-heavy-tail.ges.selected_case",
+      "lane": "frontier",
+      "case": "F6-heavy-tail",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F6-heavy-tail.fci.selected_case",
+      "lane": "frontier",
+      "case": "F6-heavy-tail",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F6-heavy-tail.gies.selected_case",
+      "lane": "frontier",
+      "case": "F6-heavy-tail",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F6-heavy-tail.copilot_stock.selected_case",
+      "lane": "frontier",
+      "case": "F6-heavy-tail",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F6-heteroskedastic.pc.selected_case",
+      "lane": "frontier",
+      "case": "F6-heteroskedastic",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F6-heteroskedastic.ges.selected_case",
+      "lane": "frontier",
+      "case": "F6-heteroskedastic",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F6-heteroskedastic.fci.selected_case",
+      "lane": "frontier",
+      "case": "F6-heteroskedastic",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F6-heteroskedastic.gies.selected_case",
+      "lane": "frontier",
+      "case": "F6-heteroskedastic",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F6-heteroskedastic.copilot_stock.selected_case",
+      "lane": "frontier",
+      "case": "F6-heteroskedastic",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F1-full.pc.selected_case",
+      "lane": "frontier",
+      "case": "F1-full",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "latent-source",
+      "shared_control": null
+    },
+    {
+      "planning_key": "frontier.F1-full.ges.selected_case",
+      "lane": "frontier",
+      "case": "F1-full",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "latent-source",
+      "shared_control": null
+    },
+    {
+      "planning_key": "frontier.F1-full.fci.selected_case",
+      "lane": "frontier",
+      "case": "F1-full",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "latent-source",
+      "shared_control": null
+    },
+    {
+      "planning_key": "frontier.F1-full.gies.selected_case",
+      "lane": "frontier",
+      "case": "F1-full",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "latent-source",
+      "shared_control": null
+    },
+    {
+      "planning_key": "frontier.F1-full.copilot_stock.selected_case",
+      "lane": "frontier",
+      "case": "F1-full",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "latent-source",
+      "shared_control": null
+    },
+    {
+      "planning_key": "frontier.F1-hidden.pc.selected_case",
+      "lane": "frontier",
+      "case": "F1-hidden",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "latent-source",
+      "shared_control": "F1-full"
+    },
+    {
+      "planning_key": "frontier.F1-hidden.ges.selected_case",
+      "lane": "frontier",
+      "case": "F1-hidden",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "latent-source",
+      "shared_control": "F1-full"
+    },
+    {
+      "planning_key": "frontier.F1-hidden.fci.selected_case",
+      "lane": "frontier",
+      "case": "F1-hidden",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "latent-source",
+      "shared_control": "F1-full"
+    },
+    {
+      "planning_key": "frontier.F1-hidden.gies.selected_case",
+      "lane": "frontier",
+      "case": "F1-hidden",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "latent-source",
+      "shared_control": "F1-full"
+    },
+    {
+      "planning_key": "frontier.F1-hidden.copilot_stock.selected_case",
+      "lane": "frontier",
+      "case": "F1-hidden",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "latent-source",
+      "shared_control": "F1-full"
+    },
+    {
+      "planning_key": "frontier.F2-population.pc.selected_case",
+      "lane": "frontier",
+      "case": "F2-population",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "selection-source",
+      "shared_control": null
+    },
+    {
+      "planning_key": "frontier.F2-population.ges.selected_case",
+      "lane": "frontier",
+      "case": "F2-population",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "selection-source",
+      "shared_control": null
+    },
+    {
+      "planning_key": "frontier.F2-population.fci.selected_case",
+      "lane": "frontier",
+      "case": "F2-population",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "selection-source",
+      "shared_control": null
+    },
+    {
+      "planning_key": "frontier.F2-population.gies.selected_case",
+      "lane": "frontier",
+      "case": "F2-population",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "selection-source",
+      "shared_control": null
+    },
+    {
+      "planning_key": "frontier.F2-population.copilot_stock.selected_case",
+      "lane": "frontier",
+      "case": "F2-population",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "selection-source",
+      "shared_control": null
+    },
+    {
+      "planning_key": "frontier.F2-selected.pc.selected_case",
+      "lane": "frontier",
+      "case": "F2-selected",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "selection-source",
+      "shared_control": "F2-population"
+    },
+    {
+      "planning_key": "frontier.F2-selected.ges.selected_case",
+      "lane": "frontier",
+      "case": "F2-selected",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "selection-source",
+      "shared_control": "F2-population"
+    },
+    {
+      "planning_key": "frontier.F2-selected.fci.selected_case",
+      "lane": "frontier",
+      "case": "F2-selected",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "selection-source",
+      "shared_control": "F2-population"
+    },
+    {
+      "planning_key": "frontier.F2-selected.gies.selected_case",
+      "lane": "frontier",
+      "case": "F2-selected",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "selection-source",
+      "shared_control": "F2-population"
+    },
+    {
+      "planning_key": "frontier.F2-selected.copilot_stock.selected_case",
+      "lane": "frontier",
+      "case": "F2-selected",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "selection-source",
+      "shared_control": "F2-population"
+    },
+    {
+      "planning_key": "frontier.F3-mcar.pc.selected_case",
+      "lane": "frontier",
+      "case": "F3-mcar",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F3-mcar.ges.selected_case",
+      "lane": "frontier",
+      "case": "F3-mcar",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F3-mcar.fci.selected_case",
+      "lane": "frontier",
+      "case": "F3-mcar",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F3-mcar.gies.selected_case",
+      "lane": "frontier",
+      "case": "F3-mcar",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F3-mcar.copilot_stock.selected_case",
+      "lane": "frontier",
+      "case": "F3-mcar",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F3-mar.pc.selected_case",
+      "lane": "frontier",
+      "case": "F3-mar",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F3-mar.ges.selected_case",
+      "lane": "frontier",
+      "case": "F3-mar",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F3-mar.fci.selected_case",
+      "lane": "frontier",
+      "case": "F3-mar",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F3-mar.gies.selected_case",
+      "lane": "frontier",
+      "case": "F3-mar",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F3-mar.copilot_stock.selected_case",
+      "lane": "frontier",
+      "case": "F3-mar",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F3-mnar.pc.selected_case",
+      "lane": "frontier",
+      "case": "F3-mnar",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F3-mnar.ges.selected_case",
+      "lane": "frontier",
+      "case": "F3-mnar",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F3-mnar.fci.selected_case",
+      "lane": "frontier",
+      "case": "F3-mnar",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F3-mnar.gies.selected_case",
+      "lane": "frontier",
+      "case": "F3-mnar",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F3-mnar.copilot_stock.selected_case",
+      "lane": "frontier",
+      "case": "F3-mnar",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F4-coarsened.pc.selected_case",
+      "lane": "frontier",
+      "case": "F4-coarsened",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F4-coarsened.ges.selected_case",
+      "lane": "frontier",
+      "case": "F4-coarsened",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F4-coarsened.fci.selected_case",
+      "lane": "frontier",
+      "case": "F4-coarsened",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F4-coarsened.gies.selected_case",
+      "lane": "frontier",
+      "case": "F4-coarsened",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F4-coarsened.copilot_stock.selected_case",
+      "lane": "frontier",
+      "case": "F4-coarsened",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F4-noisy-proxy.pc.selected_case",
+      "lane": "frontier",
+      "case": "F4-noisy-proxy",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F4-noisy-proxy.ges.selected_case",
+      "lane": "frontier",
+      "case": "F4-noisy-proxy",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F4-noisy-proxy.fci.selected_case",
+      "lane": "frontier",
+      "case": "F4-noisy-proxy",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F4-noisy-proxy.gies.selected_case",
+      "lane": "frontier",
+      "case": "F4-noisy-proxy",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F4-noisy-proxy.copilot_stock.selected_case",
+      "lane": "frontier",
+      "case": "F4-noisy-proxy",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "chain-source",
+      "shared_control": "C1000"
+    },
+    {
+      "planning_key": "frontier.F7-iid.pc.selected_case",
+      "lane": "frontier",
+      "case": "F7-iid",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "time-source",
+      "shared_control": null
+    },
+    {
+      "planning_key": "frontier.F7-iid.ges.selected_case",
+      "lane": "frontier",
+      "case": "F7-iid",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "time-source",
+      "shared_control": null
+    },
+    {
+      "planning_key": "frontier.F7-iid.fci.selected_case",
+      "lane": "frontier",
+      "case": "F7-iid",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "time-source",
+      "shared_control": null
+    },
+    {
+      "planning_key": "frontier.F7-iid.gies.selected_case",
+      "lane": "frontier",
+      "case": "F7-iid",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "time-source",
+      "shared_control": null
+    },
+    {
+      "planning_key": "frontier.F7-iid.copilot_stock.selected_case",
+      "lane": "frontier",
+      "case": "F7-iid",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "time-source",
+      "shared_control": null
+    },
+    {
+      "planning_key": "frontier.F7-dynamic.pc.selected_case",
+      "lane": "frontier",
+      "case": "F7-dynamic",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "time-source",
+      "shared_control": "F7-iid"
+    },
+    {
+      "planning_key": "frontier.F7-dynamic.ges.selected_case",
+      "lane": "frontier",
+      "case": "F7-dynamic",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "time-source",
+      "shared_control": "F7-iid"
+    },
+    {
+      "planning_key": "frontier.F7-dynamic.fci.selected_case",
+      "lane": "frontier",
+      "case": "F7-dynamic",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "time-source",
+      "shared_control": "F7-iid"
+    },
+    {
+      "planning_key": "frontier.F7-dynamic.gies.selected_case",
+      "lane": "frontier",
+      "case": "F7-dynamic",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "time-source",
+      "shared_control": "F7-iid"
+    },
+    {
+      "planning_key": "frontier.F7-dynamic.copilot_stock.selected_case",
+      "lane": "frontier",
+      "case": "F7-dynamic",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "time-source",
+      "shared_control": "F7-iid"
+    },
+    {
+      "planning_key": "frontier.F8-acyclic.pc.selected_case",
+      "lane": "frontier",
+      "case": "F8-acyclic",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "feedback-source",
+      "shared_control": null
+    },
+    {
+      "planning_key": "frontier.F8-acyclic.ges.selected_case",
+      "lane": "frontier",
+      "case": "F8-acyclic",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "feedback-source",
+      "shared_control": null
+    },
+    {
+      "planning_key": "frontier.F8-acyclic.fci.selected_case",
+      "lane": "frontier",
+      "case": "F8-acyclic",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "feedback-source",
+      "shared_control": null
+    },
+    {
+      "planning_key": "frontier.F8-acyclic.gies.selected_case",
+      "lane": "frontier",
+      "case": "F8-acyclic",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "feedback-source",
+      "shared_control": null
+    },
+    {
+      "planning_key": "frontier.F8-acyclic.copilot_stock.selected_case",
+      "lane": "frontier",
+      "case": "F8-acyclic",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "feedback-source",
+      "shared_control": null
+    },
+    {
+      "planning_key": "frontier.F8-cyclic.pc.selected_case",
+      "lane": "frontier",
+      "case": "F8-cyclic",
+      "product": "pc",
+      "condition": "selected_case",
+      "scientific_unit": "feedback-source",
+      "shared_control": "F8-acyclic"
+    },
+    {
+      "planning_key": "frontier.F8-cyclic.ges.selected_case",
+      "lane": "frontier",
+      "case": "F8-cyclic",
+      "product": "ges",
+      "condition": "selected_case",
+      "scientific_unit": "feedback-source",
+      "shared_control": "F8-acyclic"
+    },
+    {
+      "planning_key": "frontier.F8-cyclic.fci.selected_case",
+      "lane": "frontier",
+      "case": "F8-cyclic",
+      "product": "fci",
+      "condition": "selected_case",
+      "scientific_unit": "feedback-source",
+      "shared_control": "F8-acyclic"
+    },
+    {
+      "planning_key": "frontier.F8-cyclic.gies.selected_case",
+      "lane": "frontier",
+      "case": "F8-cyclic",
+      "product": "gies",
+      "condition": "selected_case",
+      "scientific_unit": "feedback-source",
+      "shared_control": "F8-acyclic"
+    },
+    {
+      "planning_key": "frontier.F8-cyclic.copilot_stock.selected_case",
+      "lane": "frontier",
+      "case": "F8-cyclic",
+      "product": "copilot_stock",
+      "condition": "selected_case",
+      "scientific_unit": "feedback-source",
+      "shared_control": "F8-acyclic"
+    },
+    {
+      "planning_key": "fixed.OVR-01.archive.selected_case",
+      "lane": "fixed",
+      "case": "OVR-01",
+      "product": "archive",
+      "condition": "selected_case",
+      "scientific_unit": "OVR-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "fixed.MAT-01.matmcd_azure.selected_case",
+      "lane": "fixed",
+      "case": "MAT-01",
+      "product": "matmcd_azure",
+      "condition": "selected_case",
+      "scientific_unit": "MAT-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "fixed.CIQ-01.causaliq.selected_case",
+      "lane": "fixed",
+      "case": "CIQ-01",
+      "product": "causaliq",
+      "condition": "selected_case",
+      "scientific_unit": "CIQ-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "fixed.CIQ-02.causaliq.selected_case",
+      "lane": "fixed",
+      "case": "CIQ-02",
+      "product": "causaliq",
+      "condition": "selected_case",
+      "scientific_unit": "CIQ-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "fixed.PYW-01.pywhy.selected_case",
+      "lane": "fixed",
+      "case": "PYW-01",
+      "product": "pywhy",
+      "condition": "selected_case",
+      "scientific_unit": "PYW-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "fixed.PYW-02.pywhy.selected_case",
+      "lane": "fixed",
+      "case": "PYW-02",
+      "product": "pywhy",
+      "condition": "selected_case",
+      "scientific_unit": "PYW-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "fixed.VAS-01.vashishtha.selected_case",
+      "lane": "fixed",
+      "case": "VAS-01",
+      "product": "vashishtha",
+      "condition": "selected_case",
+      "scientific_unit": "VAS-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "fixed.VAS-02.vashishtha.selected_case",
+      "lane": "fixed",
+      "case": "VAS-02",
+      "product": "vashishtha",
+      "condition": "selected_case",
+      "scientific_unit": "VAS-02",
+      "shared_control": null
+    },
+    {
+      "planning_key": "fixed.ACD-01.acdb.selected_case",
+      "lane": "fixed",
+      "case": "ACD-01",
+      "product": "acdb",
+      "condition": "selected_case",
+      "scientific_unit": "ACD-01",
+      "shared_control": null
+    },
+    {
+      "planning_key": "fixed.ACD-02.acdb.selected_case",
+      "lane": "fixed",
+      "case": "ACD-02",
+      "product": "acdb",
+      "condition": "selected_case",
+      "scientific_unit": "ACD-02",
+      "shared_control": null
+    }
+  ],
+  "limits": "Task identities, roles and dependence only. Runtime admissions, executions, financial records, seeds and private local paths are excluded. Scientific qualification does not follow from membership."
+}

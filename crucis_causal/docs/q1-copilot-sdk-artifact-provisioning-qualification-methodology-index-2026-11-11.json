@@ -1,0 +1,1373 @@
+{
+  "schema": "crucis-q1-copilot-sdk-artifact-provisioning-methodology-index/v1",
+  "status": "SOURCE_AND_ARTIFACT_DATA_CLOSURE_P0_PHYSICAL_LAYOUT_VERIFIED_NO_TARGET_IMPORTS",
+  "date": "2026-11-11",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "narrative": "q1-copilot-sdk-artifact-provisioning-qualification-2026-11-11.md",
+  "predecessor_commit": "183e5f3b302643ad87768113656f8b50be8400a2",
+  "native_source_commit": "a31aa7cab277d7e19478bc326dbec154525969cc",
+  "artifact_locator_base": "workspace root, not Crucis repository root; local retained artifacts are not distributed by this index",
+  "cutoff": "Independent P0 verification1328a74c; laterI0implementation preparation is separate and confers no targetimport authority",
+  "target": {
+    "implementation": "CPython",
+    "version": "3.12.13",
+    "platform": "WindowsAMD64",
+    "extras": []
+  },
+  "accepted_scientific_scope": {
+    "primary_product": "native graph-producing workflow",
+    "fixed_stage_tests": "diagnostic",
+    "reports_and_discussion": "audited separately",
+    "exact_endpoint_or_transport_variant_adopted": false,
+    "scientific_followup_policy": "scientific_followup_policy_unqualified"
+  },
+  "retrieval_history": {
+    "units": "public software HTTP attempts, not model/provider requests",
+    "initial": {
+      "HTTP": 10,
+      "bytes": 1264086
+    },
+    "heldV2": {
+      "HTTP": 4,
+      "bytes": 131061
+    },
+    "freshV4": {
+      "HTTP": 24,
+      "bytes": 3279861,
+      "new_wheels": 12,
+      "reused_wheels_zero_HTTP": 7
+    },
+    "total": {
+      "HTTP": 38,
+      "bytes": 4675008
+    },
+    "accounts": "CLOSED_NO_RETRY",
+    "SDK_native_import_install_code_execution": 0,
+    "model_provider_requests": 0
+  },
+  "artifact_closure": {
+    "nodes": 19,
+    "review_predicates": 2306,
+    "member_pins": 736,
+    "raw_requires_dist": 82,
+    "marker_forms": 30,
+    "active_constraints": 26,
+    "claim": "ARTIFACT_CLOSURE_AS_DATA_ONLY",
+    "wheels": [
+      {
+        "distribution": "openai",
+        "version": "1.52.2",
+        "artifact": "wheel_openai",
+        "public_metadata": "https://pypi.org/pypi/openai/1.52.2/json"
+      },
+      {
+        "distribution": "httpx",
+        "version": "0.27.2",
+        "artifact": "wheel_httpx",
+        "public_metadata": "https://pypi.org/pypi/httpx/0.27.2/json"
+      },
+      {
+        "distribution": "httpcore",
+        "version": "1.0.6",
+        "artifact": "wheel_httpcore",
+        "public_metadata": "https://pypi.org/pypi/httpcore/1.0.6/json"
+      },
+      {
+        "distribution": "pydantic",
+        "version": "2.9.2",
+        "artifact": "wheel_pydantic",
+        "public_metadata": "https://pypi.org/pypi/pydantic/2.9.2/json"
+      },
+      {
+        "distribution": "requests",
+        "version": "2.32.3",
+        "artifact": "wheel_requests",
+        "public_metadata": "https://pypi.org/pypi/requests/2.32.3/json"
+      },
+      {
+        "distribution": "annotated-types",
+        "version": "0.7.0",
+        "artifact": "wheel_annotated_types",
+        "public_metadata": "https://pypi.org/pypi/annotated-types/0.7.0/json"
+      },
+      {
+        "distribution": "anyio",
+        "version": "4.5.2",
+        "artifact": "wheel_anyio",
+        "public_metadata": "https://pypi.org/pypi/anyio/4.5.2/json"
+      },
+      {
+        "distribution": "certifi",
+        "version": "2024.8.30",
+        "artifact": "wheel_certifi",
+        "public_metadata": "https://pypi.org/pypi/certifi/2024.8.30/json"
+      },
+      {
+        "distribution": "charset-normalizer",
+        "version": "3.4.0",
+        "artifact": "wheel_charset_normalizer",
+        "public_metadata": "https://pypi.org/pypi/charset-normalizer/3.4.0/json"
+      },
+      {
+        "distribution": "distro",
+        "version": "1.9.0",
+        "artifact": "wheel_distro",
+        "public_metadata": "https://pypi.org/pypi/distro/1.9.0/json"
+      },
+      {
+        "distribution": "h11",
+        "version": "0.14.0",
+        "artifact": "wheel_h11",
+        "public_metadata": "https://pypi.org/pypi/h11/0.14.0/json"
+      },
+      {
+        "distribution": "idna",
+        "version": "3.10",
+        "artifact": "wheel_idna",
+        "public_metadata": "https://pypi.org/pypi/idna/3.10/json"
+      },
+      {
+        "distribution": "jiter",
+        "version": "0.6.1",
+        "artifact": "wheel_jiter",
+        "public_metadata": "https://pypi.org/pypi/jiter/0.6.1/json"
+      },
+      {
+        "distribution": "pydantic-core",
+        "version": "2.23.4",
+        "artifact": "wheel_pydantic_core",
+        "public_metadata": "https://pypi.org/pypi/pydantic-core/2.23.4/json"
+      },
+      {
+        "distribution": "sniffio",
+        "version": "1.3.1",
+        "artifact": "wheel_sniffio",
+        "public_metadata": "https://pypi.org/pypi/sniffio/1.3.1/json"
+      },
+      {
+        "distribution": "tqdm",
+        "version": "4.66.5",
+        "artifact": "wheel_tqdm",
+        "public_metadata": "https://pypi.org/pypi/tqdm/4.66.5/json"
+      },
+      {
+        "distribution": "typing-extensions",
+        "version": "4.12.2",
+        "artifact": "wheel_typing_extensions",
+        "public_metadata": "https://pypi.org/pypi/typing-extensions/4.12.2/json"
+      },
+      {
+        "distribution": "urllib3",
+        "version": "2.2.3",
+        "artifact": "wheel_urllib3",
+        "public_metadata": "https://pypi.org/pypi/urllib3/2.2.3/json"
+      },
+      {
+        "distribution": "colorama",
+        "version": "0.4.6",
+        "artifact": "wheel_colorama",
+        "public_metadata": "https://pypi.org/pypi/colorama/0.4.6/json"
+      }
+    ]
+  },
+  "reachability_correction": {
+    "predicates": 344,
+    "graph_reachable_modules": 311,
+    "scope": "Static package-local syntactic overapproximation, not dynamic nonreachability",
+    "sole_explicit_OpenAI_TQDM_import": "openai/cli/_progress.py:44, function-local",
+    "initial_proposed_guard": "OpenAI CLI/TQDM/Colorama and ctypes effects denied; expected0; CLI function execution forbidden; no speculative Kernel32 allowance"
+  },
+  "P0": {
+    "state": "ONE_COPY_COMPLETE_AND_INDEPENDENTLY_VERIFIED_ALLOWANCE_CLOSED",
+    "profile_sha256": "9c508b176956841bd6b2d9add90be03e0c6c82696c5af7247f6127e56b7141ab",
+    "scope_sha256": "1496edb0f949474495e1432dba14e0e5cbb53d19401009d14ec48cfd5d5ac4b9",
+    "admission_raw_sha256": "fccf81f36b0b6edcd7a1e710f45bcd42562ac33a025f5c05eae9ebdcd9046924",
+    "terminal_raw_sha256": "f4c5529db9f3be06369a417e4fc54ee54f71aecf4c14a66c626d0bcf8c40c70c",
+    "actual_verification_sha256": "1328a74c2c31edd4c49de8f18d5edb9af34b5f640cf373718e59ba9093ea37b8",
+    "counts": {
+      "bytes": 12422547,
+      "directories_including_prefix": 106,
+      "events": 1718,
+      "files": 806,
+      "wheel_members": 802,
+      "native_python_files": 3,
+      "native_license_files": 1,
+      "pyd_files_unloaded": 4,
+      "physical_CA_resources": 1,
+      "license_notice_author_paths": 21
+    },
+    "worker_elapsed_seconds": 37.53199999999924,
+    "supervisor_elapsed_seconds": 37.76600000000326,
+    "worker_launches": 1,
+    "worker_exit_code": 0,
+    "worker_exit_verified": true,
+    "denied_effect_attempts": [],
+    "source_paths_verified": 33,
+    "account_paths_verified": 10,
+    "actual_file_vector_sha256": "ed1efcee0f8062f6d8f78b2ef8abc6f1a48723fbf71969eac4d524932146446b",
+    "sources_before_after_identical": true,
+    "account_before_after_identical": true,
+    "external_admission_before_after_identical": true,
+    "current_verifier_effects": {
+      "current_SDK_imports": 0,
+      "current_install_hooks": 0,
+      "current_native_bodies": 0,
+      "current_network_calls": 0,
+      "current_provisioner_calls": 0,
+      "current_selected_package_imports": 0,
+      "current_verifier_writes": 0
+    },
+    "copy_effects": {
+      "SDK_imports": 0,
+      "target_imports": 0,
+      "native_bodies": 0,
+      "network": 0,
+      "pip_build_hooks": 0,
+      "workspace_venv_changes": 0
+    },
+    "clock": {
+      "supervisor_target_seconds": 600,
+      "cleanup_reserve_seconds": 15,
+      "worker_cooperative_event_check_seconds": 580,
+      "hard_OS_or_universal_descendant_attestation": false
+    },
+    "authority_policy": "verbatim_raw_copy_no_normalization",
+    "recovery": "Existingprefix/account prevents launch; partial/missing/corrupt stateholdsunknown; no overwrite/delete/retry/resume/import/repair"
+  },
+  "preparation_validation": {
+    "final_copier_predicates": 38,
+    "harmless_file_completions": 3,
+    "final_verifier_predicates": 51,
+    "harmless_verifier_fixture_files": 5,
+    "readonly_inspections": 4,
+    "scientific_N": 0,
+    "scope": "Distinct small software/reader/source tests, not sum of scientific observations or package suite counts"
+  },
+  "unavailable_historical_draft": {
+    "sha256": "f89c7e9df2ed81f299310a802e6c5586b9796bd0649505f1d0ad33602f1cd631",
+    "bytes": 20345,
+    "availability": "EXACT_RAW_BYTES_UNAVAILABLE",
+    "execution": "UNEXECUTED_NOT_LOADED_BY_OLD38HELPERTESTS",
+    "provenance": "p0_old_pure_plan_with_unavailable_draft_pin",
+    "qualified_or_reconstructed": false
+  },
+  "closed_predecessor_accounts": {
+    "paid_model_requests": 4,
+    "selected_native_parser_completion_entries": 36,
+    "aggregate_nested_renderer_canned_resource_per_category": 2,
+    "reopened": false
+  },
+  "future_stages": {
+    "I0": "IMPLEMENTATION_PREPARATION_SEPARATE_NO_TARGET_IMPORT_ADMISSION_OR_EXECUTION_AT_THIS_CUTOFF",
+    "M0": "NINE_FIXTURE_PROPOSAL_NO_METHOD_ADMISSION_OR_EXECUTION",
+    "proposed_M0_selected_native_methods": 31,
+    "served_model_pilot": "REQUIRES_NEW_CONCRETE_BOUNDED_PAID_APPROVAL"
+  },
+  "withheld": [
+    "SDK/native import success",
+    "ABI or systemDLL behavior",
+    "active CA trust behavior",
+    "stock proxy/TLS/environment fidelity",
+    "streaming or partial-body fidelity",
+    "whole native graph/application qualification",
+    "scientific causal correctness, benefit/harm, independent case denominator or Q1 population estimate",
+    "new scientific follow-up/seed/data permission",
+    "OS isolation or atomic adversarial filesystem snapshot",
+    "portable replay from public docs alone"
+  ],
+  "rule_to_implementation_receipt_claim": [
+    {
+      "id": "P0-M01",
+      "rule": "Keep accepted scientific scope separate from software qualification",
+      "implementation": [
+        "preceding_primary_decision",
+        "staged_plan"
+      ],
+      "receipts": [
+        "source_receipt",
+        "p0_actual_verification"
+      ],
+      "supports": "Graph workflow remains primary; source/artifact/P0 are bounded prerequisites",
+      "withheld": "Exact graph endpoint, scientific information/follow-up policy, eligible pairs and scoped causal effect estimates"
+    },
+    {
+      "id": "P0-M02",
+      "rule": "Pin native source and exact versioned dependencies before runtime effects",
+      "implementation": [
+        "source_catalog",
+        "sdk_pydantic_source_review",
+        "http_source_review",
+        "resource_plan"
+      ],
+      "receipts": [
+        "initial_fetch",
+        "final_fetch",
+        "artifact_closure_review"
+      ],
+      "supports": "Retained source-defined defaults and CP312Windows/noextras artifact closure",
+      "withheld": "Which SDK a historical run actually used, import success, ABI compatibility and full graph environment"
+    },
+    {
+      "id": "P0-M03",
+      "rule": "Distinguish artifact dependency from runtime reachability",
+      "implementation": [
+        "reachability_reviewer",
+        "earlier_conditional_progress_note"
+      ],
+      "receipts": [
+        "reachability_correction"
+      ],
+      "supports": "Static SDK-core graph has no identified OpenAI CLI/TQDM/Colorama/ctypes path; initial proposed guard stays deny and CLI function execution remains forbidden",
+      "withheld": "Universal dynamic non-reachability, extra DLL permission or import authority"
+    },
+    {
+      "id": "P0-M04",
+      "rule": "Preserve failed accounts; correct source order in a separately admitted continuation",
+      "implementation": [
+        "held_fetch_source",
+        "unexecuted_fetch_v3_source",
+        "final_fetch_source"
+      ],
+      "receipts": [
+        "held_fetch",
+        "held_fetch_diagnosis",
+        "fetch_v3_readiness",
+        "final_fetch_admission",
+        "final_fetch",
+        "artifact_closure_review"
+      ],
+      "supports": "Held4HTTP retained; fresh V4 adds24HTTP and closes19-node artifact set with7 zero-HTTP reuses",
+      "withheld": "Retry/resume of held account or relabeling its failure as a pass"
+    },
+    {
+      "id": "P0-M05",
+      "rule": "Derive the full golden vector from original artifacts, not copier output",
+      "implementation": [
+        "p0_inventory_builder",
+        "p0_license_classification_amendment"
+      ],
+      "receipts": [
+        "p0_original_inventory",
+        "p0_inventory",
+        "p0_actual_verification"
+      ],
+      "supports": "All802 wheel members+3 native Python+MIT license retained;806files/106dirs/12422547B",
+      "withheld": "Active certificate trust or binary execution from physical presence"
+    },
+    {
+      "id": "P0-M06",
+      "rule": "Bind role runtimes, exact source set and effect-scoped authority before copying",
+      "implementation": [
+        "p0_copy_source",
+        "p0_supervisor_source",
+        "p0_profile",
+        "runtime_host",
+        "runtime_worker"
+      ],
+      "receipts": [
+        "p0_static_review",
+        "p0_root_peer_review",
+        "p0_readonly_receipt",
+        "p0_root_admission",
+        "p0_account_scope_json",
+        "p0_account_supervisor_intent_json",
+        "p0_actual_verification"
+      ],
+      "supports": "One reviewed direct-base worker; exact parent/runtime handoff; no target import/network/hook authority",
+      "withheld": "OS isolation, universal descendants or I0/M0 allowance"
+    },
+    {
+      "id": "P0-M07",
+      "rule": "Preserve raw authority identity independently of own control serialization",
+      "implementation": [
+        "p0_supervisor_source",
+        "p0_verifier_source"
+      ],
+      "receipts": [
+        "p0_root_admission",
+        "p0_account_root_admission_json",
+        "p0_verifier_test_receipt",
+        "p0_actual_verification"
+      ],
+      "supports": "External and retained raw authority SHA bothfccf81f3...9046924, exact verbatim custody and semantic/scope joins",
+      "withheld": "Acceptance of differently serialized equal authority JSON on this route"
+    },
+    {
+      "id": "P0-M08",
+      "rule": "Durable intent precedes exclusive publication; partial state cannot auto-resume",
+      "implementation": [
+        "p0_copy_source",
+        "p0_supervisor_source",
+        "p0_verifier_source"
+      ],
+      "receipts": [
+        "p0_copier_test_receipt",
+        "p0_verifier_test_receipt",
+        "p0_account_provision_intent_json",
+        "p0_account_events_jsonl",
+        "p0_account_provision_terminal_json"
+      ],
+      "supports": "Source-defined ordering and actual1718 complete events; harmless interruption/noresume cases",
+      "withheld": "Atomic whole-tree snapshot or adversarial concurrent mutation guarantee"
+    },
+    {
+      "id": "P0-M09",
+      "rule": "Separate harmless guard tests, read-only preparation and actual data-copy evidence",
+      "implementation": [
+        "p0_copier_test_source",
+        "p0_verifier_test_source",
+        "p0_readonly_plan"
+      ],
+      "receipts": [
+        "p0_copier_test_receipt",
+        "p0_verifier_test_receipt",
+        "p0_readonly_receipt",
+        "p0_account_provision_terminal_json",
+        "p0_actual_verification"
+      ],
+      "supports": "38 small copier predicates,51 separate reader predicates,4 inspections and one actual806-file copy at their own scopes",
+      "withheld": "Scientific sample size, package test count or native full-workflow validation"
+    },
+    {
+      "id": "P0-M10",
+      "rule": "Keep bootstrap failures and unavailable draft bytes explicit",
+      "implementation": [
+        "p0_failed_verifier_source",
+        "p0_failed_verifier_test_source",
+        "p0_verifier_test_source"
+      ],
+      "receipts": [
+        "p0_failed_verifier_plan",
+        "p0_failed_verifier_diagnosis",
+        "p0_old_pure_plan_with_unavailable_draft_pin",
+        "p0_static_review",
+        "p0_verifier_test_receipt"
+      ],
+      "supports": "V2held before fixture cases; newV3 explicitstdlibpreload with unchanged guard; old unexecuted f89draft raw bytes unavailable",
+      "withheld": "Recovered or qualified missing verifier draft, erased failed load or arbitrary read relaxation"
+    },
+    {
+      "id": "P0-M11",
+      "rule": "Independently reconcile actual copied bytes and raw history using stdlib-only code",
+      "implementation": [
+        "p0_verifier_source",
+        "p0_inventory"
+      ],
+      "receipts": [
+        "p0_actual_verification",
+        "p0_actual_verifier_process",
+        "p0_actual_verifier_stderr"
+      ],
+      "supports": "Passed806-file vector/1718events/process/authority/cutoff joins;33source and10account hash/mtime snapshots unchanged during verification",
+      "withheld": "Target import, object reconstruction, repair, replay or historical zero-copy inference from absent metadata"
+    },
+    {
+      "id": "P0-M12",
+      "rule": "Use separate effect admissions for later import and method stages",
+      "implementation": [
+        "staged_plan",
+        "staged_narrative",
+        "resource_plan",
+        "oracle_proposal",
+        "oracle_source_pins",
+        "oracle_artifact_addendum"
+      ],
+      "receipts": [
+        "p0_actual_verification"
+      ],
+      "supports": "P0allowance closed; I0 source preparation separate; M0ninecases/31selectedmethods remain prospective",
+      "withheld": "Any SDK/native import or method execution, provider request, scientific scoring or paid pilot from P0 admission"
+    }
+  ],
+  "source_function_line_spans": {
+    "p0_copy_source": {
+      "P0Hold": {
+        "first_line": 49,
+        "last_line": 50
+      },
+      "canonical_json": {
+        "first_line": 53,
+        "last_line": 54
+      },
+      "sha": {
+        "first_line": 57,
+        "last_line": 58
+      },
+      "safe_relative": {
+        "first_line": 61,
+        "last_line": 68
+      },
+      "canonical_owned": {
+        "first_line": 71,
+        "last_line": 92
+      },
+      "checked_bytes": {
+        "first_line": 95,
+        "last_line": 103
+      },
+      "read_json": {
+        "first_line": 106,
+        "last_line": 112
+      },
+      "validate_layout": {
+        "first_line": 115,
+        "last_line": 140
+      },
+      "runtime_preflight": {
+        "first_line": 143,
+        "last_line": 152
+      },
+      "preflight": {
+        "first_line": 155,
+        "last_line": 195
+      },
+      "validate_payloads": {
+        "first_line": 198,
+        "last_line": 237
+      },
+      "validate_admission": {
+        "first_line": 240,
+        "last_line": 248
+      },
+      "exclusive_json": {
+        "first_line": 251,
+        "last_line": 256
+      },
+      "frames": {
+        "first_line": 259,
+        "last_line": 264
+      },
+      "make_guard": {
+        "first_line": 267,
+        "last_line": 309
+      },
+      "install_guard": {
+        "first_line": 312,
+        "last_line": 315
+      },
+      "copy_payloads": {
+        "first_line": 318,
+        "last_line": 343
+      },
+      "worker": {
+        "first_line": 346,
+        "last_line": 391
+      },
+      "main": {
+        "first_line": 394,
+        "last_line": 411
+      }
+    },
+    "p0_supervisor_source": {
+      "sha": {
+        "first_line": 33,
+        "last_line": 34
+      },
+      "wire": {
+        "first_line": 37,
+        "last_line": 38
+      },
+      "owned": {
+        "first_line": 41,
+        "last_line": 55
+      },
+      "bounded": {
+        "first_line": 58,
+        "last_line": 63
+      },
+      "exclusive": {
+        "first_line": 66,
+        "last_line": 70
+      },
+      "preflight": {
+        "first_line": 73,
+        "last_line": 91
+      },
+      "validate_admission": {
+        "first_line": 94,
+        "last_line": 100
+      },
+      "trace": {
+        "first_line": 103,
+        "last_line": 108
+      },
+      "main": {
+        "first_line": 111,
+        "last_line": 191
+      }
+    },
+    "p0_verifier_source": {
+      "VerificationHold": {
+        "first_line": 37,
+        "last_line": 38
+      },
+      "require": {
+        "first_line": 41,
+        "last_line": 43
+      },
+      "sha": {
+        "first_line": 46,
+        "last_line": 47
+      },
+      "canonical_json": {
+        "first_line": 50,
+        "last_line": 51
+      },
+      "safe_relative": {
+        "first_line": 54,
+        "last_line": 62
+      },
+      "validate_existing_component": {
+        "first_line": 65,
+        "last_line": 67
+      },
+      "canonical_owned": {
+        "first_line": 70,
+        "last_line": 91
+      },
+      "checked_path": {
+        "first_line": 94,
+        "last_line": 95
+      },
+      "bounded_bytes": {
+        "first_line": 98,
+        "last_line": 109
+      },
+      "read_pin": {
+        "first_line": 112,
+        "last_line": 119
+      },
+      "closed_json": {
+        "first_line": 122,
+        "last_line": 128
+      },
+      "metadata": {
+        "first_line": 131,
+        "last_line": 134
+      },
+      "account_snapshot": {
+        "first_line": 137,
+        "last_line": 146
+      },
+      "source_snapshot": {
+        "first_line": 149,
+        "last_line": 162
+      },
+      "preflight": {
+        "first_line": 165,
+        "last_line": 198
+      },
+      "validate_admission": {
+        "first_line": 201,
+        "last_line": 206
+      },
+      "validate_verbatim_admission": {
+        "first_line": 209,
+        "last_line": 211
+      },
+      "classify_current_layout": {
+        "first_line": 214,
+        "last_line": 219
+      },
+      "validate_scope": {
+        "first_line": 222,
+        "last_line": 223
+      },
+      "validate_terminal_associations": {
+        "first_line": 226,
+        "last_line": 227
+      },
+      "validate_prefix": {
+        "first_line": 230,
+        "last_line": 256
+      },
+      "expected_events": {
+        "first_line": 259,
+        "last_line": 265
+      },
+      "verify": {
+        "first_line": 268,
+        "last_line": 322
+      },
+      "held_result": {
+        "first_line": 325,
+        "last_line": 330
+      },
+      "main": {
+        "first_line": 333,
+        "last_line": 344
+      }
+    },
+    "final_fetch_source": {
+      "Hold": {
+        "first_line": 31,
+        "last_line": 32
+      },
+      "require": {
+        "first_line": 35,
+        "last_line": 37
+      },
+      "sha": {
+        "first_line": 40,
+        "last_line": 41
+      },
+      "norm": {
+        "first_line": 44,
+        "last_line": 45
+      },
+      "pin": {
+        "first_line": 48,
+        "last_line": 50
+      },
+      "write": {
+        "first_line": 53,
+        "last_line": 58
+      },
+      "obj": {
+        "first_line": 61,
+        "last_line": 62
+      },
+      "event": {
+        "first_line": 65,
+        "last_line": 69
+      },
+      "numeric_version": {
+        "first_line": 72,
+        "last_line": 77
+      },
+      "compare_version": {
+        "first_line": 80,
+        "last_line": 84
+      },
+      "satisfies": {
+        "first_line": 87,
+        "last_line": 104
+      },
+      "marker_value": {
+        "first_line": 107,
+        "last_line": 113
+      },
+      "marker": {
+        "first_line": 116,
+        "last_line": 139
+      },
+      "configure": {
+        "first_line": 148,
+        "last_line": 196
+      },
+      "classify_requirement": {
+        "first_line": 199,
+        "last_line": 216
+      },
+      "requirements": {
+        "first_line": 219,
+        "last_line": 227
+      },
+      "NoRedirect": {
+        "first_line": 230,
+        "last_line": 232
+      },
+      "fetch": {
+        "first_line": 235,
+        "last_line": 262
+      },
+      "run_fetch": {
+        "first_line": 265,
+        "last_line": 328
+      },
+      "pure_checks": {
+        "first_line": 330,
+        "last_line": 367
+      }
+    },
+    "held_fetch_source": {
+      "Hold": {
+        "first_line": 31,
+        "last_line": 32
+      },
+      "require": {
+        "first_line": 35,
+        "last_line": 37
+      },
+      "sha": {
+        "first_line": 40,
+        "last_line": 41
+      },
+      "norm": {
+        "first_line": 44,
+        "last_line": 45
+      },
+      "pin": {
+        "first_line": 48,
+        "last_line": 50
+      },
+      "write": {
+        "first_line": 53,
+        "last_line": 58
+      },
+      "obj": {
+        "first_line": 61,
+        "last_line": 62
+      },
+      "event": {
+        "first_line": 65,
+        "last_line": 69
+      },
+      "numeric_version": {
+        "first_line": 72,
+        "last_line": 77
+      },
+      "compare_version": {
+        "first_line": 80,
+        "last_line": 84
+      },
+      "satisfies": {
+        "first_line": 87,
+        "last_line": 104
+      },
+      "marker_value": {
+        "first_line": 107,
+        "last_line": 113
+      },
+      "marker": {
+        "first_line": 116,
+        "last_line": 139
+      },
+      "requirements": {
+        "first_line": 175,
+        "last_line": 195
+      },
+      "NoRedirect": {
+        "first_line": 198,
+        "last_line": 200
+      },
+      "fetch": {
+        "first_line": 203,
+        "last_line": 230
+      }
+    }
+  },
+  "artifacts": {
+    "source_catalog": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/source-catalog-v2.json",
+      "sha256": "b0f082bb0beb2fb4958b559c29303caa53d2a70258347e6f885c21d0592c154e",
+      "bytes": 9539
+    },
+    "source_proposal": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/PROPOSAL-v3.md",
+      "sha256": "4cb94dae46f489339c7733aecb15ff19aa35d2bbfc8336ba4442b116f4170db8",
+      "bytes": 9983
+    },
+    "source_receipt": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/source-artifact-receipt-v3.json",
+      "sha256": "c3f6929f6170b882e46fd80e542da357bbdd6604f7973b042382ffd55849cba0",
+      "bytes": 2403
+    },
+    "sdk_pydantic_source_review": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/openai-pydantic-source-inspection-v1.json",
+      "sha256": "25581be6d449e842eda467dd088c01dec3bf906d0bdf28cb8266e58b22f4ff60",
+      "bytes": 13729
+    },
+    "http_source_review": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/http-transport-artifact-inspection-v1.json",
+      "sha256": "748bbb94ffcf440cf6e7a3b8d16d1c5dbd78bdeaf460f8f0dfef1346a313da61",
+      "bytes": 35897
+    },
+    "http_source_reviewer": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/inspect_http_transport_artifacts_v1.py",
+      "sha256": "4ddb6be51f08febf7d3dbf37ce89bbaf7b2559b9e92f2ed982d9f8a26b26d132",
+      "bytes": 15608
+    },
+    "initial_fetch": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/sdk-artifacts/artifact-fetch-receipt-v1.json",
+      "sha256": "f2737be3c261d80275cc387f5f477cf6f91e8b8c841bea3f2f245aca2e173c33",
+      "bytes": 119923
+    },
+    "initial_fetch_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/fetch_sdk_artifacts_v1.py",
+      "sha256": "cb4b2a9befd927b6500fda15cee33681582e03df1e445f3d91df0b6b770a59a1",
+      "bytes": 8719
+    },
+    "held_fetch": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/sdk-artifacts-closure-v2/artifact-closure-receipt-v2.json",
+      "sha256": "92016fc07f4e90c3ced7105b0675b4b199b727b03ef3d0aba3e17e9561c773fe",
+      "bytes": 14149
+    },
+    "held_fetch_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/fetch_sdk_closure_v2.py",
+      "sha256": "0571ddcb4b3519b204f211ab5f4a0b04c5048e4f8a05619c64ffce082cdfd1e7",
+      "bytes": 17286
+    },
+    "held_fetch_diagnosis": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/artifact-intake-hold-diagnosis-v1.json",
+      "sha256": "94fe6d60abfbeecc852eacce7eff9cfa9cab6eb26a6f414e29ab4f40c3d02025",
+      "bytes": 2802
+    },
+    "unexecuted_fetch_v3_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/fetch_sdk_closure_v3.py",
+      "sha256": "707d1640a8817b2b81ab95056e6e013f886fd4edbb4382f429bdd1d21a527eea",
+      "bytes": 22783
+    },
+    "fetch_v3_readiness": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/artifact-continuation-readiness-v3.json",
+      "sha256": "6737a055420d89700d1a4c094abb9c120ed381adb0de41dd0488024327456aa6",
+      "bytes": 2243
+    },
+    "final_fetch": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/sdk-artifacts-closure-v4/artifact-closure-receipt-v4.json",
+      "sha256": "e22fee42ec2b23906115baaf60b99400f57cf0f49cd9c11287af0f6a2cd1533b",
+      "bytes": 54433
+    },
+    "final_fetch_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/fetch_sdk_closure_v4.py",
+      "sha256": "06cc9063df70bc57bbbdc2b71fc14cdbbfe07de7475082b8abd29b2a39288e6a",
+      "bytes": 22783
+    },
+    "final_fetch_plan": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/missing-artifact-intake-continuation-plan-v4.json",
+      "sha256": "793e29e4623b251bab13e8f8ab8cdb22a1332b91d2614e379d3d9d73cc3b9f19",
+      "bytes": 29568
+    },
+    "final_fetch_admission": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/root-artifact-intake-admission-v4.json",
+      "sha256": "a993e58f8fb6aff7d89cd5b8e677b88e5dcddfb607da4e2df02712e1d4b3bc80",
+      "bytes": 1768
+    },
+    "final_fetch_readiness": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/artifact-continuation-readiness-v4.json",
+      "sha256": "fd599bd7ec0aff74cb03e708e0f0505095161ac23745e63376343a8550bcb508",
+      "bytes": 1743
+    },
+    "artifact_closure_review": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/artifact-closure-independent-verification-v4.json",
+      "sha256": "2eb344f0b3bf7552bad8bdba65fd4610f0071986fc6505b9a80b1ededee0842d",
+      "bytes": 265109
+    },
+    "artifact_closure_reviewer": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/verify_sdk_artifact_closure_v4.py",
+      "sha256": "5aaddabc53905471ab12b661c91951654a409f218f41d0f34a4b458d7ad4130b",
+      "bytes": 14979
+    },
+    "conditional_colorama_pin": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/colorama-native-pin-proof-v1.json",
+      "sha256": "8d7c256ff875332989cc04f53002cff62d4b63199c134caddbe1cf1c5cd671c6",
+      "bytes": 908
+    },
+    "reachability_correction": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/SDK-progress-reachability-correction-v1.json",
+      "sha256": "79c76a31662759b9aaa9a79475b4a4bca10712e836ac67bbaa5b71f6e0fa130a",
+      "bytes": 43702
+    },
+    "reachability_reviewer": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/review_sdk_progress_reachability_v1.py",
+      "sha256": "21e55bac931fc0a4801c139b985555054deebe9e2e8d8ab96cb34f301ba61894",
+      "bytes": 8774
+    },
+    "earlier_conditional_progress_note": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/provider-import-reachability-correction-v1.json",
+      "sha256": "b328a63f95d4a011c5951ab9a2ab9dd9263abdf0cdecdcfba414ba6133aa2360",
+      "bytes": 1806
+    },
+    "staged_plan": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/offline-staged-qualification-plan-v2.json",
+      "sha256": "8c0633696cc06651f38085714faf1323febce74dedd195ed9cc5f470ca08912d",
+      "bytes": 16736
+    },
+    "staged_narrative": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/OFFLINE-QUALIFICATION-PLAN-v1.md",
+      "sha256": "59c5e704bc1255c5122ceaef488ce6646299d5123610d36ee779761131b89d38",
+      "bytes": 11148
+    },
+    "resource_plan": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/offline-import-root-resource-plan-v1.json",
+      "sha256": "8f71a1f44e25842916fbcb09d4e5b2f43470989ed25d2aae9b59791e6a8a6c0c",
+      "bytes": 16642
+    },
+    "oracle_proposal": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/offline-oracle-proposal-v1.json",
+      "sha256": "493255904b4f6604623d05f1c2d8e3675cbbace297acd80bf4c6a931b849766a",
+      "bytes": 7446
+    },
+    "oracle_source_pins": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/offline-oracle-source-pins-v1.json",
+      "sha256": "08f7dd5a7a10d25396befa4af94b6f66608dc000d47ce2cb0180af5fc6fca247",
+      "bytes": 4763
+    },
+    "oracle_artifact_addendum": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/offline-oracle-artifact-cutoff-addendum-v1.json",
+      "sha256": "c9b56e4d9e2942e37d0342a9948b46e0902838b445e26ee7ef9bdae9c339973d",
+      "bytes": 1859
+    },
+    "p0_original_inventory": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-independent-inventory-v1.json",
+      "sha256": "565aed1b06094c5972f6eb6348c5dddb45716206a0729c26e928c1637adf608f",
+      "bytes": 735341
+    },
+    "p0_inventory": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-independent-inventory-v2.json",
+      "sha256": "3a008ba45cbb1fd42767f7b561f6c231c4252750e40cb2edee3d9368142227ca",
+      "bytes": 737330
+    },
+    "p0_inventory_builder": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/inventory_p0_independent_v1.py",
+      "sha256": "e4db0477e7cfda4e5e5591d50c1b6356e908629e7a407ba9b7851947c7613d25",
+      "bytes": 11656
+    },
+    "p0_license_classification_amendment": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/amend_p0_inventory_licenses_v2.py",
+      "sha256": "12ef8bd3d1ba676682246410846b81bd911225466f30b6a49b8f4454757548e6",
+      "bytes": 2324
+    },
+    "p0_profile": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-profile-v1.json",
+      "sha256": "9c508b176956841bd6b2d9add90be03e0c6c82696c5af7247f6127e56b7141ab",
+      "bytes": 4943
+    },
+    "p0_copy_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0_provision_v1.py",
+      "sha256": "d5e9fac724338ea5564d897feac9c965fb1b882bf0410ef86d2a883cd7919677",
+      "bytes": 23759
+    },
+    "p0_supervisor_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0_supervisor_v1.py",
+      "sha256": "d0f9c0a3a6c59434e55fc45ef6b13a6af93a5c87e976942f53f179bfc2493dae",
+      "bytes": 11023
+    },
+    "p0_verifier_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0_verify_v3.py",
+      "sha256": "e0f32a4cad9d7a04954307036165293627444da281fd2a8fd4308e4a30d468f3",
+      "bytes": 25257
+    },
+    "p0_profile_builder": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/prepare_p0_profile_v1.py",
+      "sha256": "bfa2bb94b83292772d76dc1e3fe29bce85263559d52b0a9aa2a6db7e9dc64be9",
+      "bytes": 4437
+    },
+    "p0_copier_test_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/test_p0_guards_v3.py",
+      "sha256": "7dfc21f05183e3b8945ba5b3d3d751f6694df6db11ad06f371fafce18b5affd0",
+      "bytes": 8497
+    },
+    "p0_copier_test_plan": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-pure-test-plan-v3.json",
+      "sha256": "73b1c7f790da7204af4a2094c940e31b90440954daf79570202b2d393b3651b6",
+      "bytes": 1404
+    },
+    "p0_copier_test_receipt": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-pure-guards-v3/receipt.json",
+      "sha256": "2cb0f97b2fc4a847b2c18746f3482caa9df079e896b5553a04358739fec186d9",
+      "bytes": 1799
+    },
+    "p0_verifier_test_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/test_p0_verifier_v3.py",
+      "sha256": "e0b1c0f5e396e2b941f7121da40b23d2de4781b864aec3d12b2a659cd6e128d0",
+      "bytes": 13699
+    },
+    "p0_verifier_test_plan": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-verifier-pure-plan-v3.json",
+      "sha256": "a9be48c4e16938288d982afcc565d1e64069fad8e2e4db8d58269ea9d8c1d337",
+      "bytes": 3314
+    },
+    "p0_verifier_test_receipt": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-verifier-pure-v3/receipt.json",
+      "sha256": "32d0211cab049e9889923f2f8746194ecb58d647cbb0ce9ff80f4c4ee7592fff",
+      "bytes": 7156
+    },
+    "p0_failed_verifier_test_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/test_p0_verifier_v2.py",
+      "sha256": "3582f9cd8c5a800baf2cbd319a141a2089ca1f512d74af2f537dd67135a64e6d",
+      "bytes": 12741
+    },
+    "p0_failed_verifier_source": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0_verify_v2.py",
+      "sha256": "3a81b209192fc09aede2ff34fa4b358729be3f95f9ec7e50289d49bb4d7a1c82",
+      "bytes": 25257
+    },
+    "p0_failed_verifier_plan": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-verifier-pure-plan-v2.json",
+      "sha256": "4c8b3005147b00a934edf261a46aacf8dac25f9d865bb8bcae3f98c42e7342b1",
+      "bytes": 2356
+    },
+    "p0_failed_verifier_diagnosis": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-verifier-pure-failure-v2.json",
+      "sha256": "ebc01f17b966c35ad5c562dd808066441f28c0277dfb738c76e01940463e49b3",
+      "bytes": 2243
+    },
+    "p0_old_pure_plan_with_unavailable_draft_pin": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-pure-test-plan-v1.json",
+      "sha256": "75255a3ccb5798b720e260a6b80851579e99d534ee164d6bf5ca0645cbc5a6f2",
+      "bytes": 1990
+    },
+    "p0_static_review": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-independent-source-review-v3.json",
+      "sha256": "0c3a5abc1b019d47e59a8a56b9578452582c3888c47c624d47d7bb6b44e7d0b4",
+      "bytes": 5030
+    },
+    "p0_root_peer_review": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-root-peer-static-review-v1.json",
+      "sha256": "a5ee660e5688987fcb2216c3d942cbf8878c75ee18690700643224a5c359cfb7",
+      "bytes": 3707
+    },
+    "p0_readonly_plan": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-readonly-preflight-plan-v1.json",
+      "sha256": "52690138799532eff207bdb2eb0850ced400e140c676eb1ff49e7783773f40bb",
+      "bytes": 1437
+    },
+    "p0_readonly_receipt": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-readonly-preflight-receipt-v1.json",
+      "sha256": "7de2e4693188836cbc170156d3df2981ee1132b8ca9a5c259f19058effb684f8",
+      "bytes": 7496
+    },
+    "p0_readiness": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-readiness-v1.json",
+      "sha256": "8c81945d72ee009b03ce77a5f57443bbcea3a4a4b9b9a5cde0076ade03f66d53",
+      "bytes": 8364
+    },
+    "p0_root_admission": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-root-admission-v1.json",
+      "sha256": "fccf81f36b0b6edcd7a1e710f45bcd42562ac33a025f5c05eae9ebdcd9046924",
+      "bytes": 654
+    },
+    "p0_actual_verification": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-actual-independent-verification-v1.json",
+      "sha256": "1328a74c2c31edd4c49de8f18d5edb9af34b5f640cf373718e59ba9093ea37b8",
+      "bytes": 11895
+    },
+    "p0_actual_verifier_process": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-actual-independent-verification-v1-process.json",
+      "sha256": "c3bc13decbeb2b2af741ba99aeffcaaed65b0d653a25dfe5bebe058fd58caf4c",
+      "bytes": 642
+    },
+    "p0_actual_verifier_stderr": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-actual-independent-verification-v1.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "p0_account_events_jsonl": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-provision-account-v1/events.jsonl",
+      "sha256": "46197207b2c24996539e1d5e3c032c759443cf715689e4530d20f1c3fd42df23",
+      "bytes": 320422
+    },
+    "p0_account_provision_intent_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-provision-account-v1/provision-intent.json",
+      "sha256": "01eb77062aad2737613034d4021ce273c42db85e6b51fbd21b75eab421c5a3ba",
+      "bytes": 1008
+    },
+    "p0_account_provision_terminal_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-provision-account-v1/provision-terminal.json",
+      "sha256": "f4c5529db9f3be06369a417e4fc54ee54f71aecf4c14a66c626d0bcf8c40c70c",
+      "bytes": 792
+    },
+    "p0_account_root_admission_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-provision-account-v1/root-admission.json",
+      "sha256": "fccf81f36b0b6edcd7a1e710f45bcd42562ac33a025f5c05eae9ebdcd9046924",
+      "bytes": 654
+    },
+    "p0_account_scope_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-provision-account-v1/scope.json",
+      "sha256": "1496edb0f949474495e1432dba14e0e5cbb53d19401009d14ec48cfd5d5ac4b9",
+      "bytes": 488
+    },
+    "p0_account_supervisor_intent_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-provision-account-v1/supervisor-intent.json",
+      "sha256": "39b310422d77ae1b9078d95d5fd03ab78eb2481c7229e70e7dd7427fbc187d7d",
+      "bytes": 761
+    },
+    "p0_account_supervisor_terminal_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-provision-account-v1/supervisor-terminal.json",
+      "sha256": "135498e31b320b5193f6ec2201786747b25025bb41fa70367d9bb82e8a578189",
+      "bytes": 550
+    },
+    "p0_account_worker_runtime_json": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-provision-account-v1/worker-runtime.json",
+      "sha256": "d201a8a7bf3efb3b716caa98a5dde51aa2637a93c5bdd86ce6489bd2b4f60ffc",
+      "bytes": 375
+    },
+    "p0_account_worker_stderr_txt": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-provision-account-v1/worker-stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "p0_account_worker_stdout_txt": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/p0-provision-account-v1/worker-stdout.txt",
+      "sha256": "8b77231ea02e0258c8fdf77b43e0be81684279c86a67104a1ae39c3b66ed2469",
+      "bytes": 78
+    },
+    "native_llm___init___py": {
+      "path": "Causal-Copilot/llm/__init__.py",
+      "sha256": "be2b19b025efc4abef29be0e264f3b8e76116a8ee02c00706bbd293428193db6",
+      "bytes": 115
+    },
+    "native_llm_llm_client_py": {
+      "path": "Causal-Copilot/llm/llm_client.py",
+      "sha256": "befc1ef0bb4f980bf5dad724cf788b281813291b5d06aa27dfac1000d707a8d5",
+      "bytes": 8411
+    },
+    "native_llm_ollama_client_py": {
+      "path": "Causal-Copilot/llm/ollama_client.py",
+      "sha256": "aa34810b58d3624f9976aac41041eef2413be52bdd624ad802e37cc08f979383",
+      "bytes": 3728
+    },
+    "native_main_py": {
+      "path": "Causal-Copilot/main.py",
+      "sha256": "d3f2a41a19485decc8c46625e7b4511fe521b9c50ec86cc71fae9eedab1c2b70",
+      "bytes": 16732
+    },
+    "native_requirements_cpu_txt": {
+      "path": "Causal-Copilot/requirements_cpu.txt",
+      "sha256": "17ae8f6a1a8ea11c43e7304260f7e893cf8cf3e612d55a60a255aa9ba6dca409",
+      "bytes": 2206
+    },
+    "native_requirements_gpu_txt": {
+      "path": "Causal-Copilot/requirements_gpu.txt",
+      "sha256": "465db1e9e22b485e995ee6b0248f9e7d28a9c8e438c86a4554b0610632629afb",
+      "bytes": 2257
+    },
+    "native_requirements_dev_txt": {
+      "path": "Causal-Copilot/requirements_dev.txt",
+      "sha256": "fc29b0683eec3e909f271087a03c82ece5f9100c0ab8ec90b3097b15c6767e88",
+      "bytes": 28
+    },
+    "native_requirements_latex_txt": {
+      "path": "Causal-Copilot/requirements_latex.txt",
+      "sha256": "cc29849e1d562e614e85d19e2d8b0df09085cfec066139859f5d6ab68d9fb7fa",
+      "bytes": 1455
+    },
+    "native_pyproject_toml": {
+      "path": "Causal-Copilot/pyproject.toml",
+      "sha256": "8506bf56c207bd4a5ebdd0a3c46225ea35b6be7bc1a833bb9371cdf5f85c8b6e",
+      "bytes": 728
+    },
+    "native_license": {
+      "path": "Causal-Copilot/LICENSE",
+      "sha256": "b570f57f353f0444b704ef7c964164edba17aa75eb922ed6ff48fa0567e10518",
+      "bytes": 1084
+    },
+    "wheel_openai": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/sdk-artifacts/openai-1.52.2-py3-none-any.whl",
+      "sha256": "57e9e37bc407f39bb6ec3a27d7e8fb9728b2779936daa1fcf95df17d3edfaccc",
+      "bytes": 386947
+    },
+    "wheel_httpx": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/sdk-artifacts/httpx-0.27.2-py3-none-any.whl",
+      "sha256": "7bb2708e112d8fdd7829cd4243970f0c223274051cb35ee80c03301ee29a3df0",
+      "bytes": 76395
+    },
+    "wheel_httpcore": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/sdk-artifacts/httpcore-1.0.6-py3-none-any.whl",
+      "sha256": "27b59625743b85577a8c0e10e55b50b5368a4f2cfe8cc7bcfa9cf00829c2682f",
+      "bytes": 78011
+    },
+    "wheel_pydantic": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/sdk-artifacts/pydantic-2.9.2-py3-none-any.whl",
+      "sha256": "f048cec7b26778210e28a0459867920654d48e5e62db0958433636cde4254f12",
+      "bytes": 434928
+    },
+    "wheel_requests": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/sdk-artifacts/requests-2.32.3-py3-none-any.whl",
+      "sha256": "70761cfe03c773ceb22aa2f671b4757976145175cdfca038c02654d061d6dcc6",
+      "bytes": 64928
+    },
+    "wheel_annotated_types": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/sdk-artifacts-closure-v2/annotated_types-0.7.0-py3-none-any.whl",
+      "sha256": "1f02e8b43a8fbbc3f3e0d4f0f4bfc8131bcb4eebe8849b8e5c773f3a1c582a53",
+      "bytes": 13643
+    },
+    "wheel_anyio": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/sdk-artifacts-closure-v2/anyio-4.5.2-py3-none-any.whl",
+      "sha256": "c011ee36bc1e8ba40e5a81cb9df91925c218fe9b778554e0b56a21e1b5d4716f",
+      "bytes": 89766
+    },
+    "wheel_certifi": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/sdk-artifacts-closure-v4/certifi-2024.8.30-py3-none-any.whl",
+      "sha256": "922820b53db7a7257ffbda3f597266d435245903d80737e34f8a45ff3e3230d8",
+      "bytes": 167321
+    },
+    "wheel_charset_normalizer": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/sdk-artifacts-closure-v4/charset_normalizer-3.4.0-cp312-cp312-win_amd64.whl",
+      "sha256": "b197e7094f232959f8f20541ead1d9862ac5ebea1d58e9849c1bf979255dfac9",
+      "bytes": 102187
+    },
+    "wheel_distro": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/sdk-artifacts-closure-v4/distro-1.9.0-py3-none-any.whl",
+      "sha256": "7bffd925d65168f85027d8da9af6bddab658135b840670a223589bc0c8ef02b2",
+      "bytes": 20277
+    },
+    "wheel_h11": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/sdk-artifacts-closure-v4/h11-0.14.0-py3-none-any.whl",
+      "sha256": "e3fe4ac4b851c468cc8363d500db52c2ead036020723024a109d37346efaa761",
+      "bytes": 58259
+    },
+    "wheel_idna": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/sdk-artifacts-closure-v4/idna-3.10-py3-none-any.whl",
+      "sha256": "946d195a0d259cbba61165e88e65941f16e9b36ea6ddb97f00452bae8b1287d3",
+      "bytes": 70442
+    },
+    "wheel_jiter": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/sdk-artifacts-closure-v4/jiter-0.6.1-cp312-none-win_amd64.whl",
+      "sha256": "91e63273563401aadc6c52cca64a7921c50b29372441adc104127b910e98a5b6",
+      "bytes": 198966
+    },
+    "wheel_pydantic_core": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/sdk-artifacts-closure-v4/pydantic_core-2.23.4-cp312-none-win_amd64.whl",
+      "sha256": "97df63000f4fea395b2824da80e169731088656d1818a11b95f3b173747b6cd9",
+      "bytes": 1917992
+    },
+    "wheel_sniffio": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/sdk-artifacts-closure-v4/sniffio-1.3.1-py3-none-any.whl",
+      "sha256": "2f6da418d1f1e0fddd844478f41680e794e6051915791a034ff65e5f100525a2",
+      "bytes": 10235
+    },
+    "wheel_tqdm": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/sdk-artifacts-closure-v4/tqdm-4.66.5-py3-none-any.whl",
+      "sha256": "90279a3770753eafc9194a0364852159802111925aa30eb3f9d85b0e805ac7cd",
+      "bytes": 78351
+    },
+    "wheel_typing_extensions": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/sdk-artifacts-closure-v4/typing_extensions-4.12.2-py3-none-any.whl",
+      "sha256": "04e5ca0351e0f3f85c6853954072df659d0d13fac324d0072316b67d7794700d",
+      "bytes": 37438
+    },
+    "wheel_urllib3": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/sdk-artifacts-closure-v4/urllib3-2.2.3-py3-none-any.whl",
+      "sha256": "ca899ca043dcb1bafa3e262d73aa25c465bfb49e0bd9dd5d59f1d0acba2f8fac",
+      "bytes": 126338
+    },
+    "wheel_colorama": {
+      "path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/sdk-artifacts-closure-v4/colorama-0.4.6-py2.py3-none-any.whl",
+      "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6",
+      "bytes": 25335
+    },
+    "runtime_host": {
+      "path": ".tooling/venv/Scripts/python.exe",
+      "sha256": "e850bfe7e4ca64d4b1a10a34fd8ab4f74108c75a559c200700655df9eaad905f",
+      "bytes": 262144
+    },
+    "runtime_worker": {
+      "path": ".tooling/python/cpython-3.12.13-windows-x86_64-none/python.exe",
+      "sha256": "0dfbe445df3da9f94456d4e91d8feda5af587fe3cfb748e4c9fb62544909d385",
+      "bytes": 91648
+    },
+    "preceding_primary_decision": {
+      "path": "crucis/crucis_causal/docs/q1-copilot-primary-endpoint-decision-2026-11-11.md",
+      "sha256": "f6203c568084dbc1c4fc1d3a91d476697183a36ae6a76667838ad97968550088",
+      "bytes": 6213
+    },
+    "preceding_aggregate_account": {
+      "path": "crucis/crucis_causal/docs/q1-copilot-aggregate-constructed-conformance-2026-11-11.md",
+      "sha256": "041501ad6d466c9c5ccaeb00e8a3ec32f273f3d40f2e49257383e53e69f4f8dd",
+      "bytes": 23975
+    },
+    "preceding_aggregate_index": {
+      "path": "crucis/crucis_causal/docs/q1-copilot-aggregate-constructed-methodology-index-2026-11-11.json",
+      "sha256": "e2844e8a28acececcdac13b9dea6631b37ccf8e424a8e04d80da9edd4271dfb1",
+      "bytes": 66183
+    }
+  },
+  "artifact_count": 103,
+  "method_rule_count": 12
+}

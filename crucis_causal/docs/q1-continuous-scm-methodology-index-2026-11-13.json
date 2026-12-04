@@ -1,0 +1,201 @@
+{
+  "schema": "crucis-q1-continuous-scm-methodology/v1",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "status": "PROPOSAL: ideal-model mathematical/reference qualification and static source review only",
+  "accepted_direction": "Qualify a genuine continuous SCM profile; preserve categorical failure and finite-compatible lanes",
+  "not_accepted": [
+    "scalar wire contract",
+    "numerical realization policy",
+    "implementation DAG",
+    "implementation",
+    "dataset generation",
+    "native run window",
+    "paid run",
+    "main-study admission"
+  ],
+  "source_head_at_review": "59708d5b03b2bb10acf505aae2d8b5d65290cb0d",
+  "review": {
+    "path": "crucis/crucis_causal/docs/q1-continuous-scm-qualification-2026-11-13.md",
+    "bytes": 13383,
+    "sha256": "5b9461af679dc7c68164568a1ab54225b96049bea1fff3d43d858c6d680e5e9b"
+  },
+  "sources": [
+    {
+      "path": ".tooling/graph-copilot-owned-source-v1/native/preprocess/stat_info_functions.py",
+      "bytes": 40565,
+      "sha256": "5f93847aa9cc519e163ecad3911021698762d867d2f04bb75d58ca7333f33c57"
+    },
+    {
+      "path": ".tooling/graph-copilot-owned-source-v1/native/main.py",
+      "bytes": 16732,
+      "sha256": "d3f2a41a19485decc8c46625e7b4511fe521b9c50ec86cc71fae9eedab1c2b70"
+    },
+    {
+      "path": ".tooling/graph-copilot-owned-source-v1/native/global_setting/state.py",
+      "bytes": 5186,
+      "sha256": "70069124a8786729a969d19368e25f21b217058a7159471f9c13d07eafb68db7"
+    },
+    {
+      "path": ".tooling/graph-copilot-owned-source-v1/native/global_setting/Initialize_state.py",
+      "bytes": 9051,
+      "sha256": "a6c1b389eb8b3865bc7640573cf07de1212133a6e2472e9e43f3bb116aa1a5b8"
+    },
+    {
+      "path": "crucis/crucis_causal/systems/copilot_canned_worker.py",
+      "bytes": 46630,
+      "sha256": "dbe79ca5d1a54bc3ae5224b41e9ac0e0dc85a4dc10c924d4c88804e7c77dc106"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/scientific_channels.py",
+      "bytes": 32832,
+      "sha256": "b978e41a3652765e15f0242284e22d99ab1662b6ec44accbd133c1830339baaf"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/stage_rendering.py",
+      "bytes": 2851,
+      "sha256": "39e94fd9a540e32941eef90197343b80559963e5028f648a0f57cdac38c77698"
+    },
+    {
+      "path": "crucis/crucis_causal/execution/stage_document.catalog.json",
+      "bytes": 16663,
+      "sha256": "28790792e6a4ef7d5f440f72c76faa8b29cd252004d8fe49ea5520a71b412534"
+    },
+    {
+      "path": "crucis/crucis_causal/measurement/controlled_reference.py",
+      "bytes": 14254,
+      "sha256": "0c9eff551d674dd8da3e6d795656a62224e194914242e82c848fb2928433a443"
+    }
+  ],
+  "evidence": [
+    {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/qualify_uniform_chain_v1.py",
+      "bytes": 5498,
+      "sha256": "ff57612f0dcfb4fbe28d636df6ef3d81855ede034c28774f09157874c4adffa8"
+    },
+    {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/uniform-chain-proposal-v1.json",
+      "bytes": 2188,
+      "sha256": "b8c185db23bf11526b6563a019c5a13a6ee924b2f42ba7c494a4b79ddcbe2470"
+    },
+    {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/uniform-chain-math-qualification-v1.json",
+      "bytes": 1049,
+      "sha256": "f1fbb5430a24a33171b3f946ebed048b5001e712ca3011229efd745592ef9ddc"
+    },
+    {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/probe_continuous_admission_v1.py",
+      "bytes": 3692,
+      "sha256": "494bc0ac1a1614d5d892cfb71224afee68459d9a13edd43d0dd4d761c178bc26"
+    },
+    {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/continuous-admission-gap-v1.json",
+      "bytes": 912,
+      "sha256": "1f20680d6adf8ea629afdcad062f8124d83de26854b482a86c0daccbcbcbdda5"
+    },
+    {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/qualify_continuous_sources_v1.py",
+      "bytes": 4787,
+      "sha256": "4fd4e167f9ce825ae5654ce7ec271d7fcab85db68f1387bcaa4fd42b704f624e"
+    },
+    {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/continuous-source-review-v1.json",
+      "bytes": 3564,
+      "sha256": "32ecdbece017a5bf8e27e6e35e2c7faf59c6c363de8f829721a054e419381cd2"
+    },
+    {
+      "path": ".tooling/q1-delivery-build-2026-11-12/native-window-v6-source-diagnosis-v1.json",
+      "bytes": 3175,
+      "sha256": "b64646e86154fc0a3c754a9d5aa9eaeff5b38fb160fc3b135aa0ba7817c26ae9"
+    }
+  ],
+  "traceability": [
+    {
+      "rule": "Preserve observed failure without changing native semantics",
+      "implementation": "Pinned native stat_info_collection/imputation and state initialization; no new runtime implementation",
+      "evidence": "native-window-v6-source-diagnosis-v1.json; continuous-source-review-v1.json",
+      "claim": "One complete categorical case failed common preprocessing before selection",
+      "limitation": "Not an algorithm failure, knowledge-effect estimate or universal input-support claim"
+    },
+    {
+      "rule": "Nonzero fully controlled response qualifies direct benefit",
+      "implementation": "Proposed Uniform source and analytic intervention proof",
+      "evidence": "uniform-chain-math-qualification-v1.json",
+      "claim": "Ideal R_B probabilities 3/4 and 1/4, difference 1/2; direct X->M warranted in declared class",
+      "limitation": "No numerical realization or native observation; proof assumes modularity and full clamps"
+    },
+    {
+      "rule": "Total response does not imply a direct edge in the broad class",
+      "implementation": "Explicit triangle countermodel; exact density factorization and equal total do-law",
+      "evidence": "Qualification review analytic proof plus exact arithmetic/grid controls",
+      "claim": "Ideal R_H probabilities 23/32 and 9/32, difference 7/16; X->Y remains undetermined",
+      "limitation": "Countermodel is unfaithful/non-additive; no lift to a narrower assumed class"
+    },
+    {
+      "rule": "Witnesses must preserve the relevant record",
+      "implementation": "Fork baseline witness and record-incompatibility controls",
+      "evidence": "uniform-chain-math-qualification-v1.json",
+      "claim": "Fork preserves observational law but not R_H; triangle preserves R_H but not R_B",
+      "limitation": "Finite density grid alone is not equality-of-laws proof"
+    },
+    {
+      "rule": "Real coordinates and threshold events require explicit supported semantics",
+      "implementation": "Existing categorical policy and binary worker remain unchanged",
+      "evidence": "continuous-admission-gap-v1.json; continuous-source-review-v1.json",
+      "claim": "Current unsupported conversions hold; scalar/threshold profile needs versioned review",
+      "limitation": "S1 wire shape admission does not establish a real conversion or native readiness"
+    },
+    {
+      "rule": "Numerical representations and native scaling cannot silently change reference meaning",
+      "implementation": "No sampler, quantizer or continuous runtime implemented",
+      "evidence": "Native StandardScaler source and qualification review open design gate",
+      "claim": "Raw, observed and processed coordinates need separate explicit bindings",
+      "limitation": "Ideal law, finite-bit sampler law and CSV law have not been equated or empirically qualified"
+    }
+  ],
+  "mathematical_checks": {
+    "cdf_thresholds_compared_by_two_exact_methods": 49,
+    "density_points_compared": 3375,
+    "positive_density_points": 63,
+    "direct_response": [
+      "3/4",
+      "1/4"
+    ],
+    "total_response": [
+      "23/32",
+      "9/32"
+    ],
+    "triangle_incompatible_with_benefit": true,
+    "triangle_preserves_entire_total_do_law_by_construction": true,
+    "fork_incompatible_with_nonzero_total_response": true
+  },
+  "covariance_determinants": {
+    "XYZ": "4/27",
+    "XYZ_ZW": "4/243"
+  },
+  "primary_background": [
+    {
+      "url": "https://is.mpg.de/ei/publications/petjansch17",
+      "purpose": "Book authors, title, publisher and 2017 year"
+    },
+    {
+      "url": "https://library.oapen.org/bitstream/id/056a11be-ce3a-44b9-8987-a6c68fce8d9b/11283.pdf",
+      "purpose": "Sections 6.2-6.3 and Proposition 6.3: entailed distributions, ancestral generation and interventions"
+    }
+  ],
+  "execution_during_continuous_qualification": {
+    "datasets_drawn": 0,
+    "seeds_assigned": 0,
+    "native_invocations": 0,
+    "native_imports": 0,
+    "causal_discovery_fits": 0,
+    "provider_requests": 0
+  },
+  "current_exit": "NOT RUN READY: numerical realization and versioned scalar contracts must be reviewed before explicit build go",
+  "frozen_research_modified": false,
+  "tolerance_changed": false,
+  "remote_action": false
+}

@@ -1,0 +1,43 @@
+{
+  "version":"0.1.0-design.2",
+  "shapes": {
+    "StudyPolicy":{"profile":"Contract","population_rule":"Contract","release_rule":"Literal<all_six_or_hold>","replacement_rule":"Literal<none>","assignment_rule":"Ref<s2.randomization_spec>","order_rule":"Ref<s2.randomization_spec>","exposure":"Enum<controlled_fixture|exposed_development>","target":"Literal<fixed_three_source_release_conditional>"},
+    "Stratum":{"key":"ScopedKey","source_model":"BoundArtifact<RealModel>","weight":"ExactRational"},
+    "PlannedSlot":{"input_key":"UUID","case_slot":"Ref<s2.case_slot>","stratum_key":"ScopedKey","draw_ordinal":"PositiveIntText","within_stratum_weight":"ExactRational","generation_spec":"BoundArtifact<GenerationSpec>"},
+    "CheckerBinding":{"component":"Ref<s1.component|s3.component>","implementation":"BoundBlob","qualification":"Ref<s2.assessment|s3.assessment>[1..64]"},
+    "VerificationPolicy":{"procedure":"Contract","implementation":"BoundBlob","qualification":"Ref<s3.assessment>[1..64]","material_profile":"Contract","required_facets":"ScopedKey[9..9]","replay":"Literal<one_budgeted_check>"},
+    "OrderBinding":{"specification":"Ref<s2.randomization_spec>","material":"BoundBlob","capture":"Ref<s3.effect_observation>","rank":"O<NatText>","arm_order":"O<ScopedKey[8..8]>","assessments":"Ref<s2.assessment|s3.assessment>[1..64]"},
+    "PopulationMember":{"input_key":"UUID","case_slot":"Ref<s2.case_slot>","intent":"O<BoundArtifact<RealizationIntent>>","emission":"O<BoundArtifact<InputEmission>>","case_revision":"O<Ref<s2.case_revision>>","material_proof":"O<BoundArtifact<MaterialAssessment>>","verification_observation":"O<BoundArtifact<VerificationObservation>>","workflow_order":"O<OrderBinding>"},
+    "Projection":{"profile":"Literal<controlled-continuous-five-variable/v4>","csv":"BoundBlob","metadata":"BoundBlob"},
+    "SelectedInput":{"input_key":"UUID","material_spec":"BoundArtifact<MaterialSpec>","release_proof":"BoundArtifact<MaterialAssessment>","projection":"Projection"},
+    "InputMember":{"kind":"Literal<input>","input_key":"UUID"},
+    "Dependency":{"key":"ScopedKey","role":"Enum<checker_implementation|checker_qualification|source_model|coordinate_basis|observation_policy|bit_implementation|bit_environment|material_package|publication_evidence|input_projection|proof_runner|proof_worker|receipt_qualifier>","applies_to":["Literal<all_selected>","InputMember"],"pin":"BoundBlob"},
+    "ClockPolicy":{"procedure":"Contract","evidence":"BoundBlob","qualification":"Ref<s3.assessment>[1..64]"},
+    "ProofContext":{"verification_policy":"VerificationPolicy","dependencies":"Dependency[1..512]","clock_policy":"ClockPolicy","frontier":"Ref<s3.frontier>","audience":"Ref<s3.audience>"},
+    "PhasePolicy":{"workers":"Literal<1>","work_ns":"Literal<110000000000>","total_ns":"Literal<120000000000>"},
+    "NativeChoice":{"kind":"Literal<native_automatic>","policy":"BoundBlob"},
+    "ScriptedDiagnostic":{"kind":"Literal<scripted_diagnostic>","route":"ScopedKey","response_script":"BoundBlob"},
+    "WorkflowSlot":{"slot_key":"ScopedKey","input_key":"UUID","run":"Ref<s2.run_binding>","task":"Ref<s2.task_binding>","condition":"Ref<s2.condition>","channel":"Ref<s2.channel_binding>","product":"Enum<stock_graph|delivered_evidence_graph>","route":["NativeChoice","ScriptedDiagnostic"],"native_plan":"BoundBlob"},
+    "AbsentDocument":{"kind":"Literal<absent>","information_policy":"Ref<s2.information_policy>","absence_requirement":"Ref<s2.requirement>"},
+    "PresentDocument":{"kind":"Literal<present>","record":"BoundArtifact<AnalyticRecord>","interpretation":"BoundArtifact<InterpretiveClaim>","rendered":"BoundBlob","boundary":"Contract","information_policy":"Ref<s2.information_policy>"},
+    "StageDirective":[{"disposition":"Literal<none_by_condition>"},{"disposition":"Literal<forbidden_by_route>","condition_document":"DocumentBytes"},{"disposition":"Literal<one_by_policy>","condition_document":"DocumentBytes"}],
+    "DocumentBinding":{"input_key":"UUID","product":"Enum<stock_graph|delivered_evidence_graph>","condition":"Ref<s2.condition>","entry":["AbsentDocument","PresentDocument"],"stage":"StageDirective"},
+    "DispatchOrder":{"kind":"Enum<fixed_qualification|assigned_development>","slots":"ScopedKey[8..8]","basis":"Ref[1..64]"},
+    "RouteSupport":{"route":"ScopedKey","scope":"BoundBlob","checks":"Ref<s2.assessment|s3.assessment>[1..64]"},
+    "ClaimPath":{"scope":"BoundBlob","evidence":"BoundBlob[1..64]","checks":"Ref<s2.assessment|s3.assessment>[1..64]"},
+    "Prerequisites":{"mechanical":"Ref<s3.assessment>[1..64]","route_support":"RouteSupport[1..64]","claim_paths":"ClaimPath[0..64]"},
+    "Environment":{"profile":"Contract","native_source":"BoundBlob","image":"BoundBlob","worker":"BoundBlob","wire_guard":"BoundBlob","helpers":"BoundBlob[1..64]","observer":"BoundBlob","normalization_policy":"BoundBlob","clock_policy":"ClockPolicy","execution_boundary":"BoundBlob","qualifications":"Ref<s3.assessment>[1..64]"},
+    "LaunchPolicy":{"procedure":"Contract","barrier":"Literal<all_selected>","successor":"Literal<prior_slot_closed>","unsafe_or_unknown":"Literal<stop_successors>","scientific_unknown":"Literal<retain_outcome>","restart":"Literal<none>","reconcile":"Literal<original_identity_only>"},
+    "Counter":{"key":"ScopedKey","maximum":"NatText"},
+    "PaidProvider":{"kind":"Literal<paid>","account_selection":"Ref<s3.assessment>","model":"Literal<gpt-4o-mini-2024-07-18>","transport":"BoundBlob","pricing":"BoundBlob","pricing_checks":"Ref<s3.assessment>[1..64]","output_tokens":"Literal<4096>","IO_ns":"Literal<60000000000>","physical_attempt_reservation_microUSD":"Literal<29031>"},
+    "NativeEnvelope":{"purpose":"Enum<controlled_fixture|free_native_qualification|paid_development_sizing>","provider":["Literal<zero_provider>","PaidProvider"],"counters":"Counter[1..4096]"}
+  },
+  "records": {
+    "TrancheSpec":{"frame":"Ref<s2.selection_rule>","study_policy":"StudyPolicy","strata":"Stratum[1..64]","slots":"PlannedSlot[1..4096]","generation_assignment":"Ref<s2.randomization_spec>","workflow_order_assignment":"Ref<s2.randomization_spec>","scope":"Enum<test_fixture|development_input>","frontier":"Ref<s3.frontier>","audience":"Ref<s3.audience>"},
+    "MaterialSpec":{"tranche":"BoundArtifact<TrancheSpec>","input_key":"UUID","intent":"BoundArtifact<RealizationIntent>","emission":"BoundArtifact<InputEmission>","case_revision":"Ref<s2.case_revision>","data":"BoundBlob","scope":"Enum<test_fixture|development_input>","checker":"CheckerBinding","verification_policy":"VerificationPolicy","frontier":"Ref<s3.frontier>","audience":"Ref<s3.audience>"},
+    "MaterialAssessment":{"material_spec":"BoundArtifact<MaterialSpec>","verification_intent":"BoundArtifact<VerificationIntent>","check_key":"UUID","facets":{"binding":"Facet","tape_derivation":"Facet","cell_agreement":"Facet","serialization":"Facet","profile_conformance":"Facet","publication":"Facet","dependency_closure":"Facet","checker_binding":"Facet","scope_eligibility":"Facet"},"procedure":"BoundBlob","frontier":"Ref<s3.frontier>","audience":"Ref<s3.audience>"},
+    "PopulationAssessment":{"tranche":"BoundArtifact<TrancheSpec>","supply_account":"BoundArtifact<InputSupplyAccount>","cohort":"O<BoundArtifact<CohortBinding>>","members":"PopulationMember[1..4096]","facets":{"frame_coverage":"Facet","occurrence_joins":"Facet","source_allocation":"Facet","ledger_closure":"Facet","cohort_membership":"Facet","material_coverage":"Facet","study_policy":"Facet"},"procedure":"BoundBlob","frontier":"Ref<s3.frontier>","audience":"Ref<s3.audience>"},
+    "ProofSetSpec":{"population":"BoundArtifact<PopulationAssessment>","purpose":"Enum<controlled_fixture|free_native_qualification|paid_development_sizing>","selected":"SelectedInput[1..3]","context":"ProofContext","phase":"PhasePolicy","context_digest":"FullDigest"},
+    "WindowManifest":{"window_id":"UUID","proof_set":"BoundArtifact<ProofSetSpec>","workflow_slots":"WorkflowSlot[8..8]","documents":"DocumentBinding[1..64]","environment":"Environment","limits":"NativeEnvelope","launch_policy":"LaunchPolicy","dispatch_order":"O<DispatchOrder>","prerequisites":"Prerequisites","frontier":"Ref<s3.frontier>","audience":"Ref<s3.audience>"}
+  }
+}

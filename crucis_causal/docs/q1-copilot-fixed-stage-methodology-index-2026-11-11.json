@@ -1,0 +1,574 @@
+{
+  "format": "crucis-methodology-evidence-index",
+  "version": 1,
+  "date_utc": "2026-11-11",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "runtime_baseline": "45ee729ecdce73dd7c43fd00c3d7e535b0924564",
+  "review": "q1-copilot-fixed-stage-qualification-2026-11-11.md",
+  "evidence_root_kind": "workspace_relative_external_to_repositories",
+  "evidence_root": ".tooling/cpfs1",
+  "availability": "Retained local technical evidence; not distributed with this public index. Private credentials and operational correspondence are excluded.",
+  "scientific_status": "Exposed unscored fixed-stage qualification; descriptive-only served pilot remains a separate proposal.",
+  "additional_paid_authority": false,
+  "new_scored_admission": false,
+  "artifacts": [
+    {
+      "id": "free_plan",
+      "path": "free-plan.json",
+      "sha256": "429a7f81d6b4187280361f17a0f7007673575712515689d0648172d1d8b8e0f8",
+      "bytes": 3290
+    },
+    {
+      "id": "provider_plan",
+      "path": "provider-free-plan.json",
+      "sha256": "2307caeb66ded6f7cba300584dbb1e640229d51efdc21092898107e59938a916",
+      "bytes": 2395
+    },
+    {
+      "id": "budget_amendment_v1",
+      "path": "provider-budget-amendment.json",
+      "sha256": "ee6b64241d38e68720dcfc0ca97abeab7aa14175074ef24479ffd3c49ccaf01e",
+      "bytes": 2210
+    },
+    {
+      "id": "budget_amendment_v2",
+      "path": "provider-budget-amendment-v2.json",
+      "sha256": "a90883e7655e6051339c0a199b23dafcc9fae19b7dd18f36df329cd8d91645df",
+      "bytes": 1648
+    },
+    {
+      "id": "packet_builder",
+      "path": "build_packets.py",
+      "sha256": "0e37fe5e3c49a98c913b3913eb4689833fb6c2218c7901ecd7d97a35630f841b",
+      "bytes": 11234
+    },
+    {
+      "id": "packet_manifest",
+      "path": "source-packets/manifest.json",
+      "sha256": "5bec74de2a99d9ba502f6042f65910229dc3dfe26abcd3170fa35ae7d0150bf4",
+      "bytes": 7396
+    },
+    {
+      "id": "index_builder",
+      "path": "build_methodology_index.py",
+      "sha256": "3cb01fa155432e1aa2c494f170e02a8497f8b846a7aab2a61dbdfef59c489c85",
+      "bytes": 8349
+    },
+    {
+      "id": "source_verifier",
+      "path": "review/verify_source_packets.py",
+      "sha256": "6f1c8c0973188ae240f3d3a3d2c7124b7c9adbb71659ea1193bc45745ac3efd6",
+      "bytes": 23259
+    },
+    {
+      "id": "source_review",
+      "path": "review/source-verification.json",
+      "sha256": "1b0f3c7d03a9b777169a56103a83804d4aa41a8b8807bf03586fed75ca19e9a9",
+      "bytes": 17711
+    },
+    {
+      "id": "native_fixture",
+      "path": "native/qualify_native.py",
+      "sha256": "896613cc9b5536ed77b8df0ae5ca12a08dcf83d6dcc8210bfb8c93b3a7fcb6c9",
+      "bytes": 19698
+    },
+    {
+      "id": "native_plan",
+      "path": "native/native-plan.json",
+      "sha256": "37742b4af348404c1c792eddf1f1df69ef9de3ca99904455be7ad94ae8360346",
+      "bytes": 1738
+    },
+    {
+      "id": "native_execution",
+      "path": "native/native-receipt.json",
+      "sha256": "a6af81369c2705359262caebaa788f76ebee4cae6d9efafebd56f316923ddfc5",
+      "bytes": 8131
+    },
+    {
+      "id": "native_cold_inspection",
+      "path": "native/cold-inspection.json",
+      "sha256": "cfeab90e74ec628d7878b2b83a2ce039d7d3381372688f55a87c59e7ec77bf6f",
+      "bytes": 52508
+    },
+    {
+      "id": "native_verifier",
+      "path": "review/verify_native_retained.py",
+      "sha256": "f051dadb3524b466254c65c897c1f7f605a42c5206a260c482c9a4758857bd12",
+      "bytes": 24189
+    },
+    {
+      "id": "native_review",
+      "path": "review/native-retained-verification.json",
+      "sha256": "d6fc2cbf1277afd5ce1db9aea60a4e970c5379a7f5eab451cafa3532ab37d71b",
+      "bytes": 47055
+    },
+    {
+      "id": "core_execution",
+      "path": "core/run-v3/receipt.json",
+      "sha256": "136e41b3ae9e382d3a050c2746c9759d06f17ed21982d49a5bf509e03de8ce2c",
+      "bytes": 8198
+    },
+    {
+      "id": "core_verifier",
+      "path": "review/verify_core_retained.py",
+      "sha256": "92cc90aa983ec7fcee265bc923c98d4601964adbd6c10cb2ba219aeeb62594ae",
+      "bytes": 20481
+    },
+    {
+      "id": "core_review",
+      "path": "review/core-retained-verification.json",
+      "sha256": "d4ccee403a11f3c1fe89785a6f891904a93b7d8842a3d20847e7c74577865dcd",
+      "bytes": 103558
+    },
+    {
+      "id": "core_attempt_sources",
+      "path": "review/core-source-availability.json",
+      "sha256": "d166e9a0698d167cfa48c58f0c4b1faddc1be8f40361b114b09d4fc678b4e3d3",
+      "bytes": 3376
+    },
+    {
+      "id": "transport",
+      "path": "provider/transport.py",
+      "sha256": "318673e5cf24368a35d2ba33e24f7be8cd5c084f8e4facc9e784a3f4544c0384",
+      "bytes": 20274
+    },
+    {
+      "id": "transport_unit_receipt",
+      "path": "provider/transport-test-receipt.json",
+      "sha256": "ec55cf3cd890cb90508dd32f23c25b5c33c62b3463d1838585a90d904947426a",
+      "bytes": 1406
+    },
+    {
+      "id": "transport_v1_review",
+      "path": "review/provider-retained-verification.json",
+      "sha256": "2b51865846bb2172a38c9498f1bbcb5552caf827967c185d425610d8228f7f57",
+      "bytes": 20561
+    },
+    {
+      "id": "request_profile_v2_receipt",
+      "path": "provider/request-profile-v2-receipt.json",
+      "sha256": "11ce56b72607826feb5747ca1d88856b980eb42687700a2f8e1bbe98e2ee055f",
+      "bytes": 2435
+    },
+    {
+      "id": "request_profile_v2_review",
+      "path": "review/provider-v2-retained-verification.json",
+      "sha256": "a408a072f82810629a76ca5e6976c925ab00a75cf6b580bc7415a84b28b60955",
+      "bytes": 24074
+    },
+    {
+      "id": "controller",
+      "path": "provider/controller.py",
+      "sha256": "3d6ab2a5db78cb03939d0fdc9f984108b45700bce8349e304a08d590914d25dc",
+      "bytes": 60829
+    },
+    {
+      "id": "controller_test",
+      "path": "provider/test_controller.py",
+      "sha256": "0dc73c415566a36c7b26c680fdee22002008b375b73179cc293d93b32bdeb1fa",
+      "bytes": 15625
+    },
+    {
+      "id": "controller_plan",
+      "path": "provider/controller-test-plan-v7.json",
+      "sha256": "7726e9f5c7904d1d1a134e16ffab12fe2731d46fc3bbd3b426f1023b9682fc62",
+      "bytes": 4120
+    },
+    {
+      "id": "controller_execution",
+      "path": "provider/controller-test-v4/receipt.json",
+      "sha256": "1a9ed67b6cb684b024dd7e00350e44e4860d744924348608fd398caa69523ad8",
+      "bytes": 9942
+    },
+    {
+      "id": "controller_supervisor",
+      "path": "provider/controller-supervisor-result-v4.json",
+      "sha256": "494ea469fbaf25b7e1f00912e93f7765fa90b53a82ce4a939976b8bdd671a3cd",
+      "bytes": 452
+    },
+    {
+      "id": "controller_verifier",
+      "path": "review/verify_controller_retained.py",
+      "sha256": "5ce5d7e0281fae28b55531fa966525d427d19f91e8bd82e50046953acb464610",
+      "bytes": 27871
+    },
+    {
+      "id": "controller_review",
+      "path": "review/controller-retained-verification.json",
+      "sha256": "8d3ea932ca608fe6ec849ce34b11cb6b4155ea8cfd027f51db8889177f261c5b",
+      "bytes": 718630
+    },
+    {
+      "id": "controller_v2_failure_review",
+      "path": "review/controller-failure-verification.json",
+      "sha256": "ef43f662cd73b46d59f07dc745dbaf5b97d1b47dcc4af339e94d10344d28317a",
+      "bytes": 4805
+    },
+    {
+      "id": "controller_v3_failure_review",
+      "path": "review/controller-v3-failure-verification.json",
+      "sha256": "c7a7cf9ef6d16a2c4f1bf33977e62038aeb88e3e08883a4b8646d7090f394e35",
+      "bytes": 4115
+    },
+    {
+      "id": "four_plan_preflight",
+      "path": "provider/controller-plan-preflight-v1/receipt.json",
+      "sha256": "c18d2c0a07b2ae8cab465c0e0e91fcd52eacd659d8f9e395c34c22461093958b",
+      "bytes": 4820
+    },
+    {
+      "id": "four_plan_review",
+      "path": "review/plan-preflight-verification.json",
+      "sha256": "e26dce9e25c62dc32a1b2bb5bb9f69b62b82d24bb6931c9856f97cea71f3da80",
+      "bytes": 27208
+    },
+    {
+      "id": "unexecuted_decoder_draft_v2",
+      "path": "provider/decode_saved.py",
+      "sha256": "79736936226c19e1c244083e25957f19e38a66e336ddce3dc371d06b503010ce",
+      "bytes": 15667
+    },
+    {
+      "id": "unexecuted_decoder_plan_v2",
+      "path": "provider/decoder-plan-v2.json",
+      "sha256": "072eb6d920fccd7218533d9f455354e8abb4e6b7612c7f0827609a8ba1befb68",
+      "bytes": 3236
+    },
+    {
+      "id": "paid_entrypoint",
+      "path": "provider/run_paid_block.py",
+      "sha256": "bb7f743239fe2c7ba237574822b7d0c6676f1a4ab35f10219b52904737fc9e25",
+      "bytes": 6251
+    },
+    {
+      "id": "official_model_preflight",
+      "path": "official-documentation-preflight.json",
+      "sha256": "354500b532a360606ab86217c6df78812c1913c3b9606321ec3bf9acae02b63f",
+      "bytes": 1267
+    },
+    {
+      "id": "official_request_tier",
+      "path": "request-tier-preflight.json",
+      "sha256": "df2b9483afc5f064026060c11b43698835508891d2a88ea1b40054d865388b13",
+      "bytes": 999
+    },
+    {
+      "id": "index_finalizer",
+      "path": "finalize_methodology_index.py",
+      "sha256": "9cae48b95dafbb977647d4a9eb5a740967bbc609d7861408bb186999d89951c3",
+      "bytes": 7690
+    },
+    {
+      "id": "controller_zero_open_failure",
+      "path": "provider/controller-test-v1/failure.json",
+      "sha256": "b0b8f7a925c88dcc8175badbb5cbfe92ca8f76bb0e5fb06f46f3d9521b0696bf",
+      "bytes": 1684
+    },
+    {
+      "id": "controller_zero_open_supervisor",
+      "path": "provider/controller-supervisor-result-v1.json",
+      "sha256": "f4ab898b9edebe4a1cbe8b4a30ed912414057935a49857c0860d28ed16a5ce1d",
+      "bytes": 1941
+    },
+    {
+      "id": "controller_partial_v2",
+      "path": "provider/controller-test-v2/failure.json",
+      "sha256": "5bf208c5b87ff6d5fe68ce9ede369a77cc59206b7820db169daf326a0d4e24aa",
+      "bytes": 2230
+    },
+    {
+      "id": "controller_partial_v3",
+      "path": "provider/controller-test-v3/failure.json",
+      "sha256": "0f9f478fd4584dd4efc2ff7e425afe965548ee08bf0285b632dbdba63a56a4ef",
+      "bytes": 1051
+    },
+    {
+      "id": "decoder_v3",
+      "path": "provider/decode_saved_v3.py",
+      "sha256": "da9f1b04c52594debb3e02266d98a46f0b544b939fc7011c2426002f61f8207f",
+      "bytes": 16351
+    },
+    {
+      "id": "decoder_v3_harness",
+      "path": "provider/qualify_decoder_v3.py",
+      "sha256": "6da971bdfb6df0030ba08e27b3bc3cbf6c935dde4a4d7f34eacbd420587fabcf",
+      "bytes": 13799
+    },
+    {
+      "id": "decoder_v3_plan",
+      "path": "provider/decoder-plan-v3.json",
+      "sha256": "8605f5c0666bddc62605e249ba4a9ecb0120fb8c9d119c7d57f67c4a76d9c62f",
+      "bytes": 3518
+    },
+    {
+      "id": "decoder_v3_pure_preflight",
+      "path": "provider/decoder-v3-pure-preflight.json",
+      "sha256": "d74db072e7ffebfe3ab0f14f47f3c1381aa7d65e72e12bc9c295ffcca8e60fa8",
+      "bytes": 9274
+    },
+    {
+      "id": "decoder_v3_preflight_review",
+      "path": "review/decoder-v3-preflight-verification.json",
+      "sha256": "a843595649e420adf828c4116eca10f0f65aaa670f3c0104f898fbb7ff434850",
+      "bytes": 5252
+    },
+    {
+      "id": "decoder_actual_cutoff_review",
+      "path": "review/decoder-cutoff-verification.json",
+      "sha256": "5f3e163537e180353b6d69eaad1a5146516e66d0319eeb46524bf872dfeee0dc",
+      "bytes": 18263
+    },
+    {
+      "id": "decoder_v3_execution",
+      "path": "provider/decoder-qualification-v3/receipt.json",
+      "sha256": "f7b16f57a477c623f1c452ee0d5017dbdc284ad1e7fabfc84e88d8c9bcb19a42",
+      "bytes": 6875
+    },
+    {
+      "id": "decoder_v3_verifier",
+      "path": "review/verify_decoder_retained.py",
+      "sha256": "83af4ce9550a18cdcfa49def87d2a44856a7237ce1e0df7d3cf453f9cf5958b6",
+      "bytes": 10241
+    },
+    {
+      "id": "decoder_v3_review",
+      "path": "review/decoder-retained-verification.json",
+      "sha256": "080b98531de5a5efb0036ad2c7e7937a736431721885c5abff8e0d9f0a975583",
+      "bytes": 14858
+    },
+    {
+      "id": "decoder_v3_usage",
+      "path": "provider/decoder-v3-usage.md",
+      "sha256": "a6d846c02eda5570652fe74d48b6fa9a03f877b1a6ae75e096cc0fdd55c12d93",
+      "bytes": 5303
+    },
+    {
+      "id": "paid_inspection_plan",
+      "path": "provider/paid-inspection-plan-v1.json",
+      "sha256": "505507f19c30fbae6d2509750c9c58d54377b8cbe32eadea7ca0bcb53a15e875",
+      "bytes": 602
+    },
+    {
+      "id": "paid_proposal",
+      "path": "provider/paid-preparation-v1/proposal.json",
+      "sha256": "659175cee30f10545c47837d3d211c17f683bc1a70c1ec4610ab5460e47a582b",
+      "bytes": 8901
+    },
+    {
+      "id": "paid_inspection",
+      "path": "provider/paid-preparation-v1/inspection.json",
+      "sha256": "1e07d67030ca5076a0db3754cf4c2d2b48e50d2091bcfaaa6e4134008ab662d2",
+      "bytes": 35402
+    },
+    {
+      "id": "paid_preparation_receipt",
+      "path": "provider/paid-preparation-v1/receipt.json",
+      "sha256": "5ecee752c4e9905730525558ad3b4aa7e35e73094574ce0a587243479875ab53",
+      "bytes": 1289
+    },
+    {
+      "id": "paid_preparation_review",
+      "path": "review/paid-preparation-verification.json",
+      "sha256": "d5aa1b6c7dc22f88bdd7d051f6b5cf4eaedd3522e964e7b500f927c2d4ecc470",
+      "bytes": 9898
+    },
+    {
+      "id": "paid_interpretation_addendum",
+      "path": "provider/paid-review-addendum-v1.json",
+      "sha256": "6f367bcd572d1920f2d13617a31b8e1187623cb73e804346f4eb81c23a7b1f80",
+      "bytes": 12994
+    }
+  ],
+  "runtime_primitive_sources": [
+    {
+      "repository_relative_path": "crucis_causal/experiments/resolver.py",
+      "sha256": "9436befdf7b6fde0edd6f6de142120f52a09e1e048439af80f7800b9128197bb",
+      "bytes": 8220
+    },
+    {
+      "repository_relative_path": "crucis_causal/execution/bridge.py",
+      "sha256": "c048104a59b599d07937c6d0bb05f2a38ae8a64e9af3d72f6fcbc172637c3f25",
+      "bytes": 15015
+    },
+    {
+      "repository_relative_path": "crucis_causal/execution/coordinator.py",
+      "sha256": "66ad4ac55eb48d0f6a9d9a8d3618b63f242d99f5e9f94fa5cea07e607e69ea04",
+      "bytes": 56375
+    },
+    {
+      "repository_relative_path": "crucis_causal/execution/journal.py",
+      "sha256": "e24dd5d6a45c8fc3ae1a9309bbfcc065c0f7a11c9d7f459c50ab5defba445e57",
+      "bytes": 30616
+    },
+    {
+      "repository_relative_path": "crucis_causal/execution/owners.py",
+      "sha256": "330535bab65df8fd581b3d6653c15b3930061f64261a118893209275a1f6f9c1",
+      "bytes": 40429
+    },
+    {
+      "repository_relative_path": "crucis_causal/connections/evidence.py",
+      "sha256": "927b38bc259520f52189139070dce1759a99ee56bf9e413d2fb4cc09a60d0821",
+      "bytes": 11006
+    }
+  ],
+  "methodology": [
+    {
+      "id": "CPFS-SOURCE",
+      "rule": "Preserve the complete original native question; vary only the declared source slot; preserve source discrepancies and unknown applicability.",
+      "implementation": [
+        "packet_builder",
+        "packet_manifest"
+      ],
+      "evidence": [
+        "source_verifier",
+        "source_review"
+      ],
+      "supported_claim": "Exact four-presentation custody and source-intake qualification within one already exposed solder source.",
+      "limitation": "No warranted native answer, archive-to-spec content bridge, historical correction, source uptake or independent scenario replication."
+    },
+    {
+      "id": "CPFS-NATIVE",
+      "rule": "Record native parsing faithfully, including missing, duplicate, unknown and malformed replies; bound recursive completion access.",
+      "implementation": [
+        "native_fixture",
+        "native_plan"
+      ],
+      "evidence": [
+        "native_execution",
+        "native_cold_inspection",
+        "native_verifier",
+        "native_review"
+      ],
+      "supported_claim": "Fourteen canned fixtures, thirty selected unchanged native function entries and one denied recursive boundary entry; retained cases cold-read without replay.",
+      "limitation": "Constructor, full module, SDK, graph aggregate and whole causal-discovery workflow unexecuted; canned replies establish no model efficacy."
+    },
+    {
+      "id": "CPFS-CORE",
+      "rule": "Use actual S2-to-S1 compilation and S3 launch; distinguish capture, uncertain effect, replay and financial settlement.",
+      "implementation": [
+        "core_execution"
+      ],
+      "evidence": [
+        "core_verifier",
+        "core_review",
+        "core_attempt_sources"
+      ],
+      "supported_claim": "Two controlled callbacks, same-transmission replay and service reopening without another callback; uncertainty retained for missing return.",
+      "limitation": "One handoff reused across two controlled accounts; no global deduplication, process-death experiment or settlement qualification from this fixture."
+    },
+    {
+      "id": "CPFS-TRANSPORT",
+      "rule": "At most one opener per admitted request, capture before interpretation, and keep unknown provider cost unresolved.",
+      "implementation": [
+        "transport",
+        "provider_plan"
+      ],
+      "evidence": [
+        "transport_unit_receipt",
+        "transport_v1_review",
+        "request_profile_v2_receipt",
+        "request_profile_v2_review"
+      ],
+      "supported_claim": "Six v1 fake-open controls, twelve pure variants and four v2 request-profile tests with unchanged transport/classifier ASTs.",
+      "limitation": "No real HTTP/account/model-access qualification; no live credential-reflection branch execution or provider idempotency; reused checks are not six new v2 opens."
+    },
+    {
+      "id": "CPFS-CONTROLLER",
+      "rule": "Use one shared scientific source/case with distinct requests and attempts, obtain full journal dependency closure, and settle only final scoped bills for every reserved resource.",
+      "implementation": [
+        "controller",
+        "controller_test",
+        "controller_plan"
+      ],
+      "evidence": [
+        "four_plan_preflight",
+        "four_plan_review",
+        "controller_execution",
+        "controller_supervisor",
+        "controller_verifier",
+        "controller_review",
+        "controller_zero_open_failure",
+        "controller_zero_open_supervisor",
+        "controller_v2_failure_review",
+        "controller_v3_failure_review",
+        "budget_amendment_v1",
+        "budget_amendment_v2"
+      ],
+      "supported_claim": "One fresh four-presentation mock cohort settled both resources; two separate uncertain-effect/unknown-usage controls retained holds and stopped after one opener each. Cache-only reads, full exported closures, sidecar integrity and earlier-cutoff financial state passed scoped gates.",
+      "limitation": "One zero-opener QName failure and two one-opener partial cohorts remain separate. Metadata derives from pinned public test templates; this is an external helper, not a packaged native driver, installed-wheel test, hostile-code isolation or real HTTP/invoice qualification. Synthetic84 microUSD is not measured model usage."
+    },
+    {
+      "id": "CPFS-SAVED-READER",
+      "rule": "Preserve actual typed snapshot digests and native answers; known text can be interpreted while its financial state remains unresolved.",
+      "implementation": [
+        "decoder_v3",
+        "decoder_v3_harness",
+        "decoder_v3_plan",
+        "decoder_v3_usage"
+      ],
+      "evidence": [
+        "decoder_v3_pure_preflight",
+        "decoder_v3_preflight_review",
+        "decoder_actual_cutoff_review",
+        "decoder_v3_execution",
+        "decoder_v3_verifier",
+        "decoder_v3_review"
+      ],
+      "supported_claim": "Two actual canned-S3 bundles parsed their five native items with exactly two new selected native-body entries; unknown bill stayed unknown. Ten altered intakes rejected before entry; three synthetic missingness projections returned not_attempted. Actual exports stayed unchanged.",
+      "limitation": "Both positive envelopes contain the same historical text and are not observed Mini responses. Model/tier deviation branches received only classifier observations and source review. Original draftv2/old CLI cached-decode action remain unqualified; no automatic forwarding, billing settlement, graph update or causal grade occurs in v3 interpretation."
+    },
+    {
+      "id": "CPFS-PAID-ADMISSION",
+      "rule": "New paid execution needs separate user authority bound to exact requests, destination, code/runtime and limits; preparation and cached interpretation cannot grant dispatch authority.",
+      "implementation": [
+        "paid_entrypoint",
+        "controller",
+        "transport",
+        "decoder_v3_usage"
+      ],
+      "evidence": [
+        "paid_inspection_plan",
+        "paid_inspection",
+        "paid_proposal",
+        "paid_preparation_receipt",
+        "paid_preparation_review",
+        "paid_interpretation_addendum",
+        "official_model_preflight",
+        "official_request_tier"
+      ],
+      "supported_claim": "A pure capture-only four-request proposal and source capsule are ready for review. The independent v3 interpretation chain is linked separately; no approval file, destination or credential read was created by preparation.",
+      "limitation": "Proposal only: maximum4 sends, USD0.25 proposed budget, 600-second relative dispatch admission, 720-second collection target and60-second I/O. No account/model access, real delivery, remote termination, absolute-UTC, invoice, population or causal-benefit claim; deprecated model/access/pricing require rechecking before any approved dispatch."
+    }
+  ],
+  "execution_summary": {
+    "exposed_source_clusters": 1,
+    "source_presentations": 4,
+    "initial_native_canned_fixtures": 14,
+    "initial_selected_native_body_entries": 30,
+    "additional_saved_reader_native_body_entries": 2,
+    "cumulative_selected_native_body_entries": 32,
+    "initial_canned_completion_boundary_entries": 15,
+    "initial_canned_responses": 14,
+    "initial_denied_recursive_completion_boundaries": 1,
+    "transport_unit_fake_opens": 6,
+    "controller_zero_open_failed_cohorts": 1,
+    "controller_partial_failed_cohort_fake_opens": 2,
+    "fresh_controller_fake_opens": 6,
+    "cumulative_fake_transport_opens": 14,
+    "original_core_canned_driver_entries": 2,
+    "cumulative_task_specific_S3_driver_entries": 10,
+    "S3_driver_counter_scope": "Effectful launch callbacks, excluding preparation/validation method calls.",
+    "new_live_model_requests": 0,
+    "new_actual_credential_content_reads": 0,
+    "new_scientific_scores": 0,
+    "new_scored_admissions_or_reserve_access": 0,
+    "qualification_programs_live_network_calls": 0,
+    "official_documentation_web_reads": true,
+    "scientific_independence": "Presentations, witnesses, canned responses and future pilot draws are nested within one already exposed source; software/reference predicates are not scientific sample size."
+  },
+  "validation_scope": "Independent check counts are byte, AST, identity and reference predicates, not scientific observations. Full staged-tree and enabled-hook receipts are retained externally after final staging; this index does not anticipate their result."
+}

@@ -54,6 +54,8 @@ from crucis_causal.experiments.schema import schema as sc2
 from crucis_causal.execution.schema import _schema as sc3, _catalog as c3
 from crucis_causal.execution.core import Core
 from crucis_causal.measurement.codec import _validators as s4_validators
+from crucis_causal.finding.codec import _validators as s5_validators
+from crucis_causal.reporting.codec import _validator as s6_validator
 from crucis_causal.core.graph import Graph
 from crucis_causal.core.adapter import names
 import crucis_causal.systems
@@ -63,7 +65,7 @@ if installed_root:
     assert module.is_relative_to(pathlib.Path(installed_root).resolve()), 'Did not import the explicit wheel installation'
 assert sc3() and len(c3()['core_payloads']) == 38 and len(c3()['operations']) == 31 and Core()
 assert sc1() and sc2() and Graph.from_edges(2, [(0,1)]).n == 2
-assert s4_validators()
+assert s4_validators() and s5_validators() and s6_validator('envelope')
 assert len(names()) == 8
 base = module.parent.parent
 for rel, sha in expected.items():
@@ -82,7 +84,7 @@ def run(dist_dir, installed_root=None):
         wheel_names = [i.filename for i in archive.infolist() if not i.is_dir()]
         check_names(wheel_names, source=False)
         for required in ('crucis_causal/connections/sc1.schema.json','crucis_causal/experiments/catalog.json',
-                         'crucis_causal/measurement/wire.schema.json'):
+                         'crucis_causal/measurement/wire.schema.json', 'crucis_causal/finding/wire.schema.json'):
             json.loads(archive.read(required))
         if not any(n.endswith('/licenses/LICENSES/NOTEARS-Apache-2.0.txt') for n in wheel_names):
             raise ValueError('Wheel is missing retained NOTEARS license')
@@ -99,10 +101,38 @@ def run(dist_dir, installed_root=None):
         if not SOURCE_EXAMPLES.issubset(source_names):
             raise ValueError('Source distribution lacks technical examples needed by tests')
         for required in ('tests/audit_fixtures/sc1/h1.json','tests/audit_fixtures/sc2/manifest.json',
-                         'tests/fixtures/s4-wire/graph.json',
-                         'LICENSES/NOTEARS-Apache-2.0.txt','THIRD_PARTY_NOTICES.md'):
+                         'tests/fixtures/s4-wire/graph.json','tests/fixtures/s5-wire/held.json',
+                         'tests/fixtures/s6-wire/private-a2.json',
+                         'LICENSES/NOTEARS-Apache-2.0.txt','THIRD_PARTY_NOTICES.md',
+                         'tests/data/continuous/pcg64-testset-1.csv',
+                         'tests/data/continuous/pcg64-testset-2.csv',
+                         'tests/data/continuous/NOTICE.md','tests/data/continuous/LICENSE.txt',
+                         'AI_USE.md','docs/Q1_SUBMISSION.md','docs/Q1_REPRODUCIBILITY.md',
+                         'provenance/q1-code-release.json'):
             if required not in source_names:
                 raise ValueError('Source distribution lacks '+required)
+        for name,expected_pin in {
+            'tests/data/continuous/pcg64-testset-1.csv':'c41d340e99271944d30b10ebf4be9a368f47b3eb1fcc431b5124b8b75d534df1',
+            'tests/data/continuous/pcg64-testset-2.csv':'3537734cabc6d94eff5b253f228414b4ccd4de412f0c7dfd0a09d1e95ce14e4c'}.items():
+            member=next(m for m in archive.getmembers() if m.name.endswith('/'+name))
+            if hashlib.sha256(archive.extractfile(member).read()).hexdigest()!=expected_pin:
+                raise ValueError('Changed public test-vector bytes: '+name)
+    with tempfile.TemporaryDirectory(prefix='crucis-sdist-numeric-') as scratch:
+        unpacked = Path(scratch) / 'source'
+        unpacked.mkdir()
+        with tarfile.open(sdists[0], 'r:gz') as source_archive:
+            for member in source_archive.getmembers():
+                if not member.isfile():
+                    continue
+                rel = PurePosixPath(member.name).relative_to(PurePosixPath(member.name).parts[0])
+                target = unpacked / str(rel)
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_bytes(source_archive.extractfile(member).read())
+        vector_receipt = Path(scratch) / 'numeric-tests.json'
+        subprocess.run([sys.executable, '-B', 'tests/run_tests.py', '--pattern',
+                        'test_audit_continuous_numeric.py', '--out', str(vector_receipt)],
+                       cwd=unpacked, check=True, stdout=subprocess.DEVNULL)
+        numeric_tests = json.loads(vector_receipt.read_text(encoding='utf-8'))
     installed_root = str(installed_root.resolve()) if installed_root else ''
     with tempfile.TemporaryDirectory(prefix='crucis-wheel-probe-') as scratch:
         expected_file = Path(scratch) / 'wheel-hashes.json'
@@ -111,7 +141,8 @@ def run(dist_dir, installed_root=None):
                                cwd=scratch,capture_output=True,text=True,check=True)
         installed = json.loads(probe.stdout)
         for module in ('crucis_causal','crucis_causal.connections','crucis_causal.experiments',
-                       'crucis_causal.execution','crucis_causal.measurement'):
+                       'crucis_causal.execution','crucis_causal.measurement','crucis_causal.finding',
+                       'crucis_causal.reporting'):
             command = 'import sys,runpy; '
             if installed_root:
                 command += 'sys.path.insert(0,'+repr(installed_root)+'); '
@@ -120,7 +151,7 @@ def run(dist_dir, installed_root=None):
     return {'tickets':['DLV-09','DLV-10'],'utc':datetime.now(timezone.utc).isoformat(),
             'wheel':{'file':wheels[0].name,'sha256':hashlib.sha256(wheels[0].read_bytes()).hexdigest(),'files':len(wheel_names)},
             'sdist':{'file':sdists[0].name,'sha256':hashlib.sha256(sdists[0].read_bytes()).hexdigest(),'files':len(source_names)},
-            'installed':installed,'isolated_cli':'pass','api_spend':False,'pass':True}
+            'sdist_numeric_tests':numeric_tests,'installed':installed,'isolated_cli':'pass','api_spend':False,'pass':True}
 
 
 if __name__ == '__main__':

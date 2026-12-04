@@ -1,0 +1,15 @@
+{
+  "tickets": ["DLV-08", "DLV-09", "DLV-10"],
+  "kind": "implementation_correction",
+  "rule": "Temporary decoded indexes are recomputable metadata; exact pinned evidence, current authority and execution checks remain independent.",
+  "prior_rule": "crucis_causal/docs/q1-reader-index-reuse-methodology-2026-11-17.json",
+  "implementation": ["crucis_causal/execution/coordinator.py", "crucis_causal/execution/drivers.py"],
+  "focused_control": "tests/test_audit_execution_index_lifetimes.py",
+  "complementary_controls": ["tests/test_audit_execution_dispatch.py", "tests/test_audit_execution_coordinator.py", "tests/test_audit_execution_resolver_reuse.py"],
+  "review": "crucis_causal/docs/execution-index-lifetimes-2026-11-22.md",
+  "current_s3_source_map": "crucis_causal/docs/subsystem3-methodology-index-2026-11-03.json",
+  "source_history": "The current map retains predecessor index commit/digest, original file hashes and method locations; accepted rules and external receipts remain unchanged.",
+  "supported_claim": "The two scoped validation resolvers are no longer retained by their execution frames when the independent fixture's Native callback begins.",
+  "withheld": ["exact process-memory saving", "actual host readiness", "Native-system scientific outcome", "new execution permission", "universal memory bound"],
+  "receipt_policy": "Keep focused tests, environment failures, staged-tree validation, enabled-hook commit and actual Native qualification as distinct evidence. Preserve historical source hashes."
+}

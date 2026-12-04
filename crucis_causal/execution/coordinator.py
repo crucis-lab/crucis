@@ -590,6 +590,9 @@ class Coordinator:
             d = b.add('transmission', {'command': prepared.command, 'channel': channel, 'recipient': receiver,
                 'ownership': unknown(), 'sent_at': unknown(), 'receipts': index()}, record_id=transmission_occurrence)
             root = root_of(source, resolver)
+            # Later issue/return handling uses the pinned read context. Release
+            # this temporary index before a potentially long Native operation.
+            del resolver
             projection = b.add('projection_view', {'view_role': 'audience_projection', 'audience': qualified(root['audience'], source.package_id),
                 'projection_contract': contract('s3.transmission_intent'), 'members': index([d]), 'claims': index(), 'limits': index()})
             if transmissions:

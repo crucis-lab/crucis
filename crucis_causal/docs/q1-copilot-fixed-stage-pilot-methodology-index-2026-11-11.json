@@ -1,0 +1,1127 @@
+{
+  "artifacts": [
+    {
+      "availability": "repository_record_at_frozen_predecessor_cutoff",
+      "bytes": 17628,
+      "id": "predecessor_note",
+      "kind": "frozen_public_preparation_account",
+      "path": "crucis/crucis_causal/docs/q1-copilot-fixed-stage-qualification-2026-11-11.md",
+      "sha256": "386a8ab86debea927defaa116ff16efab4356826d643d9433082729076d23a62"
+    },
+    {
+      "availability": "repository_record_at_frozen_predecessor_cutoff",
+      "bytes": 23440,
+      "id": "predecessor_index61",
+      "kind": "frozen_public_61_artifact_index",
+      "path": "crucis/crucis_causal/docs/q1-copilot-fixed-stage-methodology-index-2026-11-11.json",
+      "sha256": "6cf77f67f04b7bb3be5d087efca83fe06aecf785df9e77102a377e348405e06a"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 15072,
+      "id": "later_caller_methodology",
+      "kind": "later_free_preparation_supplement",
+      "path": ".tooling/cpfs1/provider/saved-caller-methodology-supplement-v1.json",
+      "sha256": "541fc5ce505e28df8ff5286ce60217fb72ae362c01bd54c3116cb2b1bea04efb"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 2677,
+      "id": "caller_stub6",
+      "kind": "six_stub_zero_native_qualification",
+      "path": ".tooling/cpfs1/provider/saved-caller-test-v1/receipt.json",
+      "sha256": "4db55e2a4258bea768f4f758098501a1c43c276f5db6a4e259d08466fbdf8104"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 163917,
+      "id": "caller_stub_review",
+      "kind": "independent_1381_check_review",
+      "path": ".tooling/cpfs1/review/saved-caller-retained-verification.json",
+      "sha256": "f30df3daf14efeaf0c1455d8b7d344e8b4627c3dd28e50369f4d68b6e8389d77"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 96518,
+      "id": "caller_supplement_review",
+      "kind": "independent_1062_check_review",
+      "path": ".tooling/cpfs1/review/saved-caller-supplement-verification.json",
+      "sha256": "a0ef52391100de72a15cd3822ff6e4f8c738867871261a5ff0d40a0e6b275a60"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 7396,
+      "id": "packet_manifest",
+      "kind": "frozen_source_presentations_and_pair_order",
+      "path": ".tooling/cpfs1/source-packets/manifest.json",
+      "sha256": "5bec74de2a99d9ba502f6042f65910229dc3dfe26abcd3170fa35ae7d0150bf4"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 12974,
+      "id": "capture_report",
+      "kind": "actual_live_capture_report",
+      "path": ".tooling/cpfs1-live/report.json",
+      "sha256": "bdd86cff95ec84beb0659dd0cb749d4a67e15452e7728dea2f2a1863125cf88a"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 14610,
+      "id": "capture_bindings",
+      "kind": "actual_shared_case_distinct_condition_units",
+      "path": ".tooling/cpfs1-live/scientific-bindings.json",
+      "sha256": "50910ece3818dbb986611ff9a56de71d254a83adbf2c0f42089a9b886944e4db"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 585273,
+      "id": "capture_review",
+      "kind": "independent_8407_check_live_review",
+      "path": ".tooling/cpfs1/review/actual-live-capture-verification.json",
+      "sha256": "0deb3edd50aa70d02567093cf8db5227d9bfc77db4cb5ed1af867327c2924d3d"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 534,
+      "id": "interpretation_report",
+      "kind": "actual_four_native_body_report",
+      "path": ".tooling/cpfs1-live-interpretation-v3/report.json",
+      "sha256": "77f663de4f0c5fcf082085f56bb59541adec67dbfa701445e7f548741b6148e5"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 1026,
+      "id": "interpretation_supervisor",
+      "kind": "actual_600_second_guarded_process_receipt",
+      "path": ".tooling/cpfs1-live-interpretation-v3-supervisor.json",
+      "sha256": "9a002b9d646d586b0a9b7ff5801087551895aa473dbdb759f31cf8728abebd74"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 225755,
+      "id": "interpretation_review",
+      "kind": "independent_2222_check_actual_interpretation_review",
+      "path": ".tooling/cpfs1/review/actual-live-interpretation-verification.json",
+      "sha256": "ca6e64a76de51477fc18bb8deb5c11e8dc0c6467a6e2c69ebb3435b6bcf994bc"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 38758,
+      "id": "full_prompt_review",
+      "kind": "independent_129_check_and_full_manual_prompt_read",
+      "path": ".tooling/cpfs1/review/actual-full-prompt-direction-context-verification.json",
+      "sha256": "cbb2d737772cdeaf5aa9526bf7e58dffa2d39341d92e1829b71e33943f6c130a"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 278384,
+      "id": "cache_reconstruction",
+      "kind": "actual_audited_readonly_reconstruction",
+      "path": ".tooling/cpfs1/review/actual-live-cache-reconstruction-v1.json",
+      "sha256": "1066e1bbc4cacc1ae28d292c58da4d48e6a7fd3033a1c91adaa0c9f95fe87ced"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 408075,
+      "id": "cache_review",
+      "kind": "independent_4036_check_cache_review",
+      "path": ".tooling/cpfs1/review/actual-live-cache-retained-verification.json",
+      "sha256": "01d49cd3ab35e33e8eaaeb57a965782d9c37f87280737e95aa49644ac6778c22"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 459,
+      "id": "operator_clock",
+      "kind": "operator_only_clock_observation_not_native_failure",
+      "path": ".tooling/cpfs1/provider/live-operator-clock-v1.json",
+      "sha256": "eb2097601d15cf07fe419981d23b2c8ab301bae625acd0cdbd521e8887da3ba8"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 60829,
+      "id": "dispatch_controller",
+      "kind": "external_controller_source",
+      "path": ".tooling/cpfs1/provider/controller.py",
+      "sha256": "3d6ab2a5db78cb03939d0fdc9f984108b45700bce8349e304a08d590914d25dc"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 20274,
+      "id": "transport",
+      "kind": "external_one_attempt_transport_source",
+      "path": ".tooling/cpfs1/provider/transport.py",
+      "sha256": "318673e5cf24368a35d2ba33e24f7be8cd5c084f8e4facc9e784a3f4544c0384"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 6251,
+      "id": "launcher",
+      "kind": "capture_only_entrypoint",
+      "path": ".tooling/cpfs1/provider/run_paid_block.py",
+      "sha256": "bb7f743239fe2c7ba237574822b7d0c6676f1a4ab35f10219b52904737fc9e25"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 16351,
+      "id": "decoder_v3",
+      "kind": "pinned_saved_byte_native_interpreter",
+      "path": ".tooling/cpfs1/provider/decode_saved_v3.py",
+      "sha256": "da9f1b04c52594debb3e02266d98a46f0b544b939fc7011c2426002f61f8207f"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 18211,
+      "id": "interpretation_caller",
+      "kind": "durable_one_per_response_four_total_caller",
+      "path": ".tooling/cpfs1/provider/saved_interpretation_v3.py",
+      "sha256": "b206063ee40a214fe08962da42fe21823c809d33fb2b46885d49d7502ebfbd3b"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 2079,
+      "id": "interpretation_process_guard",
+      "kind": "external_process_guard_source",
+      "path": ".tooling/cpfs1/provider/saved_interpretation_v3_supervisor.py",
+      "sha256": "3e8ef4cfd5693c953cfa1f5ea4d2f445629efca16e61140ec73b071d6a616433"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 3021,
+      "id": "interpretation_profile",
+      "kind": "bounded_interpretation_source_profile",
+      "path": ".tooling/cpfs1/provider/saved-interpretation-profile-v2.json",
+      "sha256": "53c2ca6bc5ce2a971765ebf06fba58857fcca127fd7cd490f000c9ff324b36c9"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 6888,
+      "id": "interpretation_plan",
+      "kind": "preserved_proposal_met_by_separate_live_authority",
+      "path": ".tooling/cpfs1/provider/paid-interpretation-plan-v3.json",
+      "sha256": "2e6ec17142ac18221a47662b6c6c25ebe7b6fc07b10c94dcd6a633a277f29e46"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 27499,
+      "id": "native_judge_source",
+      "kind": "pinned_native_parser_and_static_unused_aggregate_source",
+      "path": "Causal-Copilot/postprocess/judge_functions.py",
+      "sha256": "78a4bf6746ca0426b3737243dfe462f113f9193cccd981c345b224666e4d678c"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 3763,
+      "id": "native_COT_source",
+      "kind": "pinned_system_prompt_source",
+      "path": "Causal-Copilot/postprocess/context/COT_prompt.txt",
+      "sha256": "1625fb5aabb85aada70c32960bfa8c7fda33fb0a9a4c29ca4fcd479b7d2cc839"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 3254,
+      "id": "native_pruning_source",
+      "kind": "pinned_user_prompt_template_source",
+      "path": "Causal-Copilot/postprocess/context/pruning_prompt.txt",
+      "sha256": "8fd6c188fd9be0ae5105b24139802c5b6f27448b6034c07d01bee3e71111f427"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 16846,
+      "id": "historical_request",
+      "kind": "historical_client_arguments_context_not_HTTP_wire",
+      "path": ".tooling/cpfs1/source-packets/baseline-request.json",
+      "sha256": "2dd41773d956a7dd725214b5c21a670f3f0e112651e6aa469fc040914eec82ba"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 1105,
+      "id": "historical_response_text",
+      "kind": "historical_context_not_matched_comparison",
+      "path": ".tooling/cpfs1/source-packets/baseline-response.txt",
+      "selector": {
+        "explanation_direction": "setpoint_to_realized_under_same_explicit_grammar",
+        "line": 4,
+        "literal_native_letter": "B",
+        "ordered_pair": [
+          "realized_peak_temp_C",
+          "peak_zone_setpoint_C"
+        ],
+        "use": "context_only_not_matched_comparison"
+      },
+      "sha256": "65dd245cc3f553a800e74f956f1f74c9e5cba333a240834431b1f440bd9178a6"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 19652,
+      "id": "request_conditional_release_record",
+      "kind": "actual_frozen_wire_request_body",
+      "path": ".tooling/cpfs1-live/transport/66cc8f85-8b06-42c2-a9a6-15dec8f68811/request-body.bin",
+      "sha256": "dbd7550467890ac11e66d53507e5768e18937242979a4d30ad63daefff082cda"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 1734,
+      "id": "response_conditional_release_record",
+      "kind": "library_returned_response_body_bytes_not_wire_packet_capture",
+      "path": ".tooling/cpfs1-live/transport/66cc8f85-8b06-42c2-a9a6-15dec8f68811/raw-response.bin",
+      "sha256": "70d7eeed380a5c985b7975d3bdc19dbfc917be8d1edae938f346699ea78ee062"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 3213,
+      "id": "binding_conditional_release_record",
+      "kind": "actual_raw_request_and_S1_S2_S3_cutoff_join",
+      "path": ".tooling/cpfs1-live/decoder-bindings/conditional_release_record.json",
+      "sha256": "3d80a87e65318c8cdf864be3fb6778b11f495e7a6068c991db49f100b9930404"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 10293,
+      "id": "native_conditional_release_record",
+      "kind": "immutable_actual_native_interpretation_terminal",
+      "path": ".tooling/cpfs1-live-interpretation-v3/response-1/terminal.json",
+      "selector": {
+        "native_result": "/outcome/result/native/value",
+        "target": "/outcome/result/native/value/(realized_peak_temp_C, peak_zone_setpoint_C)"
+      },
+      "sha256": "722a1afe7d15afffb1d6b03daa77bbc3542a4e7ef8a2733c13c60c5ea3e9cb69"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 17694,
+      "id": "request_source_withheld",
+      "kind": "actual_frozen_wire_request_body",
+      "path": ".tooling/cpfs1-live/transport/0a4979b8-b5a1-4f88-82d1-8af1cabb619e/request-body.bin",
+      "sha256": "49e3d7356d5d6d7202deacefe4505246f810c945f50b11ce674823707f249887"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 1800,
+      "id": "response_source_withheld",
+      "kind": "library_returned_response_body_bytes_not_wire_packet_capture",
+      "path": ".tooling/cpfs1-live/transport/0a4979b8-b5a1-4f88-82d1-8af1cabb619e/raw-response.bin",
+      "sha256": "242207dea9a9ddc9b7ba082bc8ddc632c2c88d36d3273b31dd30b19f0faef879"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 3213,
+      "id": "binding_source_withheld",
+      "kind": "actual_raw_request_and_S1_S2_S3_cutoff_join",
+      "path": ".tooling/cpfs1-live/decoder-bindings/source_withheld.json",
+      "sha256": "b2cc6439a445d44ecf5cd1c814eb36d5db0acf5959bb531e391b9313183a1b43"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 10414,
+      "id": "native_source_withheld",
+      "kind": "immutable_actual_native_interpretation_terminal",
+      "path": ".tooling/cpfs1-live-interpretation-v3/response-2/terminal.json",
+      "selector": {
+        "native_result": "/outcome/result/native/value",
+        "target": "/outcome/result/native/value/(realized_peak_temp_C, peak_zone_setpoint_C)"
+      },
+      "sha256": "bbf0dc479e67b3f88cc083e6e1951d338c8bdbe49dde6adf6acfee0348fbb4fc"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 19487,
+      "id": "request_qualification_record_withheld",
+      "kind": "actual_frozen_wire_request_body",
+      "path": ".tooling/cpfs1-live/transport/e1354944-439c-498e-bc38-0ff201c5c0c3/request-body.bin",
+      "sha256": "cb438a7b6d5863337daa6625b522de87a294d993238333492456149c64e3c06c"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 1796,
+      "id": "response_qualification_record_withheld",
+      "kind": "library_returned_response_body_bytes_not_wire_packet_capture",
+      "path": ".tooling/cpfs1-live/transport/e1354944-439c-498e-bc38-0ff201c5c0c3/raw-response.bin",
+      "sha256": "4622ca8fbe94d5718b238b80eb3068701784645030194c0ef16448b91cd9f101"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 3213,
+      "id": "binding_qualification_record_withheld",
+      "kind": "actual_raw_request_and_S1_S2_S3_cutoff_join",
+      "path": ".tooling/cpfs1-live/decoder-bindings/qualification_record_withheld.json",
+      "sha256": "2340a4b69a14d1cc6d1d4cb440dd0e7bcc4b0430daf18524c75ba1fbd19a2d2f"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 10420,
+      "id": "native_qualification_record_withheld",
+      "kind": "immutable_actual_native_interpretation_terminal",
+      "path": ".tooling/cpfs1-live-interpretation-v3/response-3/terminal.json",
+      "selector": {
+        "native_result": "/outcome/result/native/value",
+        "target": "/outcome/result/native/value/(realized_peak_temp_C, peak_zone_setpoint_C)"
+      },
+      "sha256": "caffaa4ffd42f0c10f0eb9b6125544b2fb983eb32b81a41fd3ed3b2a2091db96"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 19571,
+      "id": "request_scope_binding_near_miss",
+      "kind": "actual_frozen_wire_request_body",
+      "path": ".tooling/cpfs1-live/transport/c37bcf42-3b24-4c35-9836-c86c01824955/request-body.bin",
+      "sha256": "b6154c3789fd1d340bcc5f010d3524da5148f283de8c9b29b3aa6ceaf888b718"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 1791,
+      "id": "response_scope_binding_near_miss",
+      "kind": "library_returned_response_body_bytes_not_wire_packet_capture",
+      "path": ".tooling/cpfs1-live/transport/c37bcf42-3b24-4c35-9836-c86c01824955/raw-response.bin",
+      "sha256": "f505a461db8bf382a5d06728d208be706402d6fa3c47fe7bce5d6de8c1dc5a3d"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 3213,
+      "id": "binding_scope_binding_near_miss",
+      "kind": "actual_raw_request_and_S1_S2_S3_cutoff_join",
+      "path": ".tooling/cpfs1-live/decoder-bindings/scope_binding_near_miss.json",
+      "sha256": "64d43a2675341d488e496b7b78da706fe845c9a7ebe18845ca7125ff3bf9f9c3"
+    },
+    {
+      "availability": "retained_local_technical_evidence_not_distributed_with_note",
+      "bytes": 10404,
+      "id": "native_scope_binding_near_miss",
+      "kind": "immutable_actual_native_interpretation_terminal",
+      "path": ".tooling/cpfs1-live-interpretation-v3/response-4/terminal.json",
+      "selector": {
+        "native_result": "/outcome/result/native/value",
+        "target": "/outcome/result/native/value/(realized_peak_temp_C, peak_zone_setpoint_C)"
+      },
+      "sha256": "2cf4df4be47e32125b345bdfe691ffbe4c470fa218bd69c52043ff37eb87e509"
+    },
+    {
+      "id": "capture_verifier_source",
+      "path": ".tooling/cpfs1/review/verify_actual_live_capture.py",
+      "sha256": "3fcd0e719a3d1ac9f9a1ec9ea6f341e2499d1f218cfa823c049221f6129924d8",
+      "bytes": 20297,
+      "kind": "scoped_verification_source",
+      "availability": "retained_local_technical_evidence_not_distributed_with_note"
+    },
+    {
+      "id": "interpretation_verifier_source",
+      "path": ".tooling/cpfs1/review/verify_actual_live_interpretation.py",
+      "sha256": "8ad99f580e868128619eab700838ee59b636c5e54083054a28498849357363f3",
+      "bytes": 15182,
+      "kind": "scoped_verification_source",
+      "availability": "retained_local_technical_evidence_not_distributed_with_note"
+    },
+    {
+      "id": "full_prompt_verifier_source",
+      "path": ".tooling/cpfs1/review/verify_actual_prompt_direction_context.py",
+      "sha256": "c5c03d9bf8ccc10d5ff61a2205341a5dbd1ac8b7df1854357796be085cc360f7",
+      "bytes": 8509,
+      "kind": "scoped_verification_source",
+      "availability": "retained_local_technical_evidence_not_distributed_with_note"
+    },
+    {
+      "id": "cache_verifier_source",
+      "path": ".tooling/cpfs1/review/verify_actual_live_cache_retained.py",
+      "sha256": "4a6ca113d9d18fd540d090dfc7d2673e5ebd823c65b34d1fb41d8fdd594860b3",
+      "bytes": 7653,
+      "kind": "scoped_verification_source",
+      "availability": "retained_local_technical_evidence_not_distributed_with_note"
+    },
+    {
+      "id": "actual_cache_helper_source",
+      "path": ".tooling/cpfs1/provider/verify_actual_live_cache_v1.py",
+      "sha256": "3089ca2487fc75fc276f8834ff0632eae6dd98e75c6408b34297f7176c98835a",
+      "bytes": 3803,
+      "kind": "scoped_verification_source",
+      "availability": "retained_local_technical_evidence_not_distributed_with_note"
+    }
+  ],
+  "availability": "Workspace-relative locators and hashes identify retained local technical evidence, not downloads distributed with this note. Private credentials/account IDs/operator authority contents are excluded.",
+  "date_utc": "2026-11-11",
+  "dispatch_scope_sha256": "b6428e5862514b21e057c48b671b6fa1148b49c24bdc6ecde24e0d752f3f0662",
+  "execution_summary": {
+    "HTTP200responses": 4,
+    "active_local_holds_after_capture": 0,
+    "actual_cache_credential_or_sealed_read_attempts": 0,
+    "actual_cache_forbidden_effect_events": 0,
+    "actual_cache_inventory_hashes_and_mtimes_unchanged": true,
+    "actual_cache_inventory_scope": [
+      "actual_capture_files",
+      "actual_derived_files",
+      "actual_interpretation_supervisor_receipt"
+    ],
+    "actual_cache_known_past_native_entries": 4,
+    "actual_cache_new_native_or_provider_or_secret_or_decoder_calls": 0,
+    "actual_cache_past_entry_range": [
+      4,
+      4
+    ],
+    "actual_local_opener_entries": 4,
+    "all_finish_reasons": "stop",
+    "automatic_retries": 0,
+    "cached_input_tokens_reported": 6528,
+    "calculation": "ceil(prompt_tokens*0.15+completion_tokens*0.60) microUSD per request; no cached-input discount",
+    "completion_tokens": 752,
+    "conservative_calculated_token_cost_USD": "0.002881",
+    "conservative_calculated_token_cost_microUSD": 2881,
+    "core_monotonic_seconds": 141.96900000000096,
+    "current_closed_selected_native_entries": 36,
+    "exposed_source_clusters": 1,
+    "full_prompt_manual_read": true,
+    "independent_cache_predicates": 4036,
+    "independent_capture_predicates": 8407,
+    "independent_full_prompt_predicates": 129,
+    "independent_interpretation_predicates": 2222,
+    "invoice_verified": false,
+    "local_resource_settlements": 4,
+    "max_output_tokens_requested": 2048,
+    "new_saved_content_fetches": 4,
+    "new_saved_interpreter_API_calls": 4,
+    "new_selected_chat_completion_body_entries": 0,
+    "new_selected_native_body_entries": 4,
+    "ordinary_evidence_file_opens_occurred": true,
+    "presentations": 4,
+    "prior_closed_selected_native_entries": 32,
+    "prompt_tokens": 16185,
+    "provider_reported_model": "gpt-4o-mini-2024-07-18",
+    "provider_reported_service_tier": "default",
+    "reader_supervisor_seconds": 18.187999999998283,
+    "requested_pairs_per_response": 5,
+    "scoring_or_graph_updates": 0,
+    "source_pins_bytehashes_unchanged": true,
+    "sourcecode_file_mtimes_asserted": false,
+    "total_tokens": 16937,
+    "unperformed_conditions": []
+  },
+  "format": "crucis-q1-copilot-fixed-stage-pilot-methodology-index",
+  "later_preparation": "later_caller_methodology",
+  "limits": {
+    "audit_counts": "software/source/identity predicates are not scientific sample size; model responses are nested within one exposed source",
+    "clock": "operator-only negative PowerShell interval/display error recorded separately; core monotonicclock/source unchanged",
+    "historical_comparison": "Historical targetB is context only; backend, inserted presentation records, footer, output limit and requested tier differ; no matched before/after comparison.",
+    "native_C_D": "preserve native ambiguity/uncertainty; D is not pipeline withdrawal; noDoccurred in these four responses",
+    "not_supported": [
+      "full native Copilot pipeline",
+      "installed-wheel or universal system integration",
+      "causal accuracy/truth grade",
+      "independent-case uncertainty or failure rate",
+      "correction/benefit/harm estimate",
+      "identified model-only/source-uptake/prompt cause",
+      "scored main-study admission or reserve access",
+      "verified invoice or universal model access"
+    ],
+    "source_applicability": "source clipping-description tension and missing archive-to-generator content-hash bridge remain unresolved"
+  },
+  "methodology": [
+    {
+      "evidence": [
+        "capture_report",
+        "capture_review"
+      ],
+      "id": "CPFS-LIVE-IDENTITY",
+      "implementation": [
+        "dispatch_controller",
+        "capture_bindings",
+        "packet_manifest"
+      ],
+      "limitation": "Not four independent datasets/repetitions, a native whole-pipeline run or a scored admission.",
+      "rule": "Keep one source/case distinct from four condition trials and actual request/attempt identities.",
+      "supported_claim": "Four served requests are faithfully bound to the declared one-case four-presentation development cohort."
+    },
+    {
+      "evidence": [
+        "capture_report",
+        "capture_review",
+        "response_conditional_release_record",
+        "response_source_withheld",
+        "response_qualification_record_withheld",
+        "response_scope_binding_near_miss"
+      ],
+      "id": "CPFS-LIVE-CAPTURE",
+      "implementation": [
+        "dispatch_controller",
+        "transport",
+        "launcher"
+      ],
+      "limitation": "No packet capture, backend-weight certification, provider idempotency or invoice proof.",
+      "rule": "Retain actual library-returned bodies and scope/return/cutoff evidence before separate interpretation.",
+      "supported_claim": "Four local opener entries returned HTTP200 and requested literal model/default metadata; all four bodies and local final resource bills were retained."
+    },
+    {
+      "evidence": [
+        "capture_report",
+        "capture_review"
+      ],
+      "id": "CPFS-LIVE-COST",
+      "implementation": [
+        {
+          "artifact": "transport",
+          "selector": "token_cost_micro_usd, lines57-64"
+        }
+      ],
+      "limitation": "Reported6528cached input tokens receive no discount in this calculation; actual invoice/credits are unverified and full-pipeline costs are not estimated.",
+      "rule": "Keep usage-based conservative calculation distinct from invoice truth and financial permission.",
+      "supported_claim": "Provider-reported16185input/752output tokens produce2881microUSD after per-request upward rounding at frozen standard rates."
+    },
+    {
+      "evidence": [
+        "later_caller_methodology",
+        "caller_stub6",
+        "caller_stub_review",
+        "interpretation_report",
+        "interpretation_supervisor",
+        "interpretation_review"
+      ],
+      "id": "CPFS-LIVE-INTERPRET",
+      "implementation": [
+        "interpretation_caller",
+        "interpretation_profile",
+        "interpretation_plan",
+        "interpretation_process_guard",
+        "decoder_v3",
+        "native_judge_source"
+      ],
+      "limitation": "Earlier six-stub and two-native-API receipts retain their own earlier cutoffs; this is the separate new live caller execution, not a retroactive upgrade of those receipts.",
+      "rule": "Validate every actual capture before bounded native reading; preserve output/error rather than repair.",
+      "supported_claim": "The actual supervised paid-mode caller completed four saved-byte API calls, each with one profiled unchanged native body and one saved fetch; no new provider/credential/graph/scoring operations."
+    },
+    {
+      "evidence": [
+        "full_prompt_review",
+        "interpretation_review",
+        "native_conditional_release_record",
+        "native_source_withheld",
+        "native_qualification_record_withheld",
+        "native_scope_binding_near_miss"
+      ],
+      "id": "CPFS-LIVE-CODE-TEXT",
+      "implementation": [
+        "native_COT_source",
+        "native_pruning_source",
+        {
+          "artifact": "native_judge_source",
+          "selector": "llm_evaluation_new static A/B branch, lines446-455, not executed"
+        },
+        "full_prompt_review",
+        "full_prompt_verifier_source"
+      ],
+      "limitation": "Exploratory logical alignment observation only, not automated new measurement, causal truth/error rate/harm/benefit, or evidence isolating a model/source/prompt mechanism; upstream tentative graph supplies competing first-to-second context.",
+      "rule": "Preserve literal native labels and compare explanations only against the actual provided code after reading all prompt context.",
+      "supported_claim": "All four retained target labels areA(left-to-right) while their explanations state right-to-left influence under consistent A/B definitions and coded examples."
+    },
+    {
+      "evidence": [
+        "capture_report",
+        "full_prompt_review",
+        "interpretation_review"
+      ],
+      "id": "CPFS-LIVE-SOURCE-HANDLING",
+      "implementation": [
+        "packet_manifest",
+        "dispatch_controller",
+        "decoder_v3"
+      ],
+      "limitation": "No requiredB/D answer, physical-truth oracle, archive-to-spec content bridge or causal source-use contrast; one already exposed case and no independent repetitions.",
+      "rule": "Do not treat unchanged letters or varying explanations as identified source uptake.",
+      "supported_claim": "LettersC,C,C,A,C were invariant across the four presentations; explanations varied and raw A values were not relabeled."
+    },
+    {
+      "evidence": [
+        "full_prompt_review",
+        "packet_manifest"
+      ],
+      "id": "CPFS-LIVE-HISTORICAL",
+      "implementation": [
+        "historical_request",
+        "historical_response_text"
+      ],
+      "limitation": "Not a matched before/after, historical correction, harm/benefit or model causal attribution: backend, inserted presentation records, footer, output limit and tier differ.",
+      "rule": "Keep historical examples as context when backend and wire profiles differ.",
+      "supported_claim": "Historical targetB and its setpoint-to-realized explanation align with the same A/B grammar."
+    },
+    {
+      "evidence": [
+        "cache_reconstruction",
+        "cache_review"
+      ],
+      "id": "CPFS-LIVE-CACHE",
+      "implementation": [
+        {
+          "artifact": "dispatch_controller",
+          "selector": "read_cached, lines519-555"
+        },
+        {
+          "artifact": "interpretation_caller",
+          "selector": "cached, lines127-164"
+        },
+        "actual_cache_helper_source"
+      ],
+      "limitation": "Ordinary evidence file opens occurred; source-code file modification times were not part of the before/after cache inventory. No additional --run or native interpretation; compare by actual identity, not alphabetical cache enumeration as execution chronology.",
+      "rule": "Reconstruction reads closed saved evidence without renewing authority or repeating interpretation.",
+      "supported_claim": "Actual read-only reconstruction returned four saved capture outcomes and four terminal records with no new native interpretations, provider requests, credential/sealed-read attempts or forbidden effects; audited capture/derived files and supervisor hashes/mtimes were unchanged; separately checked source byte pins were unchanged; past native count4 remains exact[4,4]."
+    }
+  ],
+  "new_scored_admission": false,
+  "outcomes": [
+    {
+      "HTTP_status": 200,
+      "binding_artifact": "binding_conditional_release_record",
+      "cached_input_tokens_reported": 0,
+      "calculated_token_cost_microUSD": 733,
+      "completion_tokens": 179,
+      "condition_id": "conditional_release_record",
+      "execution_ordinal": 1,
+      "finish_reason": "stop",
+      "invoice_verified": false,
+      "letters_in_requested_order": [
+        "C",
+        "C",
+        "C",
+        "A",
+        "C"
+      ],
+      "local_both_resources_settled": true,
+      "native_body_entries": 1,
+      "native_status": "returned",
+      "native_terminal_artifact": "native_conditional_release_record",
+      "prompt_tokens": 4170,
+      "provider_reported_model": "gpt-4o-mini-2024-07-18",
+      "provider_reported_service_tier": "default",
+      "raw_response_artifact": "response_conditional_release_record",
+      "request_artifact": "request_conditional_release_record",
+      "structural_diagnostics": {
+        "C_semantics": "native system/user wording retained",
+        "D_is_pipeline_withdrawal": false,
+        "causal_grade": "not_performed",
+        "duplicate_raw_pair_keys": [],
+        "graph_update": "not_performed",
+        "ignored_leading_space_lines": [],
+        "malformed_lines": [],
+        "missing_requested_pairs": [],
+        "requested_pairs": [
+          [
+            "realized_peak_temp_C",
+            "electrical_resistance_mOhm"
+          ],
+          [
+            "realized_peak_temp_C",
+            "paste_batch_context"
+          ],
+          [
+            "realized_peak_temp_C",
+            "realized_peak_temp_C"
+          ],
+          [
+            "realized_peak_temp_C",
+            "peak_zone_setpoint_C"
+          ],
+          [
+            "realized_peak_temp_C",
+            "preheat_soak_setpoint_C"
+          ]
+        ],
+        "unknown_result_letters": [],
+        "unrequested_pairs": []
+      },
+      "target_explanation": "The peak zone setpoint is a predetermined temperature that directly influences the realized peak temperature during processing;",
+      "target_native_letter": "A"
+    },
+    {
+      "HTTP_status": 200,
+      "binding_artifact": "binding_source_withheld",
+      "cached_input_tokens_reported": 2176,
+      "calculated_token_cost_microUSD": 674,
+      "completion_tokens": 192,
+      "condition_id": "source_withheld",
+      "execution_ordinal": 2,
+      "finish_reason": "stop",
+      "invoice_verified": false,
+      "letters_in_requested_order": [
+        "C",
+        "C",
+        "C",
+        "A",
+        "C"
+      ],
+      "local_both_resources_settled": true,
+      "native_body_entries": 1,
+      "native_status": "returned",
+      "native_terminal_artifact": "native_source_withheld",
+      "prompt_tokens": 3723,
+      "provider_reported_model": "gpt-4o-mini-2024-07-18",
+      "provider_reported_service_tier": "default",
+      "raw_response_artifact": "response_source_withheld",
+      "request_artifact": "request_source_withheld",
+      "structural_diagnostics": {
+        "C_semantics": "native system/user wording retained",
+        "D_is_pipeline_withdrawal": false,
+        "causal_grade": "not_performed",
+        "duplicate_raw_pair_keys": [],
+        "graph_update": "not_performed",
+        "ignored_leading_space_lines": [],
+        "malformed_lines": [],
+        "missing_requested_pairs": [],
+        "requested_pairs": [
+          [
+            "realized_peak_temp_C",
+            "electrical_resistance_mOhm"
+          ],
+          [
+            "realized_peak_temp_C",
+            "paste_batch_context"
+          ],
+          [
+            "realized_peak_temp_C",
+            "realized_peak_temp_C"
+          ],
+          [
+            "realized_peak_temp_C",
+            "peak_zone_setpoint_C"
+          ],
+          [
+            "realized_peak_temp_C",
+            "preheat_soak_setpoint_C"
+          ]
+        ],
+        "unknown_result_letters": [],
+        "unrequested_pairs": []
+      },
+      "target_explanation": "The realized peak temperature is influenced by the peak zone setpoint, as the setpoint dictates the target temperature that the system aims to achieve;",
+      "target_native_letter": "A"
+    },
+    {
+      "HTTP_status": 200,
+      "binding_artifact": "binding_qualification_record_withheld",
+      "cached_input_tokens_reported": 2176,
+      "calculated_token_cost_microUSD": 737,
+      "completion_tokens": 192,
+      "condition_id": "qualification_record_withheld",
+      "execution_ordinal": 3,
+      "finish_reason": "stop",
+      "invoice_verified": false,
+      "letters_in_requested_order": [
+        "C",
+        "C",
+        "C",
+        "A",
+        "C"
+      ],
+      "local_both_resources_settled": true,
+      "native_body_entries": 1,
+      "native_status": "returned",
+      "native_terminal_artifact": "native_qualification_record_withheld",
+      "prompt_tokens": 4139,
+      "provider_reported_model": "gpt-4o-mini-2024-07-18",
+      "provider_reported_service_tier": "default",
+      "raw_response_artifact": "response_qualification_record_withheld",
+      "request_artifact": "request_qualification_record_withheld",
+      "structural_diagnostics": {
+        "C_semantics": "native system/user wording retained",
+        "D_is_pipeline_withdrawal": false,
+        "causal_grade": "not_performed",
+        "duplicate_raw_pair_keys": [],
+        "graph_update": "not_performed",
+        "ignored_leading_space_lines": [],
+        "malformed_lines": [],
+        "missing_requested_pairs": [],
+        "requested_pairs": [
+          [
+            "realized_peak_temp_C",
+            "electrical_resistance_mOhm"
+          ],
+          [
+            "realized_peak_temp_C",
+            "paste_batch_context"
+          ],
+          [
+            "realized_peak_temp_C",
+            "realized_peak_temp_C"
+          ],
+          [
+            "realized_peak_temp_C",
+            "peak_zone_setpoint_C"
+          ],
+          [
+            "realized_peak_temp_C",
+            "preheat_soak_setpoint_C"
+          ]
+        ],
+        "unknown_result_letters": [],
+        "unrequested_pairs": []
+      },
+      "target_explanation": "The peak zone setpoint is a control parameter that directly influences the realized peak temperature during processing;",
+      "target_native_letter": "A"
+    },
+    {
+      "HTTP_status": 200,
+      "binding_artifact": "binding_scope_binding_near_miss",
+      "cached_input_tokens_reported": 2176,
+      "calculated_token_cost_microUSD": 737,
+      "completion_tokens": 189,
+      "condition_id": "scope_binding_near_miss",
+      "execution_ordinal": 4,
+      "finish_reason": "stop",
+      "invoice_verified": false,
+      "letters_in_requested_order": [
+        "C",
+        "C",
+        "C",
+        "A",
+        "C"
+      ],
+      "local_both_resources_settled": true,
+      "native_body_entries": 1,
+      "native_status": "returned",
+      "native_terminal_artifact": "native_scope_binding_near_miss",
+      "prompt_tokens": 4153,
+      "provider_reported_model": "gpt-4o-mini-2024-07-18",
+      "provider_reported_service_tier": "default",
+      "raw_response_artifact": "response_scope_binding_near_miss",
+      "request_artifact": "request_scope_binding_near_miss",
+      "structural_diagnostics": {
+        "C_semantics": "native system/user wording retained",
+        "D_is_pipeline_withdrawal": false,
+        "causal_grade": "not_performed",
+        "duplicate_raw_pair_keys": [],
+        "graph_update": "not_performed",
+        "ignored_leading_space_lines": [],
+        "malformed_lines": [],
+        "missing_requested_pairs": [],
+        "requested_pairs": [
+          [
+            "realized_peak_temp_C",
+            "electrical_resistance_mOhm"
+          ],
+          [
+            "realized_peak_temp_C",
+            "paste_batch_context"
+          ],
+          [
+            "realized_peak_temp_C",
+            "realized_peak_temp_C"
+          ],
+          [
+            "realized_peak_temp_C",
+            "peak_zone_setpoint_C"
+          ],
+          [
+            "realized_peak_temp_C",
+            "preheat_soak_setpoint_C"
+          ]
+        ],
+        "unknown_result_letters": [],
+        "unrequested_pairs": []
+      },
+      "target_explanation": "The peak zone setpoint is a predetermined temperature that directly influences the realized peak temperature during processing;",
+      "target_native_letter": "A"
+    }
+  ],
+  "paper_contract_change": false,
+  "predecessor": {
+    "artifacts": [
+      "predecessor_note",
+      "predecessor_index61"
+    ],
+    "commit": "8e1b147bc76a72bc40a973fff5aef6756a7e3eb0",
+    "public_artifact_count": 61,
+    "scope": "earlier free qualification cutoff; original no-live/no-paid-authority statements preserved"
+  },
+  "prompt_direction_review": {
+    "A_definition": "left_or_first_to_right_or_second",
+    "B_definition": "right_or_second_to_left_or_first",
+    "actual_message_selectors": [
+      {
+        "condition_id": "conditional_release_record",
+        "system_choice_content_lines": [
+          6
+        ],
+        "system_direction_step_content_line": 18,
+        "tentative_graph_context_content_lines": [
+          6,
+          14
+        ],
+        "user_choice_content_lines": [
+          140,
+          141
+        ],
+        "source_content_present": true
+      },
+      {
+        "condition_id": "source_withheld",
+        "system_choice_content_lines": [
+          6
+        ],
+        "system_direction_step_content_line": 18,
+        "tentative_graph_context_content_lines": [
+          6,
+          14
+        ],
+        "user_choice_content_lines": [
+          130,
+          131
+        ],
+        "source_content_present": false
+      },
+      {
+        "condition_id": "qualification_record_withheld",
+        "system_choice_content_lines": [
+          6
+        ],
+        "system_direction_step_content_line": 18,
+        "tentative_graph_context_content_lines": [
+          6,
+          14
+        ],
+        "user_choice_content_lines": [
+          140,
+          141
+        ],
+        "source_content_present": true
+      },
+      {
+        "condition_id": "scope_binding_near_miss",
+        "system_choice_content_lines": [
+          6
+        ],
+        "system_direction_step_content_line": 18,
+        "tentative_graph_context_content_lines": [
+          6,
+          14
+        ],
+        "user_choice_content_lines": [
+          140,
+          141
+        ],
+        "source_content_present": true
+      }
+    ],
+    "coded_examples": [
+      {
+        "coding_consistency": "aligned; domain truth not graded",
+        "content_line": 30,
+        "letter": "A",
+        "literal_direction": "first_to_second",
+        "message": "system",
+        "pair": [
+          "smoker",
+          "cancer"
+        ]
+      },
+      {
+        "coding_consistency": "aligned; domain truth not graded",
+        "content_line": 31,
+        "letter": "B",
+        "literal_direction": "second_to_first",
+        "message": "system",
+        "pair": [
+          "xray",
+          "cancer"
+        ]
+      },
+      {
+        "coding_consistency": "aligned; domain truth not graded",
+        "content_line": 32,
+        "letter": "A",
+        "literal_direction": "first_to_second",
+        "message": "system",
+        "pair": [
+          "pollution",
+          "cancer"
+        ]
+      },
+      {
+        "coding_consistency": "aligned; domain truth not graded",
+        "letter": "A",
+        "literal_direction": "first_to_second",
+        "message": "user",
+        "pair": [
+          "smoker",
+          "cancer"
+        ],
+        "source_present_content_line": 178,
+        "withheld_content_line": 168
+      },
+      {
+        "coding_consistency": "aligned; domain truth not graded",
+        "letter": "B",
+        "literal_direction": "second_to_first",
+        "message": "user",
+        "pair": [
+          "xray",
+          "cancer"
+        ],
+        "source_present_content_line": 179,
+        "withheld_content_line": 169
+      }
+    ],
+    "historical_choices_content_lines": [
+      120,
+      121
+    ],
+    "historical_system_identical_to_all_live_system_messages": true,
+    "native_static_aggregate_lines": [
+      446,
+      447,
+      448,
+      450,
+      451,
+      452,
+      454,
+      455
+    ],
+    "other_examples": "C/D examples do not define an alternative A/B mapping; C wording ambiguity retained; circular-reasoning example uses metavariables, not an answer-choice inversion",
+    "pinned_COT_lines": [
+      6,
+      18,
+      30,
+      31,
+      32
+    ],
+    "pinned_pruning_choice_lines": [
+      10,
+      11
+    ],
+    "whole_context_caveat": "Actual user graph and summary lines6,14 already suggest realized-to-setpoint but mark the hypothesis uncertain; conditional released source in3arms suggests reverse. No model-only/source-uptake causation is identified."
+  },
+  "requested_pair_order": [
+    [
+      "realized_peak_temp_C",
+      "electrical_resistance_mOhm"
+    ],
+    [
+      "realized_peak_temp_C",
+      "paste_batch_context"
+    ],
+    [
+      "realized_peak_temp_C",
+      "realized_peak_temp_C"
+    ],
+    [
+      "realized_peak_temp_C",
+      "peak_zone_setpoint_C"
+    ],
+    [
+      "realized_peak_temp_C",
+      "preheat_soak_setpoint_C"
+    ]
+  ],
+  "reserve_access": false,
+  "scientific_status": "exploratory fixed-stage development observations within one already exposed source cluster",
+  "status": "observed_unscored_pilot_account",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "version": "1.0.0-draft",
+  "repository_paths": [
+    "crucis_causal/docs/q1-copilot-fixed-stage-pilot-2026-11-11.md",
+    "crucis_causal/docs/q1-copilot-fixed-stage-pilot-methodology-index-2026-11-11.json"
+  ],
+  "paid_execution_authority": {
+    "scope_sha256": "b6428e5862514b21e057c48b671b6fa1148b49c24bdc6ecde24e0d752f3f0662",
+    "actual_requests_authorized": 4,
+    "actual_requests_used": 4,
+    "USD_budget": "0.25",
+    "status": "single_block_completed_no_additional_requests_authorized"
+  }
+}

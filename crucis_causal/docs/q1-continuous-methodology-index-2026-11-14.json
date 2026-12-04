@@ -1,0 +1,1152 @@
+{
+  "schema": "crucis-continuous-methodology-support/v1",
+  "date": "2026-11-14",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "phase": "controlled_offline_qualification; RC5 closure is the separate subsequent exact staged/enabled-hook receipt",
+  "base_commit": "d55dfa78ec9de6bf1b70993d03e5c55c3a8fc8d9",
+  "runtime_tip": "c6ea6616bced3067146aa12f243362088891ec58",
+  "branch": "study/continuous-profile-contract-review",
+  "accepted_design_sources": [
+    {
+      "path": "crucis_causal/docs/q1-continuous-profile-contract-v3-2026-11-13.md",
+      "bytes": 18143,
+      "sha256": "4858b31eb10f6631a665623132df800ac15cc7e5fdcc9b1aa09797a7d10b5260"
+    },
+    {
+      "path": "crucis_causal/docs/q1-continuous-profile-design-catalog-v3-2026-11-13.json",
+      "bytes": 36847,
+      "sha256": "55b7478ead8cb4797833799264f15fd3f1d6fe3fb02232387e777ba7549432b0"
+    },
+    {
+      "path": "crucis_causal/docs/q1-continuous-profile-v3-review-rc-gates-2026-11-13.md",
+      "bytes": 32957,
+      "sha256": "c65b412d628e55b9ae7d50df7384f95c0bba988fc3a3c2990120f2bc80c46cfe"
+    },
+    {
+      "path": "crucis_causal/docs/q1-continuous-profile-bounded-freeze-2026-11-13.md",
+      "bytes": 22358,
+      "sha256": "a5cb35e85fc4b1d8112f73c02f82975d41c01b74c50ed9f0ec4b1b76048f7917"
+    },
+    {
+      "path": "crucis_causal/docs/q1-local-timing-legacy-identity-review-2026-11-13.md",
+      "bytes": 3508,
+      "sha256": "9c44ea2e422f1c47b2052ba2a975ea6ff3605015fab06e3caf65c6dd5c490977"
+    }
+  ],
+  "authority": "User adopted bounded freeze/T00-RC5 controlled-fixture build and scoped timing1.0.1 correction. No study input/native/paid authority.",
+  "methodology": [
+    {
+      "accepted_rule": "C01/C06: real coordinates and conditional reference",
+      "implementation": [
+        {
+          "path": "crucis_causal/continuous/records.py",
+          "bytes": 11752,
+          "sha256": "aa2be8e683162050841cecdf42effa6af5175c068c8799ec2e7f7a7e660906ba"
+        },
+        {
+          "path": "crucis_causal/continuous/catalog.json",
+          "bytes": 20273,
+          "sha256": "424c5ee8ef2d18f702a771fe2504031b4694b9c2f798e48bed98ab7b90276439"
+        },
+        {
+          "path": "crucis_causal/continuous/coordinates.py",
+          "bytes": 6470,
+          "sha256": "36403376e76c3eadebb27a50b9f6fecdff218ac5f494481bbf592fcb26cac0cb"
+        },
+        {
+          "path": "crucis_causal/continuous/reference.py",
+          "bytes": 8084,
+          "sha256": "4dfb07bbac8b1f90fa8adb79effa4ebcf20fd382db158fe3cf053da9b9c2575f"
+        },
+        {
+          "path": "crucis_causal/continuous/reference_policy.py",
+          "bytes": 6413,
+          "sha256": "a810780cbcdf6265381c5d92c782f6d0afeb36cf48b544ae7d6491e4c6dc161b"
+        }
+      ],
+      "tests": [
+        {
+          "path": "tests/test_audit_continuous_records.py",
+          "bytes": 5708,
+          "sha256": "9dc0f86d6460aa0c8a6250e2b5e485371cc2e5d4148765586957fb27365b9ad0",
+          "cases": [
+            "test_all_fifteen_forms_roundtrip_without_qualification",
+            "test_unknown_versions_fields_and_noncanonical_quantities_reject",
+            "test_new_real_analytic_record_does_not_change_categorical_default",
+            "test_plan_schedule_roundtrip_and_explicit_registry_selection",
+            "test_exact_event_clamp_and_probability_boundaries",
+            "test_numeric_policy_and_known_facet_require_evidence",
+            "test_duplicate_roles_supply_slots_and_precision_progress_reject",
+            "test_strict_bytes_depth_duplicate_keys_and_null_are_not_missingness"
+          ]
+        },
+        {
+          "path": "tests/test_audit_continuous_coordinates.py",
+          "bytes": 4074,
+          "sha256": "9b431b906b75696a27469bfb4f30fb9330f59746035b5c65af6655748e79bffc",
+          "cases": [
+            "test_finite_variable_index_does_not_enumerate_real_value_levels",
+            "test_bijection_that_does_not_commute_with_producer_order_rejects",
+            "test_unknown_value_space_is_not_assumed_real",
+            "test_policy_scope_and_coordinate_coverage_are_exact",
+            "test_actual_captured_provenance_and_antecedent_qualification"
+          ]
+        },
+        {
+          "path": "tests/test_audit_continuous_reference.py",
+          "bytes": 4749,
+          "sha256": "c45fc583c70d5298f6f156d4cd81464d381d6745a5ead1312ab1059fc6d39cda",
+          "cases": [
+            "test_49_exact_cdf_checks_against_independent_geometry",
+            "test_source_and_incompatible_witness_response_values",
+            "test_fixed_whole_law_proofs_are_not_density_grid_equality",
+            "test_baseline_direct_and_total_response_scopes",
+            "test_unproved_isolation_is_not_a_denial",
+            "test_wrong_threshold_dose_clamp_and_domain_hold",
+            "test_false_premise_unknown_family_and_resource_exhaustion"
+          ]
+        },
+        {
+          "path": "tests/test_audit_continuous_assessment.py",
+          "bytes": 5306,
+          "sha256": "cbb2d1622dd4d48a5c786b09380e99641970b1e8591b60a05e251f7fbbd49e54",
+          "cases": [
+            "test_direct_benefit_and_overreach_packages_use_original_s4_scope",
+            "test_b0_complete_ingress_and_no_addition_qualify_empty_premises",
+            "test_matched_h0_h1_keep_record_case_and_domain_but_new_attempts"
+          ]
+        }
+      ],
+      "supported_claim": "Closed v3 records and explicit scalar sidecars; actual S1 real coordinates; fixed whole-law witnesses, direct/total and question-specific warrants.",
+      "limitation": "Conditional on the declared ideal family/class; no universal oracle, empirical causal correctness, iid or release-law equivalence."
+    },
+    {
+      "accepted_rule": "C02/C04: bounded production and separate numeric qualification",
+      "implementation": [
+        {
+          "path": "crucis_causal/continuous/bit_source.py",
+          "bytes": 2210,
+          "sha256": "3a4ed8d3b6316508847a300baafba3452f380806ef8685b9092c4180b2902015"
+        },
+        {
+          "path": "crucis_causal/continuous/numeric.py",
+          "bytes": 3824,
+          "sha256": "8db99b10a20e931d3e46a694e8f602ab7d57e3d8ec8d161af2074de4ad19202c"
+        },
+        {
+          "path": "crucis_causal/continuous/checker.py",
+          "bytes": 4092,
+          "sha256": "e15218b1857e82e7bf5c1f4affbf2005019dc30c8556023f16c2a41df2b8ca05"
+        },
+        {
+          "path": "crucis_causal/continuous/validation.py",
+          "bytes": 4169,
+          "sha256": "a341569513ae8554b17f66c43a09b4ea58a7efd17aed6267ad52464f5e5e61d2"
+        }
+      ],
+      "tests": [
+        {
+          "path": "tests/test_audit_continuous_numeric.py",
+          "bytes": 6703,
+          "sha256": "435f8fcd71a9307755a3784b9a4ffada9a804512d0b1107a7f9d6d68adb13214",
+          "cases": [
+            "test_two_published_vectors_full_candidates_and_independent_check",
+            "test_no_seed_entropy_or_pin_coercion",
+            "test_reserved_addressing_leading_zero_and_shared_noise",
+            "test_refinement_first_stage_and_cap_hold_without_row_replacement",
+            "test_deliberate_duplicate_rows_are_valid_numeric_but_not_pcg_replay",
+            "test_arithmetic_and_interruption_hold_preserve_progress",
+            "test_one_fault_at_a_time_holds_emission",
+            "test_exact_decimal_boundaries_no_binary_float_rounding"
+          ]
+        },
+        {
+          "path": "tests/test_audit_continuous_validation.py",
+          "bytes": 4372,
+          "sha256": "e4061a80de4fe877b798ddcafe3ae93f3e1ac40c229dd04bef5e58b3cbc42903",
+          "cases": [
+            "test_five_facets_and_restricted_replay_remain_distinct",
+            "test_changed_role_source_environment_and_certificate_reference_hold",
+            "test_restart_keeps_intent_continuation_and_consumed_work"
+          ]
+        }
+      ],
+      "supported_claim": "Pinned explicit PCG64/SeedSequence binary evidence; exact prefix allocation; all-or-hold cells/file; five independently reported facets and bounded faults.",
+      "limitation": "Two public fixed seeds; known-answer source covers the first 1,000 words, and full replay trusts the pinned library. No ideal-sampling, unseen-seed failure-rate or native-parser claim."
+    },
+    {
+      "accepted_rule": "C03: realization/restart identity and work",
+      "implementation": [
+        {
+          "path": "crucis_causal/continuous/records.py",
+          "bytes": 11752,
+          "sha256": "aa2be8e683162050841cecdf42effa6af5175c068c8799ec2e7f7a7e660906ba"
+        },
+        {
+          "path": "crucis_causal/continuous/recovery.py",
+          "bytes": 1734,
+          "sha256": "802917b5c9e2413dbb081609138c0e92a63f4ac7dbf614fd7cd98ff15eb1337a"
+        }
+      ],
+      "tests": [
+        {
+          "path": "tests/test_audit_continuous_validation.py",
+          "bytes": 4372,
+          "sha256": "e4061a80de4fe877b798ddcafe3ae93f3e1ac40c229dd04bef5e58b3cbc42903",
+          "cases": [
+            "test_five_facets_and_restricted_replay_remain_distinct",
+            "test_changed_role_source_environment_and_certificate_reference_hold",
+            "test_restart_keeps_intent_continuation_and_consumed_work"
+          ]
+        },
+        {
+          "path": "tests/test_audit_continuous_numeric.py",
+          "bytes": 6703,
+          "sha256": "435f8fcd71a9307755a3784b9a4ffada9a804512d0b1107a7f9d6d68adb13214",
+          "cases": [
+            "test_two_published_vectors_full_candidates_and_independent_check",
+            "test_no_seed_entropy_or_pin_coercion",
+            "test_reserved_addressing_leading_zero_and_shared_noise",
+            "test_refinement_first_stage_and_cap_hold_without_row_replacement",
+            "test_deliberate_duplicate_rows_are_valid_numeric_but_not_pcg_replay",
+            "test_arithmetic_and_interruption_hold_preserve_progress",
+            "test_one_fault_at_a_time_holds_emission",
+            "test_exact_decimal_boundaries_no_binary_float_rounding"
+          ]
+        }
+      ],
+      "supported_claim": "Exact supplied intent, new restart identity/continuation, retained counters, partial progress and exact capture reconciliation.",
+      "limitation": "Pure leaf checks compose with existing S3 durable storage/authority; they are not a new coordinator, provider idempotency guarantee or supported cached checkpoint continuation."
+    },
+    {
+      "accepted_rule": "C05/C07: actual publication and audience-scoped evidence",
+      "implementation": [
+        {
+          "path": "crucis_causal/continuous/packages.py",
+          "bytes": 13782,
+          "sha256": "57f714aaca97e093b8a39afe9ed102d703a1845597a337751800feb799e9990a"
+        }
+      ],
+      "tests": [
+        {
+          "path": "tests/test_audit_continuous_publication.py",
+          "bytes": 9558,
+          "sha256": "6b7d6657f74cf573ce82fcffb3e2c6031d608967a990477b2651c50c23557c82",
+          "cases": [
+            "test_actual_material_commit_and_eight_fixture_emissions",
+            "test_lost_commit_reply_reopens_original_publication_without_republish",
+            "test_partial_staging_has_no_emission_or_committed_manifest"
+          ]
+        }
+      ],
+      "supported_claim": "Actual recorded S3 lookup, original receipt, exact read-back and complete material role closure; later E; restricted replay and loss/partial-stage reconciliation.",
+      "limitation": "Controlled local store only; public-seed access simulation proves no secrecy, physical isolation or native discovery behavior."
+    },
+    {
+      "accepted_rule": "C08: closed supply and immutable cohort",
+      "implementation": [
+        {
+          "path": "crucis_causal/continuous/supply.py",
+          "bytes": 9147,
+          "sha256": "a330571f7a1f4192c0c25e8ac9999ea48d28aae2f36f0204f1200ebc16e7285b"
+        }
+      ],
+      "tests": [
+        {
+          "path": "tests/test_audit_continuous_publication.py",
+          "bytes": 9558,
+          "sha256": "6b7d6657f74cf573ce82fcffb3e2c6031d608967a990477b2651c50c23557c82",
+          "cases": [
+            "test_actual_material_commit_and_eight_fixture_emissions",
+            "test_lost_commit_reply_reopens_original_publication_without_republish",
+            "test_partial_staging_has_no_emission_or_committed_manifest"
+          ]
+        }
+      ],
+      "supported_claim": "Every intended slot retained; scoped closure, known release/hold, exact S2 membership, antecedent history and non-conflated supply/coverage; no last-write-wins conflict policy.",
+      "limitation": "8/10 and 6/8 are fixture examples. Fixture-only qualification cannot satisfy default development scope; a benchmark requires a separate qualified population policy."
+    },
+    {
+      "accepted_rule": "RC3: explicit delivery/input and original S4 joins",
+      "implementation": [
+        {
+          "path": "crucis_causal/continuous/delivery.py",
+          "bytes": 5059,
+          "sha256": "583e053df9abdda66a1f844c8c409dcf80eb0d909249ba80f9b114eaa648065c"
+        },
+        {
+          "path": "crucis_causal/continuous/input.py",
+          "bytes": 4691,
+          "sha256": "3cbada1eb39f9245519e3b17bd386d139a47c2b3bbfb69327141972e5df37bf6"
+        },
+        {
+          "path": "crucis_causal/execution/scientific_channels.py",
+          "bytes": 34341,
+          "sha256": "e99499897f0e867d793ff17f37e6df41dcda6a5204f0506885f04b8e90651f6c"
+        },
+        {
+          "path": "crucis_causal/execution/stage_broker.py",
+          "bytes": 16386,
+          "sha256": "57616870626973be70f719e2fc2e6b0c8005a0146c8e7ea39ccbca7fe980ec42"
+        },
+        {
+          "path": "crucis_causal/measurement/declared_assessment.py",
+          "bytes": 41649,
+          "sha256": "4709aad8b32eccca39afea46ff014c15f92d17557151e5d8cb45789dd9f5a74a"
+        },
+        {
+          "path": "crucis_causal/systems/copilot_canned_worker.py",
+          "bytes": 47841,
+          "sha256": "908bf1b0f0702a92c8c2b622a6c2466a319f27398333f46a0948b90691eec8bf"
+        }
+      ],
+      "tests": [
+        {
+          "path": "tests/test_audit_continuous_delivery.py",
+          "bytes": 6098,
+          "sha256": "5f38da3453168dc74b2d5b477eae8bb0e337e871d5cdef3917a322e9db935e4f",
+          "cases": [
+            "test_raw_unit_rendering_excludes_evaluator_fields",
+            "test_actual_captured_coordinate_admission_and_document_binding",
+            "test_explicit_record_registry_and_legacy_defaults",
+            "test_projection_parser_and_unwind_controls_are_scoped",
+            "test_native_facing_stdlib_guard_is_optin_and_keeps_binary_cap"
+          ]
+        },
+        {
+          "path": "tests/test_audit_continuous_stage.py",
+          "bytes": 2667,
+          "sha256": "96a5b6bab5c8d6989e68a970df009f9b2743075d0b0ca0169661d1fc655c3271",
+          "cases": [
+            "test_actual_shared_delivery_eligibility_for_real_plan",
+            "test_actual_broker_owners_and_lost_ack_keep_one_append"
+          ]
+        },
+        {
+          "path": "tests/test_audit_continuous_assessment.py",
+          "bytes": 5306,
+          "sha256": "cbb2d1622dd4d48a5c786b09380e99641970b1e8591b60a05e251f7fbbd49e54",
+          "cases": [
+            "test_direct_benefit_and_overreach_packages_use_original_s4_scope",
+            "test_b0_complete_ingress_and_no_addition_qualify_empty_premises",
+            "test_matched_h0_h1_keep_record_case_and_domain_but_new_attempts"
+          ]
+        },
+        {
+          "path": "tests/test_audit_continuous_publication.py",
+          "bytes": 9558,
+          "sha256": "6b7d6657f74cf573ce82fcffb3e2c6031d608967a990477b2651c50c23557c82",
+          "cases": [
+            "test_actual_material_commit_and_eight_fixture_emissions",
+            "test_lost_commit_reply_reopens_original_publication_without_republish",
+            "test_partial_staging_has_no_emission_or_committed_manifest"
+          ]
+        },
+        {
+          "path": "tests/test_audit_continuous_release.py",
+          "bytes": 3461,
+          "sha256": "2baaeb37707b992c8a35f2baf5e27218ae95f8680b882389285fb0e5b78a57a2",
+          "cases": [
+            "test_qualified_b0_absence_reaches_shared_s4_with_indeterminate_warrant"
+          ]
+        }
+      ],
+      "supported_claim": "Trusted opt-in versions/profiles retain categorical defaults, exact raw-unit documents, actual controlled broker recovery, original captured S4 scope, signed outcomes and missing bounds.",
+      "limitation": "Native outputs/parse captures are controlled fixtures. Availability is not comprehension; normalization capture is not causal-transform qualification. No Copilot Main or study efficacy."
+    },
+    {
+      "accepted_rule": "C09/T00: honest owned timing and later collection",
+      "implementation": [
+        {
+          "path": "crucis_causal/q1_pilot/timing.py",
+          "bytes": 28676,
+          "sha256": "363521e22e9dd5617e54aa0c332db1a23b57ced395c706050a6127e004baf16c"
+        },
+        {
+          "path": "crucis_causal/q1_pilot/runner.py",
+          "bytes": 4778,
+          "sha256": "45d02ed9a045883abef6fb9ccfb8ecaf970bbad4525c4cb9b413d28362e4cd15"
+        },
+        {
+          "path": "crucis_causal/q1_pilot/pilot.py",
+          "bytes": 18544,
+          "sha256": "cc888bf375235c752e23bdceb19a64f6d85e1497db2729b2e43ef7adf841a50d"
+        }
+      ],
+      "tests": [
+        {
+          "path": "tests/test_audit_q1_pilot_timing.py",
+          "bytes": 11966,
+          "sha256": "fe63916b1c9d33e68f6ec95f1973736388e3c4e0e4cc0d0b681ba6fd7947787d",
+          "cases": [
+            "test_TF01_exact_boundary_and_timeout_evidence",
+            "test_TF03_false_timeout_and_cancellation_causality",
+            "test_TF04_clock_knowledge_and_regression",
+            "test_TF05_no_settlement_from_cancel_and_no_extra_cleanup",
+            "test_TF06_bounded_strict_decoder",
+            "test_TF07_pins_and_unknown_semantics",
+            "test_legacy_display_bools_cannot_pass_as_integer_durations",
+            "test_adopted_101_preserves_later_collection_key",
+            "test_TF08_event_identity_and_duplicate_effects",
+            "test_TF02_wait_count_boundary_and_unknown_cleanup",
+            "test_TF02_early_notification_uses_one_controlled_handle"
+          ]
+        },
+        {
+          "path": "tests/test_audit_q1_pilot_timing_process.py",
+          "bytes": 3116,
+          "sha256": "2c4263a68099e943b13a34de92f45558386872d36bd619d3f88a8e687c89e8b1",
+          "cases": [
+            "test_TP01_input_and_normal_completion",
+            "test_TP02_backpressured_input_deadline",
+            "test_TP03_output_limit_retains_only_prefix",
+            "test_TP04_invalid_body_keeps_known_settlement"
+          ]
+        },
+        {
+          "path": "tests/test_audit_q1_pilot_integration.py",
+          "bytes": 5300,
+          "sha256": "b918e55aa6990e1af8232405beb1a4f082e0db5cbc5c295561cccc3f433ffe67",
+          "cases": [
+            "test_exact_route_preserves_original_claim_when_later_evidence_is_observed",
+            "test_cold_verifier_rejects_false_scope_count_and_delivery_binding",
+            "test_real_timeout_and_reconciliation_hold_admission_at_short_test_timeout",
+            "test_failed_pair_retains_follow_up_work_and_admission_cannot_change"
+          ]
+        }
+      ],
+      "supported_claim": "Timing 1.0.1 keeps integer monotonic deadlines, actual owned-child/control receipts, consumed debit and parent-linked collect_late legacy identity.",
+      "limitation": "No historical deadline reconstruction, deadline padding, relaxed 50 ms boundary, UTC-alignment proof, new permission or reopening of consumed grants."
+    }
+  ],
+  "validated_milestones": [
+    {
+      "bundle": "T00-validated-v1",
+      "commit": "85649649630c50f0171da02cccb75aa2a8d62c60",
+      "parent": "d55dfa78ec9de6bf1b70993d03e5c55c3a8fc8d9",
+      "tree": "f994a4f175ff50ce40b4a8ae67442cec4788c460",
+      "owned_paths": [
+        "crucis_causal/docs/q1-continuous-profile-contract-v3-2026-11-13.md",
+        "crucis_causal/docs/q1-continuous-profile-design-catalog-v3-2026-11-13.json",
+        "crucis_causal/docs/q1-continuous-profile-v3-review-rc-gates-2026-11-13.md",
+        "crucis_causal/docs/q1-continuous-profile-bounded-freeze-2026-11-13.md",
+        "crucis_causal/docs/q1-local-timing-receipt-design-v1-2026-11-13.json",
+        "crucis_causal/q1_pilot/runner.py",
+        "crucis_causal/q1_pilot/pilot.py",
+        "crucis_causal/q1_pilot/timing.py",
+        "tests/test_audit_q1_pilot_integration.py",
+        "tests/test_audit_q1_pilot_timing.py",
+        "tests/test_audit_q1_pilot_timing_process.py",
+        "crucis_causal/docs/q1-local-timing-legacy-identity-review-2026-11-13.md",
+        "crucis_causal/docs/q1-local-timing-implemented-scope.md"
+      ],
+      "closure": {
+        "path": ".tooling/q1-continuous-profile-2026-11-13/T00-validated-v1/closure.json",
+        "bytes": 3005,
+        "sha256": "70406ade54b38161a1dddacd7387a16a293583621f55336d0b9f99eb608b2738"
+      },
+      "gates": [
+        {
+          "phase": "staged",
+          "tests_run": 905,
+          "failures": 0,
+          "errors": 0,
+          "skips": 26,
+          "source_entries": 637,
+          "verified": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/T00-validated-v1/staged/verified.json",
+            "bytes": 1217,
+            "sha256": "7698cb394205f39ff078b52f4d03c6684dfdd9c50fced490f336a25272b65df0"
+          },
+          "tests": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/T00-validated-v1/staged/tests.json",
+            "bytes": 5097,
+            "sha256": "4351bc1730c4e388ecd244350946da7fcf0da42835b6dabb55b9ad6b5651f25f"
+          },
+          "gate": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/T00-validated-v1/staged/gate.json",
+            "bytes": 82588,
+            "sha256": "8949f6d3482664726dc6643e168c7c2c94d667453e63db578e0d1f4396b7ee0a"
+          }
+        },
+        {
+          "phase": "hook",
+          "tests_run": 905,
+          "failures": 0,
+          "errors": 0,
+          "skips": 26,
+          "source_entries": 637,
+          "verified": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/T00-validated-v1/hook/verified.json",
+            "bytes": 1212,
+            "sha256": "f1a34645a105100b8447da6b53b4e75e6f55eada96940de11cf2212810029ab0"
+          },
+          "tests": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/T00-validated-v1/hook/tests.json",
+            "bytes": 5097,
+            "sha256": "83281dd46942d75b78fbb0e4797e9fbaac498183968094a70d185e61585a3c6b"
+          },
+          "gate": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/T00-validated-v1/hook/gate.json",
+            "bytes": 82588,
+            "sha256": "98303a8266504bc4f8c732ed3ab59bfe81326b33fbc1207de671faf6f5d61a53"
+          }
+        }
+      ]
+    },
+    {
+      "bundle": "RC1-validated-v1",
+      "commit": "59c81fa72a9a4777cd3e031a52bd0203dabc8842",
+      "parent": "85649649630c50f0171da02cccb75aa2a8d62c60",
+      "tree": "db39c90d05ed047903ebc2f0772a4902973d5d95",
+      "owned_paths": [
+        "crucis_causal/continuous/__init__.py",
+        "crucis_causal/continuous/catalog.json",
+        "crucis_causal/continuous/records.py",
+        "crucis_causal/continuous/reference.py",
+        "crucis_causal/continuous/coordinates.py",
+        "tests/continuous_case.py",
+        "tests/continuous_package_case.py",
+        "tests/test_audit_continuous_records.py",
+        "tests/test_audit_continuous_reference.py",
+        "tests/test_audit_continuous_coordinates.py",
+        "crucis_causal/docs/q1-continuous-RC1-implemented-scope.md"
+      ],
+      "closure": {
+        "path": ".tooling/q1-continuous-profile-2026-11-13/RC1-validated-v1/closure.json",
+        "bytes": 3064,
+        "sha256": "748c57ba92045957f0a85e7a3b7a1634623abb08930106385cff69db4632b653"
+      },
+      "gates": [
+        {
+          "phase": "staged",
+          "tests_run": 925,
+          "failures": 0,
+          "errors": 0,
+          "skips": 26,
+          "source_entries": 647,
+          "verified": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/RC1-validated-v1/staged/verified.json",
+            "bytes": 1321,
+            "sha256": "2afcce63d20cccee3021a067445683321ca14875b532e915cc21f6812e34bbcb"
+          },
+          "tests": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/RC1-validated-v1/staged/tests.json",
+            "bytes": 5097,
+            "sha256": "22ee7602541c19606b98954acb7d9db724f1a012a7b17606c5203f40df00b164"
+          },
+          "gate": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/RC1-validated-v1/staged/gate.json",
+            "bytes": 83718,
+            "sha256": "e26afb018515500a20486ba44e14729e5cc70f7e2203aacbf8a06aea7f09b9ce"
+          }
+        },
+        {
+          "phase": "hook",
+          "tests_run": 925,
+          "failures": 0,
+          "errors": 0,
+          "skips": 26,
+          "source_entries": 647,
+          "verified": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/RC1-validated-v1/hook/verified.json",
+            "bytes": 1315,
+            "sha256": "b8c70dd6caab553446f76a078983885a6904eab14256b2d1fe599763d8eaca96"
+          },
+          "tests": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/RC1-validated-v1/hook/tests.json",
+            "bytes": 5097,
+            "sha256": "e7c5aa915d6daf06d85784bae128f54bd69f16a29463540c301a98ef169e5faf"
+          },
+          "gate": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/RC1-validated-v1/hook/gate.json",
+            "bytes": 83718,
+            "sha256": "f7dc9bc42baefa44024c4149b3f9b7f889e9fec88cd2fedddb9c142c1aed1cbf"
+          }
+        }
+      ]
+    },
+    {
+      "bundle": "RC2-validated-v3",
+      "commit": "b8cb1d7bb5ecede5f7b28feed809f77cc94fac46",
+      "parent": "59c81fa72a9a4777cd3e031a52bd0203dabc8842",
+      "tree": "11b72d64e4d28af0a56c2b5e5052a425c62fec6a",
+      "owned_paths": [
+        "crucis_causal/continuous/numeric.py",
+        "crucis_causal/continuous/checker.py",
+        "crucis_causal/continuous/bit_source.py",
+        "crucis_causal/continuous/validation.py",
+        "crucis_causal/continuous/recovery.py",
+        "tests/continuous_numeric_case.py",
+        "tests/test_audit_continuous_numeric.py",
+        "tests/test_audit_continuous_validation.py",
+        "tests/data/continuous/pcg64-testset-1.csv",
+        "tests/data/continuous/pcg64-testset-2.csv",
+        "tests/data/continuous/LICENSE.txt",
+        "tests/data/continuous/NOTICE.md",
+        "THIRD_PARTY_NOTICES.md",
+        "crucis_causal/docs/q1-continuous-RC2-implemented-scope.md"
+      ],
+      "closure": {
+        "path": ".tooling/q1-continuous-profile-2026-11-13/RC2-validated-v3/closure.json",
+        "bytes": 2754,
+        "sha256": "5f7b4ba393eb69b04cc7373df381cd06ca6f8d7003d59cbbc8391ca2888eb6e8"
+      },
+      "gates": [
+        {
+          "phase": "staged",
+          "tests_run": 936,
+          "failures": 0,
+          "errors": 0,
+          "skips": 26,
+          "source_entries": 656,
+          "verified": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/RC2-validated-v3/staged/verified.json",
+            "bytes": 1278,
+            "sha256": "8c5f13a3b09f2b04547d627afb4f92f82ec47413a542c3f52b6e26002d8822fd"
+          },
+          "tests": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/RC2-validated-v3/staged/tests.json",
+            "bytes": 5097,
+            "sha256": "56c41ea4f936b0f4f225e34e9db9a93bc620cf7781804b6fbc9f065491381a04"
+          },
+          "gate": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/RC2-validated-v3/staged/gate.json",
+            "bytes": 84737,
+            "sha256": "59ec15cb9ebcd97b841c7c15c893063e7a6ca97e5614f28c98e1fb708570e72c"
+          }
+        },
+        {
+          "phase": "hook",
+          "tests_run": 936,
+          "failures": 0,
+          "errors": 0,
+          "skips": 26,
+          "source_entries": 656,
+          "verified": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/RC2-validated-v3/hook/verified.json",
+            "bytes": 1272,
+            "sha256": "0a869b228755e6ce02c8afbc9a5054ffdeeb2375128fd30bcbfe47066494351d"
+          },
+          "tests": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/RC2-validated-v3/hook/tests.json",
+            "bytes": 5097,
+            "sha256": "6143495ba22a12cc544e95fb2023cdfefc1fa2c0c453713e3bef452a1a3592bb"
+          },
+          "gate": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/RC2-validated-v3/hook/gate.json",
+            "bytes": 84737,
+            "sha256": "25693a4114165f0567642dcc22414d772dc0fb2cc7fae4a0d4b71de0302e554b"
+          }
+        }
+      ]
+    },
+    {
+      "bundle": "RC3-validated-v3",
+      "commit": "238eaa0142e7bef86ae1ff0440cece41a987dc3f",
+      "parent": "b8cb1d7bb5ecede5f7b28feed809f77cc94fac46",
+      "tree": "95ae9582de7ebd5de04c83d101229c85cd853058",
+      "owned_paths": [
+        "crucis_causal/execution/scientific_channels.py",
+        "crucis_causal/execution/stage_broker.py",
+        "crucis_causal/measurement/declared_assessment.py",
+        "crucis_causal/systems/copilot_canned_worker.py",
+        "tests/declared_stage_case.py",
+        "tests/declared_assessment_case.py",
+        "tests/declared_broker_case.py",
+        "tests/declared_absence_case.py",
+        "crucis_causal/continuous/delivery.py",
+        "crucis_causal/continuous/input.py",
+        "crucis_causal/continuous/reference_policy.py",
+        "tests/continuous_stage_case.py",
+        "tests/continuous_reference_case.py",
+        "tests/continuous_matched_case.py",
+        "tests/test_audit_continuous_delivery.py",
+        "tests/test_audit_continuous_stage.py",
+        "tests/test_audit_continuous_assessment.py",
+        "crucis_causal/docs/q1-continuous-RC3-implemented-scope.md"
+      ],
+      "closure": {
+        "path": ".tooling/q1-continuous-profile-2026-11-13/RC3-validated-v3/closure.json",
+        "bytes": 2183,
+        "sha256": "94113992936bf02a14656ed687ee913406a55d39ccb140b5370b0403333fd3c5"
+      },
+      "gates": [
+        {
+          "phase": "staged",
+          "tests_run": 946,
+          "failures": 0,
+          "errors": 0,
+          "skips": 26,
+          "source_entries": 665,
+          "verified": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/RC3-validated-v3/staged/verified.json",
+            "bytes": 1651,
+            "sha256": "a51b7692130c04964aab7a0be456f96c9ab84dad209eebdf36d6afd8d93fedbf"
+          },
+          "tests": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/RC3-validated-v3/staged/tests.json",
+            "bytes": 5097,
+            "sha256": "d8049b5059ae41571399b95ba36b445256f5bf7b07f0b8b17276b73784ead06c"
+          },
+          "gate": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/RC3-validated-v3/staged/gate.json",
+            "bytes": 85755,
+            "sha256": "036de9400f14f01e579457a1d2fadf2af9f25a9647f7354efdb21babe33b25de"
+          }
+        },
+        {
+          "phase": "hook",
+          "tests_run": 946,
+          "failures": 0,
+          "errors": 0,
+          "skips": 26,
+          "source_entries": 665,
+          "verified": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/RC3-validated-v3/hook/verified.json",
+            "bytes": 1645,
+            "sha256": "b530bb6ada29c368905f411ab4781eb769456c8b164ca225fba2d3d46a0d495e"
+          },
+          "tests": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/RC3-validated-v3/hook/tests.json",
+            "bytes": 5097,
+            "sha256": "ac499a2a4928fa2834eb381d836bd6d99920d212eb3ec31f2498b70ac13fcc1a"
+          },
+          "gate": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/RC3-validated-v3/hook/gate.json",
+            "bytes": 85755,
+            "sha256": "320620eb34f99b95b6501bbf6b2754e633e3c73c0d65f9e4fff11a25a6ce244f"
+          }
+        }
+      ]
+    },
+    {
+      "bundle": "RC4-validated-v2",
+      "commit": "c6ea6616bced3067146aa12f243362088891ec58",
+      "parent": "238eaa0142e7bef86ae1ff0440cece41a987dc3f",
+      "tree": "438b2a3dff9d089d2cb50c8bca3d90b01e42d7f7",
+      "owned_paths": [
+        "crucis_causal/continuous/packages.py",
+        "crucis_causal/continuous/supply.py",
+        "tests/continuous_release_case.py",
+        "tests/continuous_population_case.py",
+        "tests/continuous_released_stage_case.py",
+        "tests/continuous_scope_case.py",
+        "tests/test_audit_continuous_publication.py",
+        "crucis_causal/docs/q1-continuous-RC4-implemented-scope.md"
+      ],
+      "closure": {
+        "path": ".tooling/q1-continuous-profile-2026-11-13/RC4-validated-v2/closure.json",
+        "bytes": 1372,
+        "sha256": "061c45ada3574ee141ac5711aae291393dc501a4674ecfff6d76c04ea2f1d68e"
+      },
+      "gates": [
+        {
+          "phase": "staged",
+          "tests_run": 949,
+          "failures": 0,
+          "errors": 0,
+          "skips": 26,
+          "source_entries": 672,
+          "verified": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/RC4-validated-v2/staged/verified.json",
+            "bytes": 1182,
+            "sha256": "82cd1837779908129d8056547799e4ba00cd5f49096af7e1ef8bcc9936dcbbe0"
+          },
+          "tests": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/RC4-validated-v2/staged/tests.json",
+            "bytes": 5097,
+            "sha256": "2500eba989b87fd2f53244016ce7ce172d29098f8b5504a4c085a269606c2eb8"
+          },
+          "gate": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/RC4-validated-v2/staged/gate.json",
+            "bytes": 86542,
+            "sha256": "3f13989ba84a53effa3978d3d9208659416cb7277e2ef36f9a437c678c8f7f7b"
+          }
+        },
+        {
+          "phase": "hook",
+          "tests_run": 949,
+          "failures": 0,
+          "errors": 0,
+          "skips": 26,
+          "source_entries": 672,
+          "verified": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/RC4-validated-v2/hook/verified.json",
+            "bytes": 1175,
+            "sha256": "c69a65c5c5c29302fdaea240e39e1188ca5e17cfa0b89167e88129135477d19f"
+          },
+          "tests": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/RC4-validated-v2/hook/tests.json",
+            "bytes": 5097,
+            "sha256": "55a7b7a91a73d3f3df0beb2c20cecb92aecf9ad9ecf7d7ea7285a5943975d0e2"
+          },
+          "gate": {
+            "path": ".tooling/q1-continuous-profile-2026-11-13/RC4-validated-v2/hook/gate.json",
+            "bytes": 86542,
+            "sha256": "8d7d3c15b6fc9e171a2cebdeeef83b209b397a9e6aacf9396e2c75aeea7451d3"
+          }
+        }
+      ]
+    }
+  ],
+  "source_change_review": [
+    {
+      "bundle": "T00-validated-v1",
+      "changed_sources": [
+        "crucis_causal/q1_pilot/pilot.py",
+        "crucis_causal/q1_pilot/runner.py",
+        "tests/test_audit_q1_pilot_integration.py"
+      ],
+      "added_sources": [
+        "crucis_causal/docs/q1-local-timing-receipt-design-v1-2026-11-13.json",
+        "crucis_causal/q1_pilot/timing.py",
+        "tests/test_audit_q1_pilot_timing.py",
+        "tests/test_audit_q1_pilot_timing_process.py"
+      ],
+      "all_other_predecessor_sources_unchanged": true
+    },
+    {
+      "bundle": "RC1-validated-v1",
+      "changed_sources": [],
+      "added_sources": [
+        "crucis_causal/continuous/__init__.py",
+        "crucis_causal/continuous/catalog.json",
+        "crucis_causal/continuous/coordinates.py",
+        "crucis_causal/continuous/records.py",
+        "crucis_causal/continuous/reference.py",
+        "tests/continuous_case.py",
+        "tests/continuous_package_case.py",
+        "tests/test_audit_continuous_coordinates.py",
+        "tests/test_audit_continuous_records.py",
+        "tests/test_audit_continuous_reference.py"
+      ],
+      "all_other_predecessor_sources_unchanged": true
+    },
+    {
+      "bundle": "RC2-validated-v3",
+      "changed_sources": [],
+      "added_sources": [
+        "crucis_causal/continuous/bit_source.py",
+        "crucis_causal/continuous/checker.py",
+        "crucis_causal/continuous/numeric.py",
+        "crucis_causal/continuous/recovery.py",
+        "crucis_causal/continuous/validation.py",
+        "tests/continuous_numeric_case.py",
+        "tests/data/continuous/LICENSE.txt",
+        "tests/test_audit_continuous_numeric.py",
+        "tests/test_audit_continuous_validation.py"
+      ],
+      "all_other_predecessor_sources_unchanged": true
+    },
+    {
+      "bundle": "RC3-validated-v3",
+      "changed_sources": [
+        "crucis_causal/execution/scientific_channels.py",
+        "crucis_causal/execution/stage_broker.py",
+        "crucis_causal/measurement/declared_assessment.py",
+        "crucis_causal/systems/copilot_canned_worker.py",
+        "tests/declared_absence_case.py",
+        "tests/declared_assessment_case.py",
+        "tests/declared_broker_case.py",
+        "tests/declared_stage_case.py"
+      ],
+      "added_sources": [
+        "crucis_causal/continuous/delivery.py",
+        "crucis_causal/continuous/input.py",
+        "crucis_causal/continuous/reference_policy.py",
+        "tests/continuous_matched_case.py",
+        "tests/continuous_reference_case.py",
+        "tests/continuous_stage_case.py",
+        "tests/test_audit_continuous_assessment.py",
+        "tests/test_audit_continuous_delivery.py",
+        "tests/test_audit_continuous_stage.py"
+      ],
+      "all_other_predecessor_sources_unchanged": true
+    },
+    {
+      "bundle": "RC4-validated-v2",
+      "changed_sources": [],
+      "added_sources": [
+        "crucis_causal/continuous/packages.py",
+        "crucis_causal/continuous/supply.py",
+        "tests/continuous_population_case.py",
+        "tests/continuous_release_case.py",
+        "tests/continuous_released_stage_case.py",
+        "tests/continuous_scope_case.py",
+        "tests/test_audit_continuous_publication.py"
+      ],
+      "all_other_predecessor_sources_unchanged": true
+    }
+  ],
+  "availability_skips": [
+    [
+      "test_existing_causal_copilot_stage_reader_is_additive (test_audit_connections_history.HistoryCases.test_existing_causal_copilot_stage_reader_is_additive)",
+      "recorded sources absent"
+    ],
+    [
+      "test_recorded_import_cli_selects_audit_and_publishes_its_receipt (test_audit_connections_integration.IntegrationCases.test_recorded_import_cli_selects_audit_and_publishes_its_receipt)",
+      "recorded sources absent"
+    ],
+    [
+      "test_all_eight_existing_adapters_remain_read_only_and_echo (test_audit_connections_ports.PortCases.test_all_eight_existing_adapters_remain_read_only_and_echo)",
+      "recorded sources absent"
+    ],
+    [
+      "test_native_probabilities_preserve_prompt_meaning_and_coordinates (test_audit_connections_semantics.SemanticCases.test_native_probabilities_preserve_prompt_meaning_and_coordinates)",
+      "native response evidence absent"
+    ],
+    [
+      "test_real_method_and_name_hybrid_sources_import_without_running (test_audit_connections_semantics.SemanticCases.test_real_method_and_name_hybrid_sources_import_without_running)",
+      "recorded sources absent"
+    ],
+    [
+      "test_b2_gate (test_audit_controls.TestEndToEnd.test_b2_gate)",
+      "AB-06 runs and CausalArena files"
+    ],
+    [
+      "test_matmcd_l1_equals_ab06 (test_audit_controls.TestEndToEnd.test_matmcd_l1_equals_ab06)",
+      "AB-06 runs and CausalArena files"
+    ],
+    [
+      "test_name_arms_leave_data_unchanged (test_audit_controls.TestTransforms.test_name_arms_leave_data_unchanged)",
+      "suite_q1s2"
+    ],
+    [
+      "test_recorded_name_maps_are_what_agents_saw (test_audit_controls.TestTransforms.test_recorded_name_maps_are_what_agents_saw)",
+      "AB-06 runs"
+    ],
+    [
+      "test_hash_stable_and_sensitive (test_audit_core.TestBattery.test_hash_stable_and_sensitive)",
+      "CausalArena files are kept outside git"
+    ],
+    [
+      "test_planted_oracle_and_reversed (test_audit_core.TestConformance.test_planted_oracle_and_reversed)",
+      "CausalArena files are kept outside git"
+    ],
+    [
+      "test_recorded_adapters_conform (test_audit_core.TestConformance.test_recorded_adapters_conform)",
+      "CausalArena files are kept outside git"
+    ],
+    [
+      "test_shown_view_hides_the_order (test_audit_core.TestConformance.test_shown_view_hides_the_order)",
+      "CausalArena files are kept outside git"
+    ],
+    [
+      "test_cli_real_recorded_import_report_echo_and_deterministic_inspection (test_audit_experiments_integration.IntegrationCases.test_cli_real_recorded_import_report_echo_and_deterministic_inspection)",
+      "recorded sources absent"
+    ],
+    [
+      "test_all_eight_recorded_adapters_echo_through_s2_without_run (test_audit_experiments_legacy.LegacyCases.test_all_eight_recorded_adapters_echo_through_s2_without_run)",
+      "recorded sources absent"
+    ],
+    [
+      "test_b1_gate (test_audit_l0.TestEndToEnd.test_b1_gate)",
+      "AB-06 runs and CausalArena files are kept outside git"
+    ],
+    [
+      "test_matmcd_l0_equals_ab06 (test_audit_l0.TestEndToEnd.test_matmcd_l0_equals_ab06)",
+      "AB-06 runs and CausalArena files are kept outside git"
+    ],
+    [
+      "test_deterministic_and_sourced (test_audit_report.TestCertificate.test_deterministic_and_sourced)",
+      "AB-06 runs and CausalArena files are kept outside git"
+    ],
+    [
+      "test_one_finding_per_kind_with_typed_verdicts (test_audit_report.TestCertificate.test_one_finding_per_kind_with_typed_verdicts)",
+      "AB-06 runs and CausalArena files are kept outside git"
+    ],
+    [
+      "test_report_files (test_audit_report.TestCertificate.test_report_files)",
+      "AB-06 runs and CausalArena files are kept outside git"
+    ],
+    [
+      "test_verify_passes_and_catches_tampering (test_audit_report.TestCertificate.test_verify_passes_and_catches_tampering)",
+      "AB-06 runs and CausalArena files are kept outside git"
+    ],
+    [
+      "test_commit_then_check (test_audit_report.TestSealedRules.test_commit_then_check)",
+      "CausalArena files"
+    ],
+    [
+      "test_pc_live_equals_stored_row (test_audit_rerun.TestLiveBaseline.test_pc_live_equals_stored_row)",
+      "needs causal-learn (Uzair's machine or a container) and CausalArena files"
+    ],
+    [
+      "test_one_command_reproduces_and_certifies (test_audit_rerun.TestRerun.test_one_command_reproduces_and_certifies)",
+      "recorded runs and CausalArena files are kept outside git"
+    ],
+    [
+      "test_b3_gate (test_audit_trace.TestCausalCopilotStages.test_b3_gate)",
+      "recorded Causal-Copilot runs are kept outside git"
+    ],
+    [
+      "test_stage_rebuild_gates (test_audit_trace.TestCausalCopilotStages.test_stage_rebuild_gates)",
+      "recorded Causal-Copilot runs are kept outside git"
+    ]
+  ],
+  "qualified_receipts": [
+    {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/RC2-numerical-receipt-v3.json",
+      "bytes": 3925,
+      "sha256": "62d6fc9c4faac63fd9253f654e1e107ff3f3b3a66912684c6c44a65fde2d5bf0"
+    },
+    {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/RC4-retained-fixture-v2/receipt.json",
+      "bytes": 400083,
+      "sha256": "0d022fb2dab5642c75bb43b178294686752d84ed04de72d64a586a38f71e4678"
+    },
+    {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/RC4-retained-fixture-v2/cold-replay.json",
+      "bytes": 514,
+      "sha256": "e19c523e475e9f21f667c82ec57573df89105356381accaee14a2f4c8b8ca189"
+    },
+    {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/T00-TQ01-v3/timing.json",
+      "bytes": 5636,
+      "sha256": "db1e1349b56ec93544ed2229511448428bd1138144bfd28b913f2329f4bcc4b2"
+    },
+    {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/T00-TQ01-v3/qualification.json",
+      "bytes": 371958,
+      "sha256": "38e25ab2e7dddec9e97457fd793e6f7f2376e5a393be67f0e5d033ccc3b84b17"
+    },
+    {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/T00-TQ01-cold-v3.log",
+      "bytes": 6025,
+      "sha256": "8ee0b86072832bd4833704263229ed11568a6da329b5d61b8afd92dd8774b3d5"
+    }
+  ],
+  "component_receipts": [
+    {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/RC1-records-v9.log",
+      "bytes": 1529,
+      "sha256": "5e1ed99ad0fa6f86ca39d811beddb04a102766e421c0c283f2d6a08e9862a9e9"
+    },
+    {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/RC1-coordinates-v8.log",
+      "bytes": 1007,
+      "sha256": "698384750b9b5ad7d7e382e595b3198621b7230c364d9da5ec7cb91a16e7d958"
+    },
+    {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/RC2-numeric-v6.log",
+      "bytes": 1449,
+      "sha256": "48bf3d6d0692ca2b8baf6d99444613428450a63e465c7f67dc751718f0c4d0ef"
+    },
+    {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/RC2-validation-v5.log",
+      "bytes": 655,
+      "sha256": "9c045662477fe5a0211db2cd92ca93523a77298c39ff2aad03f2a5d9e36933a6"
+    },
+    {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/RC3-delivery-v6.log",
+      "bytes": 961,
+      "sha256": "2d4ef6d59adf18c8c9aaa5297bba77a4861c30b8425dcd8b67ad8109e1537fd9"
+    },
+    {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/RC3-stage-v4.log",
+      "bytes": 430,
+      "sha256": "a6fb0a5e5ae9aebf341824be6e9dd118f65a38c5de0ec2bb75c05564f90119b8"
+    },
+    {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/RC3-assessment-v11.log",
+      "bytes": 683,
+      "sha256": "d2160e0a2b2fa4be5b059a37a1a296f5a39732bd8d16cf08812bdf6d4a868572"
+    },
+    {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/RC3-default-fixture-v2.log",
+      "bytes": 1864,
+      "sha256": "35a7f828055f315ddba5c401f1660355d25f14cdfcd17e6d55a6edf0b6eb80d4"
+    },
+    {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/RC4-complete-package-v15.log",
+      "bytes": 282,
+      "sha256": "70b85d57475dd7413452d63ad11f72fb79030935c58e1600f1d12e49c9aac6e6"
+    },
+    {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/RC4-publication-recovery-v16.log",
+      "bytes": 673,
+      "sha256": "53dafc53fab3cf1d98c4396f583718202163b33599836fc642fdcd782172596e"
+    },
+    {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/RC3-legacy-packages-v3.log",
+      "bytes": 1679,
+      "sha256": "7fadbd956094631c7f4f8ea0ba8ac720a2b420f619dc57d5028fbc929cdcb741"
+    },
+    {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/RC5-B0-integration-v4.log",
+      "bytes": 303,
+      "sha256": "f6676d4ecb0d49c0d30d522a859608d3264c3b502da4e539e7c8d6328a16250b"
+    }
+  ],
+  "nonacceptance_history": [
+    "Earlier TQ01 receipts remain scoped to their earlier build; final source-qualified rehearsal is T00-TQ01-v3.",
+    "RC2 numerical v1/v2 receipts retain narrower/pre-availability-correction source identities. The same public seeds/CSV identities were requalified under v3; no seed search or tolerance widening.",
+    "Superseded RC2v1/v2 andRC3v1 queues stop before staging by old-pin checks. They are not successful gates.",
+    "RC3v2 full gate ran 938 tests with one legacy setUpClass error: a compiled categorical fixture omitted optional scalar_profile. The getter now preserves the original categorical default; the eight original logical-package cases and a new full gate are required. The failed receipt and earlier source-scoped retained fixture v1 remain preserved.",
+    "RC4 failed fixtures diagnosed source binding, overbroad/missing/undeclared dependencies, duplicate unused data and required projection roots. Finalv16 tests the corrected source without wider limits.",
+    "RC5 B0 v1/v2 fixtures were correctly held for mismatched cutoff/assessor. Fresh same-cutoff qualifications and the adopted assessor produce v3; core holds remain intact.",
+    "RC5v1 staged full gate passed950/26skips, but its hook failed on a Windows sharing violation during F01 cleanup. Retain that failure; subsequent scoped environment observations justify full requalification without runtime/test changes or relaxed cleanup."
+  ],
+  "custody": "Referenced receipts/snapshots/store are workspace-local outside the public repository. This index publishes identities, not the artifacts or a grant to access them.",
+  "no_claims": [
+    "development_input_generated",
+    "native_discovery_executed",
+    "provider_request",
+    "empirical_treatment_effect",
+    "iid_or_ideal_release_law",
+    "representative_benchmark",
+    "new_main_N_or_formal_margins",
+    "new_remote_publication"
+  ],
+  "RC5_leaf": {
+    "owned_new_test": {
+      "path": "tests/test_audit_continuous_release.py",
+      "bytes": 3461,
+      "sha256": "2baaeb37707b992c8a35f2baf5e27218ae95f8680b882389285fb0e5b78a57a2",
+      "cases": [
+        "test_qualified_b0_absence_reaches_shared_s4_with_indeterminate_warrant"
+      ]
+    },
+    "expected_tests": 950,
+    "expected_skips": 26,
+    "closure_pointer": ".tooling/q1-continuous-profile-2026-11-13/RC5-validated-v2/closure.json",
+    "self_identity": "The containing Git commit and external closure bind this index; no recursive self-hash is asserted."
+  },
+  "RC5_requalification": {
+    "first_staged_pass": {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/RC5-validated-v1/staged/verified.json",
+      "bytes": 992,
+      "sha256": "e06b8db1b87c31bb748fac0de43cb3e767f2b0e77b41385feeafae8712a85de7"
+    },
+    "failed_hook_tests": {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/RC5-validated-v1/hook/tests.json",
+      "bytes": 8061,
+      "sha256": "4c5c8fc2e7a12407e26a372b8cfc800403068fd25a94b393c436847e6200974e"
+    },
+    "failed_hook_gate": {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/RC5-validated-v1/hook/gate.json",
+      "bytes": 89776,
+      "sha256": "970a684b05a9327b487d7af32d3e1e70d0466e8f371580be23a643be4a22f78a"
+    },
+    "failed_hook": {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/RC5-validated-v1/hook/failed.json",
+      "bytes": 643,
+      "sha256": "acbf2f990cd249fcc622eab82b8c25660e30a07b699046ebe95a72c793ba4fe6"
+    },
+    "environment_diagnostic": {
+      "path": ".tooling/q1-continuous-profile-2026-11-13/RC5-cleanup-diagnostic-v1/receipt.json",
+      "bytes": 1757,
+      "sha256": "05a1d1879cabc092e4269525e37d58092d9f20f98a1a28d09917ca3c5f69f101"
+    },
+    "diagnosed_line": "F01 before_journal_commit subtest, scratch cleanup of history.sqlite3-journal: Windows WinError32 after recovery assertions; original locking process unknown.",
+    "new_observation": "Original file absent and no reported owners; unchanged F01 completed both original crash barriers and cleanups, with zero cleanup retries/suppressed errors.",
+    "runtime_or_test_source_changed": false,
+    "extra_skips": false,
+    "acceptance": "A focused pass does not replace failure. Both full exact staged and enabled-hook gates must pass under the new receipt."
+  }
+}

@@ -11,14 +11,23 @@ implemented support and empirical coverage are versioned separately.
 
 **Human and AI contributions.** Uzair Gheewala directed the research and design,
 approved subsystem boundaries and implementation bundles, and retained scientific
-and release decisions. AI assistance was extensive in architecture, code, tests,
-debugging, documentation and review. See [AI_USE.md](AI_USE.md) for important
-prompt summaries, exact excerpts, testing and historical coverage limits.
+and release decisions. AI assisted architecture, code, tests, debugging,
+documentation and review. See [AI_USE.md](AI_USE.md) for important prompt
+summaries, excerpts, testing and historical coverage limits.
 
-This code-checkpoint snapshot includes the public S1–S4 implementation and these
-disclosure documents. Subsequent findings-subsystem development is separate.
-Recorded paper results remain in the research repository; software conformance
-checks are distinct from new native-system experiments and scientific validity.
+## Q1 final code submission: start here
+
+This is the single entry point for the Q1 code submission. The
+[Q1 guide](docs/Q1_SUBMISSION.md) maps the framework, research calculations and
+companion reproduction to their exact source versions and commands. The
+[reproduction matrix](docs/Q1_REPRODUCIBILITY.md) separates offline calculations,
+retained-evidence replay and new native execution. The final revised report PDF
+and its source binding are pending; older checkpoint/report artifacts remain
+historical.
+
+The source now includes S1–S7 and scoped Q1 study infrastructure. Conformance
+checks, recorded-system compatibility and scientific evidence have separate
+qualifications. No default command below launches a paid experiment.
 
 ## Install and inspect
 
@@ -32,6 +41,9 @@ python -m crucis_causal.connections --help
 python -m crucis_causal.experiments --help
 python -m crucis_causal.execution --help
 python -m crucis_causal.measurement --help
+python -m crucis_causal.finding --help
+python -m crucis_causal.reporting --help
+python -m crucis_causal.validation --help
 ```
 
 Python 3.10 or newer, NumPy and jsonschema are required. Optional native PC/GES
@@ -62,6 +74,24 @@ profile assessment and publication use the typed Python interfaces.
 See the [S4 release review](crucis_causal/docs/s4/release-review-2026-11-05.md)
 for the qualified procedures, recovery tests and limits.
 
+## Findings
+
+S5 binds an exact rule to a scoped evidence basis. It records applicability,
+decision, registration and history as distinct claims. Its offline CLI inspects
+snapshots and prepares metadata from explicitly supplied inputs. Scientific
+qualification and durable effects use the typed Python interfaces.
+See the [S5 methodology review](crucis_causal/docs/s5/release-review-2026-11-06.md).
+
+## Reporting and certification
+
+S6 selects scoped claims from pinned evidence, renders controlled Markdown
+and exact JSON, and verifies each certificate check at its declared scope.
+Its CLI inspects and verifies explicitly supplied local inputs. Active replay,
+local publication, and current-selection observation use separate typed
+Python interfaces and authority. See the
+[S6 design review](crucis_causal/docs/subsystem6-final-design-review-2026-11-08.md)
+for the qualified format and destination boundaries.
+
 ## Evidence and research
 
 The package imports its own code. Historical research inputs are supplied
@@ -80,10 +110,13 @@ The four historical B5 modules remain in the research repository.
 ## Development
 
 ```sh
+python -m pip install build "setuptools>=77" wheel
 python -B tools/setup_repo.py
 python -B tests/run_tests.py --out ../crucis-test-report.json
 ```
 
+The full source suite builds an isolated wheel with `--no-isolation`, so its
+declared build backend must also be installed in the test interpreter.
 Data-dependent tests require the declared research evidence; a skip is not a
 completed reproduction. The extraction verification receipt distinguishes
 offline package tests, data-backed compatibility, and installed-wheel checks.
@@ -126,10 +159,20 @@ retain the S1/S2 technical JSON examples and S3 methodology index needed by test
 with test fixtures and tooling. Research datasets, recorded runs, sealed battery
 seeds and credentials are not bundled. Excluded-data tests report explicit skips.
 
-CI tests Python 3.10 and 3.12 on Linux and Python 3.12 on Windows. It builds both
-distribution formats, checks the installed wheel in isolation and preserves test
-and skip receipts. The S1–S4 baseline passed this matrix. Its Windows package job
-took about 26 minutes. A follow-up on the stable source ran the cursor-isolation
-test to completion after an earlier 45-second diagnostic timeout. Check the
-[CI runs](https://github.com/crucis-lab/crucis/actions) for the status of each
-commit. Successful main-branch checks trigger the documentation deployment.
+CI is configured to test Python 3.10/3.12 on Linux and 3.12 on Windows, build both
+distribution formats, and inspect the installed wheel from an isolated working
+directory. It preserves test/skip receipts. Each release needs its own exact-commit CI results; older checks do not
+qualify a newer source tree. After the main-branch checks pass, CI publishes the
+documentation site. It does not run paid model experiments or publish packages
+to an index.
+
+## Auditor validation
+
+S7 checks Crucis against a fixed conformance roster for the legacy K10 and K12
+routes and controlled S6 reporting. It separates independently qualified
+expectations, actual candidate work, comparisons, and coverage. Its CLI
+inspects the canonical wire and local references in explicitly supplied
+snapshots. Use the typed Python interfaces for qualification, scoped local
+work, recording, or handoff. See the
+[S7 release review](crucis_causal/docs/s7/release-review-2026-11-10.md)
+for the exercised cases and scope.

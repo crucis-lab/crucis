@@ -1,0 +1,305 @@
+{
+  "contract": {
+    "name": "crucis.multi_input.adopted_build",
+    "version": "0.1.0-design.2"
+  },
+  "adopted": "2026-11-17",
+  "base_commit": "db30ba29e182293555b740afa58816220684b860",
+  "scope": "controlled_fixture_build_only",
+  "record_shapes": [
+    "TrancheSpec",
+    "MaterialSpec",
+    "VerificationIntent",
+    "MaterialAssessment",
+    "PopulationAssessment",
+    "ProofSetSpec",
+    "WindowManifest",
+    "VerificationObservation",
+    "ReadinessAssessment"
+  ],
+  "owned_proof_receipt": {
+    "name": "crucis.execution.owned_proof_receipt",
+    "version": "0.1.0-design.1",
+    "stage": "cold_verification",
+    "legacy_T00_unchanged": true
+  },
+  "fixture_profile": {
+    "name": "crucis.multi_input.controlled_fixture",
+    "version": "0.1.0-design.2",
+    "scope": "test_fixture",
+    "native_dispatchable": false
+  },
+  "study_profile": {
+    "name": "crucis.q1.multi_input_development",
+    "version": "0.1.0-design.2",
+    "scope": "development_input",
+    "execution_permission_from_record": false
+  },
+  "bundles": [
+    {
+      "id": "MI00",
+      "name": "Freeze contract, authority and controlled fixture plan",
+      "depends_on": [],
+      "owned_paths": [
+        "crucis_causal/docs/q1-multi-input-build-contract-2026-11-16.md",
+        "crucis_causal/docs/q1-multi-input-design-catalog-2026-11-16.json",
+        "tests/fixtures/multi-input-v2/README.md",
+        "tests/fixtures/multi-input-v2/manifest.json"
+      ],
+      "acceptance": "Separate adoption/build go; freeze effective v2, fixture identity/expectations and owned scope before candidate execution; inspect actual base and prepare safe local topic/hook only after go.",
+      "recovery": "Preserve source/worktree advance and ownership; no reset, private-data publication or assumed authority."
+    },
+    {
+      "id": "MI01",
+      "name": "Closed records and bounded references",
+      "depends_on": [
+        "MI00"
+      ],
+      "owned_paths": [
+        "crucis_causal/execution/proof_records.py",
+        "crucis_causal/execution/proof_records.catalog.json",
+        "crucis_causal/continuous/multi_input_records.py",
+        "crucis_causal/continuous/multi_input_catalog.json",
+        "tests/multi_input_case.py",
+        "tests/test_audit_multi_input_records.py",
+        "tests/fixtures/multi-input-v2/wire/*.json"
+      ],
+      "acceptance": "All worked record families and explicit missingness encode; reject malformed, wrong-type/version, oversized, cyclic and self-digest records before effects; fixture/production cannot substitute.",
+      "recovery": "Lossless partial/unknown/unavailable/disputed capture; no permissive fallback or inferred native failure."
+    },
+    {
+      "id": "MI02",
+      "name": "Durable phase history, counters and owner control",
+      "depends_on": [
+        "MI01"
+      ],
+      "owned_paths": [
+        "crucis_causal/execution/proof_history.py",
+        "crucis_causal/execution/proof_control.py",
+        "tests/test_audit_multi_input_history.py",
+        "tests/test_audit_multi_input_control.py"
+      ],
+      "acceptance": "New explicit profile preserves original clocks/quotas; durable phase/check identity and entered-unknown; charge DB/temporary/terminal capacity; race-safe local transactions.",
+      "recovery": "Crash every persistence boundary, reopen SQLite, reconcile partial external reservations and stale/taken-over owner without new entry or deadline."
+    },
+    {
+      "id": "MI03",
+      "name": "One actual material evaluation and structured proof",
+      "depends_on": [
+        "MI01"
+      ],
+      "owned_paths": [
+        "crucis_causal/continuous/packages.py",
+        "crucis_causal/continuous/material_admission.py",
+        "tests/test_audit_multi_input_material.py"
+      ],
+      "existing_edit_region": "verify_emission and its factored detailed helper only",
+      "acceptance": "At most one actual numerical evaluation per eligible check; exact publication/checker/occurrence/closure; old tuple, errors, scope and singleton behavior preserved.",
+      "recovery": "Unavailable math is not rejected math; partial evidence and disputes retained; capture/lookup causes no replay."
+    },
+    {
+      "id": "MI04",
+      "name": "Complete six-occurrence population and assignment joins",
+      "depends_on": [
+        "MI01",
+        "MI03"
+      ],
+      "owned_paths": [
+        "crucis_causal/continuous/population_admission.py",
+        "crucis_causal/q1_pilot/multi_input_population.py",
+        "tests/test_audit_multi_input_population.py",
+        "tests/test_audit_multi_input_assignment.py"
+      ],
+      "acceptance": "Reuse actual supply/cohort joins; exact six-slot allocation and generation/order/freeze coverage; independently check fixed order words; no entropy or numerical replay.",
+      "recovery": "Preserve all slots under 5+1, uncertainty, tail, wrong-source, duplicate-occurrence, restricted and conflicting evidence; no replacement."
+    },
+    {
+      "id": "MI05",
+      "name": "Actual bounded aggregate cold worker",
+      "depends_on": [
+        "MI02",
+        "MI03"
+      ],
+      "owned_paths": [
+        "crucis_causal/execution/proof_phase.py",
+        "crucis_causal/execution/proof_phase_worker.py",
+        "crucis_causal/execution/proof_process.py",
+        "crucis_causal/execution/proof_process.catalog.json",
+        "crucis_causal/continuous/proof_verifier.py",
+        "tests/test_audit_multi_input_phase.py",
+        "tests/test_audit_multi_input_phase_process.py"
+      ],
+      "acceptance": "Actual isolated owned helper and new truthful closed owned-proof receipt; no T00 stage alias. One worker/up to three checks, original aggregate 110/120 and existing input/stream/receipt limits; immutable retained result references; no native/provider/input generation.",
+      "recovery": "Actual ACK-loss, interruption, deadline/backpressure/cap/settlement faults keep partial results and exact operation; no restart or cap increase."
+    },
+    {
+      "id": "MI06",
+      "name": "All-selected readiness and exact input bridge",
+      "depends_on": [
+        "MI02",
+        "MI04",
+        "MI05"
+      ],
+      "owned_paths": [
+        "crucis_causal/continuous/proof_set_admission.py",
+        "crucis_causal/execution/proof_control.py",
+        "tests/test_audit_multi_input_readiness.py"
+      ],
+      "existing_edit_region": "MI02 new-profile readiness/slot methods, serial ownership",
+      "acceptance": "Pure A join, scope/owner-bound opaque readiness, exact emission callback and all-selected barrier; live per-slot authority/time checks; no replay.",
+      "recovery": "2-of-3, late/unknown/changed context and fake pass flags hold; original barrier lookup; fixture admission rejected by native/provider ports."
+    },
+    {
+      "id": "MI07",
+      "name": "Neutral native v4 wire boundary",
+      "depends_on": [
+        "MI01"
+      ],
+      "owned_paths": [
+        "crucis_causal/_support/continuous_wire.py",
+        "crucis_causal/continuous/input.py",
+        "crucis_causal/systems/copilot_canned_worker.py",
+        "tests/test_audit_multi_input_wire.py",
+        "tests/test_audit_multi_input_worker_boundary.py"
+      ],
+      "existing_edit_region": "Explicit DIVERSE/v4 guard/helper/observer opt-in only",
+      "acceptance": "Shared neutral v4 checks exact shape/bytes/quantization including legitimate >4 values; independent expectations; no source/evaluator leakage and exact legacy behavior.",
+      "recovery": "Unknown or mismatched profile/helper holds; old worker retains v4 rejection; synthetic receiver tests invoke no native Main, fits, Docker or SDK."
+    },
+    {
+      "id": "MI08",
+      "name": "Realization and free/paid manifest-host bindings",
+      "depends_on": [
+        "MI04",
+        "MI06",
+        "MI07"
+      ],
+      "owned_paths": [
+        "crucis_causal/q1_pilot/multi_input_realization.py",
+        "crucis_causal/q1_pilot/multi_input_manifest.py",
+        "crucis_causal/q1_pilot/multi_input_host.py",
+        "tests/test_audit_multi_input_manifest.py",
+        "tests/test_audit_multi_input_host.py"
+      ],
+      "acceptance": "Prepare separately admitted slots, exact free3/paid1 selection, per-slot plans/product/docs/order, expanded limits and current-port adapters; pure preparation and zero real physical-provider/native entry in controlled tests.",
+      "recovery": "Wrong joins or stale qualification hold; original effect identities/allocations/counters; no paid retry, forced route, false zero or account switch."
+    },
+    {
+      "id": "MI09",
+      "name": "Actual S4-S7 direct-claim-path controls",
+      "depends_on": [
+        "MI04",
+        "MI07",
+        "MI08"
+      ],
+      "owned_paths": [
+        "crucis_causal/validation/direct_claim_oracle.py",
+        "crucis_causal/validation/direct_claim_route.py",
+        "crucis_causal/validation/direct_claim_comparison.py",
+        "crucis_causal/q1_pilot/multi_input_claim_paths.py",
+        "tests/multi_input_claim_case.py",
+        "tests/test_audit_multi_input_claim_paths.py",
+        "tests/fixtures/multi-input-v2/claim_expectations.json"
+      ],
+      "acceptance": "Actual S4/S5/S6 APIs and generic S7 records with independent expectations for CP01-CP16; scope truth/warrant/output strength/reporting separately; no legacy K10/K12/key/threshold changes.",
+      "recovery": "Failed construction/unknown oracle/record ACK/conflict/correction/restricted view retain distinct dispositions and original cutoffs; impossible wire projection returns for review."
+    },
+    {
+      "id": "MI10",
+      "name": "Joined controlled qualification and recovery review",
+      "depends_on": [
+        "MI08",
+        "MI09"
+      ],
+      "owned_paths": [
+        "tests/test_audit_multi_input_integration.py",
+        "tests/fixtures/multi-input-v2/joined_expected_states.json",
+        "crucis_causal/docs/q1-multi-input-qualification-2026-11-16.md"
+      ],
+      "acceptance": "All three complete packages through actual installed code and decisive owned process; original caps and exact counters; tested late-refinement material; no native/provider call or universal coverage claim.",
+      "recovery": "Substitution, partial effects, concurrent heads, lost ACK, exhaustion and takeover fail at intended boundary; retain unexercised targets and rerun only affected changed/failed scope."
+    },
+    {
+      "id": "MI11",
+      "name": "Release, installed isolation and methodology handoff",
+      "depends_on": [
+        "MI10"
+      ],
+      "owned_paths": [
+        "crucis_causal/docs/q1-multi-input-release-review-2026-11-16.md",
+        "crucis_causal/docs/q1-multi-input-methodology-index-2026-11-16.json",
+        "tests/test_audit_multi_input_distribution.py"
+      ],
+      "acceptance": "Rule-to-code-to-scoped-receipt-to-claim/limitation account, actual full-suite counts/skips, new resource wheel isolation, exact staged/full enabled-hook gates and committed owned paths.",
+      "recovery": "Failed gates block release; no historical repin, skipped-check inflation, TP02/timing weakening, protected-file edit or remote publication."
+    }
+  ],
+  "order": [
+    "MI00",
+    "MI01",
+    "MI02",
+    "MI03",
+    "MI04",
+    "MI07",
+    "MI05",
+    "MI06",
+    "MI08",
+    "MI09",
+    "MI10",
+    "MI11"
+  ],
+  "process_limits": {
+    "maximum_helpers": 8,
+    "concurrent_helpers": 1,
+    "work_ns_each": "110000000000",
+    "total_ns_each": "120000000000",
+    "invocation_ns": "1200000000000",
+    "retained_items": 512,
+    "retained_bytes": 67108864,
+    "automatic_retries": 0,
+    "public_controlled_material_only": true,
+    "regression_and_commit_gate_helpers_have_separate_receipts": true
+  },
+  "claim_controls": [
+    "CP01",
+    "CP02",
+    "CP03",
+    "CP04",
+    "CP05",
+    "CP06",
+    "CP07",
+    "CP08",
+    "CP09",
+    "CP10",
+    "CP11",
+    "CP12",
+    "CP13",
+    "CP14",
+    "CP15",
+    "CP16"
+  ],
+  "runtime_edit_allowlist": [
+    {
+      "path": "crucis_causal/continuous/packages.py",
+      "bundle": "MI03",
+      "region": "verification factoring, unchanged tuple/scientific semantics"
+    },
+    {
+      "path": "crucis_causal/continuous/input.py",
+      "bundle": "MI07",
+      "region": "explicit v4 guard dispatch only"
+    },
+    {
+      "path": "crucis_causal/systems/copilot_canned_worker.py",
+      "bundle": "MI07",
+      "region": "explicit v4/helper/observer consumer binding only"
+    }
+  ],
+  "forbidden_effects": [
+    "study_input",
+    "scientific_seed_or_order_assignment",
+    "native_application",
+    "provider_request",
+    "remote_write"
+  ]
+}

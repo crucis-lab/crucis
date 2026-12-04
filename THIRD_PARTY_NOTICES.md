@@ -2,6 +2,17 @@
 
 Tickets: DLV-09, DLV-10, INF-06
 
+## NumPy PCG64 test vectors
+
+`tests/data/continuous/pcg64-testset-1.csv` and `pcg64-testset-2.csv` retain
+unchanged public known-answer data from NumPy v2.3.5. Their exact upstream URLs,
+byte hashes and scope are in that directory's `NOTICE.md`; the NumPy copyright,
+BSD redistribution conditions and disclaimer are retained in `LICENSE.txt`.
+These are test assets, separate from the installed NumPy dependency. They fix
+the expected first 1,000 raw words for each of two public test seeds; they do
+not prove statistical independence or independently verify NumPy's entire
+20,000-word implementation. Crucis original code remains Apache-2.0.
+
 ## NOTEARS reference implementation
 
 `crucis_causal/_support/notears_linear.py` adapts the linear NOTEARS reference algorithm
@@ -48,3 +59,12 @@ results remain in https://github.com/uzairgheewala/cc-research.
 Original framework code and accompanying technical documentation are licensed
 under Apache-2.0; see LICENSE, NOTICE and CITATION.cff. Third-party notices and
 the original source hashes above remain distinct from that original-work credit.
+
+## Selected AVICI simulation code
+
+`crucis_causal/q1_study/_avici.py` contains selected simulation bodies from
+AVICI commit `40fb30de976b4264627b3c32996e4d059130aa4e`, consolidated into an
+isolated simulator module. AVICI is by Lars Lorch and contributors, MIT licensed;
+the upstream notice is retained in `LICENSES/AVICI.txt`. This is a simulator-only
+adaptation, not the AVICI inference model, weights, or an upstream Python support
+claim. NumPy and python-igraph are separately installed optional dependencies.

@@ -1,0 +1,257 @@
+{
+  "schema": "crucis-methodology-support-account/v1",
+  "date": "2026-11-12",
+  "ticket_ids": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "status": "QUALIFIED_SELECTED_CAPTURE_WITH_ORIGINAL_COLLECTION_HOLD",
+  "narrative": "q1-copilot-native-graph-qualification-2026-11-12.md",
+  "accepted_study_direction": "Automatic graph workflow primary; configured PC diagnostic",
+  "raw_terminal_state": "held_unregistered_or_oversize_native_output",
+  "cutoff_observed": true,
+  "independent_scientific_units": 0,
+  "provider_requests": 0,
+  "rules": [
+    {
+      "id": "CQ1",
+      "rule": "Preserve native mechanics and explicit interventions",
+      "implementation": [
+        "rehearsal.py owned SDK factory and current-thread return observer",
+        "native pinned source279; unchanged PC and bootstrap mechanics"
+      ],
+      "receipt": "plan-v3.json, terminal.json, configured-pc-rehearsal-root-review.json",
+      "claim": "Specific configured-PC native stages reached under canned transport",
+      "limitation": "No automatic-selection support or native model efficacy"
+    },
+    {
+      "id": "CQ2",
+      "rule": "Attempts retain distinct identities and unknown effects",
+      "implementation": [
+        "V1 fixture grammar diagnosis",
+        "V2 partial host records and later exact-name reconciliation",
+        "V3 separate intent, source review and admission"
+      ],
+      "receipt": "receipt.json operations and continuation links; original held terminals retained",
+      "claim": "V3 one acknowledged create/start; stopped-state join and exact owned removal",
+      "limitation": "Later absence does not establish every earlier effect; no independent repetition claim"
+    },
+    {
+      "id": "CQ3",
+      "rule": "Selected evidence availability is independent of collector acceptance",
+      "implementation": [
+        "rehearsal.py lines338-349 registered-output collector"
+      ],
+      "receipt": "115 terminal-listed artifacts;31 bytecode metadata holds;7 native file bindings;34 snapshots",
+      "claim": "Graph-stage and intended-output capture available despite held collector terminal",
+      "limitation": "No all-output acceptance pass; withheld bytecode bodies not worker-collected"
+    },
+    {
+      "id": "CQ4",
+      "rule": "Raw, converted and revised native objects stay separate",
+      "implementation": [
+        "rehearsal.py state_view and selected opaque-object encoding",
+        "postprocess/judge.py quality_judge",
+        "postprocess/judge_functions.py bootstrap_recommend"
+      ],
+      "receipt": "0028,0054,0055,0066,0067,0068,0070-native-stage.bin",
+      "claim": "Initial undirected edge and empty post-Judge graph have separate records; bootstrap-removal attribution is source-control-flow inference",
+      "limitation": "No immediate after-bootstrap-loop snapshot, causal truth judgment or harm estimate"
+    },
+    {
+      "id": "CQ5",
+      "rule": "Measure actual work without pricing synthetic usage",
+      "implementation": [
+        "canned transport raw requests/role receipts",
+        "host sampled output bytes and process receipts"
+      ],
+      "receipt": "7 canned requests52185 bytes;10 SDK factory entries;21 PCfit returns;14 valid byte scans",
+      "claim": "Observed finite configured-route workload and selected request sizes",
+      "limitation": "Bytes are not tokens; sample maximum not true peak; not automatic-route budget or future call bound"
+    },
+    {
+      "id": "CQ6",
+      "rule": "Keep native inputs separate from evaluator and scientific reserve",
+      "implementation": [
+        "279 owned source/assets and only publicDEVCSV mount",
+        "no evaluator mount; empty owned environment file; canned responses"
+      ],
+      "receipt": "plan case pin, host mounts, root source and artifact checks",
+      "claim": "One exposed plumbing fixture, paid/provider requests0, scientific units0",
+      "limitation": "No reserved population, case eligibility, empirical benefit/harm or final scientific endpoint adoption"
+    }
+  ],
+  "external_records": [
+    {
+      "workspace_relative_path": ".tooling/graph-copilot-rehearsal-attempt-v3/receipt.json",
+      "sha256": "901165c93472e1fb59cb48d4ea9c4db0a7b601851fc73f43e1d62918121fc33d",
+      "bytes": 3792,
+      "availability": "retained_external_not_shipped"
+    },
+    {
+      "workspace_relative_path": ".tooling/graph-copilot-rehearsal-attempt-v3/results/terminal.json",
+      "sha256": "07c1f144311278381f90993d29857607e9bf60ace06d1602d3c957caa5f97789",
+      "bytes": 30924,
+      "availability": "retained_external_not_shipped"
+    },
+    {
+      "workspace_relative_path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-configured-pc-rehearsal-prep-v3/plan-v3.json",
+      "sha256": "038afe8f1d1fc699768411b551397fa5026993e576855e8d9de9c97bc26295dd",
+      "bytes": 67003,
+      "availability": "retained_external_not_shipped"
+    },
+    {
+      "workspace_relative_path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-configured-pc-rehearsal-prep-v3/rehearsal.py",
+      "sha256": "2d13d3b1a7b7ae1db30fb8acf0a4da53197be5a95ef046beeeb7684b25559fd3",
+      "bytes": 22638,
+      "availability": "retained_external_not_shipped"
+    },
+    {
+      "workspace_relative_path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-configured-pc-rehearsal-prep-v3/run-rehearsal-v3.ps1",
+      "sha256": "d28c5f375812491782fdc6d5a5390874eb7c9324df6d14482cb6b64f1ab7a14e",
+      "bytes": 18089,
+      "availability": "retained_external_not_shipped"
+    },
+    {
+      "workspace_relative_path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-configured-pc-rehearsal-prep-v3/root-source-review-v3.json",
+      "sha256": "0b341a507e7eed01e444efd6d10f4d7b02c92ea9e8d4a0993cb23ae4ffab5275",
+      "bytes": 1502,
+      "availability": "retained_external_not_shipped"
+    },
+    {
+      "workspace_relative_path": ".tooling/cpfs1/next-route-source-only/provider-route-proposal/graph-configured-pc-rehearsal-prep-v3/root-admission-v3.json",
+      "sha256": "df56812ad42d5cdc26afc73303e2b335105cf09ced8b2cd669b1aaaab84bbecb",
+      "bytes": 605,
+      "availability": "retained_external_not_shipped"
+    },
+    {
+      "workspace_relative_path": ".tooling/q1-study-control-2026-11-12/configured-pc-rehearsal-root-review.json",
+      "sha256": "e0acddf07c6c7a35cdc87e8a0dbb125e740ab518884f4240185b9acf5e01e8fa",
+      "bytes": 32074,
+      "availability": "retained_external_not_shipped"
+    },
+    {
+      "workspace_relative_path": ".tooling/graph-copilot-dependency-build-v2/assembly-and-startup-closure-v1.json",
+      "sha256": "9dee3855f75f9c9dd8338ebd2af4b2b3c1eca01e4bb6ae64c17468dda70677b7",
+      "bytes": 35250,
+      "availability": "retained_external_not_shipped"
+    },
+    {
+      "workspace_relative_path": ".tooling/graph-copilot-dependency-build-v2/extraction-v3/pip-install-report.json",
+      "sha256": "34fdf9b514d5e9dba17d234b25b3e9c6b03e14467703f721e34120c21d2b16f8",
+      "bytes": 1714168,
+      "availability": "retained_external_not_shipped"
+    },
+    {
+      "workspace_relative_path": ".tooling/graph-copilot-rehearsal-case-v1/native/input.csv",
+      "sha256": "b2ae7ed6f5ae74ad84d5512474e2c92b0b220832b8f5722d453cf6a320ec686c",
+      "bytes": 10550,
+      "availability": "retained_external_not_shipped"
+    },
+    {
+      "workspace_relative_path": ".tooling/graph-copilot-rehearsal-attempt-v3/results/0028-native-stage.bin",
+      "sha256": "a3fd1e5d05b5ac88297e1db98c65764f1a05f9fdc50773955e507bbea3e23b78",
+      "bytes": 30135,
+      "availability": "retained_external_not_shipped"
+    },
+    {
+      "workspace_relative_path": ".tooling/graph-copilot-rehearsal-attempt-v3/results/0054-native-stage.bin",
+      "sha256": "c68360d715c8c337f6c19ba36925bc11411d2d2587eb30ad17c6d647f7b3ca60",
+      "bytes": 974,
+      "availability": "retained_external_not_shipped"
+    },
+    {
+      "workspace_relative_path": ".tooling/graph-copilot-rehearsal-attempt-v3/results/0055-native-stage.bin",
+      "sha256": "ca1ce825877ff31c4b08b1b9409ff14490cf978c334b3cc0fcefa06ccb4f857b",
+      "bytes": 556,
+      "availability": "retained_external_not_shipped"
+    },
+    {
+      "workspace_relative_path": ".tooling/graph-copilot-rehearsal-attempt-v3/results/0066-native-stage.bin",
+      "sha256": "5e87a65e4def0c6979e7c2d833ce429a578262591c6433e48156337dad76c51c",
+      "bytes": 180,
+      "availability": "retained_external_not_shipped"
+    },
+    {
+      "workspace_relative_path": ".tooling/graph-copilot-rehearsal-attempt-v3/results/0067-native-stage.bin",
+      "sha256": "7ceff5cb730710634b338b9f274408d5a9fd15685df18133d6b9f0dcbc3132b5",
+      "bytes": 138,
+      "availability": "retained_external_not_shipped"
+    },
+    {
+      "workspace_relative_path": ".tooling/graph-copilot-rehearsal-attempt-v3/results/0068-native-stage.bin",
+      "sha256": "8cd2c12deefe6b49ca8983d21a1f520128266322e28ffe0706b6496671309397",
+      "bytes": 185,
+      "availability": "retained_external_not_shipped"
+    },
+    {
+      "workspace_relative_path": ".tooling/graph-copilot-rehearsal-attempt-v3/results/0070-native-stage.bin",
+      "sha256": "289576f3bd93eae85ad42765652e3528444e74aa02d582aeffad929a7316cc54",
+      "bytes": 32036,
+      "availability": "retained_external_not_shipped"
+    },
+    {
+      "workspace_relative_path": ".tooling/graph-copilot-owned-source-v1/native/postprocess/judge.py",
+      "sha256": "e9928c111359b5eba3d622b97c801b578d70fb8c21f097f61a4795203da5dd89",
+      "bytes": 15020,
+      "availability": "retained_external_not_shipped"
+    },
+    {
+      "workspace_relative_path": ".tooling/graph-copilot-owned-source-v1/native/postprocess/judge_functions.py",
+      "sha256": "78a4bf6746ca0426b3737243dfe462f113f9193cccd981c345b224666e4d678c",
+      "bytes": 27499,
+      "availability": "retained_external_not_shipped"
+    },
+    {
+      "workspace_relative_path": ".tooling/graph-copilot-owned-source-v1/native/causal_discovery/hyperparameter_selector.py",
+      "sha256": "dd579512fde6b583cbd9cd047908efd186800ad8baf8f58da7970a460c86b627",
+      "bytes": 7457,
+      "availability": "retained_external_not_shipped"
+    },
+    {
+      "workspace_relative_path": ".tooling/graph-copilot-rehearsal-attempt-v1/held-diagnosis-v1.json",
+      "sha256": "e591eeb520d88ae947416d43b1f9c9a95283e574014658819c91baf1c4c18770",
+      "bytes": 16708,
+      "availability": "retained_external_not_shipped"
+    },
+    {
+      "workspace_relative_path": ".tooling/graph-copilot-rehearsal-attempt-v1/results/terminal.json",
+      "sha256": "87606923626d66abc0e01238dfcbe08b4fa1de85b5c2b014948bf43dd50c2bde",
+      "bytes": 11814,
+      "availability": "retained_external_not_shipped"
+    },
+    {
+      "workspace_relative_path": ".tooling/graph-copilot-rehearsal-attempt-v2/host-held-diagnosis-v1.json",
+      "sha256": "51513ec4dc4d9c032a6e9233dd0d9a3fa5fc54b523d57d0863f3643b92877ee2",
+      "bytes": 4317,
+      "availability": "retained_external_not_shipped"
+    },
+    {
+      "workspace_relative_path": ".tooling/graph-copilot-rehearsal-attempt-v2/exact-name-reconciliation-v1/receipt.json",
+      "sha256": "dd4a5db9721c8936d52d7140f2742cd6f082503774720eb2984ac28c581a27df",
+      "bytes": 446,
+      "availability": "retained_external_not_shipped"
+    },
+    {
+      "workspace_relative_path": ".tooling/graph-copilot-rehearsal-attempt-v2/exact-name-reconciliation-v1/stderr.txt",
+      "sha256": "ac6f38e0e6f3e4d05fe2fccf23c7639d7c15b1dcaa19b522ef5b5544b0b6ef97",
+      "bytes": 84,
+      "availability": "retained_external_not_shipped"
+    },
+    {
+      "workspace_relative_path": ".tooling/graph-copilot-rehearsal-attempt-v2/exact-name-reconciliation-v1/data-interpretation-v1.json",
+      "sha256": "6d8a2bf404f8c78157f61dc0bab25e62ea7beb3cb5f539b1eb7eb7ecd4b018e8",
+      "bytes": 1196,
+      "availability": "retained_external_not_shipped"
+    }
+  ],
+  "validation_boundary": "Root retained-data hash/size joins are data checks, not independent native runs or scientific tests. Staged-tree package validation is recorded separately at commit.",
+  "open": [
+    "Automatic selection prompt/call qualification",
+    "Real-model request controls and bounded paid authority",
+    "Scientific endpoint and information profile",
+    "Independent case/reference eligibility and multi-case native sizing",
+    "Prospective scored freeze and main campaign"
+  ]
+}

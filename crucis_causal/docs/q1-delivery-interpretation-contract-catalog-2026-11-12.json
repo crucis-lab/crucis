@@ -1,0 +1,492 @@
+{
+  "document_schema": "crucis.design.contract_catalog/v1",
+  "date_local": "2026-11-12",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "status": "PROPOSAL_WITH_TWO_PENDING_USER_MEASUREMENT_CHOICES",
+  "runtime_registered": false,
+  "runtime_implemented": false,
+  "build_authorized": false,
+  "paid_authority": false,
+  "contract_version": "0.1.0-design.1",
+  "namespace": "crucis.declared_stage_document / crucis.direct_claim_assessment",
+  "notation": {
+    "closed_objects": "Every field in each shape is present exactly once; extra fields forbidden. Nested tagged alternatives have their own exact field sets.",
+    "DocumentDisposition": "Exactly one tagged alternative from document_dispositions.",
+    "InterventionScope": "Exactly one tagged alternative from intervention_forms; conditional clamp coverage is checked against the exact domain.",
+    "ExactRational": "Existing S4 exact integer/rational encoding; finite, no floating-point conversion.",
+    "ExactProbability": "ExactRational restricted to [0,1].",
+    "String": "Valid UTF-8 text without NUL, under applicable existing scalar byte limit.",
+    "Code": "Nonempty ASCII code [a-z][a-z0-9_]{0,63}; closed literal alternatives override this generic type.",
+    "true/false": "Literal JSON booleans, not strings or 0/1.",
+    "Ref<T>": "Known, externally package-qualified reference in the owning S1/S2/S3/S4 exact existing encoding, with matching dependency digest, type and authorized closure. No implicit I/O.",
+    "TypedRef<T>": "Ref<s3.typed_payload> with exactly registered design payload T, reference context and immutable artifact bytes; not a new core record kind.",
+    "ArtifactRef": "Ref<s1.artifact_snapshot> binding exact bytes, digest and declared audience.",
+    "K<T>": "Existing owned S3 K(T) encoding; required known values cannot use unknown/NA during admission.",
+    "O<T>": "New payload-local observation union in observation_forms, not the core K(T) shape.",
+    "Contract": "Exact nonempty name/version; never dynamic code loading or permission.",
+    "UUID": "Occurrence identity under the existing owning identifier grammar; not a payload hash.",
+    "SHA256": "Existing owned SHA-256 digest encoding, exact immutable bytes.",
+    "ScopedKey": "Nonempty key scoped by its declaring object/question universe.",
+    "PositiveIntText": "Canonical positive decimal integer string; no sign, leading zeros, bool or float.",
+    "Time": "Existing owned time encoding; ordering requires the selected qualified clock policy.",
+    "Scope": "Existing closed subjects/qualifiers reference lists in owning S3 encoding.",
+    "ExactRange01": "Exactly lower and upper, existing S4 exact integer/rational encodings, 0 <= lower <= upper <= 1.",
+    "ObservationValue": "Facet-specific closed result enum below; no arbitrary value escape.",
+    "arrays": "T[min..max] means ordered array with exact bounds; duplicate IDs/refs forbidden where they identify occurrences/rows; repeated native bytes remain distinct source occurrences."
+  },
+  "observation_forms": {
+    "known": {
+      "state": "known",
+      "value": "T",
+      "basis": "Ref[1..64]"
+    },
+    "unknown": {
+      "state": "unknown",
+      "reason": "Code",
+      "basis": "Ref[0..64]"
+    },
+    "unavailable": {
+      "state": "unavailable",
+      "reason": "Code",
+      "basis": "Ref[1..64]"
+    },
+    "not_applicable": {
+      "state": "not_applicable",
+      "rule": "Contract",
+      "scope": "Scope"
+    }
+  },
+  "document_dispositions": {
+    "none_by_condition": {
+      "disposition": "none_by_condition"
+    },
+    "forbidden_by_route": {
+      "disposition": "forbidden_by_route",
+      "condition_document": "DocumentBytes"
+    },
+    "one_by_policy": {
+      "disposition": "one_by_policy",
+      "condition_document": "DocumentBytes"
+    }
+  },
+  "intervention_forms": {
+    "controlled_direct": {
+      "kind": "all_other_endogenous_clamped",
+      "clamps": "FieldValue[0..62]"
+    },
+    "total": {
+      "kind": "remaining_mechanisms_natural"
+    }
+  },
+  "artifact_contracts": {
+    "AnalyticRecord": "crucis.declared_stage_document.analytic_record",
+    "InterpretiveClaim": "crucis.declared_stage_document.interpretive_claim"
+  },
+  "facet_result_enums": {
+    "intent": [
+      "committed",
+      "unconfirmed",
+      "failed",
+      "disputed"
+    ],
+    "transmission": [
+      "not_sent",
+      "sent",
+      "may_have_sent",
+      "disputed"
+    ],
+    "receiver_acceptance": [
+      "accepted",
+      "rejected",
+      "unconfirmed",
+      "disputed"
+    ],
+    "mutation": [
+      "one_append_observed",
+      "no_append_observed",
+      "unconfirmed",
+      "disputed"
+    ],
+    "receiver_commit": [
+      "committed",
+      "unconfirmed",
+      "failed",
+      "disputed"
+    ],
+    "advancement": [
+      "still_paused",
+      "advanced",
+      "unconfirmed",
+      "disputed"
+    ],
+    "prompt_reach": [
+      "included_exactly",
+      "not_included_in_complete_capture",
+      "capture_incomplete",
+      "disputed"
+    ],
+    "collection_closure": [
+      "closed_with_settled_effects",
+      "closed_with_unresolved_effects"
+    ]
+  },
+  "shapes": {
+    "Source": {
+      "producer": "Ref<s1.component|s3.component>",
+      "implementation": "ArtifactRef",
+      "basis": "Ref[1..64]",
+      "basis_kind": "declared|observed|derived|imported"
+    },
+    "Scientific": {
+      "run": "Ref<s2.run_binding>",
+      "task": "Ref<s2.task_binding>",
+      "condition": "Ref<s2.condition>",
+      "information_policy": "Ref<s2.information_policy>",
+      "channel": "Ref<s2.channel_binding>",
+      "payload_requirement": "Ref<s2.requirement>",
+      "phase": "unscored_development"
+    },
+    "Native": {
+      "request": "Ref<s1.request>",
+      "attempt": "Ref<s1.attempt>",
+      "binding": "Ref<s1.binding>",
+      "handoff": "Ref<s2.request_binding_receipt>",
+      "launch_intent": "Ref<s3.effect_command>",
+      "native_subject": "O<Ref<s3.native_subject>>",
+      "continuation": "O<Ref<s3.recovery>>"
+    },
+    "StageExpectation": {
+      "boundary": "Contract",
+      "native_source": "ArtifactRef",
+      "callback": "String",
+      "ordinal": "PositiveIntText",
+      "precedes": "Contract",
+      "repeat_policy": "hold"
+    },
+    "DocumentBytes": {
+      "record": "ArtifactRef",
+      "interpretation": "ArtifactRef",
+      "rendered_document": "ArtifactRef",
+      "rendering": "Contract",
+      "digest": "SHA256",
+      "utf8_bytes": "PositiveIntText"
+    },
+    "FieldValue": {
+      "variable": "ScopedKey",
+      "value": "ScopedKey"
+    },
+    "AnalyticRecord": {
+      "id": "UUID",
+      "contract": "Contract",
+      "source": "Source",
+      "case_scope": "Ref<s2.requirement>",
+      "causal_class": "Ref<s2.requirement>",
+      "domain": "Ref<s1.domain>",
+      "cause": "ScopedKey",
+      "outcome": "ScopedKey",
+      "cause_values": "ScopedKey[2..2]",
+      "outcome_event": "ScopedKey",
+      "intervention": "InterventionScope",
+      "event_probabilities": "ExactProbability[2..2]",
+      "contrast": "ExactRational",
+      "qualification": "Ref<s2.assessment|s3.assessment>[1..64]",
+      "truth_role": "admitted_analytic_premise"
+    },
+    "InterpretiveClaim": {
+      "id": "UUID",
+      "contract": "Contract",
+      "source": "Source",
+      "record": "ArtifactRef",
+      "target": "Ref<s1.proposition>",
+      "text": "ArtifactRef",
+      "truth_role": "fallible_treatment",
+      "reference_class_use": "excluded"
+    },
+    "Domain": {
+      "variables": "Ref<s1.domain>",
+      "variable_map": "Ref<s1.mapping>",
+      "value_maps": "Ref<s1.mapping>[1..64]"
+    },
+    "Recipients": {
+      "native_entry": "Ref<s1.component>",
+      "bridge": "Ref<s1.component>",
+      "document_store": "Ref<s1.component>",
+      "endpoint": "Ref<s1.endpoint>",
+      "audience": "Ref<s3.audience>"
+    },
+    "Window": {
+      "original_launch": "Ref<s3.effect_command>",
+      "dispatch_deadline": "Time",
+      "execution_deadline": "Time",
+      "settlement_deadline": "Time",
+      "clock_policy": "Contract"
+    },
+    "Policies": {
+      "scientific_rule": "Contract",
+      "scientific_implementation": "ArtifactRef",
+      "owner_requirements": "Ref[1..64]",
+      "resource_policy": "Ref",
+      "exposure_policy": "Ref",
+      "publication_policy": "Ref",
+      "critical_extension": "Contract"
+    },
+    "Selection": {
+      "policy": "Ref<s1.policy>",
+      "procedure": "Contract",
+      "implementation": "ArtifactRef",
+      "payload_fixed_before_launch": "true",
+      "outcome_adaptive": "false",
+      "fallback": "forbidden"
+    },
+    "Plan": {
+      "id": "UUID",
+      "contract": "Contract",
+      "source": "Source",
+      "scientific": "Scientific",
+      "native": "Native",
+      "stage": "StageExpectation",
+      "document": "DocumentDisposition",
+      "domain": "Domain",
+      "recipients": "Recipients",
+      "window": "Window",
+      "policies": "Policies",
+      "comparison": "TypedRef<Comparison>",
+      "selection": "Selection"
+    },
+    "StageBinding": {
+      "id": "UUID",
+      "contract": "Contract",
+      "source": "Source",
+      "plan": "TypedRef<Plan>",
+      "native_subject": "Ref<s3.native_subject>",
+      "attempt": "Ref<s1.attempt>",
+      "stage_occurrence": "UUID",
+      "observed_boundary": "Contract",
+      "ordinal": "PositiveIntText",
+      "before_state": "ArtifactRef",
+      "before_state_contract": "Contract",
+      "observation": "Ref<s1.observation>",
+      "frontier": "Ref<s3.frontier>",
+      "ownership": "Ref<s3.ownership_context>",
+      "window": "Window"
+    },
+    "StageActionValidity": {
+      "owner": "Ref<s3.component>",
+      "scope": "Scope",
+      "epoch": "String",
+      "valid_from": "K<Time>",
+      "valid_until": "K<Time>",
+      "receiver_check": "Contract",
+      "revocation": "Contract",
+      "scientific_plan": "TypedRef<Plan>",
+      "stage_binding": "TypedRef<StageBinding>"
+    },
+    "DeliveryObservation": {
+      "id": "UUID",
+      "contract": "Contract",
+      "source": "Source",
+      "plan": "TypedRef<Plan>",
+      "stage_binding": "TypedRef<StageBinding>",
+      "command": "O<Ref<s3.effect_command>>",
+      "facet": "intent|transmission|receiver_acceptance|mutation|receiver_commit|advancement|prompt_reach|collection_closure",
+      "result": "O<ObservationValue>",
+      "before_state": "O<ArtifactRef>",
+      "after_state": "O<ArtifactRef>",
+      "receiver_receipt": "O<ArtifactRef>",
+      "observed_frontier": "Ref<s3.frontier>",
+      "observed_at": "Time",
+      "occurrence_time": "O<Time>",
+      "revises": "TypedRef<DeliveryObservation>[0..64]"
+    },
+    "Comparison": {
+      "id": "UUID",
+      "contract": "Contract",
+      "source": "Source",
+      "source_case": "Ref<s2.case_revision>",
+      "trial": "Ref<s2.trial_slot>",
+      "source_block_key": "ScopedKey",
+      "lineage": "Ref[1..64]",
+      "condition": "B0|B1|H0|H1",
+      "route": "stock_automatic|declared_delivery_variant",
+      "endpoint": "Contract",
+      "questions": "Ref<s1.proposition>[1..64]",
+      "weights_policy": "O<Ref>",
+      "cluster_policy": "O<Ref>",
+      "planned_arms": "ScopedKey[1..8]",
+      "baseline_sharing": "none|qualified_common_B0",
+      "missingness_policy": "Contract"
+    },
+    "EvidenceBasis": {
+      "id": "UUID",
+      "contract": "Contract",
+      "source": "Source",
+      "scope_kind": "workflow_received|recipient_visible",
+      "recipient": "Ref<s1.component>",
+      "frontier": "Ref<s3.frontier>",
+      "admitted_premises": "Ref[0..4096]",
+      "fallible_claims": "Ref[0..4096]",
+      "delivery_observations": "TypedRef<DeliveryObservation>[0..4096]",
+      "exclusions": "Ref[0..4096]",
+      "audience": "Ref<s3.audience>",
+      "policy": "Contract"
+    },
+    "NativeObject": {
+      "id": "UUID",
+      "contract": "Contract",
+      "source": "Source",
+      "output": "Ref<s1.output>",
+      "artifact": "ArtifactRef",
+      "attempt": "Ref<s1.attempt>",
+      "stage": "Contract",
+      "domain": "Ref<s1.domain>",
+      "mapping": "Ref<s1.mapping>",
+      "capture": "complete|committed_subset|unavailable|disputed",
+      "capture_basis": "Ref[1..64]",
+      "native_family": "Contract",
+      "family_assurance": "O<Ref>",
+      "derived_from": "Ref[0..64]"
+    },
+    "InterpretationRow": {
+      "key": "ScopedKey",
+      "question": "Ref<s1.proposition>",
+      "native": "yes|no|abstain|unreported|unresolved",
+      "meaning": "direct_candidate|reported_adjacency|explicit_local_answer",
+      "basis": "Ref[1..64]",
+      "reason": "O<Code>"
+    },
+    "Interpretation": {
+      "id": "UUID",
+      "contract": "Contract",
+      "source": "Source",
+      "object": "TypedRef<NativeObject>",
+      "question_scope": "Ref<s4.scope>",
+      "profile": "Contract",
+      "native_decoder": "Contract",
+      "common_reader": "Contract",
+      "implementations": "ArtifactRef[1..3]",
+      "frontier": "Ref<s3.frontier>",
+      "rows": "InterpretationRow[0..4032]",
+      "checks": "Ref[1..4096]",
+      "holds": "Ref[0..4096]",
+      "reassesses": "TypedRef<Interpretation>[0..64]"
+    },
+    "AdjudicationRow": {
+      "key": "ScopedKey",
+      "native": "yes|no|abstain|unreported|unresolved",
+      "truth": "yes|no|unresolved",
+      "warrant": "yes|no|indeterminate|conflicting|unresolved",
+      "support_kind": "supported|contradicted|not_identified|noncommitment|unresolved",
+      "resolution": "O<ExactRange01>",
+      "unwarranted_positive": "O<ExactRange01>",
+      "unwarranted_negative": "O<ExactRange01>",
+      "incorrect_positive": "O<ExactRange01>",
+      "incorrect_negative": "O<ExactRange01>",
+      "deciding_basis": "Ref[1..64]"
+    },
+    "Adjudication": {
+      "id": "UUID",
+      "contract": "Contract",
+      "source": "Source",
+      "interpretation": "TypedRef<Interpretation>",
+      "truth": "Ref<s2.reference_definition>",
+      "warrant": "TypedRef<Warrant>",
+      "basis": "TypedRef<EvidenceBasis>",
+      "rule": "Contract",
+      "implementation": "ArtifactRef",
+      "comparison": "TypedRef<Comparison>",
+      "rows": "AdjudicationRow[0..4032]",
+      "frontier": "Ref<s3.frontier>",
+      "checks": "Ref[1..4096]",
+      "holds": "Ref[0..4096]",
+      "reassesses": "TypedRef<Adjudication>[0..64]"
+    },
+    "WarrantRow": {
+      "key": "ScopedKey",
+      "disposition": "yes|no|indeterminate|conflicting|unresolved",
+      "proof_or_witnesses": "Ref[0..64]",
+      "reason": "O<Code>"
+    },
+    "Warrant": {
+      "id": "UUID",
+      "contract": "Contract",
+      "source": "Source",
+      "question_scope": "Ref<s4.scope>",
+      "model_class": "Ref",
+      "basis": "TypedRef<EvidenceBasis>",
+      "reference_policy": "Contract",
+      "checker": "ArtifactRef",
+      "rows": "WarrantRow[0..4032]",
+      "coverage": "complete_for_scope|partial_for_scope|unresolved",
+      "checks": "Ref[1..4096]"
+    }
+  },
+  "payload_names": {
+    "Plan": "crucis.declared_stage_document.plan",
+    "StageBinding": "crucis.declared_stage_document.stage_binding",
+    "StageActionValidity": "crucis.declared_stage_document.stage_action_validity",
+    "DeliveryObservation": "crucis.declared_stage_document.delivery_observation",
+    "Comparison": "crucis.direct_claim_assessment.comparison",
+    "EvidenceBasis": "crucis.direct_claim_assessment.evidence_basis",
+    "NativeObject": "crucis.direct_claim_assessment.native_object",
+    "Interpretation": "crucis.direct_claim_assessment.interpretation",
+    "Adjudication": "crucis.direct_claim_assessment.adjudication",
+    "Warrant": "crucis.direct_claim_assessment.warrant"
+  },
+  "binding_rules": [
+    "Native.native_subject may be unknown before launch; original plan is immutable. StageBinding resolves the actual subject/attempt before delivery admission.",
+    "AnalyticRecord cause/outcome differ and belong to its domain. Cause values are distinct and ordered; event and all clamp values belong to their variable category maps. The contrast equals probability0 minus probability1 exactly and must be nonzero for the first benefit/harm record profile.",
+    "Controlled-direct clamps cover every other endogenous variable exactly once, excluding cause/outcome. Total-response records have no fixed-variable clamps. Causal class is explicit complete-observed acyclic modular SCM; the premise is not observational conditioning.",
+    "Structured records and interpretation metadata stay with the authorized auditor. Only the fixed rendered document reaches native staging; full CPTs, witnesses and evaluator verdicts never do.",
+    "StageBinding is supplied after the actual boundary; payload and timing policy remain fixed by Plan before native exposure.",
+    "Action-validity base fields scope the bridge action. Owner grant validity separately scopes the S3 operation binding; they are not interchangeable.",
+    "Existing deliver roles: decision1/actions1/responses1/endpoint1/presentations1; exact one correlation entry. B0 and stock no-addition paths do not call nonempty deliver.",
+    "Only one_by_policy permits insertion. forbidden_by_route identifies the same cue used in initial input but forbids supplementary delivery.",
+    "Indeterminate warrant needs live alternatives; absent proof is unresolved. H1 comment never enters admitted_premises.",
+    "Known point outcomes are ranges with equal endpoints. Keep unavailable/missing evidence distinct; a justified outer range can itself be known.",
+    "The intended row universe is complete even when interpretation or calculation is held; unknown scientific content is never default zero.",
+    "No opaque authority, key, control channel capability, Python object or executable locator is serialized.",
+    "All source and implementation refs are declarative custody, not proof of authority or oracle independence.",
+    "Empty question universe produces an empty/undefined diagnostic account, not an admitted primary comparison or a zero rate."
+  ],
+  "pair_code_profile": {
+    "source": "Pinned native converted-layout display decoder; raw FCI has another contract.",
+    "codes": {
+      "0": "absence cell",
+      "1": "directed entry column->row",
+      "2": "native undirected entry",
+      "3": "native bidirected entry",
+      "4": "native partial endpoint entry",
+      "5": "native partial endpoint entry",
+      "6": "native circle-circle entry, despite none_edges name",
+      "7": "native associated-edge entry"
+    },
+    "pair_archive": "Keep both ordered cells and their source positions, plus the exact native derived list including duplicates.",
+    "adjacency": "Known supported nonzero codes establish reported adjacency where native pair decoding qualifies; two zero cells establish reported absence only with complete closed coverage.",
+    "ordered_claim": "Requires a qualified direct-candidate or local-answer meaning. Codes, selected algorithm names and initial class certificates do not automatically establish that meaning for a revised object.",
+    "mixed_or_unknown": "Preserve raw cells. Hold any interpretation requiring an unqualified joint combination; no conversion to a default DAG."
+  },
+  "pending_user_choices": [
+    "Primary support basis: workflow_received with recipient diagnostics, or Judge-visible basis.",
+    "Lead overreach harm: unsupported direct-edge assertions with denials separate, or false-edge assertions with support separate."
+  ],
+  "limits": {
+    "supplement_utf8_bytes": 16384,
+    "generated_documents": 64,
+    "before_document_bytes": 1048576,
+    "common_variables": 64,
+    "ordered_pairs": 4032,
+    "unordered_pairs": 2016,
+    "observations_per_object": 4096,
+    "decoded_artifact_bytes": 16777216
+  },
+  "serialization_rules": [
+    "UTF-8 exact JSON; duplicate object keys and nonfinite numbers reject.",
+    "Unknown critical version holds affected admission/interpretation; no nearest-version fallback.",
+    "References resolve only in supplied authorized package closure.",
+    "New grammar is documentation only; D00 adopts exact identities before any implementation."
+  ]
+}

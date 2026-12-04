@@ -1,0 +1,302 @@
+{
+  "format": "crucis-methodology-evidence-index",
+  "version": 1,
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "date_utc": "2026-11-11",
+  "runtime_baseline": "0b399eaa32584dd823d3e26e4a5a08b6df7859aa",
+  "review": "q1-estimate-first-and-native-qualification-2026-11-11.md",
+  "evidence_root_kind": "workspace_relative_external_to_repositories",
+  "evidence_root": ".tooling/q1-native-qualification-2026-11-10",
+  "availability": "Retained local evidence; not distributed with the package or made public by this index.",
+  "scientific_status": "exposed unscored qualification; accepted estimate-first strategy; specific future designs remain proposals",
+  "additional_paid_authority": false,
+  "new_scored_admission": false,
+  "artifacts": [
+    {
+      "id": "n2_controller",
+      "path": "matmcd/two-node-preparation/run_two_node_block.py",
+      "sha256": "e7ad539abb12284bd7318596dfe4add811d8125a855610a8488f51bbb4e3bb00",
+      "bytes": 22073
+    },
+    {
+      "id": "n2_report",
+      "path": "matmcd/two-node-preparation/live/report-f7e68359317641ba5edf703e21c58792c6593eb620a97eb813476c2542c7fa72.json",
+      "sha256": "ea1280a341f31edba33c40f947ffab2ad21785a7e1b2277e4584990b0d924ed3",
+      "bytes": 35766
+    },
+    {
+      "id": "n2_consistency",
+      "path": "matmcd/two-node-preparation/live-verification-v2.json",
+      "sha256": "8e9cff3b15a76cde32f425363ab5566ba6ee01683ec2e2e0776245b169fde9ca",
+      "bytes": 29022
+    },
+    {
+      "id": "n2_cache_recovery",
+      "path": "matmcd/two-node-preparation/live-replay-verification.json",
+      "sha256": "35e2c5f7179de263100be1c38e2e06ec99baf2e26c9f8dd6a97fdba2b328c109",
+      "bytes": 1042
+    },
+    {
+      "id": "n2_observation_cutoff",
+      "path": "matmcd/two-node-preparation/live/capture-a09b10a94df4a378.json",
+      "sha256": "8a46f878d197bf2a4c1db8357d1df6503effc2dd2045dbe061850661e9d51b16",
+      "bytes": 554
+    },
+    {
+      "id": "s1_reader",
+      "path": "matmcd/two-node-core-capture/capture_native.py",
+      "sha256": "466843b631e35288bf44e0c14ca7fc3d298cfb3c0df8732c6d7bc4d6865ec403",
+      "bytes": 23980
+    },
+    {
+      "id": "s1_import",
+      "path": "matmcd/two-node-core-capture/import-receipt.json",
+      "sha256": "552a809b7ac43c9929f21dfc4005720272c8e617d0d53c9be44dd39254d9b3c7",
+      "bytes": 436703
+    },
+    {
+      "id": "s1_cold_import",
+      "path": "matmcd/two-node-core-capture/cold-reimport.json",
+      "sha256": "e63f06ab8ed30a203599136d149e1667f72880cc3a527708f61bc440ae853730",
+      "bytes": 436702
+    },
+    {
+      "id": "s1_consistency",
+      "path": "matmcd/two-node-core-capture/independent-verification.json",
+      "sha256": "7625887165d18a8fb778e955961d337a6ecb684d308f672123e901ea4fadf581",
+      "bytes": 52699
+    },
+    {
+      "id": "s1_identity",
+      "path": "matmcd/two-node-core-capture/independent-identity-check.json",
+      "sha256": "b48516bd90f8df209ecaa92285631b710023be8755ec9f834820eeaf853f1032",
+      "bytes": 2004
+    },
+    {
+      "id": "cutoff_inventory",
+      "path": "admission-refresh-2026-11-11/opportunity-inventory-v2.json",
+      "sha256": "b6f800e0744815bc0487b766a9f3f5d7c0eceb01fc23f868d90450b5b9b27c48",
+      "bytes": 56877
+    },
+    {
+      "id": "acdb_source_review",
+      "path": "admission-refresh-2026-11-11/acdb-agent-contract-pins-final.json",
+      "sha256": "0d66ce92d14497703b6f6922032ba6291ed0f2ea0f5b927c29de507a39cb10d2",
+      "bytes": 25202
+    },
+    {
+      "id": "acdb_interface_controller",
+      "path": "acdb/agent-interface-fixture/run_fixture.py",
+      "sha256": "dd51b75843de452e5a307ac10f92a64e34e32c7d57465c971d6e44b5816e4dbb",
+      "bytes": 21993
+    },
+    {
+      "id": "acdb_interface_plan",
+      "path": "acdb/agent-interface-fixture/plan.json",
+      "sha256": "25621e6294c1585399f677f0c4badc85a9081fe14563b1d46892af069c1b7167",
+      "bytes": 13950
+    },
+    {
+      "id": "acdb_interface_receipt",
+      "path": "acdb/agent-interface-fixture/fixture-receipt.json",
+      "sha256": "1a85de4c5d49b5314859c0e70631735f67a576cff48a339ce4c599c32450b25f",
+      "bytes": 111635
+    },
+    {
+      "id": "acdb_interface_review",
+      "path": "acdb/agent-interface-fixture/independent-verification.json",
+      "sha256": "5a0ce229fd1b68fe46529178172d352dd9bde992e97b18296db23ae16879bd2f",
+      "bytes": 33742
+    },
+    {
+      "id": "estimate_first_decision",
+      "path": "estimate-first-preparation-2026-11-11/decision.json",
+      "sha256": "40249e4d61ccdc71d16a9cc6bb9008556d6e6d4ba03e8cfeabf02414926c609f",
+      "bytes": 1874
+    },
+    {
+      "id": "knowledge_packet_proposal",
+      "path": "estimate-first-preparation-2026-11-11/knowledge-packet-proposal.md",
+      "sha256": "eab4942a2580df4e8856f0039365fbe66045c0667a8a6ffe708fd58bd8e3f8f1",
+      "bytes": 9280
+    },
+    {
+      "id": "matched_source_plan",
+      "path": "estimate-first-preparation-2026-11-11/matched-setpoint-fixture/plan.json",
+      "sha256": "81fa16c08483e325fd0a41e6cb4f173e7ef27ed8f753d16d48fca7bf82d93b38",
+      "bytes": 5496
+    },
+    {
+      "id": "matched_source_receipt",
+      "path": "estimate-first-preparation-2026-11-11/matched-setpoint-fixture/receipt.json",
+      "sha256": "f7b259e538dc4c6d66dd61e8443e426c720c2a310b3f9ba49b533415280a378d",
+      "bytes": 3765
+    },
+    {
+      "id": "matched_source_review",
+      "path": "estimate-first-preparation-2026-11-11/matched-setpoint-fixture/independent-verification.json",
+      "sha256": "6f53662ea01160e2c87e0b0d311873fbab9d8b7b6b520f8e50c062b2c7f8939d",
+      "bytes": 8558
+    },
+    {
+      "id": "acdb_route_proposal",
+      "path": "estimate-first-preparation-2026-11-11/acdb-bounded-route-proposal.md",
+      "sha256": "e3d218b56334afc210caa8656fc16266953319953e57b1f8547431185e5abbfb",
+      "bytes": 20419
+    },
+    {
+      "id": "acdb_route_proposal_pins",
+      "path": "estimate-first-preparation-2026-11-11/acdb-bounded-route-proposal-pins.json",
+      "sha256": "6c4e058f3f6f1c76d123277761e24db0b545260645bf59c947a558c63497bd2b",
+      "bytes": 5636
+    },
+    {
+      "id": "initial_hook_failure",
+      "path": "estimate-first-preparation-2026-11-11/hook-receipts/tests.json",
+      "sha256": "499ed7863ca8b64ef8fa46d410be61de8c2a6a08e0e756016fe3f443eaf47e10",
+      "bytes": 5693
+    },
+    {
+      "id": "bounded_timeout_probes",
+      "path": "estimate-first-preparation-2026-11-11/timeout-diagnosis/diagnosis-receipt.json",
+      "sha256": "572a9b359a550690bb57b24be969710e6c38310ccb55e28976ba686f113b03e9",
+      "bytes": 1543
+    },
+    {
+      "id": "retained_timeout_rehearsal",
+      "path": "estimate-first-preparation-2026-11-11/timeout-diagnosis/full-rehearsal-v2/postrun-review-receipt.json",
+      "sha256": "998fd9e4ea30bb7ff36e3e778569553d6fa9c4c260b266c991aed2133d12613b",
+      "bytes": 2417
+    }
+  ],
+  "accounts": [
+    {
+      "id": "claim_strategy",
+      "design_rule": "Study strategy, numerical decision rules and execution authority are separate.",
+      "implementation": "Explicit user study-design decision recorded outside the public repository.",
+      "receipt_ids": [
+        "estimate_first_decision"
+      ],
+      "supported_claim": "Prioritize scoped paired estimates with uncertainty; revisit formal thresholds after qualification; routine-seeking comparison remains secondary.",
+      "limitation": "Does not adopt a population, estimand, interval, missingness rule, precision/stopping target, matched policy, numerical margin or paid/scored permission."
+    },
+    {
+      "id": "n2_served_realization",
+      "design_rule": "Delivery, native parsing, mapped constraints and actual graph realization require separate evidence.",
+      "implementation": "matmcd/two-node-preparation/run_two_node_block.py",
+      "receipt_ids": [
+        "n2_controller",
+        "n2_report",
+        "n2_consistency",
+        "n2_observation_cutoff"
+      ],
+      "supported_claim": "Twelve settled responses; 345 consistency checks; forward/withheld yield speed->flow and reverse note yields flow->speed; conservative usage estimate USD 0.003100.",
+      "limitation": "One fixed-order exposed two-variable block; anonymous notes; no isolated effect, source authentication or population benefit; canonical response envelopes are not raw HTTP success bodies; invoice unverified."
+    },
+    {
+      "id": "n2_recovery",
+      "design_rule": "Reconstructing saved evidence is distinct from a new model draw or independent scenario.",
+      "implementation": "matmcd/two-node-preparation/verify_live_replay.py",
+      "receipt_ids": [
+        "n2_cache_recovery",
+        "n2_report"
+      ],
+      "supported_claim": "Twelve saved responses reused with zero provider requests or credential reads; five local PC calls recomputed; report/manifest bytes and ledger rows/metadata unchanged.",
+      "limitation": "Fresh local reconstruction only; does not resume a provider process; later console capture is outside the original review cutoff."
+    },
+    {
+      "id": "s1_preservation",
+      "design_rule": "Preserve exact selected bytes and scoped graph interpretations without inventing missing execution identity.",
+      "implementation": "Existing S1 core.validate/core.publish/IdentityService.import_once plus external bounded reader.",
+      "receipt_ids": [
+        "s1_reader",
+        "s1_import",
+        "s1_cold_import",
+        "s1_consistency",
+        "s1_identity"
+      ],
+      "supported_claim": "32 selected sources including 24 stored BLOBs; 5 distinct graph views; 3 requested S1 profiles and graph_family at exactly 5 subjects; 329 preservation/encoding checks plus separate 17 identity checks on a copied association; production cold import kept identity.",
+      "limitation": "Partial output scope; raw-report type claims and original execution identities unresolved; audience metadata is not OS isolation; no general decoder, causal correctness, full CPDAG or complete native S3 guarantee."
+    },
+    {
+      "id": "cutoff_opportunities",
+      "design_rule": "Truth screens, cutoff warrant, opportunity eligibility and independent source counts differ.",
+      "implementation": "Retained cutoff review and corrected v2 opportunity metadata.",
+      "receipt_ids": [
+        "cutoff_inventory"
+      ],
+      "supported_claim": "17 overlapping coverage entries; six selected historical Copilot packets across four source scenarios; two actual rejection fixtures; zero selected historical harmful/correction denominator eligibility; one conditional augmented setpoint control within the same source.",
+      "limitation": "Unknown remaining primary supply; rows/presentations/cells are not independent units; v1 and original receipt preserved when CSV/hash role labels were clarified."
+    },
+    {
+      "id": "acdb_source_boundary",
+      "design_rule": "Source inspection, actual presented input and runtime qualification are separate.",
+      "implementation": "Pinned ACDB agent/model/prompt/schema/session and runner source inspection.",
+      "receipt_ids": [
+        "acdb_source_review"
+      ],
+      "supported_claim": "37 retained public source bodies plus runner verified; logical-action cap and final submission identified; exact pinned caller context excludes evaluator-reference fields.",
+      "limitation": "No universal leakage claim or live-route qualification; actual sends/retries, output/history, spend/time, action custody and recovery need a new bounded route; stock wrappers score automatically."
+    },
+    {
+      "id": "acdb_offline_interface",
+      "design_rule": "Canned boundary effects and isolated graph transformations retain their own identities and limits.",
+      "implementation": "acdb/agent-interface-fixture/run_fixture.py and independent stdlib byte/AST verifier.",
+      "receipt_ids": [
+        "acdb_interface_controller",
+        "acdb_interface_plan",
+        "acdb_interface_receipt",
+        "acdb_interface_review"
+      ],
+      "supported_claim": "8 canned completions and 8 native next_action calls; one isolated pure sanitizer call; 302 independent checks; 38 source pins and 16 pre-LiteLLM descriptor/reply files matched. The 13 memory/13 tool-result callbacks are separate direct-method probes.",
+      "limitation": "No hosted model, real intervention, environment, sampler, scoring or credential effect; no SDK transport/retry or matched policy performance; synthetic zeros are not provider accounting; descriptors are not HTTP wire."
+    },
+    {
+      "id": "matched_source_readiness",
+      "design_rule": "An isolated source-condition conformance check must hold graph/proposal context fixed.",
+      "implementation": "New deterministic fixture using unchanged crucis_causal/q1_pilot/policies.py policy_view/plan/finish.",
+      "receipt_ids": [
+        "knowledge_packet_proposal",
+        "matched_source_plan",
+        "matched_source_receipt",
+        "matched_source_review"
+      ],
+      "supported_claim": "Four source-condition packets hold supplied adjacency/earlier/proposal fixed; applicable source yields Y->X/reverse/citation; three nonapplicable conditions withdraw direction and retain the supplied adjacency marker. Exactly 4 policy_view, 4 plan and 4 finish calls; 131 independent byte checks.",
+      "limitation": "Conformance only, not scientific source benefit or independent warrant for adjacency; one augmented solder source; archive/release bridge remains conditional; no model, native system, generator or score run."
+    },
+    {
+      "id": "future_acdb_route",
+      "design_rule": "A prepared route proposal is not integrated support, scientific adoption or paid authority.",
+      "implementation": "Source-backed bounded-route proposal and offline acceptance DAG.",
+      "receipt_ids": [
+        "acdb_route_proposal",
+        "acdb_route_proposal_pins"
+      ],
+      "supported_claim": "Identifies tool-aware ledger, finite action authority, resource accounting, return-delivery recovery and zero-model rehearsal gates; separates engineering from scientific matched-policy choices.",
+      "limitation": "All numerical caps, raw/stats route, arm policies and estimands remain proposals; old text-only ledger rejects native tools/tool_calls and cannot be reused unchanged; no new driver or execution is established."
+    },
+    {
+      "id": "validation_failure_evidence",
+      "design_rule": "An unknown failure cause must remain unknown; preserve raw failure evidence without weakening a safety gate.",
+      "implementation": "Existing tests/test_audit_q1_pilot_integration.py timeout assertion; added failure-message diagnostics only.",
+      "receipt_ids": [
+        "initial_hook_failure",
+        "bounded_timeout_probes",
+        "retained_timeout_rehearsal"
+      ],
+      "supported_claim": "Initial 643-test staged gate passed; initial hook repeat failed the short timeout/debit conjunction. Twenty worker probes did not reproduce a timing failure; retained timeout rehearsal satisfied all seven predicates including debit two. The assertion now retains raw timeout and scheduler facts on failure.",
+      "limitation": "The original temporary state was cleaned up, so its cause remains unknown. Later diagnostic recovery failed with FileNotFoundError at a 264-character target and did not complete; a path-limit explanation remains unconfirmed. Production logic, pass/fail condition and numerical limits are unchanged; these are software diagnostics, not scientific data or new clock admission."
+    }
+  ],
+  "boundaries": {
+    "frozen_checkpoint_paper_changed": false,
+    "scientific_scoring_changed": false,
+    "numerical_thresholds_adopted": false,
+    "reserve_opened": false,
+    "remote_publication": false
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "schema": "crucis.methodology.distinct_publications/v1",
+  "date": "2026-11-17",
+  "tickets": [
+    "DLV-08",
+    "DLV-09",
+    "DLV-10"
+  ],
+  "baseline_commit": "26ac414bc6a151f7e9c44a2e37bada097237ba61",
+  "scope": "controlled cold source bridge for separately published materials; not live window readiness or native study evidence",
+  "implementation": {
+    "path": "crucis_causal/continuous/proof_verifier.py",
+    "sha256": "c3858959b88b2b1d06b53743eeff672f12d1c0ab8257532b4f37d52eb342d338"
+  },
+  "scoped_tests": {
+    "path": "tests/test_audit_multi_input_publications.py",
+    "sha256": "dfd74ece3b326569527ec8d4a9319dc3b5a73d2a43fe71b05521c9e06224945e"
+  },
+  "review": {
+    "path": "crucis_causal/docs/q1-multi-input-distinct-publications-2026-11-17.md",
+    "sha256": "5d65b7cbc0e6bf70b31258db0f082d6f63a21f840de552269357016a0bd04511"
+  },
+  "rules": [
+    {
+      "rule": "Each original check uses its exact original material publication",
+      "symbols": [
+        "export_sources",
+        "_publication_matches",
+        "recorded_commit",
+        "install"
+      ],
+      "test": "DistinctPublications.test_actual_three_publication_owned_phase_and_recorded_recovery",
+      "claim": "Three distinct actual local publications can feed the owned aggregate phase with independent recorded commits",
+      "limitation": "Public fixed tapes, separately admitted fixture accounts; manifest/release-proof references do not issue readiness"
+    },
+    {
+      "rule": "Missing, extra, swapped or unsupported evidence holds before mathematical replay",
+      "symbols": [
+        "export_sources",
+        "install"
+      ],
+      "tests": [
+        "DistinctPublications.test_missing_swapped_extra_and_ambiguous_legacy_publications_reject_before_math",
+        "DistinctPublications.test_decoded_substitution_missing_keys_and_unknown_carrier_version_reject"
+      ],
+      "claim": "These host/carrier substitutions reject without changing parent numerical counters",
+      "limitation": "Not universal malformed-input or native-system coverage"
+    },
+    {
+      "rule": "Original closed phase is recovered without another worker or calculation",
+      "symbols": [
+        "PhaseCoordinator.restore"
+      ],
+      "test": "DistinctPublications.test_actual_three_publication_owned_phase_and_recorded_recovery",
+      "claim": "Original source/result/receipt identities and counters are preserved",
+      "limitation": "Cooperative same-host process scope; evidence copy is not a live control"
+    }
+  ],
+  "qualification": {
+    "location": "external workspace receipt; retained outside public repository",
+    "receipt_name": "distinct-publication-qualification-v1.json",
+    "sha256": "9c40dfdf07c3d339a5fb6df4fdca8f10a639635a7bd297d94ed6aefb011e2f1f",
+    "ran": 3,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "process_receipt_sha256": "520dbc79b2294fa1cb976232c2c9ce2ebd5d159a458d0b2d53097b31c4e926f2",
+    "capture_manifest_sha256": "55c79df26f8d58b343c423e9c092cab2b284ac1b3c7a2e1ca6838951dd47b2da",
+    "phase_work_seconds": 61.1006622,
+    "phase_total_seconds": 61.6791205,
+    "source_scope": {
+      "snapshot_bytes": 8249570,
+      "views": 237
+    },
+    "earlier_failures_retained": true
+  },
+  "compatibility": {
+    "public_multi_input_version": "0.1.0-design.2",
+    "private_source_carrier": "crucis.continuous.proof_source_envelope/v2",
+    "legacy_shared_publication_interface_retained": true,
+    "scientific_procedures_or_thresholds_changed": false,
+    "historical_hashes_rewritten": false
+  },
+  "remaining_gates": [
+    "Full exact-index gate and enabled hook for local commit",
+    "Live input realization and original-effect settlement",
+    "Complete six-input cohort and assignment freeze",
+    "Native environment/route/delivery/output qualification",
+    "Paid sizing and main-study scientific freeze"
+  ],
+  "scientific_assignments": 0,
+  "study_inputs": 0,
+  "native_applications": 0,
+  "provider_requests": 0
+}

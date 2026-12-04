@@ -1,0 +1,52 @@
+{
+  "schema": "crucis.methodology.support_index/v1",
+  "milestone": "DLV-08/09/10 FT00-FT07",
+  "design": "q1-free-three-proof-timing-2026-11-18.md",
+  "acceptance": "User adopted the exact bounded amendment and FT00-FT07 build on 18 November 2026",
+  "prerequisite_commit": "fdfb259a9dddccb5b9b259ce21cfef9bd7c6c58a",
+  "scope": "One free three-original-input operational proof profile; legacy and paid single-input policy unchanged",
+  "qualification_state": "Implemented profile with scope-specific test bindings; native acceptance requires separate original-input and native receipts and is not established by these controlled tests",
+  "bindings": [
+    {
+      "rule": "Six explicit operational formats, with exact old scientific dependencies and preserved old defaults",
+      "implementation": ["continuous/multi_input_records.py", "continuous/multi_input_timing_v3.catalog.json"],
+      "tests": ["tests/test_audit_multi_input_timing_v3.py:TimingFormats", "tests/test_audit_multi_input_records.py", "tests/test_audit_multi_input_distribution.py:Distribution"],
+      "supports": "Installed syntax, affinity, missingness and deterministic old-byte compatibility",
+      "withholds": "Native readiness, reference truth or authority from successful decoding"
+    },
+    {
+      "rule": "Nested version dispatch retains one bounded package/content/logical-identity account",
+      "implementation": ["continuous/multi_input_records.py"],
+      "tests": ["tests/test_audit_multi_input_timing_phase.py:ActualFreeThree"],
+      "supports": "Scoped mixed-version closure, unchanged-source, access, integrity, conflict and aggregate-budget checks",
+      "withholds": "Filesystem discovery, uncaptured evidence or reconstructed live witnesses"
+    },
+    {
+      "rule": "Declared, stored and observed time allowances must agree at the original anchor",
+      "implementation": ["q1_pilot/multi_input_manifest.py", "continuous/proof_set_admission.py", "execution/proof_control.py", "execution/proof_phase.py", "execution/proof_process.py"],
+      "tests": ["tests/test_audit_multi_input_timing_v3.py:DurableTiming", "tests/test_audit_multi_input_timing_v3.py:TimingProcess", "tests/test_audit_multi_input_timing_phase.py:ActualFreeThree", "tests/test_audit_multi_input_distribution.py:Distribution"],
+      "supports": "Explicit 240/270 free profile, retained 110/120 defaults, original reservation/recovery and actual controlled timeout/reap",
+      "withholds": "Owner renewal, duplicate launch, unknown settlement or late-result adoption"
+    },
+    {
+      "rule": "Original release proofs and new cold results have distinct roles; every readiness facet is required",
+      "implementation": ["continuous/proof_set_admission.py"],
+      "tests": ["tests/test_audit_multi_input_timing_phase.py:ActualFreeThree", "tests/test_audit_multi_input_readiness.py"],
+      "supports": "Actual controlled verifier/formatter path, three nine-facet results and ten-facet readiness; held adverse evidence",
+      "withholds": "Native-study acceptance from controlled fixtures or legacy manifest qualification substitution"
+    }
+  ],
+  "preserved_boundaries": [
+    "Original scientific checker/numeric/bit/package/material/verifier source pins",
+    "Original input/population/release records and historical receipt cutoffs",
+    "Unchanged MI fixture account: 64 derivations, 128 full checks",
+    "No paper, score, threshold, reference, population, remote publication or sealed-store changes"
+  ],
+  "future_evidence": [
+    "Complete staged-tree gate and enabled local commit hook",
+    "Fresh source-bound private host qualifications",
+    "Fresh original three-input proof with actual settlement and collection closure",
+    "Eight-workflow free native acceptance with 40 retained gates",
+    "Separately admitted original single-input paid sizing evidence"
+  ]
+}
