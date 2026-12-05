@@ -92,3 +92,7 @@ exposed missing generated TeX; initialization now creates only missing outputs
 and rejects stale ones. Exact-commit CI and release receipts record the final
 validated scope. Private assistance source, private provenance, unrelated records
 and secrets remain excluded. Final manuscript source/PDF binding is pending.
+
+## Final Q1 report integration
+
+AI assistance updated the TA navigation, source pins, report/PDF binding checks and combined-archive route. Important instruction: “We need the README to make it super easy for my tA checker to really review and reproduce anything and everything they could ever want to and guide them easily through everything”. Testing covers selected snapshot closure, wrong pins, changed source, timeout receipts and actual combined reconstruction. The final report and editorial provenance remain in cc-research; author approval there does not imply software contributions or independent human validation. No new paid scientific runs were performed during this packaging work.

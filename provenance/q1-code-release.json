@@ -8,22 +8,36 @@
   ],
   "framework_identity": "Git commit containing this manifest; self hash intentionally not embedded",
   "framework_source_base": "2db1021c98c7aeeb234cee9b53d32b4f1c3b3879",
-  "integrated_public_main": "441de5c0b52cdf60677b0a3050a32d15d5dfda69",
+  "integrated_public_main": "90fa9a453a5bd3b44d76aeda91f792438dfddde8",
   "integrated_site_source": "db762662afcf70c2feb94f562b5c9f95d1d0afd2",
   "sources": {
     "research": {
       "repository": "https://github.com/uzairgheewala/cc-research",
-      "commit": "1b62791b5b0c931d2e9ef4b693a633995e119e64",
-      "state": "validated code snapshot; final manuscript binding pending"
+      "commit": "a825a9bca94112a44a9218627adee1397696ca4d",
+      "state": "Validated Q1 report, source and portable calculation snapshot"
     },
     "companion": {
       "repository": "https://github.com/uzairgheewala/causal-copilot-q1",
       "commit": "7873c78a213d6dfa7bec2f996a4f1cd19cd65105"
     }
   },
-  "final_pdf": null,
-  "final_manuscript_binding": "pending_author_revision",
+  "final_pdf": {
+    "path": "docs/paper/final/releases/final-2026-12-04/report.pdf",
+    "sha256": "0d996fd52b0c5b7f2d433418da971423b3f038bfe71ce1d81c9ad3c7881b4e21"
+  },
+  "final_manuscript_binding": "validated_report_and_matching_source",
   "scientific_contract_changed": false,
   "new_paid_or_native_scientific_runs": false,
-  "verification_scope": "Software conformance, portable calculations and companion retained-graph reconstruction; not universal native support, raw-source authentication or human validation."
+  "verification_scope": "Software conformance, portable calculations, report/source binding and companion retained-graph reconstruction; not universal native support, raw-source authentication or human validation.",
+  "final_report": {
+    "manifest_path": "docs/paper/final/releases/final-2026-12-04/manifest.json",
+    "manifest_sha256": "e8bb8f1b96d23237e2e14c1d34a1e5ee33b7c9eda312efd206a685ce7513bc9f",
+    "pdf_path": "docs/paper/final/releases/final-2026-12-04/report.pdf",
+    "pdf_sha256": "0d996fd52b0c5b7f2d433418da971423b3f038bfe71ce1d81c9ad3c7881b4e21",
+    "source_zip_path": "docs/paper/final/releases/final-2026-12-04/overleaf-source.zip",
+    "source_zip_sha256": "387e2782680ab4db8bf3dc1d65826b798644a7ec619b863ce9e3cb5a8ad32cd0",
+    "pages": 41,
+    "main_last_page": 12,
+    "submitted": "not established by publication"
+  }
 }

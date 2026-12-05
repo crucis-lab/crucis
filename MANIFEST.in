@@ -14,4 +14,4 @@ include crucis_causal/docs/subsystem3-methodology-index-2026-11-03.json
 # Public NumPy PCG64 test vectors and their existing attribution travel with tests.
 recursive-include tests/data *.csv *.md *.txt
 
-include AI_USE.md docs/Q1_SUBMISSION.md docs/Q1_REPRODUCIBILITY.md provenance/q1-code-release.json
+include AI_USE.md docs/TA_REVIEW_GUIDE.md docs/Q1_SUBMISSION.md docs/Q1_REPRODUCIBILITY.md provenance/q1-code-release.json

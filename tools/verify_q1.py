@@ -1,6 +1,7 @@
 """DLV-08/09/10: verify pinned, already obtained Q1 source snapshots offline.
 
-No clone, checkout, dependency install, model request, or Native execution.
+Includes the bound report/source release. No clone, checkout, dependency install,
+model request, or Native execution.
 """
 import argparse
 from datetime import datetime, timezone
@@ -116,7 +117,10 @@ def materialize_snapshot(source, destination, commit, calculation_only=False):
         prefix = 'docs/paper/final/'
         manifest_name = prefix + 'calculation-files.json'
         inputs = json.loads(indexed[manifest_name])['files']
-        selected = ['tools/check_final_ci.py', manifest_name, *[prefix+n for n in inputs]]
+        release_list = prefix+'release-files.json'
+        release_inputs = json.loads(indexed[release_list])['files']
+        selected = sorted(set(['tools/check_final_ci.py', manifest_name, release_list,
+                               *[prefix+n for n in inputs], *release_inputs]))
         rows = [(name, indexed[name]) for name in selected]
     for name, contents in rows:
         relative = PurePosixPath(name)
@@ -139,8 +143,8 @@ def main():
     manifest = json.loads((ROOT / 'provenance/q1-code-release.json').read_text(encoding='utf-8'))
     receipt = {'schema': 'crucis.q1.offline_verification/v1',
                'created_utc': datetime.now(timezone.utc).isoformat(),
-               'scope': 'pinned portable calculations and companion retained-graph reproduction; not raw-source authentication or new Native execution',
-               'final_manuscript_binding': 'pending', 'python': sys.version,
+               'scope': 'pinned portable calculations, report/source binding and companion retained-graph reproduction; not raw-source authentication or new Native execution',
+               'final_manuscript_binding': manifest['final_manuscript_binding'], 'python': sys.version,
                'checks': [], 'status': 'failed', 'source_commits': {},
                'execution_inputs': 'fresh committed/manifest-only snapshots; unlisted local files excluded',
                'release_manifest_sha256': hashlib.sha256((ROOT / 'provenance/q1-code-release.json').read_bytes()).hexdigest()}
@@ -158,13 +162,22 @@ def main():
             companion_run = Path(tmp) / 'causal-copilot-q1'
             materialize_snapshot(research, research_run, receipt['source_commits']['research'], calculation_only=True)
             materialize_snapshot(companion, companion_run, receipt['source_commits']['companion'])
+            descriptor = json.loads((research_run/'docs/Q1_REPORT_RELEASE.json').read_text(encoding='utf-8'))
+            if descriptor['manifest_sha256'] != manifest['final_report']['manifest_sha256']:
+                raise ValueError('research report manifest differs from framework release binding')
             commands = [(research_run, ['tools/check_final_ci.py']),
+                        (research_run, ['tools/verify_final_report.py']),
                         (companion_run, ['run.py', 'reproduce']), (companion_run, ['run.py', 'test'])]
             for cwd, command in commands:
                 row = execute_check(cwd, command)
                 receipt['checks'].append(row)
                 if row['returncode'] != 0:
                     raise ValueError('offline check failed: ' + ' '.join(command))
+                if command == ['tools/verify_final_report.py']:
+                    report = json.loads(row['stdout'])
+                    if report['pdf_sha256'] != manifest['final_report']['pdf_sha256'] or report['source_zip_sha256'] != manifest['final_report']['source_zip_sha256']:
+                        raise ValueError('report artifacts differ from framework release binding')
+                    receipt['final_report'] = report
         receipt['status'] = 'passed'
     except (OSError, ValueError, KeyError, subprocess.SubprocessError) as error:
         receipt['error'] = str(error)
