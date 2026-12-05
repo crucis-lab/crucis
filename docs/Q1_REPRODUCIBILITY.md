@@ -10,6 +10,7 @@ research history. The release manifest pins the research and companion sources.
 |---|---|---|
 | Framework software | Install this checkout; run package tests and distribution checks | Synthetic contracts, recovery, serialization and declared boundaries. A skip is not a pass, and fixture conformance is not causal truth. |
 | Final report calculations | Research `python -I -B tools/check_final_ci.py` | Reconstructs disclosed fixed-frame arithmetic, condition transitions, saved endpoint accounting, reference qualifications and numeric graph/constraint comparisons. Original collection and premise authority are not authenticated. |
+| Report/PDF binding | Research `python -I -B tools/verify_final_report.py` | Checks exact PDF/ZIP/manifest/source correspondence and recorded build bindings, not a fresh compile or scientific review. |
 | Historical checkpoint | Research checkpoint guide and frozen-source checks | Preserves the original numerical contract and scoped retained-evidence receipts; excluded data remain prerequisites. |
 | Historical companion comparison | Companion `python run.py reproduce` and `python run.py test` | Recomputes its retained-graph original/refinement comparison. It does not reproduce the entire report or bootstrap attribution. |
 | Retained native evidence | Explicit separately supplied and qualified records | Can support parsing, stage or solver replays at their recorded scope. Hashes do not supply access, scientific authority or distribution rights. |
@@ -28,7 +29,7 @@ superiority, population accuracy or human validation.
 Basic cohort laws and table-generation qualifications are in the pinned
 research `methods.json`. Source models, finite numerical tables, prompt receipt,
 record warrant, applied actions and final graphs remain different observations.
-The author's final manuscript wording is being revised; no scientific threshold
+The final report/source release is bound separately; no scientific threshold
 or historical enclosure is changed by repository packaging.
 
 ## Data and dependency inventory
@@ -55,6 +56,9 @@ failure and timed-out collection check are retained in the local audit; later
 initialization success and a bounded synthetic-test pass do not erase them.
 Exact-commit CI and package receipts identify the validated public source.
 
-**Final revised PDF and manuscript-source binding: pending.** Old checkpoint and
-local draft PDFs are historical. No final report or code submission is implied
-by publishing this repository.
+The [final PDF and matching source](https://github.com/uzairgheewala/cc-research/blob/a825a9bca94112a44a9218627adee1397696ca4d/docs/paper/final/releases/final-2026-12-04/README.md) are now archived.
+`tools/verify_q1.py` also verifies their binding as its second check. The pinned
+research `tools/verify_final_report.py` checks released hashes, canonical-source
+correspondence and runtime-metadata display without TeX. Compilation and assistant
+page inspection are recorded in the separate build receipt. Publication does not
+establish submission or human scientific validation.

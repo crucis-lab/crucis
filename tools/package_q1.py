@@ -41,7 +41,8 @@ def main():
             parser.error('packaging needs Git clones; an extracted source ZIP can be verified directly')
         required = ('tools/verify_q1.py', 'tools/package_q1.py', 'provenance/q1-code-release.json') if name == 'crucis' else ()
         qualify_checkout(path, commit, required=required)
-    manifest = {'schema': 'crucis.q1.combined_source/v1', 'final_report_binding': 'pending',
+    manifest = {'schema': 'crucis.q1.combined_source/v1', 'final_report_binding': release['final_manuscript_binding'],
+                'final_report': release['final_report'],
                 'snapshots': {name: commit for name, _, commit in sources}, 'members': {}}
     args.out.parent.mkdir(parents=True, exist_ok=True)
     with args.out.open('xb') as raw_output, zipfile.ZipFile(raw_output, 'w', zipfile.ZIP_DEFLATED) as output:
@@ -60,11 +61,11 @@ def main():
                     saved.compress_type = zipfile.ZIP_DEFLATED
                     output.writestr(saved, contents)
                     manifest['members'][member] = hashlib.sha256(contents).hexdigest()
-        output.writestr('README.md', '# Q1 code snapshots\n\nFrom this extracted directory run:\n\n    python -m pip install ./crucis\n    python -B crucis/tools/verify_q1.py --out q1-verification.json\n\nStart with crucis/docs/Q1_SUBMISSION.md. Each folder contains exact committed\nsource, without Git objects or private workspace files. Commit and member hashes\nare in MANIFEST.json. The companion supplies its previously public reduced\nnumeric graph states; these are not complete raw Native archives. Applicable\nnotices and AI_USE.md remain in each snapshot. The final revised report PDF and\nits source binding are pending; included historical PDFs are not that report.\n')
+        output.writestr('README.md', '# Q1 report and code snapshots\n\nUse Python 3.11+. From this extracted directory run:\n\n    python -m pip install ./crucis\n    python -B crucis/tools/verify_q1.py --out q1-verification.json\n\nExpect status passed and four checks: research calculations, report/source binding, companion reproduction and companion tests.\nStart with crucis/docs/TA_REVIEW_GUIDE.md. The final PDF and matching Overleaf source are in cc-research/docs/paper/final/releases/final-2026-12-04/. Author-supplied inputs there are preserved separately.\nEach folder contains exact committed source, without Git objects or private workspace files. Commit/member/report hashes are in MANIFEST.json. The companion covers one historical retained-graph comparison, not the whole report. Raw Native archives and provider recollection have separate access limits. Notices and AI_USE.md remain in each snapshot. Publication does not establish submission.\n')
         output.writestr('MANIFEST.json', json.dumps(manifest, indent=2)+'\n')
     print(json.dumps({'archive': str(args.out), 'members': len(manifest['members']),
                       'sha256': hashlib.sha256(args.out.read_bytes()).hexdigest(),
-                      'final_report_binding': 'pending'}))
+                      'final_report_binding': release['final_manuscript_binding']}))
 
 
 if __name__ == '__main__':

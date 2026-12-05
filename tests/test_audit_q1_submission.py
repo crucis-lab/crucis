@@ -16,6 +16,25 @@ spec.loader.exec_module(module)
 
 
 class SubmissionSources(unittest.TestCase):
+    def test_calculation_snapshot_includes_report_closure_only(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            parent=Path(tmp);root=parent/'research';root.mkdir()
+            prefix='docs/paper/final/'
+            rows={prefix+'calculation-files.json':json.dumps({'files':['synthetic.json']}).encode(),
+                  prefix+'release-files.json':json.dumps({'files':['tools/verify_final_report.py','docs/Q1_REPORT_RELEASE.json','report.pdf']}).encode(),
+                  prefix+'synthetic.json':b'{}', 'tools/check_final_ci.py':b'# synthetic',
+                  'tools/verify_final_report.py':b'# synthetic release verifier',
+                  'docs/Q1_REPORT_RELEASE.json':b'{}','report.pdf':b'%PDF-synthetic',
+                  'unused.py':b'raise RuntimeError("must not execute")'}
+            for name,value in rows.items():
+                target=root/name;target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(value)
+            (parent/'MANIFEST.json').write_text(json.dumps({'snapshots':{'research':'b'*40},
+                'members':{'research/'+n:hashlib.sha256(v).hexdigest() for n,v in rows.items()}}),encoding='utf-8')
+            out=parent/'selected';module.materialize_snapshot(root,out,'b'*40,calculation_only=True)
+            self.assertEqual((out/'report.pdf').read_bytes(),b'%PDF-synthetic')
+            self.assertTrue((out/'tools/verify_final_report.py').is_file())
+            self.assertFalse((out/'unused.py').exists())
+
     def test_archive_source_rejects_modified_or_missing_bytes(self):
         with tempfile.TemporaryDirectory() as tmp:
             parent = Path(tmp)

@@ -15,19 +15,43 @@ and release decisions. AI assisted architecture, code, tests, debugging,
 documentation and review. See [AI_USE.md](AI_USE.md) for important prompt
 summaries, excerpts, testing and historical coverage limits.
 
-## Q1 final code submission: start here
+## Q1 report and code: TA start here
 
-This is the single entry point for the Q1 code submission. The
-[Q1 guide](docs/Q1_SUBMISSION.md) maps the framework, research calculations and
-companion reproduction to their exact source versions and commands. The
-[reproduction matrix](docs/Q1_REPRODUCIBILITY.md) separates offline calculations,
-retained-evidence replay and new native execution. The final revised report PDF
-and its source binding are pending; older checkpoint/report artifacts remain
-historical.
+**[Read the final report](https://github.com/uzairgheewala/cc-research/blob/a825a9bca94112a44a9218627adee1397696ca4d/docs/paper/final/releases/final-2026-12-04/report.pdf)** ·
+**[Download matching Overleaf source](https://github.com/uzairgheewala/cc-research/blob/a825a9bca94112a44a9218627adee1397696ca4d/docs/paper/final/releases/final-2026-12-04/overleaf-source.zip)** ·
+**[TA review guide](docs/TA_REVIEW_GUIDE.md)**
 
-The source now includes S1–S7 and scoped Q1 study infrastructure. Conformance
-checks, recorded-system compatibility and scientific evidence have separate
-qualifications. No default command below launches a paid experiment.
+This is the single GitHub entry point. The [submission guide](docs/Q1_SUBMISSION.md)
+gives the exact source pins and commands. The [result-by-result guide](https://github.com/uzairgheewala/cc-research/blob/a825a9bca94112a44a9218627adee1397696ca4d/docs/TA_REVIEW_GUIDE.md)
+maps each finding to its inputs, checker, expected output and limits.
+The report's main text ends on page 12; references and appendices follow.
+
+From fresh sibling clones, the short route is:
+
+```sh
+git clone https://github.com/crucis-lab/crucis.git
+git clone https://github.com/uzairgheewala/cc-research.git
+git clone https://github.com/uzairgheewala/causal-copilot-q1.git
+cd crucis
+git -C ../cc-research checkout --detach a825a9bca94112a44a9218627adee1397696ca4d
+git -C ../causal-copilot-q1 checkout --detach 7873c78a213d6dfa7bec2f996a4f1cd19cd65105
+python -m pip install .
+python -B tools/verify_q1.py --out ../q1-verification.json
+```
+
+Use Python 3.11+. Expect `"status": "passed"` and **four checks**: research
+calculations, PDF/source binding, companion reconstruction and companion tests.
+Installation needs dependency access; the verifier itself makes no model calls,
+installs or fresh native runs. Choose an unused receipt path. An extracted combined
+ZIP supports the same verification without Git. See the guide for Windows short
+paths and troubleshooting.
+
+Crucis owns the reusable S1–S7 framework; cc-research owns the manuscript and
+scientific records; the companion covers one historical retained-graph comparison.
+Software conformance, disclosed-result reconstruction and original-source authority
+are different checks. Restricted raw archives and fresh provider/native execution
+remain separate prerequisites; [the reproduction matrix](docs/Q1_REPRODUCIBILITY.md)
+states those gaps. The private research workbench is unnecessary.
 
 ## Install and inspect
 

@@ -40,7 +40,7 @@ It binds the framework itself as well as the research and companion snapshots,
 rejects wrong commits or changed source, runs the fixed offline
 commands, and creates a new receipt. Choose a new `--out` path for another run;
 old receipts are never overwritten. Success prints `"status": "passed"` and
-three completed checks. Inspect the receipt for each actual command and result.
+four completed checks (including the report/source binding). Inspect the receipt for each actual command and result.
 
 If the repositories live elsewhere, supply `--research PATH --companion PATH`.
 On Windows, extract/clone into a short path; if temporary paths are too long,
@@ -54,7 +54,7 @@ The successful exact-commit Actions run includes a `q1-code-and-verification`
 artifact containing `Crucis-Q1-Final-Code.zip` and its verification receipt.
 It holds separately named framework/research/companion snapshots and a root
 manifest with commit and member hashes, without Git objects or private workspace
-files. This is a code artifact; the revised final report remains pending.
+files. The ZIP includes the final PDF, matching editable source, calculation inputs and exact author-upload inputs in the research release folder.
 To create the same kind of snapshot locally from clean pinned checkouts, before
 running commands that write derived outputs:
 
@@ -106,11 +106,12 @@ passing schema is not proof of complete native-system support.
 
 ## Final report and submission state
 
-**The author's final revised PDF and manuscript-source binding are pending.**
-Older checkpoint and local report builds are historical and remain separate.
-Code publication is not Gradescope submission or conference submission. The
-release preserves scientific references, adverse outcomes and open access limits;
-it does not claim everything can be re-executed from unavailable original runs.
+The [current PDF](https://github.com/uzairgheewala/cc-research/blob/a825a9bca94112a44a9218627adee1397696ca4d/docs/paper/final/releases/final-2026-12-04/report.pdf) and [matching source ZIP](https://github.com/uzairgheewala/cc-research/blob/a825a9bca94112a44a9218627adee1397696ca4d/docs/paper/final/releases/final-2026-12-04/overleaf-source.zip)
+are bound by the research release manifest and this framework's source pin.
+The exact author uploads are archived separately; integration corrections are recorded.
+The [TA guide](TA_REVIEW_GUIDE.md) points to the result map and reproducibility tiers.
+This publication does not establish Gradescope or conference submission, original-source
+authentication, unseen-workflow accuracy or independent human review.
 
 The research workbench is private assistance tooling. It is not required by any
 public verification command and is excluded from this submission.
